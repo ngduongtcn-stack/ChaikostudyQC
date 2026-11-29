@@ -222,6 +222,13 @@
           "desc": "母不適合品率・母不適合数の検定と推定、分割表による検定。",
           "domain": "shuho",
           "name_vi": "Kiểm định và ước lượng (giá trị đếm)"
+        },
+        {
+          "id": "b7",
+          "name": "管理図",
+          "desc": "管理図の考え方と判定ルール、X̄-R・X̄-s・X-Rs・p・np・u・c管理図。",
+          "domain": "shuho",
+          "name_vi": "Biểu đồ kiểm soát"
         }
       ]
     }
@@ -44726,6 +44733,1471 @@
       "keep_order": true,
       "status": "checked",
       "id": "2-527"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "管理図に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "管理図は、工程が偶然原因だけで変動しているかどうかを判断するために使う",
+        "管理限界は、工程から得たデータにもとづいて計算する",
+        "点が規格の範囲内にあれば、管理限界の外に出ていても工程の処置は必要ない",
+        "管理状態でも、3σ の管理限界の外に点が出ることがまれにある"
+      ],
+      "answer": 2,
+      "explanation": "ウが誤り。管理限界の外の点は、製品が規格内でも工程に異常原因が入ったサインなので、原因を突き止めて処置する。ア・イ・エは正しい：管理図は工程の状態を見る、管理限界は工程のデータから（規格値からではない）、管理状態でも約 0.27％ は外に出る（あわてものの誤り）。\n記号：3σ：打点する統計量の標準偏差の3倍",
+      "explanation_vi": "Đề bài: Phát biểu nào sau đây về biểu đồ kiểm soát là sai? Giải thích: Phương án 3 sai. Điểm nằm ngoài giới hạn kiểm soát là dấu hiệu quá trình có nguyên nhân bất thường xen vào, dù sản phẩm vẫn trong quy cách, nên phải truy tìm nguyên nhân và xử lý. Phương án 1, 2, 4 đúng: biểu đồ kiểm soát xem trạng thái của quá trình; giới hạn kiểm soát tính từ dữ liệu của quá trình (không phải từ giá trị quy cách); dù ở trạng thái kiểm soát vẫn có khoảng 0,27% điểm ra ngoài (sai lầm của người hấp tấp).\nKý hiệu: 3σ: 3 lần độ lệch chuẩn của thống kê được chấm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-528"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「工程に常に存在し取り除くことが難しいばらつきの原因を（①）、工程に変化をもたらし突き止めて取り除くべき原因を（②）という。シューハート管理図では中心線から ±（③）の位置に管理限界線を引き、（①）だけで変動しているとき点が限界の外に出る確率は約（④）である。」",
+      "choices": [
+        "① 偶然原因　② 異常原因　③ 3σ　④ 0.3％",
+        "① 異常原因　② 偶然原因　③ 3σ　④ 0.3％",
+        "① 偶然原因　② 異常原因　③ 2σ　④ 5％",
+        "① 偶然原因　② 異常原因　③ 3σ　④ 3％"
+      ],
+      "answer": 0,
+      "explanation": "①偶然原因（やむを得ない原因）②異常原因（見逃せない原因）③3σ ④約 0.3％（正確には 2 × 0.00135 ＝ 0.0027）→ アが正しい。イは偶然原因と異常原因が逆。ウは 2σ・5％（2σ なら約 4.6％）。エは 0.3％ と 3％ の読み違い（1000 点に約 3 点で、100 点に 3 点ではない）。\n記号：σ：打点する統計量の標準偏差",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Nguyên nhân của độ phân tán luôn tồn tại trong quá trình và khó loại bỏ gọi là (①), nguyên nhân làm quá trình thay đổi và phải truy tìm, loại bỏ gọi là (②). Trên biểu đồ kiểm soát Shewhart, đường giới hạn kiểm soát được vẽ ở vị trí ±(③) tính từ đường tâm, và khi quá trình chỉ biến động do (①) thì xác suất một điểm ra ngoài giới hạn là khoảng (④).\" Giải thích: ① nguyên nhân ngẫu nhiên (nguyên nhân không tránh được) ② nguyên nhân bất thường (nguyên nhân không được bỏ qua) ③ 3σ ④ khoảng 0,3% (chính xác là 2 × 0,00135 = 0,0027) → phương án 1 đúng. Phương án 2 đảo ngược nguyên nhân ngẫu nhiên và nguyên nhân bất thường. Phương án 3 là 2σ và 5% (nếu 2σ thì khoảng 4,6%). Phương án 4 là đọc nhầm 0,3% thành 3% (khoảng 3 điểm trong 1000 điểm, không phải 3 điểm trong 100 điểm).\nKý hiệu: σ: độ lệch chuẩn của thống kê được chấm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-529"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "同軸ケーブルの圧着高さの X̄ 管理図を、工程が管理状態のもとで 1日 4 群ずつ 100 日間（400 点）打点する。管理限界は 3σ 法である。工程に異常がないのに、点が管理限界の外に出る（あわてものの誤り）点の数の期待値に最も近いものはどれか。正規分布表：K ＝ 3.00 → 上側確率 0.00135。",
+      "choices": [
+        "0.54 点",
+        "1.1 点",
+        "2.2 点",
+        "12 点"
+      ],
+      "answer": 1,
+      "explanation": "1点が外に出る確率は上側と下側の合計で 2 × 0.00135 ＝ 0.0027。400 × 0.0027 ＝ 1.08 ≒ 1.1 点（イ）。アは片側だけ（400 × 0.00135）。ウは 2 倍を2回かけた誤り。エは 3％ と読み違えた値（400 × 0.03）。だから管理状態でも、まれに外に出る点はあり、それが第1種の誤り。\n電卓：0.00135 × 2 × 400 = → 1.08\n記号：K：標準正規分布の値、σ：打点する統計量の標準偏差",
+      "explanation_vi": "Đề bài: Chấm biểu đồ X̄ của chiều cao bấm cos cáp đồng trục khi quá trình ở trạng thái kiểm soát, mỗi ngày 4 nhóm trong 100 ngày (400 điểm). Giới hạn kiểm soát theo phương pháp 3σ. Giá trị kỳ vọng của số điểm ra ngoài giới hạn kiểm soát dù quá trình không có bất thường (sai lầm của người hấp tấp) gần nhất với giá trị nào? Bảng phân phối chuẩn: K = 3,00 → xác suất phía trên 0,00135. Giải thích: Xác suất 1 điểm ra ngoài là tổng của phía trên và phía dưới: 2 × 0,00135 = 0,0027. 400 × 0,0027 = 1,08 ≒ 1,1 điểm (phương án 2). Phương án 1 chỉ tính một phía (400 × 0,00135). Phương án 3 là nhân 2 hai lần. Phương án 4 là giá trị đọc nhầm thành 3% (400 × 0,03). Vì vậy dù ở trạng thái kiểm soát vẫn hiếm khi có điểm ra ngoài, đó chính là sai lầm loại 1.\nMáy tính: 0.00135 × 2 × 400 = → 1.08\nKý hiệu: K: giá trị của phân phối chuẩn tắc, σ: độ lệch chuẩn của thống kê được chấm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-530"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "ある職場で「管理図の点がなかなか限界の外に出ないので、異常を早く見つけるために管理限界を 3σ から 2σ に狭くしたい」という提案があった。このときの変化として正しいものはどれか。",
+      "choices": [
+        "あわてものの誤りもぼんやりものの誤りも小さくなる",
+        "あわてものの誤りが小さくなり、ぼんやりものの誤りが大きくなる",
+        "どちらの誤りも変わらず、点が外に出る確率だけが大きくなる",
+        "ぼんやりものの誤りは小さくなるが、あわてものの誤りが約 0.3％ から約 4.6％ に大きくなる"
+      ],
+      "answer": 3,
+      "explanation": "限界を狭くすると、異常の見逃し（ぼんやりものの誤り・第2種）は減るが、異常がなくても外に出る確率（あわてものの誤り・第1種）が 0.27％ → 4.55％ に増え、むだな調査が増える（エ）。アは「両方減る」と考えた誤り（片方を減らすと他方が増える）。イは向きが逆。ウの「外に出る確率」が増えることこそ第1種の誤りの増加。両方を減らしたいときは群の大きさ n を大きくする。\n記号：σ：打点する統計量の標準偏差、n：群の大きさ",
+      "explanation_vi": "Đề bài: Ở một nơi làm việc có đề xuất \"điểm trên biểu đồ kiểm soát mãi không ra ngoài giới hạn, nên muốn thu hẹp giới hạn kiểm soát từ 3σ xuống 2σ để phát hiện bất thường sớm\". Thay đổi nào sau đây là đúng khi đó? Giải thích: Thu hẹp giới hạn thì việc bỏ sót bất thường (sai lầm của người lơ đãng, loại 2) giảm, nhưng xác suất điểm ra ngoài dù không có bất thường (sai lầm của người hấp tấp, loại 1) tăng từ 0,27% → 4,55%, việc điều tra vô ích tăng lên (phương án 4). Phương án 1 sai vì cho rằng \"cả hai đều giảm\" (giảm loại này thì loại kia tăng). Phương án 2 ngược chiều. Ở phương án 3, việc \"xác suất ra ngoài\" tăng chính là sai lầm loại 1 tăng. Muốn giảm cả hai thì tăng cỡ nhóm n.\nKý hiệu: σ: độ lệch chuẩn của thống kê được chấm, n: cỡ nhóm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-531"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "（発展）X̄ 管理図の CL ＝ 20.00 mm、σ(x̄) ＝ 0.05 mm（3σ 法）である。工程の平均が 20.10 mm にずれた。このとき、次に打点する1点が UCL を超える確率に最も近いものはどれか。正規分布表の上側確率：K ＝ 1.00 → 0.1587、K ＝ 2.00 → 0.0228、K ＝ 3.00 → 0.00135。",
+      "choices": [
+        "0.0228",
+        "0.00135",
+        "0.159",
+        "0.841"
+      ],
+      "answer": 2,
+      "explanation": "UCL ＝ 20.00 ＋ 3 × 0.05 ＝ 20.15。ずれた後の平均 20.10 から見ると、UCL は (20.15 − 20.10) / 0.05 ＝ 1.00 σ(x̄) 上 → P(u ＞ 1.00) ＝ 0.1587（ウ）。アは (20.10 − 20.00) / 0.05 ＝ 2 を K にした誤り（ずれの大きさと UCL までの距離を取り違え）。イはずれていないときの値。エは UCL を超えない確率（ぼんやりものの誤りの確率 β に近い）。1点ではずれの約 84％ を見逃す → 「点の並び方」の判定ルールが必要になる。\n電卓：20.15 − 20.1 = ÷ 0.05 = → 1\n記号：σ(x̄)：群の平均 x̄ の標準偏差、u：標準化した値、K：標準正規分布の値、UCL：上側管理限界",
+      "explanation_vi": "Đề bài: (Nâng cao) Biểu đồ X̄ có CL = 20,00 mm, σ(x̄) = 0,05 mm (phương pháp 3σ). Trung bình của quá trình lệch lên 20,10 mm. Khi đó xác suất điểm chấm tiếp theo vượt UCL gần nhất với giá trị nào? Xác suất phía trên trong bảng phân phối chuẩn: K = 1,00 → 0,1587; K = 2,00 → 0,0228; K = 3,00 → 0,00135. Giải thích: UCL = 20,00 + 3 × 0,05 = 20,15. Nhìn từ trung bình sau khi lệch là 20,10, UCL nằm cao hơn (20,15 − 20,10) / 0,05 = 1,00 σ(x̄) → P(u > 1,00) = 0,1587 (phương án 3). Phương án 1 lấy (20,10 − 20,00) / 0,05 = 2 làm K (nhầm độ lệch với khoảng cách tới UCL). Phương án 2 là giá trị khi không bị lệch. Phương án 4 là xác suất không vượt UCL (gần với xác suất β của sai lầm người lơ đãng). Chỉ với 1 điểm thì bỏ sót khoảng 84% độ lệch → cần đến các quy tắc phán đoán về \"cách sắp xếp các điểm\".\nMáy tính: 20.15 − 20.1 = ÷ 0.05 = → 1\nKý hiệu: σ(x̄): độ lệch chuẩn của trung bình nhóm x̄, u: giá trị đã chuẩn hóa, K: giá trị của phân phối chuẩn tắc, UCL: giới hạn kiểm soát trên",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-532"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "解析用管理図と管理用管理図、群の分け方に関する記述として、正しいものはどれか。",
+      "choices": [
+        "管理用管理図で管理線を決め、それを過去のデータに当てはめたものを解析用管理図という",
+        "解析用管理図では、異常原因が確認された点を除いて管理線を計算し直すことがある",
+        "群はできるだけ長い期間のデータを混ぜて作ると、群内に偶然原因だけが入る",
+        "管理用管理図では、点が管理限界の外に出ても、解析用管理図を作り直すまで処置しない"
+      ],
+      "answer": 1,
+      "explanation": "イが正しい：解析用では、過去のデータで管理状態かを調べ、原因が確認できた異常な点を除いて管理線を計算し直す。アは解析用と管理用が逆（解析用で決めた線を延長したものが管理用）。ウは逆：長い期間を混ぜると群内に異常原因（ロットの切替など）が入る。合理的な群は「同じ条件と考えられる短い時間」で作る。エ：管理用では外に出たらすぐ原因を調べて処置する。",
+      "explanation_vi": "Đề bài: Phát biểu nào về biểu đồ phân tích, biểu đồ quản lý và cách chia nhóm là đúng? Giải thích: Phương án 2 đúng: ở biểu đồ phân tích, dùng dữ liệu quá khứ để xét trạng thái kiểm soát, loại các điểm bất thường đã xác nhận được nguyên nhân rồi tính lại các đường kiểm soát. Phương án 1 đảo ngược biểu đồ phân tích và biểu đồ quản lý (kéo dài đường đã xác định ở biểu đồ phân tích mới là biểu đồ quản lý). Phương án 3 ngược lại: trộn dữ liệu thời gian dài thì nguyên nhân bất thường (chuyển lô...) đi vào trong nhóm. Nhóm hợp lý được tạo từ \"khoảng thời gian ngắn được coi là cùng điều kiện\". Phương án 4: ở biểu đồ quản lý, điểm ra ngoài thì phải điều tra nguyên nhân và xử lý ngay.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-533"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「管理図の中心線から上下に、打点する統計量の標準偏差 σ ごとに帯を分ける。中心線から ±1σ 以内を領域（①）、1σ〜2σ を領域（②）、2σ〜3σ を領域（③）という。」",
+      "choices": [
+        "① A　② B　③ C",
+        "① C　② B　③ A",
+        "① B　② C　③ A",
+        "① C　② A　③ B"
+      ],
+      "answer": 1,
+      "explanation": "イが正しい。管理限界に近い外側の帯が A、真ん中が C。「A は管理限界のすぐ内側（Alarm に近い）」と覚える。アは逆順で、いちばん間違えやすい選択肢。ルール5「3点中2点が領域 A」は限界に近い点が続く形、ルール7「15点が領域 C」は真ん中に集まりすぎる形。\n記号：σ：打点する統計量の標準偏差（X̄ 管理図では σ(x̄)）",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Từ đường tâm của biểu đồ kiểm soát, chia lên trên và xuống dưới thành các dải, mỗi dải rộng bằng độ lệch chuẩn σ của thống kê được chấm. Khoảng trong ±1σ tính từ đường tâm gọi là vùng (①), 1σ ~ 2σ là vùng (②), 2σ ~ 3σ là vùng (③).\" Giải thích: Phương án 2 đúng. Dải ngoài cùng sát giới hạn kiểm soát là A, ở giữa là C. Nhớ \"A nằm ngay bên trong giới hạn kiểm soát (gần Alarm)\". Phương án 1 là thứ tự ngược lại, phương án dễ nhầm nhất. Quy tắc 5 \"2 trong 3 điểm ở vùng A\" là dạng các điểm gần giới hạn xuất hiện liên tiếp; quy tắc 7 \"15 điểm ở vùng C\" là dạng tụ quá nhiều ở giữa.\nKý hiệu: σ: độ lệch chuẩn của thống kê được chấm (với biểu đồ X̄ là σ(x̄))",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-534"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "アンテナ素子の長さの X̄ 管理図で、CL ＝ 50.00 mm、UCL ＝ 50.30 mm、LCL ＝ 49.70 mm である。最近の 10 点は次のとおり。\n\n49.96、50.04、50.08、50.02、50.12、50.06、50.16、50.03、50.07、50.05\n\nこの管理図の判断として最も適切なものはどれか。",
+      "choices": [
+        "管理限界の外の点がないので、工程は管理状態である",
+        "連続6点が増加しているので、傾向がある",
+        "連続9点が中心線の上側にあるので、平均が上にずれた疑いがある",
+        "連続3点中2点が領域 A にあるので、異常である"
+      ],
+      "answer": 2,
+      "explanation": "ウが正しい。2点目〜10点目の 9 点がすべて 50.00 より上 → ルール2。σ(x̄) ＝ (50.30 − 50.00) / 3 ＝ 0.10 なので、領域 A は 50.20〜50.30。50.20 を超える点はない → エは誤り。値は上下しているので連続6点の増加もない → イは誤り。ア「限界内だから管理状態」はいちばん多いひっかけ：並び方も見る。\n記号：CL：中心線、UCL・LCL：上側・下側管理限界、σ(x̄)：群の平均の標準偏差",
+      "explanation_vi": "Đề bài: Biểu đồ X̄ của chiều dài phần tử ăng-ten có CL = 50,00 mm, UCL = 50,30 mm, LCL = 49,70 mm. 10 điểm gần nhất như sau.\n\n49,96; 50,04; 50,08; 50,02; 50,12; 50,06; 50,16; 50,03; 50,07; 50,05\n\nPhán đoán nào thích hợp nhất cho biểu đồ này? Giải thích: Phương án 3 đúng. 9 điểm từ điểm thứ 2 đến điểm thứ 10 đều lớn hơn 50,00 → quy tắc 2. σ(x̄) = (50,30 − 50,00) / 3 = 0,10 nên vùng A là 50,20 ~ 50,30. Không có điểm nào vượt 50,20 → phương án 4 sai. Các giá trị lên xuống nên cũng không có 6 điểm tăng liên tiếp → phương án 2 sai. Phương án 1 \"trong giới hạn nên ở trạng thái kiểm soát\" là bẫy phổ biến nhất: phải xem cả cách sắp xếp.\nKý hiệu: CL: đường tâm, UCL và LCL: giới hạn kiểm soát trên và dưới, σ(x̄): độ lệch chuẩn của trung bình nhóm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-535"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "同軸ケーブルの圧着工程で、圧着ダイスは使うにつれて少しずつ摩耗し、圧着高さが少しずつ大きくなることが分かっている。この変化を X̄ 管理図で早く見つけるのに最も関係が深い判定ルールはどれか。",
+      "choices": [
+        "連続6点が増加、または減少している",
+        "連続14点が交互に増減している",
+        "連続15点が領域 C にある",
+        "連続8点が領域 C を超えた領域にある"
+      ],
+      "answer": 0,
+      "explanation": "アが正しい。「少しずつ大きくなる」＝傾向 → ルール3。イの交互の増減は2台の機械・2人の作業者が交互に入るときの形。ウは点が中心に集まりすぎる形（群の分け方の誤り）、エは中心を避ける形（2つの母集団の入れかわり）で、摩耗とは関係が薄い。\n問題文の合図：「少しずつ」「次第に」「摩耗」→ 傾向（ルール3）。",
+      "explanation_vi": "Đề bài: Ở công đoạn bấm cos cáp đồng trục, biết rằng khuôn bấm mòn dần khi sử dụng và chiều cao bấm cos tăng dần. Quy tắc phán đoán nào liên quan nhất để phát hiện sớm thay đổi này trên biểu đồ X̄? Giải thích: Phương án 1 đúng. \"Tăng dần\" = xu hướng → quy tắc 3. Tăng giảm xen kẽ ở phương án 2 là dạng khi 2 máy hoặc 2 người thao tác xen vào luân phiên. Phương án 3 là dạng điểm tụ quá nhiều ở giữa (chia nhóm sai), phương án 4 là dạng tránh ở giữa (hai tổng thể thay phiên nhau), ít liên quan đến mòn.\nDấu hiệu trong đề: \"dần dần\", \"từ từ\", \"mòn\" → xu hướng (quy tắc 3).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-536"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "ケーブル外径の X̄-R 管理図で、2 台の押出機の製品を1つの群にまとめて（各群：押出機 A から2本、B から3本）打点していた。X̄ 管理図の点は、連続 15 点以上が中心線から ±1σ の範囲（領域 C）に集まっていた。この状況の解釈と処置として最も適切なものはどれか。",
+      "choices": [
+        "ばらつきが小さく工程がとてもよい状態なので、そのまま続ける",
+        "群の中に2台の差が入って R が大きく、管理限界が広すぎる可能性がある。押出機ごとに層別して管理図を作り直す",
+        "管理限界の外の点がないので、どのルールにも当てはまらない",
+        "管理限界を規格限界に合わせて引き直す"
+      ],
+      "answer": 1,
+      "explanation": "イが正しい。ルール7（連続15点が領域 C）。2台の差が群の中に入ると R̄ が大きくなり、A₂R̄ で計算する管理限界が広がる → 点が真ん中に集まって見える。合理的な群（群の中は偶然原因だけ）になるよう押出機ごとに層別する。アはいちばん多いひっかけ：集まりすぎは「よい」ではなく群の分け方を疑う。エ：管理限界は規格から決めない。\n記号：R：範囲、R̄：R の平均、A₂：X̄ 管理図の係数",
+      "explanation_vi": "Đề bài: Trên biểu đồ X̄-R của đường kính ngoài cáp, sản phẩm của 2 máy đùn được gộp vào một nhóm (mỗi nhóm: 2 sợi từ máy đùn A, 3 sợi từ máy B) rồi chấm điểm. Các điểm của biểu đồ X̄ có từ 15 điểm liên tiếp trở lên tụ trong khoảng ±1σ tính từ đường tâm (vùng C). Cách diễn giải và xử lý nào thích hợp nhất? Giải thích: Phương án 2 đúng. Quy tắc 7 (15 điểm liên tiếp ở vùng C). Khi chênh lệch giữa 2 máy đi vào trong nhóm, R̄ lớn lên, giới hạn kiểm soát tính bằng A₂R̄ bị rộng ra → các điểm trông như tụ ở giữa. Phân tầng theo từng máy đùn để có nhóm hợp lý (trong nhóm chỉ có nguyên nhân ngẫu nhiên). Phương án 1 là bẫy phổ biến nhất: tụ quá nhiều không phải là \"tốt\" mà phải nghi cách chia nhóm. Phương án 4: giới hạn kiểm soát không xác định từ quy cách.\nKý hiệu: R: khoảng biến thiên, R̄: trung bình của R, A₂: hệ số của biểu đồ X̄",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-537"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "コネクタの挿入力の X̄ 管理図で、CL ＝ 13.00 N、UCL ＝ 13.45 N、LCL ＝ 12.55 N である。上側の領域 B の範囲として正しいものはどれか。",
+      "choices": [
+        "13.30〜13.45",
+        "13.00〜13.15",
+        "13.10〜13.20",
+        "13.15〜13.30"
+      ],
+      "answer": 3,
+      "explanation": "エが正しい。σ(x̄) ＝ (UCL − CL) / 3 ＝ 0.45 / 3 ＝ 0.15。領域 B は CL ＋ 1σ〜CL ＋ 2σ ＝ 13.15〜13.30。イは領域 C、アは領域 A。ウは差 0.45 を 3 ではなく別の数で区切った誤り。\n電卓：13.45 − 13 ÷ 3 = → 0.15、0.15 × 2 + 13 = → 13.3\n記号：σ(x̄)：群の平均の標準偏差、CL：中心線、UCL・LCL：管理限界",
+      "explanation_vi": "Đề bài: Biểu đồ X̄ của lực cắm đầu nối có CL = 13,00 N, UCL = 13,45 N, LCL = 12,55 N. Khoảng nào là vùng B phía trên? Giải thích: Phương án 4 đúng. σ(x̄) = (UCL − CL) / 3 = 0,45 / 3 = 0,15. Vùng B là CL + 1σ ~ CL + 2σ = 13,15 ~ 13,30. Phương án 2 là vùng C, phương án 1 là vùng A. Phương án 3 là chia hiệu 0,45 theo số khác chứ không phải 3.\nMáy tính: 13.45 − 13 ÷ 3 = → 0.15, 0.15 × 2 + 13 = → 13.3\nKý hiệu: σ(x̄): độ lệch chuẩn của trung bình nhóm, CL: đường tâm, UCL và LCL: giới hạn kiểm soát",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-538"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "管理図の判定ルール（JIS Z 9020-2）に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "連続9点が中心線の同じ側にあるときは、平均がずれた疑いがある",
+        "連続14点が交互に増減しているときは、2つの原因が交互に入っている疑いがある",
+        "点がすべて管理限界内にあれば、並び方にかかわらず工程は管理状態と判断してよい",
+        "判定ルールは、管理状態でその並び方が偶然に起きる確率が小さくなるように決められている"
+      ],
+      "answer": 2,
+      "explanation": "ウが誤り（これが正解）。管理状態とは「限界内」かつ「並び方にくせがない」こと。アはルール2、イはルール4 の内容で正しい。エも正しい：それぞれの形が偶然に出る確率は約 0.3％ 前後になるように決められている（例：連続9点が同じ側 2 × 0.5⁹ ＝ 0.0039）。",
+      "explanation_vi": "Đề bài: Phát biểu nào về các quy tắc phán đoán của biểu đồ kiểm soát (JIS Z 9020-2) là sai? Giải thích: Phương án 3 sai (đây là đáp án). Trạng thái kiểm soát là \"nằm trong giới hạn\" và \"cách sắp xếp không có quy luật bất thường\". Phương án 1 là nội dung quy tắc 2, phương án 2 là quy tắc 4, đều đúng. Phương án 4 cũng đúng: các quy tắc được định ra sao cho xác suất mỗi hình dạng xuất hiện do ngẫu nhiên vào khoảng 0,3% (ví dụ: 9 điểm liên tiếp cùng phía 2 × 0,5⁹ = 0,0039).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-539"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "工程が管理状態で、各点が中心線の上側に出るか下側に出るかは互いに独立で、確率はそれぞれ 0.5 とする。ある時点から連続9点が中心線の同じ側（上側か下側のどちらか）に並ぶ確率に最も近いものはどれか。",
+      "choices": [
+        "0.0020",
+        "0.0039",
+        "0.0027",
+        "0.111"
+      ],
+      "answer": 1,
+      "explanation": "イが正しい。上側に9点：0.5⁹ ＝ 0.00195。下側も同じなので 2 × 0.00195 ＝ 0.0039。アは片側だけ（「どちらか」を読み落とし）。ウは管理限界の外に出る確率 0.0027（ルール1）。エは 1 / 9 で意味がない。\n電卓：0.5 ÷ 2 ÷ 2 ÷ 2 ÷ 2 ÷ 2 ÷ 2 ÷ 2 ÷ 2 × 2 = → 0.00390625",
+      "explanation_vi": "Đề bài: Quá trình ở trạng thái kiểm soát; mỗi điểm nằm phía trên hay phía dưới đường tâm là độc lập với nhau, xác suất mỗi phía là 0,5. Xác suất từ một thời điểm nào đó có 9 điểm liên tiếp nằm cùng một phía của đường tâm (phía trên hoặc phía dưới) gần nhất với giá trị nào? Giải thích: Phương án 2 đúng. 9 điểm ở phía trên: 0,5⁹ = 0,00195. Phía dưới cũng vậy nên 2 × 0,00195 = 0,0039. Phương án 1 chỉ tính một phía (đọc sót \"phía nào cũng được\"). Phương án 3 là xác suất ra ngoài giới hạn kiểm soát 0,0027 (quy tắc 1). Phương án 4 là 1 / 9, không có ý nghĩa.\nMáy tính: 0.5 ÷ 2 ÷ 2 ÷ 2 ÷ 2 ÷ 2 ÷ 2 ÷ 2 ÷ 2 × 2 = → 0.00390625",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-540"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "PCB の反り量の X̄ 管理図で、CL ＝ 0.80 mm、UCL ＝ 1.10 mm である。最近の3点は 1.04、0.86、1.03 であった（LCL 側の点はない）。当てはまる判定ルールとして正しいものはどれか。",
+      "choices": [
+        "どのルールにも当てはまらない",
+        "ルール1（管理限界の外に1点）",
+        "ルール6（連続5点中4点が領域 B またはその外）",
+        "ルール5（連続3点中2点が領域 A またはその外）"
+      ],
+      "answer": 3,
+      "explanation": "エが正しい。σ(x̄) ＝ (1.10 − 0.80) / 3 ＝ 0.10 → 上側の領域 A は 1.00〜1.10。1.04 と 1.03 が領域 A → 3点中2点 → ルール5。UCL 1.10 を超える点はない → イは誤り。ウは5点が必要で、3点しかない。ア「限界内だから」はひっかけ：並び方も見る。\n記号：σ(x̄)：群の平均の標準偏差",
+      "explanation_vi": "Đề bài: Biểu đồ X̄ của độ cong vênh PCB có CL = 0,80 mm, UCL = 1,10 mm. 3 điểm gần nhất là 1,04; 0,86; 1,03 (không có điểm phía LCL). Quy tắc phán đoán nào áp dụng đúng? Giải thích: Phương án 4 đúng. σ(x̄) = (1,10 − 0,80) / 3 = 0,10 → vùng A phía trên là 1,00 ~ 1,10. 1,04 và 1,03 nằm ở vùng A → 2 trong 3 điểm → quy tắc 5. Không có điểm vượt UCL 1,10 → phương án 2 sai. Phương án 3 cần 5 điểm, ở đây chỉ có 3 điểm. Phương án 1 \"vì trong giới hạn\" là bẫy: phải xem cả cách sắp xếp.\nKý hiệu: σ(x̄): độ lệch chuẩn của trung bình nhóm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-541"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "（発展）工程が管理状態で、1点が CL ＋ 2σ を超える確率を 0.0228 とする（σ：打点する統計量の標準偏差）。連続3点のうち2点以上が上側の CL ＋ 2σ を超える（上側の領域 A またはその外に入る）確率に最も近いものはどれか。各点は独立とする。",
+      "choices": [
+        "0.00052",
+        "0.0015",
+        "0.0031",
+        "0.0684"
+      ],
+      "answer": 1,
+      "explanation": "イが正しい。p ＝ 0.0228 として、ちょうど2点：3 × p² × (1 − p) ＝ 3 × 0.000520 × 0.9772 ＝ 0.001524、3点とも：p³ ＝ 0.0000119。合計 ≈ 0.00153。アは p² だけ（どの2点かの 3 通りを掛け忘れ）。ウは上下両側を合わせた値（2 × 0.00153）。エは 3 × p で「1点以上」に近い値。二項分布（B4.2）の考え方：3回中2回以上起きる確率。\n記号：p：1点が CL ＋ 2σ を超える確率、σ：打点する統計量の標準偏差",
+      "explanation_vi": "Đề bài: (Nâng cao) Quá trình ở trạng thái kiểm soát, xác suất 1 điểm vượt CL + 2σ là 0,0228 (σ: độ lệch chuẩn của thống kê được chấm). Xác suất trong 3 điểm liên tiếp có từ 2 điểm trở lên vượt CL + 2σ phía trên (nằm ở vùng A phía trên hoặc ra ngoài) gần nhất với giá trị nào? Các điểm độc lập với nhau. Giải thích: Phương án 2 đúng. Với p = 0,0228, đúng 2 điểm: 3 × p² × (1 − p) = 3 × 0,000520 × 0,9772 = 0,001524; cả 3 điểm: p³ = 0,0000119. Tổng ≈ 0,00153. Phương án 1 chỉ có p² (quên nhân 3 cách chọn 2 điểm). Phương án 3 là gộp cả hai phía trên và dưới (2 × 0,00153). Phương án 4 là 3 × p, gần với \"từ 1 điểm trở lên\". Ý tưởng của phân phối nhị thức (B4.2): xác suất xảy ra từ 2 lần trở lên trong 3 lần.\nKý hiệu: p: xác suất 1 điểm vượt CL + 2σ, σ: độ lệch chuẩn của thống kê được chấm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-542"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「X̄ 管理図で、連続 14 点が交互に増減していた。調べると、2 台の圧着機の製品を1群ずつ（①）に打点していた。このような場合は、圧着機ごとに（②）して管理図を作るのがよい。また、点が連続 8 点、領域 C を（③）場合も、2つの母集団が群ごとに入れかわっていることを疑う。」",
+      "choices": [
+        "① 交互　② 層別　③ 超えた",
+        "① 交互　② 平均　③ 超えない",
+        "① 同時　② 層別　③ 超えない",
+        "① 同時　② 平均　③ 超えた"
+      ],
+      "answer": 0,
+      "explanation": "アが正しい。ルール4（交互の増減）は2つの原因が交互に入る形なので、（①）は「交互」（ウ・エの「同時」は誤り）。対策は圧着機ごとに層別する。（②）を「平均」とするイ・エは誤り：「平均して」打点しても原因は消えない。ルール8は「連続8点が領域 C を超えた領域にある」（真ん中を避ける形）。（③）を「超えない」とするイ・ウはルール7（集まりすぎ）と取り違えている。",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Trên biểu đồ X̄, 14 điểm liên tiếp tăng giảm xen kẽ. Điều tra thì thấy sản phẩm của 2 máy bấm cos được chấm (①) mỗi máy 1 nhóm. Trường hợp này nên (②) theo từng máy bấm cos rồi lập biểu đồ kiểm soát. Ngoài ra, khi 8 điểm liên tiếp (③) vùng C, cũng nghi ngờ hai tổng thể thay phiên nhau theo từng nhóm.\" Giải thích: Phương án 1 đúng. Quy tắc 4 (tăng giảm xen kẽ) là dạng hai nguyên nhân xen vào luân phiên, nên (①) là \"luân phiên\" (\"đồng thời\" ở phương án 3, 4 là sai). Biện pháp là phân tầng theo từng máy bấm cos. Phương án 2, 4 điền (②) là \"lấy trung bình\" là sai: chấm \"sau khi lấy trung bình\" thì nguyên nhân vẫn không mất. Quy tắc 8 là \"8 điểm liên tiếp nằm ngoài vùng C\" (dạng tránh ở giữa). Phương án 2, 3 điền (③) là \"không ra ngoài\" là nhầm với quy tắc 7 (tụ quá nhiều).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-543"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「過去のデータで工程が管理状態かを調べる管理図を（①）という。管理限界の外の点があり、その原因が分かって処置がとられたときは、その点を（②）管理線を計算し直す。管理状態と判断できたら、管理線を（③）して日々の工程を見張る管理図として使う。」",
+      "choices": [
+        "① 管理用管理図　② 含めたまま　③ 延長",
+        "① 解析用管理図　② 除いて　③ 延長",
+        "① 解析用管理図　② 含めたまま　③ 毎日計算し直",
+        "① 管理用管理図　② 除いて　③ 毎日計算し直"
+      ],
+      "answer": 1,
+      "explanation": "イが正しい。過去のデータで調べるのが解析用、原因が分かった異常点は除いて再計算、管理状態になったら管理線を延長して管理用にする。ウ・エの「毎日計算し直す」は誤り：その日の点で線を動かすと、異常があっても線が一緒に動いて見つからない。ア・エは解析用と管理用が逆。ア・ウの「含めたまま」は、異常な点に引っぱられた線になるので誤り。",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Biểu đồ kiểm soát dùng dữ liệu quá khứ để xét quá trình có ở trạng thái kiểm soát không gọi là (①). Khi có điểm ngoài giới hạn kiểm soát, đã rõ nguyên nhân và đã có biện pháp xử lý thì (②) điểm đó rồi tính lại các đường kiểm soát. Khi phán đoán được là trạng thái kiểm soát thì (③) các đường kiểm soát để dùng làm biểu đồ giám sát quá trình hằng ngày.\" Giải thích: Phương án 2 đúng. Dùng dữ liệu quá khứ để xét là biểu đồ phân tích, điểm bất thường đã rõ nguyên nhân thì loại ra rồi tính lại, khi đạt trạng thái kiểm soát thì kéo dài các đường kiểm soát để làm biểu đồ quản lý. \"Tính lại mỗi ngày\" ở phương án 3, 4 là sai: nếu dịch chuyển đường theo điểm của ngày đó thì dù có bất thường, đường cũng dịch theo nên không phát hiện được. Phương án 1, 4 đảo ngược biểu đồ phân tích và biểu đồ quản lý. \"Để nguyên\" ở phương án 1, 3 là sai vì đường sẽ bị điểm bất thường kéo lệch.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-544"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "ケーブル端子の圧着高さの解析用 X̄ 管理図で、k ＝ 25 群の群の平均 x̄ の合計は Σx̄ ＝ 649.60（単位 0.1 mm）、群の平均の標準偏差は σ(x̄) ＝ 0.20 とする。第 8 群の x̄ ＝ 26.80 が UCL の外にあり、原因（治具の取付け不良）が分かって処置された。第 8 群を除いて計算し直した CL と UCL の組合せとして正しいものはどれか（σ(x̄) は変わらないものとする）。",
+      "choices": [
+        "CL ＝ 25.98、UCL ＝ 26.58",
+        "CL ＝ 27.07、UCL ＝ 27.67",
+        "CL ＝ 25.95、UCL ＝ 26.55",
+        "CL ＝ 25.95、UCL ＝ 26.15"
+      ],
+      "answer": 2,
+      "explanation": "ウが正しい。除く点を合計から引き、群の数も1つ減らす。\n> CL ＝ (Σx̄ − 26.80) / (k − 1) ＝ (649.60 − 26.80) / 24 ＝ 622.80 / 24 ＝ 25.95\n> UCL ＝ CL ＋ 3 × σ(x̄) ＝ 25.95 ＋ 0.60 ＝ 26.55\n記号：CL：中心線、UCL：上側管理限界、k：群の数、Σx̄：群の平均の合計、σ(x̄)：群の平均の標準偏差\nアは除かずに 649.60 / 25 ＝ 25.98 とした値（異常な点に引っぱられて上にずれる）。イは合計から引かずに 24 で割った誤り。エは 3σ でなく 1σ を足した誤り。\n電卓：649.6 − 26.8 ÷ 24 = → 25.95",
+      "explanation_vi": "Đề bài: Trên biểu đồ X̄ dùng để phân tích chiều cao bấm cos đầu cốt cáp, tổng các trung bình nhóm của k = 25 nhóm là Σx̄ = 649,60 (đơn vị 0,1 mm), độ lệch chuẩn của trung bình nhóm là σ(x̄) = 0,20. Nhóm 8 có x̄ = 26,80 nằm ngoài UCL, đã rõ nguyên nhân (lắp đồ gá sai) và đã xử lý. Tổ hợp CL và UCL nào đúng khi loại nhóm 8 rồi tính lại (coi σ(x̄) không đổi)? Giải thích: Phương án 3 đúng. Trừ điểm bị loại khỏi tổng và giảm số nhóm đi 1.\n> CL = (Σx̄ − 26,80) / (k − 1) = (649,60 − 26,80) / 24 = 622,80 / 24 = 25,95\n> UCL = CL + 3 × σ(x̄) = 25,95 + 0,60 = 26,55\nKý hiệu: CL: đường tâm, UCL: giới hạn kiểm soát trên, k: số nhóm, Σx̄: tổng các trung bình nhóm, σ(x̄): độ lệch chuẩn của trung bình nhóm\nPhương án 1 là không loại mà lấy 649,60 / 25 = 25,98 (bị điểm bất thường kéo lên). Phương án 2 là không trừ khỏi tổng mà vẫn chia cho 24. Phương án 4 là cộng 1σ thay vì 3σ.\nMáy tính: 649.6 − 26.8 ÷ 24 = → 25.95",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-545"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "同軸ケーブルの外径を、同じ時刻に連続して作った5本を1群として X̄-R 管理図で管理している。「押出機のスクリューの摩耗で、群の中の5本のばらつきが大きくなってきたのではないか」と心配している。この変化が最初に表れやすいのはどれか。",
+      "choices": [
+        "X̄ 管理図の点が中心線の同じ側に続く",
+        "R 管理図の点が上側に出る・上がっていく",
+        "X̄ 管理図の中心線が上に動く",
+        "どちらの管理図にも表れない"
+      ],
+      "answer": 1,
+      "explanation": "イが正しい。群内のばらつきは範囲 R に表れるので R 管理図で見る。ア・ウは平均のずれ（群間変動）が起きたときに X̄ 管理図に出る形。エは誤り：群内のばらつきが大きくなれば R が大きくなる。合図の言葉「群の中のばらつき」→ R、「平均」→ X̄。\n記号：R：群の中の最大値 − 最小値（範囲）、X̄：群の平均",
+      "explanation_vi": "Đề bài: Đường kính ngoài cáp đồng trục được quản lý bằng biểu đồ X̄-R, mỗi nhóm là 5 sợi làm liên tiếp cùng một thời điểm. Có lo ngại rằng \"do trục vít của máy đùn bị mòn, độ phân tán của 5 sợi trong nhóm đang lớn dần\". Thay đổi này dễ thể hiện đầu tiên ở đâu? Giải thích: Phương án 2 đúng. Độ phân tán trong nhóm thể hiện ở khoảng biến thiên R nên xem bằng biểu đồ R. Phương án 1 và 3 là dạng xuất hiện trên biểu đồ X̄ khi có độ lệch trung bình (biến động giữa các nhóm). Phương án 4 sai: độ phân tán trong nhóm lớn lên thì R lớn lên. Từ khóa: \"độ phân tán trong nhóm\" → R, \"trung bình\" → X̄.\nKý hiệu: R: giá trị lớn nhất − giá trị nhỏ nhất trong nhóm (khoảng biến thiên), X̄: trung bình nhóm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-546"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "コネクタピンの長さの個々のデータの標準偏差は σ ＝ 0.06 mm で、群の大きさ n ＝ 4 の X̄ 管理図（3σ 法）で管理している。工程の平均が 0.03 mm だけ上にずれた。このとき、次に打点する1点が UCL を超える確率に最も近いものはどれか（正規分布表：K ＝ 1.00 → 0.1587、K ＝ 2.00 → 0.0228、K ＝ 2.50 → 0.0062）。",
+      "choices": [
+        "0.0062",
+        "0.0228",
+        "0.1587",
+        "0.5000"
+      ],
+      "answer": 1,
+      "explanation": "イが正しい。σ(x̄) ＝ σ / √n ＝ 0.06 / 2 ＝ 0.03。UCL は元の平均から 3σ(x̄) ＝ 0.09 上。平均が 0.03 上にずれると、UCL までの残りは 0.09 − 0.03 ＝ 0.06 ＝ 2σ(x̄)。\n> K ＝ 3 − δ × √n / σ ＝ 3 − 0.03 × 2 / 0.06 ＝ 3 − 1 ＝ 2 → 0.0228\n記号：K：標準正規分布の上側確率を読む値、UCL：上側管理限界、σ：個々のデータの標準偏差、n：群の大きさ、δ：平均のずれ、σ(x̄)：群の平均の標準偏差\nアは √n を掛け忘れて K ＝ 3 − 0.5 とした値。ウは「3 −」を忘れて K ＝ δ√n / σ ＝ 1 とした誤り。",
+      "explanation_vi": "Đề bài: Độ lệch chuẩn của từng dữ liệu chiều dài chân đầu nối là σ = 0,06 mm, được quản lý bằng biểu đồ X̄ với cỡ nhóm n = 4 (phương pháp 3σ). Trung bình của quá trình lệch lên 0,03 mm. Khi đó xác suất điểm chấm tiếp theo vượt UCL gần nhất với giá trị nào (bảng phân phối chuẩn: K = 1,00 → 0,1587; K = 2,00 → 0,0228; K = 2,50 → 0,0062)? Giải thích: Phương án 2 đúng. σ(x̄) = σ / √n = 0,06 / 2 = 0,03. UCL nằm trên trung bình ban đầu 3σ(x̄) = 0,09. Trung bình lệch lên 0,03 thì khoảng còn lại tới UCL là 0,09 − 0,03 = 0,06 = 2σ(x̄).\n> K = 3 − δ × √n / σ = 3 − 0,03 × 2 / 0,06 = 3 − 1 = 2 → 0,0228\nKý hiệu: K: giá trị dùng để đọc xác suất phía trên của phân phối chuẩn tắc, UCL: giới hạn kiểm soát trên, σ: độ lệch chuẩn của từng dữ liệu, n: cỡ nhóm, δ: độ lệch trung bình, σ(x̄): độ lệch chuẩn của trung bình nhóm\nPhương án 1 là quên nhân √n nên lấy K = 3 − 0,5. Phương án 3 là quên \"3 −\" nên lấy K = δ√n / σ = 1.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-547"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "アンテナ素子の切断長を X̄-R 管理図で管理したい。切断機は3台（A・B・C）あり、機械ごとに長さの平均が少し違うことがある。合理的な群の作り方として最も適切なものはどれか。",
+      "choices": [
+        "各時刻に A・B・C から1本ずつ、さらに A から1本、B から1本の計5本を1群にする",
+        "1日の生産品からランダムに5本を選んで1群にする",
+        "機械ごとに、同じ時刻に連続して切った5本を1群にし、機械別に管理図を作る",
+        "3台の1日分をまとめて1群にし、群の大きさを大きくする"
+      ],
+      "answer": 2,
+      "explanation": "ウが正しい。群の中は同じ機械・同じ時刻にして偶然のばらつきだけにし、機械の違いは層別（機械別の管理図）で見る。ア・イ・エは機械の差が群の中に入り、R̄ が大きく管理限界が広すぎる → 点が中心線付近に集まり（ルール7）、本当のずれを見逃す。\n記号：R̄：群の範囲 R（群の中の最大値 − 最小値）の平均",
+      "explanation_vi": "Đề bài: Muốn quản lý chiều dài cắt phần tử ăng-ten bằng biểu đồ X̄-R. Có 3 máy cắt (A, B, C), trung bình chiều dài của mỗi máy đôi khi hơi khác nhau. Cách tạo nhóm hợp lý nào thích hợp nhất? Giải thích: Phương án 3 đúng. Trong nhóm phải là cùng máy, cùng thời điểm để chỉ có độ phân tán ngẫu nhiên, còn khác biệt giữa các máy thì xem bằng phân tầng (biểu đồ riêng cho từng máy). Ở phương án 1, 2, 4, chênh lệch giữa các máy đi vào trong nhóm, R̄ lớn và giới hạn kiểm soát quá rộng → điểm tụ gần đường tâm (quy tắc 7), bỏ sót độ lệch thật.\nKý hiệu: R̄: trung bình của khoảng biến thiên R (giá trị lớn nhất − giá trị nhỏ nhất trong nhóm)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-548"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "管理図の使い方に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "管理用管理図で点が管理限界の外に出たら、原因を調べて処置し、その内容を管理図に記録する。",
+        "解析用管理図で、原因が分かり処置された異常な点は、除いて管理線を計算し直す。",
+        "群の大きさ n を大きくすると σ(x̄) が小さくなり、工程平均の小さなずれを見つけやすくなる。",
+        "管理用管理図の管理線は、異常を早く見つけるために、毎日その日のデータで計算し直して引く。",
+        "群は、群の中に偶然原因によるばらつきだけが入るように作る。"
+      ],
+      "answer": 3,
+      "explanation": "エが誤り。管理用管理図は解析用で決めた管理線を延長して使う。毎日その日のデータで引き直すと、平均がずれても線が一緒に動いて異常が見えなくなる。ア・イ・ウ・オは正しい。ウの n を大きくして減るのは第2種の誤り（見逃し）で、第1種の誤り（約 0.27％）は変わらない。\n記号：σ(x̄)：群の平均の標準偏差 ＝ σ / √n（σ：個々のデータの標準偏差、n：群の大きさ）",
+      "explanation_vi": "Đề bài: Phát biểu nào về cách sử dụng biểu đồ kiểm soát là sai? Giải thích: Phương án 4 sai. Biểu đồ quản lý dùng các đường kiểm soát đã xác định ở biểu đồ phân tích rồi kéo dài ra. Nếu vẽ lại mỗi ngày bằng dữ liệu của ngày đó thì dù trung bình lệch, đường cũng dịch theo và không thấy được bất thường. Phương án 1, 2, 3, 5 đúng. Ở phương án 3, tăng n thì giảm sai lầm loại 2 (bỏ sót), còn sai lầm loại 1 (khoảng 0,27%) không đổi.\nKý hiệu: σ(x̄): độ lệch chuẩn của trung bình nhóm = σ / √n (σ: độ lệch chuẩn của từng dữ liệu, n: cỡ nhóm)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-549"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "コネクタの締付けトルクの X̄ 管理図で、CL ＝ 25.00、UCL ＝ 25.60、LCL ＝ 24.40（N·cm）である。最近の 10 点は次のとおり。\n\n25.10、24.90、24.70、24.80、24.90、25.05、25.10、25.15、25.25、24.95\n\n当てはまる判定ルールとして正しいものはどれか（JIS Z 9020-2）。",
+      "choices": [
+        "ルール1（領域 A を超える点）",
+        "ルール2（連続9点が中心線の同じ側）",
+        "ルール5（連続3点中2点が領域 A 以上）",
+        "ルール3（連続6点が増加または減少）",
+        "どのルールにも当てはまらない"
+      ],
+      "answer": 3,
+      "explanation": "エが正しい。3点目から9点目まで 24.70 → 24.80 → 24.90 → 25.05 → 25.10 → 25.15 → 25.25 と7点続けて増加しているので、ルール3（連続6点が増加）に当てはまる → 傾向（工具の摩耗・温度上昇など）を疑う。σ ＝ (25.60 − 25.00) / 3 ＝ 0.20 から、領域 A（上側）は 25.40〜25.60 で、ここに入る点はない（ルール1・5 は当てはまらない）。中心線の上側は最大で4点続くだけ（ルール2 ではない）。\n記号：σ：打点する統計量（x̄）の標準偏差、CL：中心線、UCL・LCL：管理限界",
+      "explanation_vi": "Đề bài: Biểu đồ X̄ của mô-men siết đầu nối có CL = 25,00; UCL = 25,60; LCL = 24,40 (N·cm). 10 điểm gần nhất như sau.\n\n25,10; 24,90; 24,70; 24,80; 24,90; 25,05; 25,10; 25,15; 25,25; 24,95\n\nQuy tắc phán đoán nào áp dụng đúng (JIS Z 9020-2)? Giải thích: Phương án 4 đúng. Từ điểm thứ 3 đến điểm thứ 9: 24,70 → 24,80 → 24,90 → 25,05 → 25,10 → 25,15 → 25,25, 7 điểm tăng liên tục, nên thuộc quy tắc 3 (6 điểm liên tiếp tăng) → nghi xu hướng (mòn dụng cụ, nhiệt độ tăng...). Từ σ = (25,60 − 25,00) / 3 = 0,20, vùng A (phía trên) là 25,40 ~ 25,60, không có điểm nào ở đây (quy tắc 1 và 5 không áp dụng). Phía trên đường tâm chỉ liên tiếp nhiều nhất 4 điểm (không phải quy tắc 2).\nKý hiệu: σ: độ lệch chuẩn của thống kê được chấm (x̄), CL: đường tâm, UCL và LCL: giới hạn kiểm soát",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-550"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「X̄-R 管理図で、X̄ 管理図は群（①）変動を、R 管理図は群（②）変動を見る。管理限界の幅は R̄ から決まるので、群の中に異なる機械の製品を混ぜると R̄ が（③）なり、X̄ 管理図の点は中心線の付近に集まりやすくなる。」",
+      "choices": [
+        "① 内　② 間　③ 小さく",
+        "① 間　② 内　③ 小さく",
+        "① 内　② 間　③ 大きく",
+        "① 間　② 内　③ 大きく"
+      ],
+      "answer": 3,
+      "explanation": "エが正しい。平均のずれは群と群の違い（群間）として X̄ に、群の中のばらつき（群内）は R に表れる。機械の差が群内に入ると R̄ が大きくなり、管理限界が広すぎる → ルール7（連続15点が領域 C）の形になる。ア・ウは X̄ と R が逆。ア・イの「小さく」は誤り（R̄ が小さいなら限界はせまくなる）。\n記号：R̄：群の範囲 R の平均",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Ở biểu đồ X̄-R, biểu đồ X̄ theo dõi biến động (①) nhóm, biểu đồ R theo dõi biến động (②) nhóm. Độ rộng giới hạn kiểm soát được quyết định từ R̄, nên nếu trộn sản phẩm của các máy khác nhau vào trong nhóm thì R̄ trở nên (③), và các điểm của biểu đồ X̄ dễ tụ gần đường tâm.\" Giải thích: Phương án 4 đúng. Độ lệch trung bình thể hiện ở biểu đồ X̄ dưới dạng chênh lệch giữa nhóm này với nhóm khác (giữa các nhóm), còn độ phân tán trong nhóm (trong nhóm) thể hiện ở R. Chênh lệch giữa các máy đi vào trong nhóm làm R̄ lớn lên, giới hạn kiểm soát quá rộng → thành dạng quy tắc 7 (15 điểm liên tiếp ở vùng C). Phương án 1 và 3 đảo ngược X̄ và R. Phương án 1 và 2 điền \"nhỏ\" là sai (R̄ nhỏ thì giới hạn hẹp lại).\nKý hiệu: R̄: trung bình của khoảng biến thiên R của nhóm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-551"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "（発展）ケーブル外径の個々のデータの標準偏差は σ ＝ 0.12 mm である。X̄ 管理図（3σ 法）で、工程平均が 0.06 mm 上にずれたとき、次の1点が UCL を超える確率を 0.5 以上にしたい。群の大きさ n は少なくともいくつ必要か。",
+      "choices": [
+        "9",
+        "16",
+        "25",
+        "36"
+      ],
+      "answer": 3,
+      "explanation": "エが正しい。確率 0.5 以上 ⇔ K ＝ 3 − δ√n / σ ≦ 0（UCL がずれた平均以下になる）。\n> δ × √n / σ ≧ 3　→　√n ≧ 3 × σ / δ ＝ 3 × 0.12 / 0.06 ＝ 6　→　n ≧ 36\n記号：δ：平均のずれ、σ：個々のデータの標準偏差、n：群の大きさ、K：正規分布表を読む値\nアの 9 は √n ≧ 3（σ / δ を掛け忘れ）、ウの 25 は n ＝ 25 で K ＝ 3 − 0.06 × 5 / 0.12 ＝ 0.5 → 確率 0.31 で足りない。",
+      "explanation_vi": "Đề bài: (Nâng cao) Độ lệch chuẩn của từng dữ liệu đường kính ngoài cáp là σ = 0,12 mm. Trên biểu đồ X̄ (phương pháp 3σ), muốn xác suất điểm tiếp theo vượt UCL từ 0,5 trở lên khi trung bình quá trình lệch lên 0,06 mm. Cỡ nhóm n cần ít nhất là bao nhiêu? Giải thích: Phương án 4 đúng. Xác suất từ 0,5 trở lên ⇔ K = 3 − δ√n / σ ≤ 0 (UCL không cao hơn trung bình sau khi lệch).\n> δ × √n / σ ≥ 3  →  √n ≥ 3 × σ / δ = 3 × 0,12 / 0,06 = 6  →  n ≥ 36\nKý hiệu: δ: độ lệch trung bình, σ: độ lệch chuẩn của từng dữ liệu, n: cỡ nhóm, K: giá trị đọc trong bảng phân phối chuẩn\nPhương án 1 (9) là √n ≥ 3 (quên nhân σ / δ). Phương án 3 (25): với n = 25 thì K = 3 − 0,06 × 5 / 0,12 = 0,5 → xác suất 0,31, chưa đủ.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-552"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "アンテナのコネクタ締付けトルクを管理用 X̄ 管理図で見ている。ある日の午後の点が UCL を超えた。その群の5台は、どれも締付けトルクの規格内であった。調べると、午後から交代した作業者が、校正期限を過ぎたトルクドライバを使っていたことが分かった。とるべき対応として最も適切なものはどれか。",
+      "choices": [
+        "製品は規格内なので処置はせず、点を管理図から消して、管理線もそのまま使う。",
+        "UCL の外に出たので、管理線を今日のデータで計算し直して広げる。",
+        "午後の製品を区別して調べ、ドライバを校正済みのものに替える。校正期限の確認を作業標準に入れて再発を防ぎ、処置内容を管理図に記録する。",
+        "作業者を注意すればよいので、管理図への記録は不要である。"
+      ],
+      "answer": 2,
+      "explanation": "ウが正しい。応急処置（その時間帯の製品を区別して調べる）→ 原因の除去（校正済みのドライバ）→ 再発防止（標準に校正確認を入れる）→ 記録。アは誤り：規格内でも管理限界の外は工程の異常で、処置が必要。イは誤り：管理用の線を異常なデータで広げると今後の異常を見逃す。エは人への注意だけで仕組みの再発防止がなく、記録も残らない。",
+      "explanation_vi": "Đề bài: Mô-men siết đầu nối ăng-ten được theo dõi bằng biểu đồ X̄ dùng để quản lý. Điểm của một buổi chiều vượt UCL. 5 sản phẩm của nhóm đó đều nằm trong quy cách mô-men siết. Điều tra thì thấy người thao tác thay ca từ buổi chiều đã dùng tua vít lực đã quá hạn hiệu chuẩn. Cách xử lý nào thích hợp nhất? Giải thích: Phương án 3 đúng. Xử lý tạm thời (tách riêng và kiểm tra sản phẩm của khoảng thời gian đó) → loại bỏ nguyên nhân (tua vít đã hiệu chuẩn) → phòng ngừa tái phát (đưa việc kiểm tra hạn hiệu chuẩn vào tiêu chuẩn) → ghi lại. Phương án 1 sai: dù trong quy cách, ngoài giới hạn kiểm soát là bất thường của quá trình và cần xử lý. Phương án 2 sai: nới rộng đường của biểu đồ quản lý bằng dữ liệu bất thường sẽ bỏ sót bất thường về sau. Phương án 4 chỉ nhắc nhở con người, không có phòng ngừa tái phát bằng cơ chế, cũng không để lại ghi chép.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-553"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "アンテナ素子の取付け寸法について、1群 4 個、20 群のデータから X̄-R 管理図を作る。Σx̄ ＝ 1002.0、ΣR ＝ 36.0 であった。X̄ 管理図の UCL と LCL の組合せとして正しいものはどれか。n ＝ 4 の係数は A₂ ＝ 0.729、D₄ ＝ 2.282 とする。",
+      "choices": [
+        "UCL ＝ 51.41、LCL ＝ 48.79",
+        "UCL ＝ 54.21、LCL ＝ 45.99",
+        "UCL ＝ 50.83、LCL ＝ 49.37",
+        "UCL ＝ 51.90、LCL ＝ 48.30"
+      ],
+      "answer": 0,
+      "explanation": "アが正しい。\n> x̿ ＝ Σx̄ / k ＝ 1002.0 / 20 ＝ 50.10　R̄ ＝ ΣR / k ＝ 36.0 / 20 ＝ 1.80\n> A₂R̄ ＝ 0.729 × 1.80 ＝ 1.312\n> UCL ＝ 50.10 ＋ 1.312 ＝ 51.41　LCL ＝ 50.10 − 1.312 ＝ 48.79\n記号：x̿：総平均、R̄：範囲の平均、k：群の数（20）、A₂：n ＝ 4 の係数\nイは D₄R̄ ＝ 4.108 を足し引きした誤り（D₄ は R 管理図の係数）。ウは A₂ × 1.0 のように R̄ を使わず A₂ をそのまま足した誤り。エは R̄ ＝ 1.80 をそのまま足し引きした誤り。\n電卓：MRC MRC 36 ÷ 20 × 0.729 M+ → 1.3122、1002 ÷ 20 + MRC = → 51.4122、1002 ÷ 20 − MRC = → 48.7878",
+      "explanation_vi": "Đề bài: Lập biểu đồ X̄-R cho kích thước lắp phần tử ăng-ten từ dữ liệu 20 nhóm, mỗi nhóm 4 cái. Σx̄ = 1002,0; ΣR = 36,0. Tổ hợp UCL và LCL của biểu đồ X̄ nào đúng? Hệ số với n = 4 là A₂ = 0,729; D₄ = 2,282. Giải thích: Phương án 1 đúng.\n> x̿ = Σx̄ / k = 1002,0 / 20 = 50,10    R̄ = ΣR / k = 36,0 / 20 = 1,80\n> A₂R̄ = 0,729 × 1,80 = 1,312\n> UCL = 50,10 + 1,312 = 51,41    LCL = 50,10 − 1,312 = 48,79\nKý hiệu: x̿: trung bình chung, R̄: trung bình của khoảng biến thiên, k: số nhóm (20), A₂: hệ số với n = 4\nPhương án 2 là cộng trừ D₄R̄ = 4,108 (D₄ là hệ số của biểu đồ R). Phương án 3 là không dùng R̄ mà cộng thẳng A₂ (như A₂ × 1,0). Phương án 4 là cộng trừ thẳng R̄ = 1,80.\nMáy tính: MRC MRC 36 ÷ 20 × 0.729 M+ → 1.3122, 1002 ÷ 20 + MRC = → 51.4122, 1002 ÷ 20 − MRC = → 48.7878",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-554"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "コネクタ圧入力の X̄-R 管理図（群の大きさ n ＝ 5）で、R̄ ＝ 0.40 kN であった。R 管理図の管理線として正しいものはどれか。n ＝ 5 の係数は A₂ ＝ 0.577、D₃：示さない、D₄ ＝ 2.114 とする。",
+      "choices": [
+        "UCL ＝ 0.631、LCL ＝ 0.169",
+        "UCL ＝ 0.846、LCL ＝ −0.046",
+        "UCL ＝ 1.200、LCL ＝ 0",
+        "UCL ＝ 0.846、LCL は示さない"
+      ],
+      "answer": 3,
+      "explanation": "エが正しい。\n> UCL ＝ D₄R̄ ＝ 2.114 × 0.40 ＝ 0.846　CL ＝ R̄ ＝ 0.40\n記号：R̄：範囲の平均、D₄・D₃：R 管理図の係数（n で決まる）、CL：中心線、UCL・LCL：上側・下側管理限界\n- n ≦ 6 では計算上の下側が負になる。範囲 R は負にならないので LCL は示さない。イの −0.046 はそれを書いてしまった値。アは X̄ 管理図の係数 A₂ を使った誤り（0.40 ± 0.577 × 0.40）。ウは「R̄ × 3」とした誤り。",
+      "explanation_vi": "Đề bài: Trên biểu đồ X̄-R của lực ép đầu nối (cỡ nhóm n = 5), R̄ = 0,40 kN. Các đường kiểm soát nào của biểu đồ R là đúng? Hệ số với n = 5 là A₂ = 0,577; D₃: không ghi; D₄ = 2,114. Giải thích: Phương án 4 đúng.\n> UCL = D₄R̄ = 2,114 × 0,40 = 0,846    CL = R̄ = 0,40\nKý hiệu: R̄: trung bình của khoảng biến thiên, D₄ và D₃: hệ số của biểu đồ R (phụ thuộc n), CL: đường tâm, UCL và LCL: giới hạn kiểm soát trên và dưới\n- Khi n ≤ 6, phía dưới tính ra số âm. Khoảng biến thiên R không âm nên không ghi LCL. Giá trị −0,046 ở phương án 2 là ghi luôn số âm đó. Phương án 1 dùng nhầm hệ số A₂ của biểu đồ X̄ (0,40 ± 0,577 × 0,40). Phương án 3 là lấy \"R̄ × 3\".",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-555"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "ある群（n ＝ 5）のケーブル長さの測定値（m）は 12.3、12.6、12.1、12.5、12.4 であった。この群の平均 x̄ と範囲 R の組合せとして正しいものはどれか。",
+      "choices": [
+        "x̄ ＝ 12.38、R ＝ 0.5",
+        "x̄ ＝ 12.40、R ＝ 0.5",
+        "x̄ ＝ 12.38、R ＝ 0.2",
+        "x̄ ＝ 12.38、R ＝ 0.18"
+      ],
+      "answer": 0,
+      "explanation": "アが正しい。\n> x̄ ＝ (12.3 ＋ 12.6 ＋ 12.1 ＋ 12.5 ＋ 12.4) / 5 ＝ 61.9 / 5 ＝ 12.38\n> R ＝ 最大値 − 最小値 ＝ 12.6 − 12.1 ＝ 0.5\n記号：x̄：群の平均、R：範囲\nイは中央値（12.4）を平均とした誤り。ウは 12.6 − 12.4 のように最大値と最小値以外の2つの差、エは標準偏差に近い値で、どれも範囲ではない。\n電卓：12.3 + 12.6 + 12.1 + 12.5 + 12.4 ÷ 5 = → 12.38",
+      "explanation_vi": "Đề bài: Giá trị đo chiều dài cáp (m) của một nhóm (n = 5) là 12,3; 12,6; 12,1; 12,5; 12,4. Tổ hợp trung bình nhóm x̄ và khoảng biến thiên R nào đúng? Giải thích: Phương án 1 đúng.\n> x̄ = (12,3 + 12,6 + 12,1 + 12,5 + 12,4) / 5 = 61,9 / 5 = 12,38\n> R = giá trị lớn nhất − giá trị nhỏ nhất = 12,6 − 12,1 = 0,5\nKý hiệu: x̄: trung bình nhóm, R: khoảng biến thiên\nPhương án 2 lấy trung vị (12,4) làm trung bình. Phương án 3 là hiệu của hai giá trị không phải lớn nhất và nhỏ nhất (như 12,6 − 12,4), phương án 4 là giá trị gần với độ lệch chuẩn; tất cả đều không phải khoảng biến thiên.\nMáy tính: 12.3 + 12.6 + 12.1 + 12.5 + 12.4 ÷ 5 = → 12.38",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-556"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "同軸ケーブルの外径（mm）を、1時間ごとに同じ押出機から連続して 5 本取って測り、工程の平均とばらつきの変化を見張りたい。用いる管理図として最も適切なものはどれか。",
+      "choices": [
+        "np 管理図",
+        "X̄-R 管理図",
+        "c 管理図",
+        "p 管理図"
+      ],
+      "answer": 1,
+      "explanation": "イが正しい。外径は計量値、1群 5 本（n ＝ 5）で、平均とばらつきの両方を見たい → X̄-R 管理図。np・p は不適合品の数・割合、c は不適合数（欠点数）を数える計数値の管理図なので、測った値には使わない。",
+      "explanation_vi": "Đề bài: Muốn đo đường kính ngoài cáp đồng trục (mm), mỗi giờ lấy 5 sợi liên tiếp từ cùng một máy đùn, để giám sát thay đổi của trung bình và độ phân tán của quá trình. Biểu đồ kiểm soát nào thích hợp nhất? Giải thích: Phương án 2 đúng. Đường kính ngoài là giá trị đo, mỗi nhóm 5 sợi (n = 5), muốn xem cả trung bình và độ phân tán → biểu đồ X̄-R. np, p là biểu đồ cho số và tỉ lệ sản phẩm không phù hợp, c là cho số điểm không phù hợp (số khuyết tật); đó là các biểu đồ cho giá trị đếm, không dùng cho giá trị đo được.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-557"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "X̄-R 管理図に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "X̄ 管理図の中心線は、各群の平均 x̄ の平均（総平均 x̿）である。",
+        "群の大きさ n が大きいほど A₂ は小さくなり、X̄ 管理図の管理限界の幅は狭くなる。",
+        "管理限界の幅は、範囲の平均 R̄ を使って計算する。",
+        "係数 A₂ は、解析に使った群の数 k が多いほど小さくなる。"
+      ],
+      "answer": 3,
+      "explanation": "エが誤り。A₂ ＝ 3 / (d₂ × √n) で、群の大きさ n だけで決まる。群の数 k は関係しない（k は x̿ と R̄ を出すときの割り算だけ）。ア・イ・ウは正しい。イ：n が大きいと σ(x̄) ＝ σ / √n が小さくなるので線が内側に寄る。\n記号：d₂：範囲から σ を推定する係数、σ：工程の個々のデータの標準偏差、σ(x̄)：群の平均の標準偏差",
+      "explanation_vi": "Đề bài: Phát biểu nào về biểu đồ X̄-R là sai? Giải thích: Phương án 4 sai. A₂ = 3 / (d₂ × √n), chỉ phụ thuộc cỡ nhóm n. Số nhóm k không liên quan (k chỉ dùng để chia khi tính x̿ và R̄). Phương án 1, 2, 3 đúng. Phương án 2: n lớn thì σ(x̄) = σ / √n nhỏ nên đường dịch vào trong.\nKý hiệu: d₂: hệ số ước lượng σ từ khoảng biến thiên, σ: độ lệch chuẩn của từng dữ liệu của quá trình, σ(x̄): độ lệch chuẩn của trung bình nhóm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-558"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "X̄-R 管理図（群の大きさ n ＝ 4）で R̄ ＝ 1.03 であった。n ＝ 4 の d₂ ＝ 2.059 として、工程の個々のデータの標準偏差 σ の推定値 σ̂ と、X̄ 管理図の管理限界の幅（中心線から UCL までの距離 3σ̂ / √n）の組合せとして最も近いものはどれか。",
+      "choices": [
+        "σ̂ ＝ 0.500、幅 ＝ 0.750",
+        "σ̂ ＝ 0.500、幅 ＝ 1.500",
+        "σ̂ ＝ 2.121、幅 ＝ 3.182",
+        "σ̂ ＝ 0.500、幅 ＝ 0.375"
+      ],
+      "answer": 0,
+      "explanation": "アが正しい。\n> σ̂ ＝ R̄ / d₂ ＝ 1.03 / 2.059 ＝ 0.500\n> 3σ̂ / √n ＝ 3 × 0.500 / √4 ＝ 0.750（A₂R̄ ＝ 0.729 × 1.03 ＝ 0.751 と同じ）\n記号：σ̂：σ の推定値、R̄：範囲の平均、d₂：範囲から σ を推定する係数、n：群の大きさ\nイは √n で割り忘れ（それは個々のデータの ±3σ）。ウは R̄ × d₂ と掛けた誤り。エは √n でなく n で割った誤り。\n電卓：1.03 ÷ 2.059 × 3 ÷ 2 = → 0.7503",
+      "explanation_vi": "Đề bài: Trên biểu đồ X̄-R (cỡ nhóm n = 4), R̄ = 1,03. Với d₂ = 2,059 cho n = 4, tổ hợp nào gần nhất cho giá trị ước lượng σ̂ của độ lệch chuẩn σ của từng dữ liệu và độ rộng giới hạn kiểm soát của biểu đồ X̄ (khoảng cách từ đường tâm tới UCL là 3σ̂ / √n)? Giải thích: Phương án 1 đúng.\n> σ̂ = R̄ / d₂ = 1,03 / 2,059 = 0,500\n> 3σ̂ / √n = 3 × 0,500 / √4 = 0,750 (bằng A₂R̄ = 0,729 × 1,03 = 0,751)\nKý hiệu: σ̂: giá trị ước lượng của σ, R̄: trung bình của khoảng biến thiên, d₂: hệ số ước lượng σ từ khoảng biến thiên, n: cỡ nhóm\nPhương án 2 là quên chia √n (đó là ±3σ của từng dữ liệu). Phương án 3 là nhân R̄ × d₂. Phương án 4 là chia cho n thay vì √n.\nMáy tính: 1.03 ÷ 2.059 × 3 ÷ 2 = → 0.7503",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-559"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "解析用 X̄-R 管理図（n ＝ 5）の管理線は、X̄ 管理図：UCL ＝ 8.164、LCL ＝ 7.876、R 管理図：UCL ＝ 0.529 である。次の群のうち、管理外れの点を含む群はどれか。\n\n群 A：x̄ ＝ 8.150、R ＝ 0.48\n群 B：x̄ ＝ 7.880、R ＝ 0.55\n群 C：x̄ ＝ 8.020、R ＝ 0.12\n群 D：x̄ ＝ 7.900、R ＝ 0.50",
+      "choices": [
+        "群 A",
+        "群 B",
+        "群 C",
+        "群 D"
+      ],
+      "answer": 1,
+      "explanation": "イ（群 B）が正しい。x̄ ＝ 7.880 は LCL 7.876 の内側だが、R ＝ 0.55 が R 管理図の UCL 0.529 を超えている。X̄ だけを見て「限界内」と判断するのがひっかけ。群 A（8.150 ＜ 8.164、0.48 ＜ 0.529）、群 D（7.900 ＞ 7.876、0.50 ＜ 0.529）は限界内。R 管理図の LCL は n ＝ 5 では示さないので、群 C の R ＝ 0.12 も異常ではない。\n記号：x̄：群の平均、R：範囲（群の中の最大値 − 最小値）、UCL・LCL：上側・下側管理限界、n：群の大きさ",
+      "explanation_vi": "Đề bài: Các đường kiểm soát của biểu đồ X̄-R dùng để phân tích (n = 5) là: biểu đồ X̄: UCL = 8,164; LCL = 7,876; biểu đồ R: UCL = 0,529. Trong các nhóm sau, nhóm nào có điểm ngoài giới hạn kiểm soát?\n\nNhóm A: x̄ = 8,150; R = 0,48\nNhóm B: x̄ = 7,880; R = 0,55\nNhóm C: x̄ = 8,020; R = 0,12\nNhóm D: x̄ = 7,900; R = 0,50 Giải thích: Phương án 2 (nhóm B) đúng. x̄ = 7,880 nằm trong LCL 7,876, nhưng R = 0,55 vượt UCL 0,529 của biểu đồ R. Bẫy là chỉ xem X̄ rồi phán đoán \"trong giới hạn\". Nhóm A (8,150 < 8,164; 0,48 < 0,529) và nhóm D (7,900 > 7,876; 0,50 < 0,529) nằm trong giới hạn. Với n = 5 không ghi LCL của biểu đồ R, nên R = 0,12 của nhóm C cũng không bất thường.\nKý hiệu: x̄: trung bình nhóm, R: khoảng biến thiên (giá trị lớn nhất − giá trị nhỏ nhất trong nhóm), UCL và LCL: giới hạn kiểm soát trên và dưới, n: cỡ nhóm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-560"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "（発展）X̄-R 管理図（群の大きさ n ＝ 5）で、X̄ 管理図の管理線は UCL ＝ 26.00、LCL ＝ 24.00 であった。R 管理図の UCL に最も近いものはどれか。n ＝ 5 の係数は A₂ ＝ 0.577、D₄ ＝ 2.114 とする。",
+      "choices": [
+        "2.114",
+        "3.664",
+        "1.733",
+        "4.228"
+      ],
+      "answer": 1,
+      "explanation": "イが正しい。管理限界の幅から R̄ を逆算する。\n> UCL − CL ＝ (26.00 − 24.00) / 2 ＝ 1.00 ＝ A₂R̄\n> R̄ ＝ 1.00 / 0.577 ＝ 1.733\n> R 管理図の UCL ＝ D₄R̄ ＝ 2.114 × 1.733 ＝ 3.664\n記号：CL：中心線、A₂R̄：X̄ 管理図の中心線から UCL までの距離、R̄：範囲の平均、D₄：R 管理図の係数\nアは R̄ ＝ 1 としてしまった誤り。ウは R̄ で止めて D₄ を掛け忘れた値。エは UCL − LCL ＝ 2.00 をそのまま R̄ とした誤り（2.114 × 2.00）。\n電卓：1 ÷ 0.577 × 2.114 = → 3.6637",
+      "explanation_vi": "Đề bài: (Nâng cao) Trên biểu đồ X̄-R (cỡ nhóm n = 5), các đường kiểm soát của biểu đồ X̄ là UCL = 26,00; LCL = 24,00. UCL của biểu đồ R gần nhất với giá trị nào? Hệ số với n = 5 là A₂ = 0,577; D₄ = 2,114. Giải thích: Phương án 2 đúng. Tính ngược R̄ từ độ rộng giới hạn kiểm soát.\n> UCL − CL = (26,00 − 24,00) / 2 = 1,00 = A₂R̄\n> R̄ = 1,00 / 0,577 = 1,733\n> UCL của biểu đồ R = D₄R̄ = 2,114 × 1,733 = 3,664\nKý hiệu: CL: đường tâm, A₂R̄: khoảng cách từ đường tâm tới UCL của biểu đồ X̄, R̄: trung bình của khoảng biến thiên, D₄: hệ số của biểu đồ R\nPhương án 1 là coi R̄ = 1. Phương án 3 dừng ở R̄, quên nhân D₄. Phương án 4 lấy thẳng UCL − LCL = 2,00 làm R̄ (2,114 × 2,00).\nMáy tính: 1 ÷ 0.577 × 2.114 = → 3.6637",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-561"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「X̄-R 管理図の R̄ を d₂ で割った σ̂ ＝ R̄ / d₂ は（①）の大きさを表す。一方、打点した x̄ から計算した分散 σ̂_x̄² は、群間変動の分散 σ_b² と（②）の和に等しい。」",
+      "choices": [
+        "① 群内変動　② σ_w² / n",
+        "① 群間変動　② σ_w² / n",
+        "① 群内変動　② σ_w²",
+        "① 全体の変動　② σ_w² × n"
+      ],
+      "answer": 0,
+      "explanation": "アが正しい。R は群の中の最大 − 最小なので、R̄ / d₂ は群内変動 σ_w の推定値。x̄ は n 個の平均なので群内のばらつきは 1 / n に小さくなり、σ̂_x̄² ＝ σ_b² ＋ σ_w² / n。ウは「/ n」を忘れたひっかけ（平均をとると群内のばらつきは小さくなる）。イは群内と群間の取り違え。エは「全体の変動」としたうえ、n で割るところを掛けている。\n記号：R̄：範囲の平均、d₂：範囲から σ を推定する係数、σ_w：群内変動の標準偏差、σ_b：群間変動の標準偏差、n：群の大きさ",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"σ̂ = R̄ / d₂, tức R̄ của biểu đồ X̄-R chia cho d₂, biểu thị độ lớn của (①). Mặt khác, phương sai σ̂_x̄² tính từ các x̄ đã chấm bằng tổng của phương sai biến động giữa các nhóm σ_b² và (②).\" Giải thích: Phương án 1 đúng. R là lớn nhất − nhỏ nhất trong nhóm, nên R̄ / d₂ là giá trị ước lượng của biến động trong nhóm σ_w. x̄ là trung bình của n giá trị nên độ phân tán trong nhóm nhỏ đi còn 1 / n, σ̂_x̄² = σ_b² + σ_w² / n. Phương án 3 là bẫy quên \"/ n\" (lấy trung bình thì độ phân tán trong nhóm nhỏ đi). Phương án 2 nhầm trong nhóm với giữa các nhóm. Phương án 4 vừa ghi là \"biến động toàn bộ\" vừa nhân n thay vì chia n.\nKý hiệu: R̄: trung bình của khoảng biến thiên, d₂: hệ số ước lượng σ từ khoảng biến thiên, σ_w: độ lệch chuẩn của biến động trong nhóm, σ_b: độ lệch chuẩn của biến động giữa các nhóm, n: cỡ nhóm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-562"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "アンテナ素子のかしめ高さについて、1群 4 個の X̄-R 管理図が管理状態にあり、R̄ ＝ 0.412 mm であった。規格は 10.00 ± 0.75 mm である。R̄ から推定した σ を使った工程能力指数 Cp に最も近いものはどれか。n ＝ 4 の d₂ ＝ 2.059 とする。",
+      "choices": [
+        "0.61",
+        "0.29",
+        "1.25",
+        "2.50"
+      ],
+      "answer": 2,
+      "explanation": "ウが正しい。\n> σ̂ ＝ R̄ / d₂ ＝ 0.412 / 2.059 ＝ 0.200\n> Cp ＝ (S_U − S_L) / (6σ̂) ＝ 1.50 / (6 × 0.200) ＝ 1.25\n記号：σ̂：個々のデータの標準偏差の推定値、R̄：範囲の平均、d₂：n ＝ 4 の係数、S_U・S_L：上限・下限規格値、Cp：工程能力指数（規格の幅 ÷ 6σ）\nアは R̄ ＝ 0.412 をそのまま σ とした誤り（1.50 / 2.472 ＝ 0.61）。イは R̄ に d₂ を掛けた誤り。エは σ̂ をさらに √4 で割って σ(x̄) を使った誤り（Cp は個々の製品のばらつきで計算する）。\n電卓：MRC MRC 0.412 ÷ 2.059 × 6 M+ → 1.20058、1.5 ÷ MRC = → 1.2494",
+      "explanation_vi": "Đề bài: Về chiều cao bấm của phần tử ăng-ten, biểu đồ X̄-R mỗi nhóm 4 cái đang ở trạng thái kiểm soát, R̄ = 0,412 mm. Quy cách là 10,00 ± 0,75 mm. Chỉ số năng lực quá trình Cp dùng σ ước lượng từ R̄ gần nhất với giá trị nào? d₂ với n = 4 là 2,059. Giải thích: Phương án 3 đúng.\n> σ̂ = R̄ / d₂ = 0,412 / 2,059 = 0,200\n> Cp = (S_U − S_L) / (6σ̂) = 1,50 / (6 × 0,200) = 1,25\nKý hiệu: σ̂: giá trị ước lượng độ lệch chuẩn của từng dữ liệu, R̄: trung bình của khoảng biến thiên, d₂: hệ số với n = 4, S_U và S_L: giới hạn quy cách trên và dưới, Cp: chỉ số năng lực quá trình (độ rộng quy cách ÷ 6σ)\nPhương án 1 là lấy thẳng R̄ = 0,412 làm σ (1,50 / 2,472 = 0,61). Phương án 2 là nhân R̄ với d₂. Phương án 4 là chia σ̂ thêm cho √4 rồi dùng σ(x̄) (Cp tính bằng độ phân tán của từng sản phẩm).\nMáy tính: MRC MRC 0.412 ÷ 2.059 × 6 M+ → 1.20058, 1.5 ÷ MRC = → 1.2494",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-563"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "群の大きさ n ＝ 9 の X̄ 管理図で、CL ＝ 25.00、UCL ＝ 25.60 であった。個々のデータの標準偏差 σ に最も近いものはどれか。",
+      "choices": [
+        "0.20",
+        "0.60",
+        "0.067",
+        "1.80"
+      ],
+      "answer": 1,
+      "explanation": "イが正しい。\n> σ(x̄) ＝ (UCL − CL) / 3 ＝ 0.60 / 3 ＝ 0.20\n> σ ＝ σ(x̄) × √n ＝ 0.20 × √9 ＝ 0.60\n記号：σ(x̄)：群の平均の標準偏差、σ：個々のデータの標準偏差、n：群の大きさ\nアは 3 で割っただけ（それは σ(x̄)）のひっかけ。ウは √n で割った誤り。エは √n でなく n ＝ 9 を掛けた誤り。\n電卓：25.6 − 25 × 9 √ ÷ 3 = → 0.6",
+      "explanation_vi": "Đề bài: Trên biểu đồ X̄ với cỡ nhóm n = 9, CL = 25,00; UCL = 25,60. Độ lệch chuẩn σ của từng dữ liệu gần nhất với giá trị nào? Giải thích: Phương án 2 đúng.\n> σ(x̄) = (UCL − CL) / 3 = 0,60 / 3 = 0,20\n> σ = σ(x̄) × √n = 0,20 × √9 = 0,60\nKý hiệu: σ(x̄): độ lệch chuẩn của trung bình nhóm, σ: độ lệch chuẩn của từng dữ liệu, n: cỡ nhóm\nPhương án 1 là bẫy chỉ chia 3 (đó là σ(x̄)). Phương án 3 là chia cho √n. Phương án 4 là nhân n = 9 thay vì √n.\nMáy tính: 25.6 − 25 × 9 √ ÷ 3 = → 0.6",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-564"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "（発展）X̄-R 管理図（群の大きさ n ＝ 5）で R̄ ＝ 0.465 であった。また、打点した 25 個の x̄ から計算した標準偏差は 0.130 であった。群間変動の標準偏差 σ_b に最も近いものはどれか。n ＝ 5 の d₂ ＝ 2.326 とする。",
+      "choices": [
+        "0.130",
+        "0.158",
+        "0.094",
+        "0.238"
+      ],
+      "answer": 2,
+      "explanation": "ウが正しい。\n> σ̂_w ＝ R̄ / d₂ ＝ 0.465 / 2.326 ＝ 0.200\n> σ_b² ＝ σ̂_x̄² − σ_w² / n ＝ 0.130² − 0.200² / 5 ＝ 0.0169 − 0.0080 ＝ 0.0089\n> σ_b ＝ √0.0089 ＝ 0.094\n記号：σ̂_w：群内変動の標準偏差、σ̂_x̄：打点した x̄ の標準偏差、σ_b：群間変動の標準偏差、n：群の大きさ\nアは x̄ のばらつきをそのまま群間変動とした誤り（群内変動の 1 / n が混ざっている）。イは σ_w² / n を足した誤り。エは σ_w²（/ n なし）を足した誤り。\n電卓：MRC MRC 0.2 × 0.2 ÷ 5 = M−、0.13 × = M+、MRC √ → 0.09434",
+      "explanation_vi": "Đề bài: (Nâng cao) Trên biểu đồ X̄-R (cỡ nhóm n = 5), R̄ = 0,465. Độ lệch chuẩn tính từ 25 giá trị x̄ đã chấm là 0,130. Độ lệch chuẩn σ_b của biến động giữa các nhóm gần nhất với giá trị nào? d₂ với n = 5 là 2,326. Giải thích: Phương án 3 đúng.\n> σ̂_w = R̄ / d₂ = 0,465 / 2,326 = 0,200\n> σ_b² = σ̂_x̄² − σ_w² / n = 0,130² − 0,200² / 5 = 0,0169 − 0,0080 = 0,0089\n> σ_b = √0,0089 = 0,094\nKý hiệu: σ̂_w: độ lệch chuẩn của biến động trong nhóm, σ̂_x̄: độ lệch chuẩn của các x̄ đã chấm, σ_b: độ lệch chuẩn của biến động giữa các nhóm, n: cỡ nhóm\nPhương án 1 là lấy thẳng độ phân tán của x̄ làm biến động giữa các nhóm (bị lẫn 1 / n của biến động trong nhóm). Phương án 2 là cộng σ_w² / n. Phương án 4 là cộng σ_w² (không chia n).\nMáy tính: MRC MRC 0.2 × 0.2 ÷ 5 = M−, 0.13 × = M+, MRC √ → 0.09434",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-565"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "X̄-R 管理図から求めるばらつきに関する記述として、誤っているものはどれか。",
+      "choices": [
+        "R̄ / d₂ で推定した σ は、群内変動だけを表している。",
+        "群間変動が大きいと、X̄ 管理図で管理限界の外に出る点が多くなる。",
+        "X̄ 管理図の UCL − CL を 3 で割ると、個々のデータの標準偏差 σ が求まる。",
+        "工程が管理状態であれば、打点した x̄ のばらつきは σ_w² / n でほぼ説明できる。"
+      ],
+      "answer": 2,
+      "explanation": "ウが誤り。(UCL − CL) / 3 は σ(x̄) ＝ σ / √n（群の平均の標準偏差）。個々のデータの σ にするには √n を掛ける。アは正しい（R は群の中だけの差）。イは正しい（群ごとに平均がずれると x̄ が限界を超える）。エは正しい（管理状態では σ_b ≒ 0）。\n記号：σ_w：群内変動の標準偏差、σ_b：群間変動の標準偏差、σ(x̄)：平均の標準偏差",
+      "explanation_vi": "Đề bài: Phát biểu nào về độ phân tán tính từ biểu đồ X̄-R là sai? Giải thích: Phương án 3 sai. (UCL − CL) / 3 là σ(x̄) = σ / √n (độ lệch chuẩn của trung bình nhóm). Muốn được σ của từng dữ liệu phải nhân √n. Phương án 1 đúng (R chỉ là chênh lệch bên trong nhóm). Phương án 2 đúng (trung bình lệch theo từng nhóm thì x̄ vượt giới hạn). Phương án 4 đúng (ở trạng thái kiểm soát σ_b ≒ 0).\nKý hiệu: σ_w: độ lệch chuẩn của biến động trong nhóm, σ_b: độ lệch chuẩn của biến động giữa các nhóm, σ(x̄): độ lệch chuẩn của trung bình",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-566"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「群の大きさ n が（①）とき、範囲 R は群の中の 2 個のデータしか使わないため、ばらつきの情報の損失が大きい。そこで各群の標準偏差 s を使う X̄-s 管理図を用い、X̄ 管理図の管理限界は x̿ ±（②）とする。」",
+      "choices": [
+        "① 小さい　② A₃s̄",
+        "① 大きい　② A₂s̄",
+        "① 大きい　② B₄s̄",
+        "① 大きい　② A₃s̄",
+        "① 小さい　② A₂R̄"
+      ],
+      "answer": 3,
+      "explanation": "エが正しい。n が大きい（目安 10 程度以上）と R は情報を捨てすぎるので s を使う。s̄ には係数 A₃ を掛ける。イは A₂（R̄ 専用の係数）と s̄ を混ぜたひっかけ。ウの B₄s̄ は s 管理図の UCL。ア・オは「n が小さい」としている（n が小さいときは R でも損が小さく、X̄-R でよい）。\n記号：x̿：総平均、s̄：各群の標準偏差の平均、A₃：X̄-s の X̄ 管理図の係数、B₄：s 管理図の上側の係数",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Khi cỡ nhóm n (①), khoảng biến thiên R chỉ dùng 2 dữ liệu trong nhóm nên thông tin về độ phân tán bị mất nhiều. Vì vậy dùng biểu đồ X̄-s dùng độ lệch chuẩn s của từng nhóm, và giới hạn kiểm soát của biểu đồ X̄ là x̿ ± (②).\" Giải thích: Phương án 4 đúng. Khi n lớn (mốc khoảng từ 10 trở lên), R bỏ đi quá nhiều thông tin nên dùng s. s̄ được nhân với hệ số A₃. Phương án 2 là bẫy trộn A₂ (hệ số chỉ dùng cho R̄) với s̄. B₄s̄ ở phương án 3 là UCL của biểu đồ s. Phương án 1 và 5 cho rằng \"n nhỏ\" (khi n nhỏ thì dùng R thiệt hại ít, dùng X̄-R là được).\nKý hiệu: x̿: trung bình chung, s̄: trung bình độ lệch chuẩn của các nhóm, A₃: hệ số của biểu đồ X̄ trong X̄-s, B₄: hệ số phía trên của biểu đồ s",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-567"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "同軸ケーブルの外径を自動測定し、1群 10 本、20 群のデータから X̄-s 管理図を作る。Σx̄ ＝ 2010.0、Σs ＝ 16.0 であった（単位は省略）。X̄ 管理図の UCL と LCL の組合せとして正しいものはどれか。n ＝ 10 の係数は A₂ ＝ 0.308、A₃ ＝ 0.975、B₄ ＝ 1.716 とする。",
+      "choices": [
+        "UCL ＝ 101.30、LCL ＝ 99.70",
+        "UCL ＝ 100.75、LCL ＝ 100.25",
+        "UCL ＝ 101.87、LCL ＝ 99.13",
+        "UCL ＝ 101.28、LCL ＝ 99.72"
+      ],
+      "answer": 3,
+      "explanation": "エが正しい。\n> x̿ ＝ 2010.0 / 20 ＝ 100.50　s̄ ＝ 16.0 / 20 ＝ 0.80\n> A₃s̄ ＝ 0.975 × 0.80 ＝ 0.78\n> UCL ＝ 100.50 ＋ 0.78 ＝ 101.28　LCL ＝ 100.50 − 0.78 ＝ 99.72\n記号：x̿：総平均、s̄：標準偏差の平均、A₃：n ＝ 10 の係数、UCL・LCL：上側・下側管理限界\nアは s̄ ＝ 0.80 をそのまま足し引きした誤り。イは A₂ を使った誤り（A₂ は R̄ 用）。ウは B₄s̄ ＝ 1.37 を使った誤り（s 管理図の UCL）。\n電卓：MRC MRC 16 ÷ 20 × 0.975 M+ → 0.78、2010 ÷ 20 + MRC = → 101.28、2010 ÷ 20 − MRC = → 99.72",
+      "explanation_vi": "Đề bài: Đo tự động đường kính ngoài cáp đồng trục, lập biểu đồ X̄-s từ dữ liệu 20 nhóm, mỗi nhóm 10 sợi. Σx̄ = 2010,0; Σs = 16,0 (bỏ qua đơn vị). Tổ hợp UCL và LCL của biểu đồ X̄ nào đúng? Hệ số với n = 10 là A₂ = 0,308; A₃ = 0,975; B₄ = 1,716. Giải thích: Phương án 4 đúng.\n> x̿ = 2010,0 / 20 = 100,50    s̄ = 16,0 / 20 = 0,80\n> A₃s̄ = 0,975 × 0,80 = 0,78\n> UCL = 100,50 + 0,78 = 101,28    LCL = 100,50 − 0,78 = 99,72\nKý hiệu: x̿: trung bình chung, s̄: trung bình của các độ lệch chuẩn, A₃: hệ số với n = 10, UCL và LCL: giới hạn kiểm soát trên và dưới\nPhương án 1 là cộng trừ thẳng s̄ = 0,80. Phương án 2 dùng nhầm A₂ (A₂ dùng cho R̄). Phương án 3 dùng B₄s̄ = 1,37 (UCL của biểu đồ s).\nMáy tính: MRC MRC 16 ÷ 20 × 0.975 M+ → 0.78, 2010 ÷ 20 + MRC = → 101.28, 2010 ÷ 20 − MRC = → 99.72",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-568"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "アンテナ用ケーブルの特性インピーダンスを自動測定器で測っている。1ロットから 15 本を測り、測定器がロットごとの平均と標準偏差を自動で出力する。この工程を管理するのに最も適した管理図はどれか。",
+      "choices": [
+        "X̄-R 管理図",
+        "X-Rs 管理図",
+        "np 管理図",
+        "X̄-s 管理図"
+      ],
+      "answer": 3,
+      "explanation": "エが正しい。計量値（インピーダンス）で群の大きさ n ＝ 15 と大きく、標準偏差 s が出力される → X̄-s。アの X̄-R は n が 10 未満（多くは 4〜5）向け（n ＝ 15 では R が 2 個のデータしか使わず損が大きい）。イは 1群 1 個のとき。ウは計数値（不適合品数）。合図の言葉：「15 本」「標準偏差を出力」。",
+      "explanation_vi": "Đề bài: Đo trở kháng đặc tính của cáp dùng cho ăng-ten bằng máy đo tự động. Mỗi lô đo 15 sợi, máy đo tự động xuất ra trung bình và độ lệch chuẩn của từng lô. Biểu đồ kiểm soát nào thích hợp nhất để quản lý quá trình này? Giải thích: Phương án 4 đúng. Là giá trị đo (trở kháng), cỡ nhóm n = 15 lớn, có xuất ra độ lệch chuẩn s → X̄-s. X̄-R ở phương án 1 dùng cho n dưới 10 (thường 4 ~ 5) (với n = 15, R chỉ dùng 2 dữ liệu nên thiệt hại lớn). Phương án 2 dùng khi mỗi nhóm 1 cái. Phương án 3 cho giá trị đếm (số sản phẩm không phù hợp). Từ khóa: \"15 sợi\", \"xuất ra độ lệch chuẩn\".",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-569"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「X̄-s 管理図の s 管理図に打点する s は、各群の偏差平方和 S を（①）で割って平方根をとった値である。s̄ は σ よりやや小さくなる傾向があるので、σ の推定値は σ̂ ＝ s̄ /（②）とする。」",
+      "choices": [
+        "① n − 1　② c₄",
+        "① n　② c₄",
+        "① n − 1　② d₂",
+        "① n　② d₂"
+      ],
+      "answer": 0,
+      "explanation": "アが正しい。s はサンプルの標準偏差で S / (n − 1) の平方根（n − 1 で割るのは x̄ を使ったぶん自由度が1つ減るから）。s̄ から σ を出す係数は c₄。ウ・エの d₂ は R̄ から σ を出す係数（σ̂ ＝ R̄ / d₂）で、s には使わない。イ・エは n で割るひっかけ。\n記号：S：群の偏差平方和、n：群の大きさ、s：群の標準偏差、s̄：s の平均、c₄・d₂：σ を推定する係数",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"s chấm trên biểu đồ s của biểu đồ X̄-s là giá trị lấy tổng bình phương độ lệch S của từng nhóm chia cho (①) rồi lấy căn bậc hai. s̄ có xu hướng hơi nhỏ hơn σ, nên giá trị ước lượng của σ là σ̂ = s̄ / (②).\" Giải thích: Phương án 1 đúng. s là độ lệch chuẩn mẫu, căn bậc hai của S / (n − 1) (chia n − 1 vì dùng x̄ nên bậc tự do giảm 1). Hệ số để tính σ từ s̄ là c₄. d₂ ở phương án 3 và 4 là hệ số tính σ từ R̄ (σ̂ = R̄ / d₂), không dùng cho s. Phương án 2 và 4 là bẫy chia cho n.\nKý hiệu: S: tổng bình phương độ lệch của nhóm, n: cỡ nhóm, s: độ lệch chuẩn của nhóm, s̄: trung bình của s, c₄ và d₂: hệ số ước lượng σ",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-570"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "X̄-s 管理図の1つの群（n ＝ 5）のデータが 12.4、12.6、12.3、12.7、12.5 であった。この群の標準偏差 s に最も近いものはどれか。",
+      "choices": [
+        "0.141",
+        "0.158",
+        "0.025",
+        "0.400"
+      ],
+      "answer": 1,
+      "explanation": "x̄ ＝ 62.5 / 5 ＝ 12.5。偏差は −0.1、0.1、−0.2、0.2、0 → S ＝ 0.01 ＋ 0.01 ＋ 0.04 ＋ 0.04 ＋ 0 ＝ 0.10。\n> s ＝ √(0.10 / 4) ＝ √0.025 ＝ 0.158（イ）\nアは n ＝ 5 で割った値（√0.02）、ウは √ をとり忘れた不偏分散 V、エは範囲 R（12.7 − 12.3）。\n電卓：0.1 ÷ 4 = √ → 0.1581（= を押してから √）\n記号：x̄：群の平均、S：偏差平方和、s：群の標準偏差、n：群の大きさ",
+      "explanation_vi": "Đề bài: Dữ liệu của một nhóm (n = 5) trên biểu đồ X̄-s là 12,4; 12,6; 12,3; 12,7; 12,5. Độ lệch chuẩn s của nhóm này gần nhất với giá trị nào? Giải thích: x̄ = 62,5 / 5 = 12,5. Các độ lệch là −0,1; 0,1; −0,2; 0,2; 0 → S = 0,01 + 0,01 + 0,04 + 0,04 + 0 = 0,10.\n> s = √(0,10 / 4) = √0,025 = 0,158 (phương án 2)\nPhương án 1 là giá trị chia cho n = 5 (√0,02), phương án 3 là phương sai không chệch V (quên lấy căn), phương án 4 là khoảng biến thiên R (12,7 − 12,3).\nMáy tính: 0.1 ÷ 4 = √ → 0.1581 (bấm = rồi mới √)\nKý hiệu: x̄: trung bình nhóm, S: tổng bình phương độ lệch, s: độ lệch chuẩn của nhóm, n: cỡ nhóm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-571"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "群の大きさ n ＝ 10 の X̄-s 管理図で、X̄ 管理図の CL ＝ 30.00、UCL ＝ 30.39 であった。s̄ に最も近いものはどれか。n ＝ 10 の A₃ ＝ 0.975 とする。",
+      "choices": [
+        "0.130",
+        "0.390",
+        "0.400",
+        "0.411"
+      ],
+      "answer": 2,
+      "explanation": "UCL − CL ＝ A₃s̄ なので\n> s̄ ＝ (30.39 − 30.00) / 0.975 ＝ 0.39 / 0.975 ＝ 0.400（ウ）\nアは 3 で割った値（それは σ(x̄) で s̄ ではない）、イは幅をそのまま s̄ とした誤り、エはさらに c₄ ＝ 0.9727 で割った σ̂（s̄ ではなく σ の推定値）。何を聞かれているか（s̄ か σ か）を必ず確認する。\n記号：UCL：上側管理限界、CL：中心線、A₃：X̄ 管理図の係数、s̄：群の標準偏差の平均、σ(x̄)：平均の標準偏差、c₄：s̄ から σ を出す係数",
+      "explanation_vi": "Đề bài: Trên biểu đồ X̄-s với cỡ nhóm n = 10, biểu đồ X̄ có CL = 30,00; UCL = 30,39. s̄ gần nhất với giá trị nào? A₃ với n = 10 là 0,975. Giải thích: Vì UCL − CL = A₃s̄ nên\n> s̄ = (30,39 − 30,00) / 0,975 = 0,39 / 0,975 = 0,400 (phương án 3)\nPhương án 1 là giá trị chia 3 (đó là σ(x̄), không phải s̄), phương án 2 là lấy thẳng độ rộng làm s̄, phương án 4 là chia tiếp cho c₄ = 0,9727 thành σ̂ (giá trị ước lượng của σ, không phải s̄). Luôn kiểm tra đề hỏi gì (s̄ hay σ).\nKý hiệu: UCL: giới hạn kiểm soát trên, CL: đường tâm, A₃: hệ số của biểu đồ X̄, s̄: trung bình độ lệch chuẩn của các nhóm, σ(x̄): độ lệch chuẩn của trung bình, c₄: hệ số tính σ từ s̄",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-572"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "X̄-s 管理図に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "群の大きさが大きいときは、R より s の方がばらつきの情報を多く使う",
+        "X̄ 管理図の管理限界は x̿ ± A₃s̄ で計算する",
+        "n ＝ 5 の s 管理図では LCL は示さない",
+        "σ の推定値は s̄ / d₂ で求める"
+      ],
+      "answer": 3,
+      "explanation": "エが誤り：s̄ から σ を出す係数は c₄（σ̂ ＝ s̄ / c₄）。d₂ は R̄ 用。ア：R は最大と最小の2個しか使わないが、s は全部のデータを使う（正しい）。イ：s̄ には A₃（正しい。A₂ は R̄ 用）。ウ：n ≦ 5 では B₃ がない（正しい）。\n記号：x̿：総平均、s̄：標準偏差の平均、A₃・c₄・d₂：係数",
+      "explanation_vi": "Đề bài: Phát biểu nào về biểu đồ X̄-s là sai? Giải thích: Phương án 4 sai: hệ số để tính σ từ s̄ là c₄ (σ̂ = s̄ / c₄). d₂ dùng cho R̄. Phương án 1: R chỉ dùng 2 giá trị lớn nhất và nhỏ nhất, còn s dùng toàn bộ dữ liệu (đúng). Phương án 2: với s̄ dùng A₃ (đúng; A₂ dùng cho R̄). Phương án 3: khi n ≤ 5 không có B₃ (đúng).\nKý hiệu: x̿: trung bình chung, s̄: trung bình của các độ lệch chuẩn, A₃, c₄, d₂: các hệ số",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-573"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "アンテナ基板のめっき液の濃度を、1 バッチ（1 日）につき 1 回だけ分析している。濃度の変化を管理するのに最も適した管理図はどれか。",
+      "choices": [
+        "X̄-R 管理図",
+        "X̄-s 管理図",
+        "X-Rs 管理図",
+        "np 管理図"
+      ],
+      "answer": 2,
+      "explanation": "「1バッチに1回」「1日1回」→ 1群に1個のデータしかない → X-Rs 管理図（ウ）。群の中の R や s が作れないので、となりの値の差（移動範囲 Rs）でばらつきを見る。ア・イは 1群に複数個のデータがあるとき。エは計数値（不適合品数）用で、濃度のような計量値には使わない。",
+      "explanation_vi": "Đề bài: Nồng độ dung dịch mạ của bo mạch ăng-ten chỉ được phân tích 1 lần cho mỗi mẻ (mỗi ngày). Biểu đồ kiểm soát nào thích hợp nhất để quản lý thay đổi của nồng độ? Giải thích: \"Mỗi mẻ 1 lần\", \"mỗi ngày 1 lần\" → mỗi nhóm chỉ có 1 dữ liệu → biểu đồ X-Rs (phương án 3). Không tạo được R hay s trong nhóm, nên xem độ phân tán bằng hiệu giữa các giá trị liền kề (khoảng biến thiên trượt Rs). Phương án 1 và 2 dùng khi mỗi nhóm có nhiều dữ liệu. Phương án 4 dùng cho giá trị đếm (số sản phẩm không phù hợp), không dùng cho giá trị đo như nồng độ.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-574"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "1日1回測った炉の温度（単位省略）が 20.4、20.9、20.6、21.0、20.5、20.8 であった。移動範囲の平均 R̄s に最も近いものはどれか。",
+      "choices": [
+        "0.33",
+        "0.40",
+        "0.60",
+        "0.50"
+      ],
+      "answer": 1,
+      "explanation": "Rs はとなり同士の差の絶対値：0.5、0.3、0.4、0.5、0.3（6 個のデータから 5 個）。\n> R̄s ＝ 2.0 / 5 ＝ 0.40（イ）\nアは 6 で割った誤り（移動範囲は k − 1 ＝ 5 個）。ウは全体の範囲 21.0 − 20.4。エは Rs の最大値。\n記号：Rs：移動範囲（となり同士の差の絶対値）、R̄s：その平均、k：データの数",
+      "explanation_vi": "Đề bài: Nhiệt độ lò đo 1 lần mỗi ngày (bỏ qua đơn vị) là 20,4; 20,9; 20,6; 21,0; 20,5; 20,8. Trung bình khoảng biến thiên trượt R̄s gần nhất với giá trị nào? Giải thích: Rs là giá trị tuyệt đối của hiệu giữa hai giá trị liền kề: 0,5; 0,3; 0,4; 0,5; 0,3 (từ 6 dữ liệu được 5 giá trị).\n> R̄s = 2,0 / 5 = 0,40 (phương án 2)\nPhương án 1 là chia cho 6 (khoảng biến thiên trượt chỉ có k − 1 = 5 giá trị). Phương án 3 là khoảng biến thiên của toàn bộ 21,0 − 20,4. Phương án 4 là giá trị lớn nhất của Rs.\nKý hiệu: Rs: khoảng biến thiên trượt (giá trị tuyệt đối của hiệu hai giá trị liền kề), R̄s: trung bình của Rs, k: số dữ liệu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-575"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "X-Rs 管理図で、個々の値の平均 x̄ ＝ 35.0、R̄s ＝ 1.2 であった。X 管理図の UCL と LCL の組合せとして正しいものはどれか（E₂ ＝ 2.660）。",
+      "choices": [
+        "UCL ＝ 38.6、LCL ＝ 31.4",
+        "UCL ＝ 38.9、LCL ＝ 31.1",
+        "UCL ＝ 38.2、LCL ＝ 31.8",
+        "UCL ＝ 37.8、LCL ＝ 32.2"
+      ],
+      "answer": 2,
+      "explanation": "> E₂R̄s ＝ 2.660 × 1.2 ＝ 3.192　UCL ＝ 35.0 ＋ 3.192 ＝ 38.19　LCL ＝ 35.0 − 3.192 ＝ 31.81（ウ）\nアは 3R̄s を使った誤り（R̄s は σ ではない）、イは D₄ ＝ 3.267 を掛けた誤り（D₄ は Rs 管理図の UCL 用）、エは E₂R̄s をさらに 1.128 で割った誤り。\n電卓：MRC MRC 1.2 × 2.66 M+ → 3.192　35 + MRC = → 38.192\n記号：x̄：個々の値の平均、R̄s：移動範囲の平均、E₂：X 管理図の係数、D₄：Rs 管理図の係数",
+      "explanation_vi": "Đề bài: Trên biểu đồ X-Rs, trung bình của các giá trị x̄ = 35,0; R̄s = 1,2. Tổ hợp UCL và LCL của biểu đồ X nào đúng (E₂ = 2,660)? Giải thích: > E₂R̄s = 2,660 × 1,2 = 3,192    UCL = 35,0 + 3,192 = 38,19    LCL = 35,0 − 3,192 = 31,81 (phương án 3)\nPhương án 1 dùng 3R̄s (R̄s không phải σ), phương án 2 nhân với D₄ = 3,267 (D₄ dùng cho UCL của biểu đồ Rs), phương án 4 chia E₂R̄s thêm cho 1,128.\nMáy tính: MRC MRC 1.2 × 2.66 M+ → 3.192    35 + MRC = → 38.192\nKý hiệu: x̄: trung bình của các giá trị, R̄s: trung bình khoảng biến thiên trượt, E₂: hệ số của biểu đồ X, D₄: hệ số của biểu đồ Rs",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-576"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「X-Rs 管理図では、となり合う 2 つの値を 1 つの群とみなすので、係数は群の大きさ（①）のものを使う。X 管理図の係数 E₂ ＝ 2.660 は 3 / d₂ で、d₂ ＝（②）である。」",
+      "choices": [
+        "① n ＝ 2　② 1.128",
+        "① n ＝ 1　② 1.128",
+        "① n ＝ 2　② 2.326",
+        "① n ＝ k − 1　② 1.693"
+      ],
+      "answer": 0,
+      "explanation": "アが正しい。移動範囲はとなりの 2 点の差なので n ＝ 2 の係数：d₂ ＝ 1.128、D₄ ＝ 3.267。E₂ ＝ 3 / 1.128 ＝ 2.660。個々の値を打点するので √n で割らない。イの n ＝ 1 では範囲が作れない。ウの 2.326 は n ＝ 5 の d₂。エの 1.693 は n ＝ 3 の d₂ で、「n ＝ k − 1」も誤り（k はデータの数）。\n記号：d₂：範囲から σ を推定する係数、E₂：X 管理図の係数、D₄：Rs 管理図の係数、k：データの数",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Ở biểu đồ X-Rs, coi 2 giá trị liền kề là 1 nhóm nên dùng hệ số của cỡ nhóm (①). Hệ số E₂ = 2,660 của biểu đồ X là 3 / d₂, với d₂ = (②).\" Giải thích: Phương án 1 đúng. Khoảng biến thiên trượt là hiệu của 2 điểm liền kề nên dùng hệ số của n = 2: d₂ = 1,128; D₄ = 3,267. E₂ = 3 / 1,128 = 2,660. Vì chấm từng giá trị nên không chia √n. Với n = 1 ở phương án 2 thì không tạo được khoảng biến thiên. 2,326 ở phương án 3 là d₂ của n = 5. 1,693 ở phương án 4 là d₂ của n = 3, và \"n = k − 1\" cũng sai (k là số dữ liệu).\nKý hiệu: d₂: hệ số ước lượng σ từ khoảng biến thiên, E₂: hệ số của biểu đồ X, D₄: hệ số của biểu đồ Rs, k: số dữ liệu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-577"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "1日1回測るアンテナ用樹脂の溶融粘度の X-Rs 管理図が管理状態にあり、R̄s ＝ 0.45 であった。規格の幅（S_U − S_L）は 3.0 である。工程能力指数 Cp に最も近いものはどれか（n ＝ 2 の d₂ ＝ 1.128）。",
+      "choices": [
+        "1.11",
+        "1.25",
+        "2.96",
+        "2.58"
+      ],
+      "answer": 1,
+      "explanation": "> σ̂ ＝ R̄s / d₂ ＝ 0.45 / 1.128 ＝ 0.399\n> Cp ＝ (S_U − S_L) / (6σ̂) ＝ 3.0 / (6 × 0.399) ＝ 3.0 / 2.394 ＝ 1.25（イ）\nアは R̄s をそのまま σ とした誤り、ウは R̄s / 2.660（E₂ で割った）誤り、エは n ＝ 5 の d₂ ＝ 2.326 で割った誤り（移動範囲は n ＝ 2）。\n電卓：3 ÷ 6 ÷ 0.45 × 1.128 = → 1.2533\n記号：R̄s：移動範囲の平均、d₂：係数、σ̂：σ の推定値、S_U・S_L：上限・下限規格値、Cp：工程能力指数",
+      "explanation_vi": "Đề bài: Biểu đồ X-Rs của độ nhớt nóng chảy của nhựa dùng cho ăng-ten, đo 1 lần mỗi ngày, đang ở trạng thái kiểm soát với R̄s = 0,45. Độ rộng quy cách (S_U − S_L) là 3,0. Chỉ số năng lực quá trình Cp gần nhất với giá trị nào (d₂ với n = 2 là 1,128)? Giải thích: > σ̂ = R̄s / d₂ = 0,45 / 1,128 = 0,399\n> Cp = (S_U − S_L) / (6σ̂) = 3,0 / (6 × 0,399) = 3,0 / 2,394 = 1,25 (phương án 2)\nPhương án 1 là lấy thẳng R̄s làm σ, phương án 3 là R̄s / 2,660 (chia cho E₂), phương án 4 là chia cho d₂ = 2,326 của n = 5 (khoảng biến thiên trượt là n = 2).\nMáy tính: 3 ÷ 6 ÷ 0.45 × 1.128 = → 1.2533\nKý hiệu: R̄s: trung bình khoảng biến thiên trượt, d₂: hệ số, σ̂: giá trị ước lượng của σ, S_U và S_L: giới hạn quy cách trên và dưới, Cp: chỉ số năng lực quá trình",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-578"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "X-Rs 管理図に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "X 管理図には個々の測定値をそのまま打点する",
+        "k 個のデータから移動範囲は k − 1 個できる",
+        "Rs 管理図の LCL は D₃R̄s で求め、つねに示す",
+        "1 群に 1 個のデータしか得られないときに使う"
+      ],
+      "answer": 2,
+      "explanation": "ウが誤り：移動範囲は n ＝ 2 の群とみなすので D₃ がなく、Rs 管理図の LCL は示さない。ア・イ・エは正しい。\n記号：Rs：移動範囲、R̄s：その平均、D₃：R 管理図の LCL の係数",
+      "explanation_vi": "Đề bài: Phát biểu nào về biểu đồ X-Rs là sai? Giải thích: Phương án 3 sai: khoảng biến thiên trượt được coi là nhóm có n = 2 nên không có D₃, không ghi LCL của biểu đồ Rs. Phương án 1, 2, 4 đúng.\nKý hiệu: Rs: khoảng biến thiên trượt, R̄s: trung bình của Rs, D₃: hệ số LCL của biểu đồ R",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-579"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「n 個の中の不適合品数は（①）に従い、その分散は（②）である。不適合品率 p ＝ 不適合品数 / n の分散は、これを（③）で割ったものになる。」",
+      "choices": [
+        "① ポアソン分布　② n p　③ n",
+        "① 二項分布　② n p(1 − p)　③ n²",
+        "① 二項分布　② n p(1 − p)　③ n",
+        "① 正規分布　② p(1 − p)　③ √n"
+      ],
+      "answer": 1,
+      "explanation": "イが正しい。不適合品数は二項分布（平均 n p、分散 n p(1 − p)）。p ＝ 数 / n なので分散は n² で割れる → p(1 − p) / n。ウの「n で割る」は標準偏差と分散を混同した誤り（定数倍 a の分散は a² 倍：V(X / n) ＝ V(X) / n²）。アのポアソン分布は不適合数（c・u 管理図）。エは正規分布・√n とした誤り。\n記号：n：検査数、p：不適合品率、V( )：分散",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Số sản phẩm không phù hợp trong n cái tuân theo (①), phương sai của nó là (②). Phương sai của tỉ lệ sản phẩm không phù hợp p = số sản phẩm không phù hợp / n bằng phương sai đó chia cho (③).\" Giải thích: Phương án 2 đúng. Số sản phẩm không phù hợp theo phân phối nhị thức (trung bình n p, phương sai n p(1 − p)). p = số / n nên phương sai bị chia cho n² → p(1 − p) / n. \"Chia cho n\" ở phương án 3 là nhầm lẫn giữa độ lệch chuẩn và phương sai (phương sai của a lần một đại lượng bằng a² lần: V(X / n) = V(X) / n²). Phân phối Poisson ở phương án 1 dùng cho số điểm không phù hợp (biểu đồ c, u). Phương án 4 sai vì cho là phân phối chuẩn và √n.\nKý hiệu: n: số kiểm tra, p: tỉ lệ sản phẩm không phù hợp, V( ): phương sai",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-580"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "p 管理図と np 管理図に関する記述として、正しいものはどれか。",
+      "choices": [
+        "np 管理図は、サンプルの大きさ n が群ごとに違っても使える",
+        "p 管理図の LCL が計算で負になったときは、LCL ＝ 0 とする",
+        "p̄ は、各群の不適合品率 p を単純に平均して求める",
+        "p 管理図では、n が群ごとに違うと管理限界の幅も群ごとに変わる"
+      ],
+      "answer": 3,
+      "explanation": "エが正しい：√(p̄(1 − p̄) / n) に n が入るので、n が大きい群ほど幅が狭い。アは逆（n が変わるなら p 管理図）。イ：LCL が負なら「示さない」。ウ：p̄ ＝ 総不適合品数 ÷ 総検査数（n が違うと単純平均とずれる）。\n記号：p̄：平均不適合品率、n：群の大きさ（1群の検査数）、LCL：下側管理限界",
+      "explanation_vi": "Đề bài: Phát biểu nào về biểu đồ p và biểu đồ np là đúng? Giải thích: Phương án 4 đúng: trong √(p̄(1 − p̄) / n) có n, nên nhóm có n càng lớn thì độ rộng càng hẹp. Phương án 1 ngược lại (n thay đổi thì dùng biểu đồ p). Phương án 2: LCL âm thì \"không ghi\". Phương án 3: p̄ = tổng số sản phẩm không phù hợp ÷ tổng số kiểm tra (n khác nhau thì lệch với trung bình cộng đơn giản).\nKý hiệu: p̄: tỉ lệ sản phẩm không phù hợp trung bình, n: cỡ nhóm (số kiểm tra của 1 nhóm), LCL: giới hạn kiểm soát dưới",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-581"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "アンテナ用 PCB の受入検査で、毎日の入荷数（＝検査数）が 120〜450 枚と日によって違う。全数を検査して不適合品の枚数を数え、不適合品の出方を管理したい。用いる管理図とその管理限界の引き方の組合せとして正しいものはどれか。",
+      "choices": [
+        "np 管理図、全部の日に共通の管理限界を1本引く",
+        "c 管理図、日ごとの検査数で管理限界を計算する",
+        "p 管理図、全部の日に共通の管理限界を1本引く",
+        "p 管理図、日ごとの検査数 n_i で管理限界を計算する"
+      ],
+      "answer": 3,
+      "explanation": "検査数が日によって違う不適合「品」→ p 管理図（エ）。管理限界は p̄ ± 3√(p̄(1 − p̄) / n_i) で日ごとに変わる（中心線 p̄ は1本）。アの np 管理図は n が一定のときだけ。ウは n の違いを無視している。イの c 管理図は1単位の中の不適合の「数」を見るもの。\n記号：p̄：平均不適合品率、n_i：その日の検査数",
+      "explanation_vi": "Đề bài: Ở kiểm tra đầu vào PCB dùng cho ăng-ten, số lượng nhập mỗi ngày (= số kiểm tra) thay đổi từ 120 đến 450 tấm. Kiểm tra toàn bộ, đếm số tấm không phù hợp và muốn quản lý tình trạng phát sinh sản phẩm không phù hợp. Tổ hợp biểu đồ kiểm soát và cách vẽ giới hạn kiểm soát nào đúng? Giải thích: Sản phẩm không phù hợp với số kiểm tra khác nhau theo ngày → biểu đồ p (phương án 4). Giới hạn kiểm soát là p̄ ± 3√(p̄(1 − p̄) / n_i), thay đổi theo từng ngày (đường tâm p̄ chỉ có 1 đường). Biểu đồ np ở phương án 1 chỉ dùng khi n cố định. Phương án 3 bỏ qua sự khác nhau của n. Biểu đồ c ở phương án 2 xem \"số điểm\" không phù hợp trong 1 đơn vị.\nKý hiệu: p̄: tỉ lệ sản phẩm không phù hợp trung bình, n_i: số kiểm tra của ngày đó",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-582"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "p 管理図で平均不適合品率 p̄ ＝ 0.040 である。検査数 n ＝ 120 の日の UCL と LCL の組合せとして正しいものはどれか。",
+      "choices": [
+        "UCL ＝ 0.0579、LCL は示さない",
+        "UCL ＝ 0.0751、LCL ＝ 0.0049",
+        "UCL ＝ 0.0937、LCL ＝ 0",
+        "UCL ＝ 0.0937、LCL は示さない"
+      ],
+      "answer": 3,
+      "explanation": "3√(0.040 × 0.960 / 120) ＝ 3 × 0.01789 ＝ 0.0537。UCL ＝ 0.040 ＋ 0.0537 ＝ 0.0937。LCL ＝ 0.040 − 0.0537 ＜ 0 → 示さない（エ）。ウは「負なら 0」とした誤り。イは 3 の代わりに 1.960 を使った値（検定と混同）。アは 3 を掛け忘れた値（0.040 ＋ 0.0179）。\n記号：p̄：平均不適合品率、n：検査数、UCL・LCL：上側・下側管理限界\n> 0.04 × 0.96 = ÷ 120 = √ → 0.017889\n> × 3 + 0.04 = → 0.093666",
+      "explanation_vi": "Đề bài: Biểu đồ p có tỉ lệ sản phẩm không phù hợp trung bình p̄ = 0,040. Tổ hợp UCL và LCL nào đúng cho ngày có số kiểm tra n = 120? Giải thích: 3√(0,040 × 0,960 / 120) = 3 × 0,01789 = 0,0537. UCL = 0,040 + 0,0537 = 0,0937. LCL = 0,040 − 0,0537 < 0 → không ghi (phương án 4). Phương án 3 sai vì \"âm thì đặt bằng 0\". Phương án 2 dùng 1,960 thay cho 3 (nhầm với kiểm định). Phương án 1 là quên nhân 3 (0,040 + 0,0179).\nKý hiệu: p̄: tỉ lệ sản phẩm không phù hợp trung bình, n: số kiểm tra, UCL và LCL: giới hạn kiểm soát trên và dưới\n> 0.04 × 0.96 = ÷ 120 = √ → 0.017889\n> × 3 + 0.04 = → 0.093666",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-583"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "ケーブルの外観検査の p 管理図で p̄ ＝ 0.025 である。次の2日のうち、管理限界（UCL）の外に出ているのはどれか。\n- 6日目：検査数 n ＝ 200、不適合品 11 本\n- 9日目：検査数 n ＝ 500、不適合品 25 本",
+      "choices": [
+        "6日目だけ",
+        "どちらも限界内",
+        "両方",
+        "9日目だけ"
+      ],
+      "answer": 3,
+      "explanation": "6日目：p ＝ 11 / 200 ＝ 0.055、UCL ＝ 0.025 ＋ 3√(0.025 × 0.975 / 200) ＝ 0.025 ＋ 0.0331 ＝ 0.0581 → 0.055 ＜ 0.0581 で限界内。9日目：p ＝ 25 / 500 ＝ 0.050、UCL ＝ 0.025 ＋ 3√(0.025 × 0.975 / 500) ＝ 0.025 ＋ 0.0209 ＝ 0.0459 → 0.050 ＞ 0.0459 で限界外（エ）。率の大きい 6日目を選ぶアがひっかけ。n が大きい日ほど管理限界の幅がせまい。\n記号：p：その日の不適合品率、p̄：平均不適合品率、n：検査数",
+      "explanation_vi": "Đề bài: Biểu đồ p của kiểm tra ngoại quan cáp có p̄ = 0,025. Trong 2 ngày sau, ngày nào nằm ngoài giới hạn kiểm soát (UCL)?\n- Ngày 6: số kiểm tra n = 200, 11 sợi không phù hợp\n- Ngày 9: số kiểm tra n = 500, 25 sợi không phù hợp Giải thích: Ngày 6: p = 11 / 200 = 0,055; UCL = 0,025 + 3√(0,025 × 0,975 / 200) = 0,025 + 0,0331 = 0,0581 → 0,055 < 0,0581, trong giới hạn. Ngày 9: p = 25 / 500 = 0,050; UCL = 0,025 + 3√(0,025 × 0,975 / 500) = 0,025 + 0,0209 = 0,0459 → 0,050 > 0,0459, ngoài giới hạn (phương án 4). Phương án 1 chọn ngày 6 có tỉ lệ lớn hơn là bẫy. Ngày có n càng lớn thì độ rộng giới hạn kiểm soát càng hẹp.\nKý hiệu: p: tỉ lệ sản phẩm không phù hợp của ngày đó, p̄: tỉ lệ sản phẩm không phù hợp trung bình, n: số kiểm tra",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-584"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "同軸コネクタのめっき外観を毎日 n ＝ 2000 個検査し、np 管理図を作る。p̄ ＝ 0.015 であった。CL・UCL・LCL の組合せとして正しいものはどれか。",
+      "choices": [
+        "CL ＝ 30.0、UCL ＝ 46.3、LCL は示さない",
+        "CL ＝ 30.0、UCL ＝ 40.7、LCL ＝ 19.3",
+        "CL ＝ 0.015、UCL ＝ 0.023、LCL ＝ 0.007",
+        "CL ＝ 30.0、UCL ＝ 46.3、LCL ＝ 13.7"
+      ],
+      "answer": 3,
+      "explanation": "CL ＝ n p̄ ＝ 2000 × 0.015 ＝ 30.0。√(30.0 × 0.985) ＝ √29.55 ＝ 5.436、3 × 5.436 ＝ 16.31。UCL ＝ 46.3、LCL ＝ 30.0 − 16.31 ＝ 13.7（エ）。n p̄ ＝ 30 ＞ 9 × 0.985 ＝ 8.87 なので LCL は正 → 示す。アは「計数値の LCL はいつも示さない」と決めつけた誤り。イは 3 の代わりに 1.960 を使った値。ウは p 管理図の値（np 管理図ではない）。\n記号：n：群の大きさ、p̄：平均不適合品率\n> 30 × 0.985 = √ → 5.4359\n> × 3 + 30 = → 46.308　（LCL は 30 − 16.308）",
+      "explanation_vi": "Đề bài: Kiểm tra ngoại quan lớp mạ đầu nối đồng trục mỗi ngày n = 2000 cái và lập biểu đồ np. p̄ = 0,015. Tổ hợp CL, UCL, LCL nào đúng? Giải thích: CL = n p̄ = 2000 × 0,015 = 30,0. √(30,0 × 0,985) = √29,55 = 5,436; 3 × 5,436 = 16,31. UCL = 46,3; LCL = 30,0 − 16,31 = 13,7 (phương án 4). Vì n p̄ = 30 > 9 × 0,985 = 8,87 nên LCL dương → có ghi. Phương án 1 sai vì mặc định \"LCL của giá trị đếm luôn không ghi\". Phương án 2 dùng 1,960 thay cho 3. Phương án 3 là giá trị của biểu đồ p (không phải biểu đồ np).\nKý hiệu: n: cỡ nhóm, p̄: tỉ lệ sản phẩm không phù hợp trung bình\n> 30 × 0.985 = √ → 5.4359\n> × 3 + 30 = → 46.308    (LCL là 30 − 16.308)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-585"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "np 管理図・p 管理図に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "n が大きく LCL が正になった np 管理図で、LCL より下に点が出たら、良い方向の変化なので原因を調べる必要はない。",
+        "p 管理図では、n が大きい群ほど管理限界の幅がせまくなる。",
+        "p̄ は、総不適合品数を総検査数で割って求める。",
+        "np 管理図の管理線を n で割ると、同じデータの p 管理図の管理線になる。"
+      ],
+      "answer": 0,
+      "explanation": "アが誤り。LCL より下の点も管理限界外（異常）。良い原因（材料変更など）なら標準化し、検査の見逃し・判定基準の変化なら是正する — どちらにしても原因を調べる。イ：幅 3√(p̄(1 − p̄) / n) は n が大きいほど小さい（正しい）。ウ：正しい（各群の p の単純平均ではない）。エ：n p̄ ± 3√(n p̄(1 − p̄)) を n で割ると p̄ ± 3√(p̄(1 − p̄) / n)（正しい）。",
+      "explanation_vi": "Đề bài: Phát biểu nào về biểu đồ np và biểu đồ p là sai? Giải thích: Phương án 1 sai. Điểm dưới LCL cũng là ngoài giới hạn kiểm soát (bất thường). Nếu là nguyên nhân tốt (thay đổi vật liệu...) thì tiêu chuẩn hóa, nếu là bỏ sót khi kiểm tra hay thay đổi tiêu chuẩn phán định thì khắc phục; dù thế nào cũng phải điều tra nguyên nhân. Phương án 2: độ rộng 3√(p̄(1 − p̄) / n) càng nhỏ khi n càng lớn (đúng). Phương án 3: đúng (không phải trung bình cộng đơn giản của p từng nhóm). Phương án 4: chia n p̄ ± 3√(n p̄(1 − p̄)) cho n được p̄ ± 3√(p̄(1 − p̄) / n) (đúng).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-586"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "（発展）p 管理図で p̄ ＝ 0.040 のとき、検査数 n ＝ 100 の日の UCL は 0.0988 であった。同じ p̄ で検査数 n ＝ 400 の日の UCL に最も近いものはどれか。",
+      "choices": [
+        "0.0694",
+        "0.0247",
+        "0.0547",
+        "0.0816"
+      ],
+      "answer": 0,
+      "explanation": "幅（UCL − p̄）は 1 / √n に比例する。n ＝ 100 → 0.0988 − 0.040 ＝ 0.0588。n を 4 倍にすると幅は 1 / √4 ＝ 1/2 → 0.0294。UCL ＝ 0.040 ＋ 0.0294 ＝ 0.0694（ア）。イは UCL 全体を 4 で割った値。ウは幅を 1/4 にした値（√ を忘れた）。エは幅を 1/√2 倍にした値。\n記号：p̄：平均不適合品率、n：検査数、UCL：上側管理限界",
+      "explanation_vi": "Đề bài: (Nâng cao) Trên biểu đồ p với p̄ = 0,040, UCL của ngày có số kiểm tra n = 100 là 0,0988. Với cùng p̄, UCL của ngày có số kiểm tra n = 400 gần nhất với giá trị nào? Giải thích: Độ rộng (UCL − p̄) tỉ lệ với 1 / √n. n = 100 → 0,0988 − 0,040 = 0,0588. n tăng 4 lần thì độ rộng còn 1 / √4 = 1/2 → 0,0294. UCL = 0,040 + 0,0294 = 0,0694 (phương án 1). Phương án 2 là chia cả UCL cho 4. Phương án 3 là lấy độ rộng còn 1/4 (quên căn). Phương án 4 là lấy độ rộng nhân 1/√2.\nKý hiệu: p̄: tỉ lệ sản phẩm không phù hợp trung bình, n: số kiểm tra, UCL: giới hạn kiểm soát trên",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-587"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「検査数が日によって違う 3 日間のデータ（100 個中 5 個、200 個中 4 個、200 個中 6 個）から平均不適合品率を求めると p̄ ＝（①）である。各日の p の単純平均（②）とは値が違う。p 管理図の中心線は（③）を使う。」",
+      "choices": [
+        "① 0.0333　② 0.030　③ ①",
+        "① 0.030　② 0.0333　③ ①",
+        "① 0.030　② 0.0333　③ ②",
+        "① 0.0333　② 0.030　③ ②"
+      ],
+      "answer": 1,
+      "explanation": "p̄ ＝ (5 ＋ 4 ＋ 6) / (100 ＋ 200 ＋ 200) ＝ 15 / 500 ＝ 0.030 が（①）。各日の p は 0.05、0.02、0.03 で、単純平均 0.0333 が（②）。中心線は総数 ÷ 総検査数の p̄ ＝ 0.030 なので（③）は ① → イが正しい。ウは中心線に単純平均を使った誤り。ア・エは ① と ② の値が逆。n の小さい日（100 個）の p が、単純平均では重く入りすぎる。\n記号：p̄：平均不適合品率、p：各日の不適合品率",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Từ dữ liệu 3 ngày có số kiểm tra khác nhau (5 cái trong 100 cái, 4 cái trong 200 cái, 6 cái trong 200 cái), tỉ lệ sản phẩm không phù hợp trung bình là p̄ = (①). Giá trị này khác với trung bình cộng đơn giản của p từng ngày (②). Đường tâm của biểu đồ p dùng (③).\" Giải thích: p̄ = (5 + 4 + 6) / (100 + 200 + 200) = 15 / 500 = 0,030 là (①). p của từng ngày là 0,05; 0,02; 0,03, trung bình cộng đơn giản 0,0333 là (②). Đường tâm là p̄ = 0,030 tính bằng tổng số ÷ tổng số kiểm tra, nên (③) là ① → phương án 2 đúng. Phương án 3 sai vì dùng trung bình cộng đơn giản làm đường tâm. Phương án 1 và 4 đảo ngược giá trị của ① và ②. Với trung bình cộng đơn giản, p của ngày có n nhỏ (100 cái) bị tính nặng quá mức.\nKý hiệu: p̄: tỉ lệ sản phẩm không phù hợp trung bình, p: tỉ lệ sản phẩm không phù hợp của từng ngày",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-588"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "アンテナ用ケーブル端子の外観検査で、毎日 n ＝ 800 個を検査し、np 管理図で管理している。解析用の 25 日間のデータから p̄ ＝ 0.025 と求め、管理線を延長して管理用管理図にした。管理用にしてから 18 日目の不適合品数は 4 個で、ほかの日は 12〜30 個であった。調べると、18 日目から新しい検査員が外観検査を担当していた。この状況に関する記述として、最も適切なものはどれか。",
+      "choices": [
+        "LCL は負なので示さず、4 個は限界内である。良い結果なので何もしない。",
+        "LCL ＝ 6.75 より下なので不適合品が減った。この日のデータで p̄ を計算し直し、管理線をせまくする。",
+        "UCL ＝ 33.25 を超えていないので管理状態である。",
+        "LCL ＝ 6.75 で 4 個はその下にあり、管理限界外である。検査員による見逃し（判定基準のずれ）を疑い、限度見本で判定をそろえる。"
+      ],
+      "answer": 3,
+      "explanation": "CL ＝ 800 × 0.025 ＝ 20.0、√(20.0 × 0.975) ＝ 4.416、UCL ＝ 20.0 ＋ 13.25 ＝ 33.25、LCL ＝ 20.0 − 13.25 ＝ 6.75（n p̄ ＝ 20 ＞ 9 × 0.975 ＝ 8.78 なので正）。4 ＜ 6.75 で管理限界外。検査員が変わった日から急に減ったので、まず見逃しを疑う（エ）。アは LCL を計算せずに「示さない」と決めつけた。ウは下側を見ていない。イ：原因が分からないうちに管理用の管理線を動かさない。\n記号：n：群の大きさ、p̄：平均不適合品率、CL：中心線、UCL・LCL：上側・下側管理限界",
+      "explanation_vi": "Đề bài: Ở kiểm tra ngoại quan đầu cốt cáp dùng cho ăng-ten, mỗi ngày kiểm tra n = 800 cái và quản lý bằng biểu đồ np. Từ dữ liệu phân tích 25 ngày tính được p̄ = 0,025, rồi kéo dài các đường kiểm soát thành biểu đồ quản lý. Ngày thứ 18 sau khi chuyển sang biểu đồ quản lý có 4 sản phẩm không phù hợp, các ngày khác là 12 ~ 30 cái. Điều tra thì thấy từ ngày 18 có một nhân viên kiểm tra mới phụ trách kiểm tra ngoại quan. Phát biểu nào về tình huống này là thích hợp nhất? Giải thích: CL = 800 × 0,025 = 20,0; √(20,0 × 0,975) = 4,416; UCL = 20,0 + 13,25 = 33,25; LCL = 20,0 − 13,25 = 6,75 (dương vì n p̄ = 20 > 9 × 0,975 = 8,78). 4 < 6,75 nên ngoài giới hạn kiểm soát. Giảm đột ngột từ ngày đổi nhân viên kiểm tra nên trước hết nghi bỏ sót (phương án 4). Phương án 1 không tính LCL mà mặc định là \"không ghi\". Phương án 3 không xem phía dưới. Phương án 2: khi chưa rõ nguyên nhân thì không dịch chuyển các đường của biểu đồ quản lý.\nKý hiệu: n: cỡ nhóm, p̄: tỉ lệ sản phẩm không phù hợp trung bình, CL: đường tâm, UCL và LCL: giới hạn kiểm soát trên và dưới",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-589"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "端子圧着高さの X̄-R 管理図（管理用）で、X̄ 管理図の点はすべて限界内でくせもない。R 管理図では、点は限界内だが最近の連続 9 点がすべて中心線より上にある。最も適切な判断はどれか。",
+      "choices": [
+        "群内のばらつきが大きくなっている可能性があるので原因を調べる",
+        "工程平均が上にずれ始めている",
+        "点はすべて限界内なので、何もしなくてよい",
+        "X̄ 管理図の管理線を計算し直せばよい"
+      ],
+      "answer": 0,
+      "explanation": "R 管理図は群内変動（ばらつき）を見る。連続 9 点が中心線の同じ側にあるのは判定ルールの「異常」→ ばらつきが大きくなった可能性（ア）。イは X̄ 管理図で見るもの。ウ：限界内でも「くせ」は異常のサイン。エ：管理線を動かしても原因は残る。",
+      "explanation_vi": "Đề bài: Trên biểu đồ X̄-R (dùng để quản lý) của chiều cao bấm cos đầu cốt, các điểm của biểu đồ X̄ đều trong giới hạn và không có quy luật bất thường. Trên biểu đồ R, các điểm nằm trong giới hạn nhưng 9 điểm liên tiếp gần nhất đều nằm trên đường tâm. Phán đoán nào thích hợp nhất? Giải thích: Biểu đồ R xem biến động trong nhóm (độ phân tán). 9 điểm liên tiếp cùng một phía của đường tâm là \"bất thường\" theo quy tắc phán đoán → có khả năng độ phân tán đã lớn lên (phương án 1). Phương án 2 là thứ xem bằng biểu đồ X̄. Phương án 3: dù trong giới hạn, \"quy luật bất thường\" vẫn là dấu hiệu bất thường. Phương án 4: dịch chuyển đường kiểm soát thì nguyên nhân vẫn còn.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-590"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「X̄ 管理図の管理限界は x̿ ± 3σ(x̄) で、σ(x̄) ＝ σ / √n である。σ を R̄ / d₂ で推定すると、3σ(x̄) ＝ 3R̄ / (d₂√n) となり、係数 A₂ ＝（①）である。n が大きくなると A₂ は（②）なる。」",
+      "choices": [
+        "① 3 / (d₂√n)　② 小さく",
+        "① 3d₂ / √n　② 小さく",
+        "① 3 / (d₂√n)　② 大きく",
+        "① 3√n / d₂　② 大きく"
+      ],
+      "answer": 0,
+      "explanation": "A₂ ＝ 3 / (d₂√n)。n が大きいと d₂ も √n も大きくなるので A₂ は小さくなる（n ＝ 4：0.729、n ＝ 5：0.577）→ アが正しい。イ・エは式の形が誤り。ウ・エの「大きく」も誤り。群の平均は n が大きいほどばらつきが小さいので、管理限界の幅もせまくなる。\n記号：x̿：総平均、σ(x̄)：群の平均の標準偏差、R̄：範囲の平均、d₂：範囲から σ を推定する係数、n：群の大きさ",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Giới hạn kiểm soát của biểu đồ X̄ là x̿ ± 3σ(x̄), với σ(x̄) = σ / √n. Nếu ước lượng σ bằng R̄ / d₂ thì 3σ(x̄) = 3R̄ / (d₂√n), và hệ số A₂ = (①). Khi n lớn lên thì A₂ trở nên (②).\" Giải thích: A₂ = 3 / (d₂√n). Khi n lớn thì cả d₂ và √n đều lớn nên A₂ nhỏ đi (n = 4: 0,729; n = 5: 0,577) → phương án 1 đúng. Phương án 2 và 4 có dạng công thức sai. \"Lớn\" ở phương án 3 và 4 cũng sai. Trung bình nhóm có độ phân tán càng nhỏ khi n càng lớn, nên độ rộng giới hạn kiểm soát cũng hẹp lại.\nKý hiệu: x̿: trung bình chung, σ(x̄): độ lệch chuẩn của trung bình nhóm, R̄: trung bình của khoảng biến thiên, d₂: hệ số ước lượng σ từ khoảng biến thiên, n: cỡ nhóm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-591"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "同軸ケーブルの外径を 1群 10 本で X̄-s 管理図にした。x̿ ＝ 50.00、s̄ ＝ 0.40 であった。X̄ 管理図の UCL と s 管理図の UCL・LCL の組合せとして正しいものはどれか（n ＝ 10：A₃ ＝ 0.975、B₃ ＝ 0.284、B₄ ＝ 1.716）。",
+      "choices": [
+        "X̄：50.39、s：0.686・0.114",
+        "X̄：50.39、s：0.686・示さない",
+        "X̄：50.69、s：0.390・0.114",
+        "X̄：51.20、s：0.686・0.114"
+      ],
+      "answer": 0,
+      "explanation": "X̄：50.00 ＋ 0.975 × 0.40 ＝ 50.39。s：UCL ＝ 1.716 × 0.40 ＝ 0.686、LCL ＝ 0.284 × 0.40 ＝ 0.114（ア）。n ＝ 10 では B₃ が正なので LCL を示す（n ≦ 5 では示さない）→ イは誤り。ウは X̄ の幅に B₄ の値を使った誤り。エは A₃ を使わず 3 × s̄ を足した誤り。\n記号：x̿：総平均、s̄：各群の標準偏差の平均、A₃・B₃・B₄：n で決まる係数",
+      "explanation_vi": "Đề bài: Lập biểu đồ X̄-s cho đường kính ngoài cáp đồng trục, mỗi nhóm 10 sợi. x̿ = 50,00; s̄ = 0,40. Tổ hợp UCL của biểu đồ X̄ và UCL, LCL của biểu đồ s nào đúng (n = 10: A₃ = 0,975; B₃ = 0,284; B₄ = 1,716)? Giải thích: X̄: 50,00 + 0,975 × 0,40 = 50,39. s: UCL = 1,716 × 0,40 = 0,686; LCL = 0,284 × 0,40 = 0,114 (phương án 1). Với n = 10 thì B₃ dương nên có ghi LCL (khi n ≤ 5 thì không ghi) → phương án 2 sai. Phương án 3 dùng giá trị của B₄ cho độ rộng của X̄. Phương án 4 không dùng A₃ mà cộng 3 × s̄.\nKý hiệu: x̿: trung bình chung, s̄: trung bình độ lệch chuẩn của các nhóm, A₃, B₃, B₄: hệ số phụ thuộc n",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-592"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "X̄-s 管理図（n ＝ 10）が管理状態にあり、s̄ ＝ 0.40 であった。個々のデータの標準偏差 σ の推定値に最も近いものはどれか（n ＝ 10：c₄ ＝ 0.9727）。",
+      "choices": [
+        "0.389",
+        "0.400",
+        "0.126",
+        "0.411"
+      ],
+      "answer": 3,
+      "explanation": "σ̂ ＝ s̄ / c₄ ＝ 0.40 / 0.9727 ＝ 0.411（エ）。アは c₄ を掛けた誤り。イは s̄ をそのまま σ とした。ウは √10 で割った（σ(x̄) と混同）。s は σ より少し小さめに出る（偏りがある）ので c₄（1 より小さい）で割って直す。\n記号：σ̂：σ の推定値、s̄：各群の s の平均、c₄：s から σ を推定する係数",
+      "explanation_vi": "Đề bài: Biểu đồ X̄-s (n = 10) đang ở trạng thái kiểm soát, s̄ = 0,40. Giá trị ước lượng độ lệch chuẩn σ của từng dữ liệu gần nhất với giá trị nào (n = 10: c₄ = 0,9727)? Giải thích: σ̂ = s̄ / c₄ = 0,40 / 0,9727 = 0,411 (phương án 4). Phương án 1 là nhân với c₄. Phương án 2 là lấy thẳng s̄ làm σ. Phương án 3 là chia cho √10 (nhầm với σ(x̄)). s ra hơi nhỏ hơn σ (có độ chệch) nên chia cho c₄ (nhỏ hơn 1) để hiệu chỉnh.\nKý hiệu: σ̂: giá trị ước lượng của σ, s̄: trung bình của s các nhóm, c₄: hệ số ước lượng σ từ s",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-593"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "1日1回測る樹脂の溶融粘度の X-Rs 管理図で、X 管理図の点は限界内だが、Rs 管理図のある点が UCL を超えた。最も適切な解釈はどれか。",
+      "choices": [
+        "前の日から急に値が大きく変わった（となりの2点の差が大きい）ので、その日の変化点を調べる",
+        "工程平均が少しずつずれている傾向がある",
+        "規格外れの製品が出たので全数選別する",
+        "Rs 管理図は LCL がないので判定に使わない"
+      ],
+      "answer": 0,
+      "explanation": "Rs はとなり合う2点の差。Rs が UCL を超えた → 1日で偶然とは言えないほど値が跳んだ（ア）。材料ロットの切替えなどの変化点を調べる。イは X 管理図の「連続 6 点増加」などで見る。ウ：管理限界は規格値とは別。エ：UCL を超えたかどうかで判定に使う。",
+      "explanation_vi": "Đề bài: Trên biểu đồ X-Rs của độ nhớt nóng chảy của nhựa đo 1 lần mỗi ngày, các điểm của biểu đồ X nằm trong giới hạn, nhưng một điểm của biểu đồ Rs vượt UCL. Cách diễn giải nào thích hợp nhất? Giải thích: Rs là hiệu của 2 điểm liền kề. Rs vượt UCL → trong 1 ngày giá trị nhảy vọt đến mức không thể coi là ngẫu nhiên (phương án 1). Điều tra các điểm thay đổi như chuyển lô vật liệu. Phương án 2 xem bằng các quy tắc như \"6 điểm liên tiếp tăng\" trên biểu đồ X. Phương án 3: giới hạn kiểm soát khác với giá trị quy cách. Phương án 4: vẫn dùng để phán đoán dựa trên việc có vượt UCL hay không.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-594"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "同じ機種のアンテナ完成品を毎日1台抜き取り、外観のきずの数（か所数）を数えて工程を管理したい。最も適した管理図はどれか。",
+      "choices": [
+        "np 管理図",
+        "p 管理図",
+        "u 管理図",
+        "c 管理図"
+      ],
+      "answer": 3,
+      "explanation": "数えるのは不適合の数（1台に何か所あるか）→ ポアソン分布の c・u 管理図。同じ機種1台ずつで単位の大きさが一定 → c 管理図（エ）。ア・イは不適合品の数・率（二項分布）。ウの u 管理図は単位の大きさ（長さ・面積・台数）が日によって変わるときに使う。",
+      "explanation_vi": "Đề bài: Mỗi ngày lấy mẫu 1 chiếc ăng-ten thành phẩm cùng model, đếm số vết xước ngoại quan (số chỗ) để quản lý quá trình. Biểu đồ kiểm soát nào thích hợp nhất? Giải thích: Thứ được đếm là số điểm không phù hợp (1 chiếc có bao nhiêu chỗ) → biểu đồ c, u theo phân phối Poisson. Mỗi lần 1 chiếc cùng model nên cỡ đơn vị cố định → biểu đồ c (phương án 4). Phương án 1 và 2 là số và tỉ lệ sản phẩm không phù hợp (phân phối nhị thức). Biểu đồ u ở phương án 3 dùng khi cỡ đơn vị (chiều dài, diện tích, số chiếc) thay đổi theo ngày.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-595"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "アンテナのレドーム（樹脂カバー）の塗装面について、15 日間で検査した総面積は 48 m²、塗装の不適合（ぶつ・たれ）の数の合計は 120 であった。1 m² を1単位とする u 管理図の中心線 ū はいくらか。",
+      "choices": [
+        "0.40",
+        "2.5",
+        "3.2",
+        "8.0"
+      ],
+      "answer": 1,
+      "explanation": "ū ＝ 総不適合数 ÷ 総単位数 ＝ 120 / 48 ＝ 2.5（1 m² あたり、イ）。アは 48 / 120 と逆に割った値、ウは 48 / 15（1日あたりの面積）、エは 120 / 15（1日あたりの数で、単位の大きさを無視）。\n記号：ū：単位当たり不適合数の平均",
+      "explanation_vi": "Đề bài: Về mặt sơn của vỏ radome (nắp nhựa) của ăng-ten, tổng diện tích kiểm tra trong 15 ngày là 48 m², tổng số điểm không phù hợp của lớp sơn (hạt bụi, vệt chảy) là 120. Đường tâm ū của biểu đồ u lấy 1 m² làm 1 đơn vị là bao nhiêu? Giải thích: ū = tổng số điểm không phù hợp ÷ tổng số đơn vị = 120 / 48 = 2,5 (trên 1 m², phương án 2). Phương án 1 là chia ngược 48 / 120, phương án 3 là 48 / 15 (diện tích mỗi ngày), phương án 4 là 120 / 15 (số điểm mỗi ngày, bỏ qua cỡ đơn vị).\nKý hiệu: ū: trung bình số điểm không phù hợp trên đơn vị",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-596"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "c 管理図・u 管理図に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "c 管理図は、単位の大きさが一定のときに不適合数を管理する",
+        "u 管理図では、単位の大きさ n が変わると管理限界の幅も群ごとに変わる",
+        "c 管理図で LCL が負になるときは、LCL ＝ 0 として線を引く",
+        "c・u 管理図はポアソン分布の「平均 ＝ 分散」を使って管理限界を決める"
+      ],
+      "answer": 2,
+      "explanation": "ウが誤り。LCL が負になるときは 示さない（0 の線を引くのではない）。ア・イ・エは正しい。イ：UCL ＝ ū ＋ 3√(ū / n) なので n が大きい群ほど幅が狭い。",
+      "explanation_vi": "Đề bài: Phát biểu nào về biểu đồ c và biểu đồ u là sai? Giải thích: Phương án 3 sai. Khi LCL ra số âm thì không ghi (không phải vẽ đường ở 0). Phương án 1, 2, 4 đúng. Phương án 2: UCL = ū + 3√(ū / n) nên nhóm có n càng lớn thì độ rộng càng hẹp.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-597"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「c 管理図は（①）分布にもとづく。①分布では平均と（②）が等しいので、打点する c の標準偏差の推定値は（③）となる。」",
+      "choices": [
+        "① 二項　② 分散　③ √(c̄(1 − c̄))",
+        "① ポアソン　② 標準偏差　③ c̄",
+        "① ポアソン　② 分散　③ √c̄",
+        "① 正規　② 分散　③ c̄ / √n"
+      ],
+      "answer": 2,
+      "explanation": "ウが正しい。不適合の数はポアソン分布。ポアソン分布は平均 ＝ 分散 なので、標準偏差 ＝ √(分散) ＝ √c̄。アは二項分布（np 管理図）の形を混ぜたひっかけ。イの「平均 ＝ 標準偏差」は誤り（等しいのは分散）。エは正規分布とした誤り。\n記号：c̄：平均不適合数",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Biểu đồ c dựa trên phân phối (①). Ở phân phối ① trung bình bằng (②), nên giá trị ước lượng độ lệch chuẩn của c được chấm là (③).\" Giải thích: Phương án 3 đúng. Số điểm không phù hợp theo phân phối Poisson. Phân phối Poisson có trung bình = phương sai nên độ lệch chuẩn = √(phương sai) = √c̄. Phương án 1 là bẫy trộn dạng của phân phối nhị thức (biểu đồ np). Phương án 2 \"trung bình = độ lệch chuẩn\" là sai (bằng nhau là phương sai). Phương án 4 sai vì cho là phân phối chuẩn.\nKý hiệu: c̄: số điểm không phù hợp trung bình",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-598"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "同軸ケーブルの被覆のピンホールの数を管理したい。毎日検査する長さは 200 m の日も 500 m の日もあり、一定でない。最も適した管理図はどれか。",
+      "choices": [
+        "u 管理図",
+        "c 管理図",
+        "p 管理図",
+        "X-Rs 管理図"
+      ],
+      "answer": 0,
+      "explanation": "ピンホールの数（ポアソン）で、検査する長さ（単位の大きさ）が日によって違う → 1単位（たとえば 100 m）あたりの数に直す u 管理図（ア）。イの c 管理図は長さが一定のときだけ。ウは不適合品率。エは計量値で1群1個のとき。",
+      "explanation_vi": "Đề bài: Muốn quản lý số lỗ kim trên lớp vỏ cáp đồng trục. Chiều dài kiểm tra mỗi ngày có ngày 200 m, có ngày 500 m, không cố định. Biểu đồ kiểm soát nào thích hợp nhất? Giải thích: Là số lỗ kim (Poisson), chiều dài kiểm tra (cỡ đơn vị) khác nhau theo ngày → đổi sang số trên 1 đơn vị (ví dụ 100 m) → biểu đồ u (phương án 1). Biểu đồ c ở phương án 2 chỉ dùng khi chiều dài cố định. Phương án 3 là tỉ lệ sản phẩm không phù hợp. Phương án 4 dùng cho giá trị đo khi mỗi nhóm 1 cái.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-599"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "コネクタを毎日 200 個検査し、めっきの不適合が1か所でもあるコネクタの個数を記録する（1個に3か所あっても1個と数える）。最も適した管理図はどれか。",
+      "choices": [
+        "c 管理図",
+        "u 管理図",
+        "np 管理図",
+        "X̄-R 管理図"
+      ],
+      "answer": 2,
+      "explanation": "数えているのは不適合品の個数（二項分布）で、n ＝ 200 が一定 → np 管理図（ウ）。「1個に3か所あっても1個」が合図。ア・イは不適合の数（か所数）を数えるときの管理図。",
+      "explanation_vi": "Đề bài: Mỗi ngày kiểm tra 200 đầu nối, ghi lại số cái đầu nối có ít nhất 1 chỗ lỗi mạ (1 cái có 3 chỗ vẫn tính là 1 cái). Biểu đồ kiểm soát nào thích hợp nhất? Giải thích: Thứ được đếm là số cái sản phẩm không phù hợp (phân phối nhị thức), n = 200 cố định → biểu đồ np (phương án 3). \"1 cái có 3 chỗ vẫn tính 1 cái\" là dấu hiệu. Phương án 1 và 2 là biểu đồ dùng khi đếm số điểm không phù hợp (số chỗ).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-600"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "c 管理図で c̄ ＝ 6.25 であった。ある週の5日間の不適合数は 3、13、14、0、9 であった。正しいものはどれか。",
+      "choices": [
+        "UCL ＝ 13.75。14 の日は管理限界外、0 の日は LCL がないので限界外ではない",
+        "UCL ＝ 13.75。13 と 14 の日が管理限界外",
+        "UCL ＝ 11.25。13 と 14 の日が管理限界外、0 の日も LCL の外",
+        "UCL ＝ 13.75、LCL ＝ 0。14 の日と 0 の日が管理限界外"
+      ],
+      "answer": 0,
+      "explanation": "√6.25 ＝ 2.5。\n> UCL ＝ 6.25 ＋ 3 × 2.5 ＝ 13.75　LCL ＝ 6.25 − 7.5 ＜ 0 → 示さない\n14 ＞ 13.75 だけが限界外（ア）。13 は内側（イの誤り）。ウは 6.25 ＋ 2 × 2.5。エは LCL を 0 とした誤り（LCL は示さないので 0 の日も限界外ではない）。\n記号：c̄：1群あたりの平均不適合数、UCL・LCL：上側・下側管理限界",
+      "explanation_vi": "Đề bài: Biểu đồ c có c̄ = 6,25. Số điểm không phù hợp của 5 ngày trong một tuần là 3; 13; 14; 0; 9. Phát biểu nào đúng? Giải thích: √6,25 = 2,5.\n> UCL = 6,25 + 3 × 2,5 = 13,75    LCL = 6,25 − 7,5 < 0 → không ghi\nChỉ có 14 > 13,75 là ngoài giới hạn (phương án 1). 13 nằm bên trong (lỗi của phương án 2). Phương án 3 là 6,25 + 2 × 2,5. Phương án 4 đặt LCL bằng 0 (LCL không ghi nên ngày có 0 cũng không ngoài giới hạn).\nKý hiệu: c̄: số điểm không phù hợp trung bình trên 1 nhóm, UCL và LCL: giới hạn kiểm soát trên và dưới",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-601"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "同軸ケーブルのピンホールの u 管理図（1単位 ＝ 100 m）で ū ＝ 1.2 である。ある日 250 m を検査し、ピンホールは 8 個であった。この日の打点と判定の組合せとして正しいものはどれか。",
+      "choices": [
+        "u ＝ 8.0、UCL ＝ 4.49 なので管理限界外",
+        "u ＝ 3.2、UCL ＝ 2.51 なので管理限界外",
+        "u ＝ 0.032、UCL ＝ 1.41 なので限界内",
+        "u ＝ 3.2、UCL ＝ 3.28 なので限界内"
+      ],
+      "answer": 3,
+      "explanation": "n ＝ 250 / 100 ＝ 2.5。u ＝ c / n ＝ 8 / 2.5 ＝ 3.2。\n> UCL ＝ 1.2 ＋ 3√(1.2 / 2.5) ＝ 1.2 ＋ 3 × 0.6928 ＝ 3.28\n3.2 ＜ 3.28 で限界内（エ）。アは数 c のまま打点し UCL も n で割らない。イは √1.2 を n で割った誤り（3√1.2 / 2.5）。ウは n ＝ 250（m のまま）とした単位の誤り（u ＝ 8 / 250 ＝ 0.032、UCL ＝ 1.2 ＋ 3√(1.2 / 250) ＝ 1.41）。\n電卓：1.2 ÷ 2.5 = √ → 0.6928　× 3 + 1.2 = → 3.278\n記号：c：その日の不適合数、n：単位の大きさ（100 m が何単位分か）、u：単位当たり不適合数（＝ c / n）、ū：その平均、UCL：上側管理限界",
+      "explanation_vi": "Đề bài: Biểu đồ u của lỗ kim cáp đồng trục (1 đơn vị = 100 m) có ū = 1,2. Một ngày kiểm tra 250 m, có 8 lỗ kim. Tổ hợp giá trị chấm và kết luận của ngày này nào đúng? Giải thích: n = 250 / 100 = 2,5. u = c / n = 8 / 2,5 = 3,2.\n> UCL = 1,2 + 3√(1,2 / 2,5) = 1,2 + 3 × 0,6928 = 3,28\n3,2 < 3,28 nên trong giới hạn (phương án 4). Phương án 1 chấm nguyên số c và UCL cũng không chia n. Phương án 2 là chia √1,2 cho n (3√1,2 / 2,5). Phương án 3 là lỗi đơn vị, lấy n = 250 (để nguyên m) (u = 8 / 250 = 0,032; UCL = 1,2 + 3√(1,2 / 250) = 1,41).\nMáy tính: 1.2 ÷ 2.5 = √ → 0.6928    × 3 + 1.2 = → 3.278\nKý hiệu: c: số điểm không phù hợp của ngày đó, n: cỡ đơn vị (bằng bao nhiêu đơn vị 100 m), u: số điểm không phù hợp trên đơn vị (= c / n), ū: trung bình của u, UCL: giới hạn kiểm soát trên",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-602"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "u 管理図に関する記述として、正しいものはどれか。",
+      "choices": [
+        "ū は、各群の u の値を単純に平均して求める",
+        "u 管理図の n は検査した製品の個数で、整数でなければならない",
+        "c 管理図は、検査する面積が日によって変わっても、そのまま使える",
+        "ū は、総不適合数を総単位数で割って求める"
+      ],
+      "answer": 3,
+      "explanation": "エが正しい（ū ＝ Σc / Σn）。アは n の違う群があると値がずれる（p̄ と同じく総数 ÷ 総数）。イ：n は「単位がいくつ分か」で 2.5 なども使う。ウ：面積が変わるなら u 管理図。\n記号：u：群の単位当たり不適合数、ū：その平均、n：単位の大きさ",
+      "explanation_vi": "Đề bài: Phát biểu nào về biểu đồ u là đúng? Giải thích: Phương án 4 đúng (ū = Σc / Σn). Phương án 1: nếu có nhóm n khác thì giá trị bị lệch (giống p̄, là tổng ÷ tổng). Phương án 2: n là \"bằng bao nhiêu đơn vị\", dùng cả 2,5... Phương án 3: diện tích thay đổi thì dùng biểu đồ u.\nKý hiệu: u: số điểm không phù hợp trên đơn vị của nhóm, ū: trung bình của u, n: cỡ đơn vị",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-603"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "アンテナのレドーム塗装面の u 管理図（1単位 ＝ 1 m²）で、ū ＝ 2.4（1 m² あたり）である。検査面積が 5 m² の日の UCL と LCL の組合せとして正しいものはどれか。",
+      "choices": [
+        "UCL ＝ 12.79、LCL ＝ −7.99（0 とする）",
+        "UCL ＝ 4.48、LCL は示さない",
+        "UCL ＝ 7.05、LCL は示さない",
+        "UCL ＝ 4.48、LCL ＝ 0.32"
+      ],
+      "answer": 3,
+      "explanation": "エが正しい。\n> 3√(ū / n) ＝ 3√(2.4 / 5) ＝ 3 × 0.6928 ＝ 2.078\n> UCL ＝ 2.4 ＋ 2.078 ＝ 4.48　LCL ＝ 2.4 − 2.078 ＝ 0.32\n記号：ū：平均の単位当たり不適合数、n：その日の単位の大きさ（5 m² → 5）\n- n·ū ＝ 5 × 2.4 ＝ 12 ＞ 9 なので LCL は正になり示される。イは「u 管理図の LCL はいつも示さない」と決めつけた誤り。ウは n で割り忘れた（c 管理図の式 ū ＋ 3√ū）。アは n を掛けた誤りで、しかも負の LCL を 0 とするのも誤り。",
+      "explanation_vi": "Đề bài: Biểu đồ u của mặt sơn vỏ radome ăng-ten (1 đơn vị = 1 m²) có ū = 2,4 (trên 1 m²). Tổ hợp UCL và LCL nào đúng cho ngày có diện tích kiểm tra 5 m²? Giải thích: Phương án 4 đúng.\n> 3√(ū / n) = 3√(2,4 / 5) = 3 × 0,6928 = 2,078\n> UCL = 2,4 + 2,078 = 4,48    LCL = 2,4 − 2,078 = 0,32\nKý hiệu: ū: số điểm không phù hợp trên đơn vị trung bình, n: cỡ đơn vị của ngày đó (5 m² → 5)\n- n·ū = 5 × 2,4 = 12 > 9 nên LCL dương và có ghi. Phương án 2 sai vì mặc định \"LCL của biểu đồ u luôn không ghi\". Phương án 3 quên chia n (công thức của biểu đồ c ū + 3√ū). Phương án 1 là nhân n, hơn nữa đặt LCL âm bằng 0 cũng sai.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-604"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "（発展）u 管理図（1単位 ＝ 1 m²）で ū ＝ 1.5 である。LCL が正の値になって管理図に示されるのは、その日の検査面積 n が何 m² より大きいときか。",
+      "choices": [
+        "2 m²",
+        "4 m²",
+        "6 m²",
+        "9 m²"
+      ],
+      "answer": 2,
+      "explanation": "ウが正しい。LCL ＞ 0 ⇔ ū ＞ 3√(ū / n) ⇔ n·ū ＞ 9。\n> n ＞ 9 / ū ＝ 9 / 1.5 ＝ 6（m²）\n記号：ū：平均の単位当たり不適合数、n：単位の大きさ\n- 確かめ：n ＝ 8 なら LCL ＝ 1.5 − 3√(1.5 / 8) ＝ 0.20 ＞ 0、n ＝ 4 なら 1.5 − 1.84 ＜ 0。\n- エの 9 は「c̄ ＞ 9」をそのまま n に当てはめた誤り。条件は n と ū の積が 9 を超えること。",
+      "explanation_vi": "Đề bài: (Nâng cao) Biểu đồ u (1 đơn vị = 1 m²) có ū = 1,5. LCL có giá trị dương và được ghi trên biểu đồ khi diện tích kiểm tra n của ngày đó lớn hơn bao nhiêu m²? Giải thích: Phương án 3 đúng. LCL > 0 ⇔ ū > 3√(ū / n) ⇔ n·ū > 9.\n> n > 9 / ū = 9 / 1,5 = 6 (m²)\nKý hiệu: ū: số điểm không phù hợp trên đơn vị trung bình, n: cỡ đơn vị\n- Kiểm tra lại: n = 8 thì LCL = 1,5 − 3√(1,5 / 8) = 0,20 > 0; n = 4 thì 1,5 − 1,84 < 0.\n- Số 9 ở phương án 4 là áp dụng thẳng \"c̄ > 9\" cho n. Điều kiện là tích của n và ū vượt 9.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-605"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "u 管理図に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "検査した単位の大きさ n が大きい群ほど、管理限界の幅は狭くなる",
+        "n がすべての群で同じなら、u 管理図と c 管理図の判定は同じになる",
+        "1単位を 100 m から 1 m に変えると、同じデータでも限界外になる群が変わる",
+        "LCL より下に出た点も、原因を調べる対象になる"
+      ],
+      "answer": 2,
+      "explanation": "ウが誤り。ū・n・打点 u を同じ単位にそろえれば、線も点も同じ倍率で変わるだけなので判定は変わらない（例：100 m 単位で UCL ＝ 3.278、1 m 単位で 0.03278）。判定が変わるのは単位を混ぜたとき。\n- ア：√(ū / n) は n が大きいほど小さい → 正しい。イ：u ＝ c / n なので n 倍すれば c 管理図と同じ → 正しい。エ：下側の外れは検査の見落としや方法の変更の可能性 → 正しい。\n記号：ū：平均の単位当たり不適合数、n：単位の大きさ、u：単位当たり不適合数",
+      "explanation_vi": "Đề bài: Phát biểu nào về biểu đồ u là sai? Giải thích: Phương án 3 sai. Nếu thống nhất đơn vị của ū, n và u được chấm thì đường và điểm chỉ thay đổi cùng một tỉ lệ, nên kết luận không đổi (ví dụ: đơn vị 100 m có UCL = 3,278; đơn vị 1 m có 0,03278). Kết luận chỉ thay đổi khi trộn lẫn đơn vị.\n- Phương án 1: √(ū / n) càng nhỏ khi n càng lớn → đúng. Phương án 2: u = c / n nên nhân n lên thì giống biểu đồ c → đúng. Phương án 4: ra ngoài phía dưới có thể do bỏ sót khi kiểm tra hoặc thay đổi phương pháp → đúng.\nKý hiệu: ū: số điểm không phù hợp trên đơn vị trung bình, n: cỡ đơn vị, u: số điểm không phù hợp trên đơn vị",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-606"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「u 管理図の管理限界は ū ± 3√(ū / n) で、n が大きい群ほど幅が（①）。LCL が正になるのは n·ū が（②）を超えるときで、これは c 管理図の LCL が示される条件 c̄ ＞（②）と同じ形である。」",
+      "choices": [
+        "① 狭い　② 9",
+        "① 広い　② 9",
+        "① 狭い　② 3",
+        "① 広い　② 3"
+      ],
+      "answer": 0,
+      "explanation": "アが正しい。√(ū / n) は n で割るので n が大きいほど小さい → 幅は狭い（イ・エの「広い」は逆）。ū ＞ 3√(ū / n) の両辺を2乗すると ū² ＞ 9ū / n → n·ū ＞ 9。ウ・エの「3」は2乗する前の 3（管理限界の 3σ）と混同した誤り。\n記号：ū：平均の単位当たり不適合数、n：単位の大きさ、c̄：1群あたりの平均不適合数",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Giới hạn kiểm soát của biểu đồ u là ū ± 3√(ū / n), nhóm có n càng lớn thì độ rộng càng (①). LCL dương khi n·ū vượt quá (②), và đây là cùng dạng với điều kiện c̄ > (②) để LCL của biểu đồ c được ghi.\" Giải thích: Phương án 1 đúng. √(ū / n) chia cho n nên n càng lớn thì càng nhỏ → độ rộng hẹp (\"rộng\" ở phương án 2 và 4 là ngược lại). Bình phương hai vế của ū > 3√(ū / n) được ū² > 9ū / n → n·ū > 9. Số \"3\" ở phương án 3 và 4 là nhầm với số 3 trước khi bình phương (3σ của giới hạn kiểm soát).\nKý hiệu: ū: số điểm không phù hợp trên đơn vị trung bình, n: cỡ đơn vị, c̄: số điểm không phù hợp trung bình trên 1 nhóm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-607"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "めっき液の中の光沢剤の含有率（％）を、1日に4回サンプルを取って分析し、1日を1群（n ＝ 4）として工程を管理したい。最も適した管理図はどれか。",
+      "choices": [
+        "p 管理図",
+        "np 管理図",
+        "X̄-R 管理図",
+        "c 管理図"
+      ],
+      "answer": 2,
+      "explanation": "ウが正しい。含有率（％）は測った値なので計量値。n ＝ 4 と小さいので X̄-R 管理図。\n- ア・イは「％」という言葉に引かれた誤り。p・np は「不適合品の個数 ÷ 検査数」を扱う計数値の管理図。エは不適合の数（きずなど）を数えるとき。\n記号：n：群の大きさ",
+      "explanation_vi": "Đề bài: Muốn phân tích hàm lượng (%) chất làm bóng trong dung dịch mạ, mỗi ngày lấy mẫu 4 lần, lấy 1 ngày làm 1 nhóm (n = 4) để quản lý quá trình. Biểu đồ kiểm soát nào thích hợp nhất? Giải thích: Phương án 3 đúng. Hàm lượng (%) là giá trị đo được nên là giá trị đo. n = 4 nhỏ nên dùng biểu đồ X̄-R.\n- Phương án 1 và 2 sai vì bị chữ \"%\" dẫn dắt. p, np là biểu đồ cho giá trị đếm, xử lý \"số cái sản phẩm không phù hợp ÷ số kiểm tra\". Phương án 4 dùng khi đếm số điểm không phù hợp (vết xước...).\nKý hiệu: n: cỡ nhóm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-608"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "アンテナ取付け金具の溶接部を引張試験（破壊試験）で調べる。コストのため、1ロットから1本だけ試験し、ロットごとの強度（N）で工程を管理したい。最も適した管理図はどれか。",
+      "choices": [
+        "X̄-R 管理図",
+        "X-Rs 管理図",
+        "X̄-s 管理図",
+        "u 管理図"
+      ],
+      "answer": 1,
+      "explanation": "イが正しい。強度は計量値で、1群（1ロット）に1個しか取れない → X-Rs 管理図。となり合うロットの差 Rs でばらつきを見る。\n- ア・ウは群の中に複数のデータが必要（R や s が計算できない）。エは計数値（不適合の数）。\n記号：X：個々の測定値、Rs：移動範囲（となり合う2つの値の差の絶対値）",
+      "explanation_vi": "Đề bài: Kiểm tra mối hàn của giá lắp ăng-ten bằng thử kéo (thử phá hủy). Vì chi phí, mỗi lô chỉ thử 1 mẫu, muốn quản lý quá trình bằng độ bền (N) của từng lô. Biểu đồ kiểm soát nào thích hợp nhất? Giải thích: Phương án 2 đúng. Độ bền là giá trị đo, mỗi nhóm (mỗi lô) chỉ lấy được 1 giá trị → biểu đồ X-Rs. Xem độ phân tán bằng hiệu Rs giữa các lô liền kề.\n- Phương án 1 và 3 cần nhiều dữ liệu trong nhóm (không tính được R hay s). Phương án 4 dùng cho giá trị đếm (số điểm không phù hợp).\nKý hiệu: X: từng giá trị đo, Rs: khoảng biến thiên trượt (giá trị tuyệt đối của hiệu hai giá trị liền kề)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-609"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "プリント基板の組立で、機種によってはんだ付け点数が違う（A 機種 100 点、B 機種 250 点）。毎日の生産機種の組合せも違う。はんだ付け不適合の箇所数を管理したい。最も適した管理図はどれか。",
+      "choices": [
+        "c 管理図",
+        "np 管理図",
+        "u 管理図（100 点を1単位とする）",
+        "p 管理図"
+      ],
+      "answer": 2,
+      "explanation": "ウが正しい。数えるのは不適合の数（ポアソン分布）で、調べる点数（単位の大きさ）が日によって違う → u 管理図。100 点を1単位にすれば、250 点は n ＝ 2.5。\n- アは単位の大きさが一定のとき。イ・エは不適合品（基板の枚数）を数えるとき。\n記号：n：単位の大きさ",
+      "explanation_vi": "Đề bài: Ở lắp ráp bo mạch in, số điểm hàn khác nhau tùy model (model A 100 điểm, model B 250 điểm). Tổ hợp model sản xuất mỗi ngày cũng khác nhau. Muốn quản lý số chỗ lỗi hàn. Biểu đồ kiểm soát nào thích hợp nhất? Giải thích: Phương án 3 đúng. Thứ được đếm là số điểm không phù hợp (phân phối Poisson), số điểm kiểm tra (cỡ đơn vị) khác nhau theo ngày → biểu đồ u. Lấy 100 điểm làm 1 đơn vị thì 250 điểm là n = 2,5.\n- Phương án 1 dùng khi cỡ đơn vị cố định. Phương án 2 và 4 dùng khi đếm sản phẩm không phù hợp (số tấm bo mạch).\nKý hiệu: n: cỡ đơn vị",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-610"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「X̄-s 管理図の s 管理図には（①）を、X-Rs 管理図の Rs 管理図には（②）を、u 管理図には（③）を打点する。」",
+      "choices": [
+        "① 群の標準偏差　② となり合う2つの値の差の絶対値　③ 単位当たりの不適合数",
+        "① 群の範囲　② となり合う2つの値の差の絶対値　③ 不適合品率",
+        "① 群の標準偏差　② 群の最大値と最小値の差　③ 単位当たりの不適合数",
+        "① 群の分散　② 個々の値　③ 不適合数"
+      ],
+      "answer": 0,
+      "explanation": "アが正しい。s：群の標準偏差、Rs：移動範囲 ＝ |xᵢ − xᵢ₋₁|（となり合う2つの値の差の絶対値）、u ＝ c / n（単位当たりの不適合数）。\n- イの「群の範囲」は R 管理図、「不適合品率」は p 管理図に打点するもの。ウの「最大値と最小値の差」は R（群の範囲）で Rs ではない。エの「分散」はどの管理図にも打点しない。\n記号：xᵢ：i 番目の値、c：不適合数、n：単位の大きさ",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Trên biểu đồ s của biểu đồ X̄-s chấm (①), trên biểu đồ Rs của biểu đồ X-Rs chấm (②), trên biểu đồ u chấm (③).\" Giải thích: Phương án 1 đúng. s: độ lệch chuẩn của nhóm, Rs: khoảng biến thiên trượt = |xᵢ − xᵢ₋₁| (giá trị tuyệt đối của hiệu hai giá trị liền kề), u = c / n (số điểm không phù hợp trên đơn vị).\n- \"Khoảng biến thiên của nhóm\" ở phương án 2 là thứ chấm trên biểu đồ R, \"tỉ lệ sản phẩm không phù hợp\" là thứ chấm trên biểu đồ p. \"Hiệu giữa giá trị lớn nhất và nhỏ nhất\" ở phương án 3 là R (khoảng biến thiên của nhóm), không phải Rs. \"Phương sai\" ở phương án 4 không được chấm trên biểu đồ kiểm soát nào.\nKý hiệu: xᵢ: giá trị thứ i, c: số điểm không phù hợp, n: cỡ đơn vị",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-611"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "管理図の選び方・使い方に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "計量値で群の大きさが 10 程度以上なら、X̄-s 管理図が適している",
+        "解析用管理図で原因が突き止められた異常点は除いて、管理限界を計算し直す",
+        "不適合品率を％で記録したデータは計量値なので、X̄-R 管理図を使う",
+        "管理用管理図では、解析用で決めた管理線を延長して日々の点を打つ"
+      ],
+      "answer": 2,
+      "explanation": "ウが誤り。不適合品率は「不適合品の個数 ÷ 検査数」で、もとは数えたデータ（計数値・二項分布）→ p 管理図。％で書いてあっても計量値にはならない。逆に、含有率や収率のように測った値の％は計量値。\n- ア：n が大きいと範囲 R は情報を捨てすぎるので s を使う → 正しい。イ：JIS Z 9020-2 の手順 → 正しい。エ：管理用管理図の使い方 → 正しい。\n記号：X̄：群の平均、s：群の標準偏差、R：群の範囲、n：群の大きさ",
+      "explanation_vi": "Đề bài: Phát biểu nào về cách chọn và cách dùng biểu đồ kiểm soát là sai? Giải thích: Phương án 3 sai. Tỉ lệ sản phẩm không phù hợp là \"số cái sản phẩm không phù hợp ÷ số kiểm tra\", gốc là dữ liệu đếm (giá trị đếm, phân phối nhị thức) → biểu đồ p. Dù ghi bằng % cũng không trở thành giá trị đo. Ngược lại, % của giá trị đo được như hàm lượng hay hiệu suất là giá trị đo.\n- Phương án 1: n lớn thì khoảng biến thiên R bỏ đi quá nhiều thông tin nên dùng s → đúng. Phương án 2: trình tự của JIS Z 9020-2 → đúng. Phương án 4: cách dùng biểu đồ quản lý → đúng.\nKý hiệu: X̄: trung bình nhóm, s: độ lệch chuẩn của nhóm, R: khoảng biến thiên của nhóm, n: cỡ nhóm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-612"
+    },
+    {
+      "level": 2,
+      "topic": "b7",
+      "question": "解析用管理図と管理用管理図に関する記述として正しいものはどれか。",
+      "choices": [
+        "管理用管理図の管理限界線は破線、解析用管理図の管理限界線は1点鎖線で描く",
+        "解析用管理図は、工程が管理状態かを調べ、管理線を決める段階で使う",
+        "解析用管理図で異常点が出たら、原因が分からなくても必ずその点を除いて計算し直す",
+        "管理用管理図では、毎日のデータから管理限界線を計算し直す"
+      ],
+      "answer": 1,
+      "explanation": "イが正しい。\n- アは逆：解析用が破線、管理用が1点鎖線、中心線はどちらも実線。\n- ウ：原因が突き止められた点だけ除く。原因の分からない点は計算に残す（JIS Z 9020-2 の考え方）。\n- エ：管理用は、解析用で決めた管理線を延長して使う。",
+      "explanation_vi": "Đề bài: Phát biểu nào về biểu đồ phân tích và biểu đồ quản lý là đúng? Giải thích: Phương án 2 đúng.\n- Phương án 1 ngược lại: biểu đồ phân tích vẽ nét đứt, biểu đồ quản lý vẽ nét chấm gạch, đường tâm ở cả hai là nét liền.\n- Phương án 3: chỉ loại các điểm đã truy ra nguyên nhân. Điểm chưa rõ nguyên nhân được giữ lại trong phép tính (ý tưởng của JIS Z 9020-2).\n- Phương án 4: biểu đồ quản lý dùng các đường kiểm soát đã xác định ở biểu đồ phân tích rồi kéo dài ra.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-613"
     }
   ]
 }
