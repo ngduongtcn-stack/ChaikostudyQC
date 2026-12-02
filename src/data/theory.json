@@ -9203,5 +9203,149 @@
         "Không vẽ giới hạn dưới"
       ]
     ]
+  },
+  "2:b8": {
+    "intro": {
+      "ja": "Cp・Cpk の計算と判断、規格外れ率の推定。",
+      "vi": "Lý thuyết QC Kentei cấp 2 – Chỉ số năng lực quy trình."
+    },
+    "sections": [
+      {
+        "h": {
+          "ja": "B8.1 工程能力指数 Cp・Cpk ― 定義・考え方・両側／片側規格の計算",
+          "vi": "B8.1 Chỉ số năng lực quá trình Cp, Cpk - định nghĩa, ý nghĩa, cách tính với quy cách hai phía và một phía"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### ひとことで\n工程能力指数は「**規格の幅**（お客さま・設計が許す幅）が、**工程のばらつきの幅**（工程が実際に出してしまう幅）の何倍あるか」を1つの数で表したもの。1 より大きいほど余裕がある。\n\n#### なぜ\n規格を守れるかどうかは「ばらつきの大きさ」と「平均の位置」の2つで決まる。たとえばエレメント長の規格が 250.00 ± 0.30 mm でも、切断のばらつきが大きければはみ出すし、ばらつきが小さくても刃物の位置がずれて平均が上に寄ればはみ出す。\n- **Cp** は「ばらつき」だけを見る（平均が真ん中にあると仮定したときの能力）。\n- **Cpk** は「ばらつき＋平均の偏り」を見る（いまの実力そのもの）。\n- 6 で割る理由：正規分布では平均 ± 3σ（σ：母標準偏差）に約 99.73％ が入る。つまり工程が「ほぼ全部」出す幅は **6σ**。規格幅 ＝ 6σ なら Cp ＝ 1.00（規格外れは両側合計で約 0.27％）。\n- 片側（Cpk、片側規格）で 3 で割る理由：平均から片方の規格までの距離を、ばらつきの**片側の幅 3σ** と比べるから。\n\n#### 定義\n- **工程能力**：工程が**管理状態（安定状態）**にあるとき、その工程が生み出す品質特性のばらつきの大きさ（ふつう 6σ で表す）。\n- **工程能力指数**：規格幅と工程能力（6σ）を比べた指標。σ はふつう未知なので、データから求めた **s（サンプルの標準偏差 ＝ √V）** で推定する。\n\n#### 公式\n> Cp ＝ (S_U − S_L) / (6s)\n> 上側：(S_U − x̄) / (3s)\n> 下側：(x̄ − S_L) / (3s)\n- **Cpk ＝ 上側と下側のうち小さい方の値**（2つを足したり割ったりせず、どちらか一方を選ぶ。平均に近い側の規格で決まる）\n記号：S_U：上限規格値、S_L：下限規格値、S_U − S_L：規格幅（公差）、x̄：サンプルの平均、s：サンプルの標準偏差（s ＝ √V、V：不偏分散 ＝ S / (n − 1)、S：偏差平方和、n：データ数）、Cp：工程能力指数、Cpk：偏りを考慮した工程能力指数\n- **片側規格**（「〜以上」だけ、「〜以下」だけ）：規格がある側の式だけを使う。上限だけなら (S_U − x̄) / (3s)、下限だけなら (x̄ − S_L) / (3s)。文献によりこれを Cp、Cpk、Cp_U・Cp_L などと呼ぶ。**6s で割らない**。\n- **Cpk ≦ Cp** がいつも成り立ち、平均 x̄ が規格の中心 (S_U ＋ S_L) / 2 にあるときだけ Cpk ＝ Cp。\n- 母標準偏差 σ が問題文で与えられていれば s の代わりに σ を使う。管理図から σ を推定する方法（R̄ / d₂。R̄：範囲 R の平均、d₂：群の大きさ n で決まる係数）は管理図の章（B7）で扱う。\n\n#### 前提条件（ここを外すと指数に意味がない）\n- 工程が**管理状態**にあること（管理図に異常がない）。異常原因が残っている工程の s は「工程の実力」ではない。\n- 分布がほぼ**正規分布**であること（ヒストグラムで確認。二山・裾が長い形なら層別などを先に）。\n- 十分な数のデータで s を求めていること（数個のデータの s は大きく揺れる — B4.4 の χ² 分布の話）。\n\n#### 例題1（両側規格）エレメント長\n規格 249.70〜250.30 mm。工程が安定していることを管理図で確認したあと、データから x̄ ＝ 250.06 mm、s ＝ 0.075 mm（V ＝ 0.005625）を得た。\n> Cp ＝ (250.30 − 249.70) / (6 × 0.075) ＝ 0.60 / 0.45 ＝ 1.33\n> 上側 ＝ (250.30 − 250.06) / (3 × 0.075) ＝ 0.24 / 0.225 ＝ 1.07\n> 下側 ＝ (250.06 − 249.70) / (3 × 0.075) ＝ 0.36 / 0.225 ＝ 1.60\n- 上側 1.07 ＜ 下側 1.60 → 小さい方をとって **Cpk ＝ 1.07**\n- 読み方：ばらつき（Cp ＝ 1.33）は十分だが、平均が上限側に 0.06 mm 寄っているため Cpk ＝ 1.07 に下がる。**対策は平均を中心 250.00 に戻すこと**（切断位置の調整）。中心に戻せば Cpk ＝ Cp ＝ 1.33。\n- 逆に Cp 自体が 1.00 未満なら、平均をどこへ動かしても足りない → **ばらつきを減らす**対策（4M：設備・方法・材料・人）が必要。\n\n#### 例題2（片側規格）PCB の剥離強度\n仕入先 PCB のパッド剥離強度は「8.0 N 以上」（下限だけ）。x̄ ＝ 10.4 N、s ＝ 0.6 N。\n> 下側 ＝ (10.4 − 8.0) / (3 × 0.6) ＝ 2.4 / 1.8 ＝ 1.33\n- 上限がないので (S_U − S_L) / 6s は計算できない。「強度は大きいほどよい」特性は下限だけ、「反り・異物の大きさ」のように小さいほどよい特性は上限だけになることが多い。\n\n#### 電卓の手順\nCp（左から順に計算されるので括弧なしでよい：引き算 → ÷ 6 → ÷ s）：\n> 250.3 − 249.7 ÷ 6 ÷ 0.075 = → 1.3333\nCpk の上側・下側：\n> 250.3 − 250.06 ÷ 3 ÷ 0.075 = → 1.0666\n> 250.06 − 249.7 ÷ 3 ÷ 0.075 = → 1.6\ns を V から出すとき（√ の直後に = を押さない。√ の後すぐ M+）：\n> MRC MRC 0.005625 √ M+\n> 250.3 − 250.06 ÷ 3 ÷ MRC = → 1.0666\n- 「÷ 6 ÷ s」は ÷ (6 × s) と同じ。6 × s を先に計算してメモリに入れる必要はない。\n\n#### 評価の目安（区切りの数値を覚える）\n- 1.67 以上：非常に十分　1.33 以上 1.67 未満：十分　1.00 以上 1.33 未満：まあまあ（十分とはいえない）　0.67 以上 1.00 未満：不足　0.67 未満：非常に不足\n- 1.33 の意味：規格幅 ＝ 8σ（平均 ± 4σ）。中心にあれば規格外れは両側で約 0.006％。1.00 では ± 3σ で約 0.27％。\n\n#### 判断フロー\n- 規格の書き方を見る：「〜 ± 〜」「〜以上〜以下」「下限・上限」→ **両側規格** → Cp と Cpk。「〜以上」だけ／「〜以下」だけ → **片側規格** → その側だけの (… ) / (3s)。\n- 「ばらつきだけの能力」「平均が規格の中心にあるとして」→ Cp。「偏りを考慮した」「平均のずれも含めて」→ Cpk。\n- 「平均が規格の中心と一致」と書いてある → Cp ＝ Cpk（計算は1つでよい）。\n- 「管理図に点が管理限界外」「安定していない」→ 先に異常原因を除いて管理状態にする。その状態で指数を出しても評価には使えない。\n- σ が与えられている → σ を使う。データだけ → S → V → s ＝ √V（n − 1 で割る）。\n\n#### 混同しやすい点\n- **規格値**（S_U・S_L：設計・顧客が決める）と**管理限界**（UCL・LCL：工程のデータから決める）は別物。Cp は規格と工程の比較、管理図は工程が安定しているかの判断。\n- 規格幅は **S_U − S_L**（片側の幅 S_U − 中心 ではない）。\n- s（サンプルの標準偏差）と σ（母標準偏差）：試験では「s ＝ 0.05 を σ の推定値として用いる」と書かれることが多い。\n\n#### 試験での問われ方\n大問の前半で「Cp を求めよ → Cpk を求めよ → 評価として適切なものは → 対策として適切なものは」と続く形が多い。第41回（2026年3月）では2つのラインと全体の工程能力を比べる問題が出た（次の項目 B8.1 続きで扱う）。計算は1問あたり 2 分以内を目標にする。\n\n#### よくある誤解\n- 「片側規格でも 6s で割る」→ 片側は 3s。\n- 「Cp が 1.33 以上なら不適合品はほとんど出ない」→ 平均が偏っていれば Cpk が小さくなり、規格外れが出る。\n- 「Cpk が小さいときはまずばらつきを減らす」→ Cp が十分なら、先に平均を中心へ調整するほうが効果が大きく簡単。",
+            "vi": "#### Tóm tắt một câu\nChỉ số năng lực quá trình là một con số cho biết **khoảng quy cách** (khoảng mà khách hàng/thiết kế cho phép) lớn gấp bao nhiêu lần **khoảng phân tán của quá trình** (khoảng mà quá trình thực tế tạo ra). Càng lớn hơn 1 thì càng có dư.\n\n#### Vì sao\nCó đáp ứng được quy cách hay không phụ thuộc vào 2 yếu tố: \"độ lớn của độ phân tán\" và \"vị trí của trung bình\". Ví dụ quy cách chiều dài thanh phần tử (element) là 250,00 ± 0,30 mm: nếu độ phân tán khi cắt lớn thì sản phẩm vượt ra ngoài; dù độ phân tán nhỏ nhưng vị trí dao lệch làm trung bình dịch lên trên thì cũng vượt ra ngoài.\n- **Cp** chỉ xét \"độ phân tán\" (năng lực khi giả định trung bình nằm đúng giữa quy cách).\n- **Cpk** xét \"độ phân tán + độ lệch của trung bình\" (chính là thực lực hiện tại).\n- Lý do chia cho 6: với phân phối chuẩn, khoảng trung bình ± 3σ (σ: độ lệch chuẩn tổng thể) chứa khoảng 99,73%. Tức là khoảng mà quá trình tạo ra \"gần như toàn bộ\" sản phẩm là **6σ**. Nếu khoảng quy cách = 6σ thì Cp = 1,00 (tỉ lệ ngoài quy cách tổng hai phía khoảng 0,27%).\n- Lý do chia cho 3 (Cpk, quy cách một phía): vì so sánh khoảng cách từ trung bình đến một giới hạn quy cách với **nửa khoảng phân tán 3σ**.\n\n#### Định nghĩa\n- **Năng lực quá trình**: độ lớn của độ phân tán của đặc tính chất lượng mà quá trình tạo ra khi quá trình ở **trạng thái được kiểm soát (trạng thái ổn định)** (thường biểu diễn bằng 6σ).\n- **Chỉ số năng lực quá trình**: chỉ số so sánh khoảng quy cách với năng lực quá trình (6σ). Vì σ thường chưa biết nên ước lượng bằng **s (độ lệch chuẩn mẫu = √V)** tính từ dữ liệu.\n\n#### Công thức\n> Cp = (S_U − S_L) / (6s)\n> Phía trên: (S_U − x̄) / (3s)\n> Phía dưới: (x̄ − S_L) / (3s)\n- **Cpk = giá trị nhỏ hơn trong hai giá trị phía trên và phía dưới** (không cộng hay chia hai giá trị, mà chọn một trong hai. Được quyết định bởi giới hạn quy cách nằm gần trung bình hơn)\nKý hiệu: S_U: giới hạn trên của quy cách, S_L: giới hạn dưới của quy cách, S_U − S_L: khoảng quy cách (dung sai), x̄: trung bình mẫu, s: độ lệch chuẩn mẫu (s = √V, V: phương sai không chệch = S / (n − 1), S: tổng bình phương độ lệch, n: số dữ liệu), Cp: chỉ số năng lực quá trình, Cpk: chỉ số năng lực quá trình có xét độ lệch tâm\n- **Quy cách một phía** (chỉ \"từ … trở lên\" hoặc chỉ \"từ … trở xuống\"): chỉ dùng công thức của phía có quy cách. Chỉ có giới hạn trên thì (S_U − x̄) / (3s), chỉ có giới hạn dưới thì (x̄ − S_L) / (3s). Tùy tài liệu, giá trị này được gọi là Cp, Cpk, Cp_U hay Cp_L. **Không chia cho 6s**.\n- Luôn có **Cpk ≤ Cp**, và chỉ khi trung bình x̄ nằm đúng tâm quy cách (S_U + S_L) / 2 thì Cpk = Cp.\n- Nếu đề bài cho độ lệch chuẩn tổng thể σ thì dùng σ thay cho s. Cách ước lượng σ từ biểu đồ kiểm soát (R̄ / d₂. R̄: trung bình của khoảng biến thiên R, d₂: hệ số phụ thuộc cỡ nhóm n) được trình bày ở chương biểu đồ kiểm soát (B7).\n\n#### Điều kiện tiên quyết (nếu không thỏa thì chỉ số không có ý nghĩa)\n- Quá trình phải ở **trạng thái được kiểm soát** (biểu đồ kiểm soát không có bất thường). Với quá trình còn nguyên nhân bất thường, s không phải là \"thực lực của quá trình\".\n- Phân bố gần với **phân phối chuẩn** (kiểm tra bằng biểu đồ tần suất. Nếu có hai đỉnh hoặc đuôi dài thì phải phân tầng trước).\n- s được tính từ đủ nhiều dữ liệu (s tính từ vài dữ liệu dao động rất lớn - xem phân phối χ² ở B4.4).\n\n#### Ví dụ 1 (quy cách hai phía) Chiều dài thanh phần tử\nQuy cách 249,70 - 250,30 mm. Sau khi xác nhận quá trình ổn định bằng biểu đồ kiểm soát, từ dữ liệu có x̄ = 250,06 mm, s = 0,075 mm (V = 0,005625).\n> Cp = (250,30 − 249,70) / (6 × 0,075) = 0,60 / 0,45 = 1,33\n> Phía trên = (250,30 − 250,06) / (3 × 0,075) = 0,24 / 0,225 = 1,07\n> Phía dưới = (250,06 − 249,70) / (3 × 0,075) = 0,36 / 0,225 = 1,60\n- Phía trên 1,07 < phía dưới 1,60 → lấy giá trị nhỏ hơn: **Cpk = 1,07**\n- Cách đọc: độ phân tán (Cp = 1,33) là đủ, nhưng trung bình lệch về phía giới hạn trên 0,06 mm nên Cpk giảm còn 1,07. **Đối sách là đưa trung bình về tâm 250,00** (điều chỉnh vị trí cắt). Đưa về tâm thì Cpk = Cp = 1,33.\n- Ngược lại, nếu bản thân Cp nhỏ hơn 1,00 thì dịch trung bình đi đâu cũng không đủ → cần đối sách **giảm độ phân tán** (4M: thiết bị, phương pháp, vật liệu, con người).\n\n#### Ví dụ 2 (quy cách một phía) Lực bóc của PCB\nLực bóc pad của PCB mua từ nhà cung cấp có quy cách \"từ 8,0 N trở lên\" (chỉ có giới hạn dưới). x̄ = 10,4 N, s = 0,6 N.\n> Phía dưới = (10,4 − 8,0) / (3 × 0,6) = 2,4 / 1,8 = 1,33\n- Vì không có giới hạn trên nên không tính được (S_U − S_L) / 6s. Đặc tính \"càng lớn càng tốt\" như độ bền thường chỉ có giới hạn dưới; đặc tính \"càng nhỏ càng tốt\" như độ cong vênh, kích thước dị vật thường chỉ có giới hạn trên.\n\n#### Thao tác máy tính cầm tay\nCp (máy tính tính lần lượt từ trái sang phải nên không cần ngoặc: phép trừ → ÷ 6 → ÷ s):\n> 250.3 − 249.7 ÷ 6 ÷ 0.075 = → 1.3333\nPhía trên và phía dưới của Cpk:\n> 250.3 − 250.06 ÷ 3 ÷ 0.075 = → 1.0666\n> 250.06 − 249.7 ÷ 3 ÷ 0.075 = → 1.6\nKhi tính s từ V (không bấm = ngay sau √. Bấm M+ ngay sau √):\n> MRC MRC 0.005625 √ M+\n> 250.3 − 250.06 ÷ 3 ÷ MRC = → 1.0666\n- \"÷ 6 ÷ s\" giống với ÷ (6 × s). Không cần tính 6 × s trước rồi lưu vào bộ nhớ.\n\n#### Mốc đánh giá (nhớ các giá trị ranh giới)\n- Từ 1,67 trở lên: rất đủ   từ 1,33 đến dưới 1,67: đủ   từ 1,00 đến dưới 1,33: tạm được (chưa thể nói là đủ)   từ 0,67 đến dưới 1,00: không đủ   dưới 0,67: rất không đủ\n- Ý nghĩa của 1,33: khoảng quy cách = 8σ (trung bình ± 4σ). Nếu trung bình ở tâm thì tỉ lệ ngoài quy cách hai phía khoảng 0,006%. Với 1,00 là ± 3σ, khoảng 0,27%.\n\n#### Sơ đồ phán đoán\n- Xem cách ghi quy cách: \"… ± …\", \"từ … đến …\", \"giới hạn dưới, giới hạn trên\" → **quy cách hai phía** → Cp và Cpk. Chỉ \"từ … trở lên\" / chỉ \"từ … trở xuống\" → **quy cách một phía** → chỉ dùng (…) / (3s) của phía đó.\n- \"Năng lực chỉ xét độ phân tán\", \"giả sử trung bình ở tâm quy cách\" → Cp. \"Có xét độ lệch tâm\", \"bao gồm cả độ lệch của trung bình\" → Cpk.\n- Đề ghi \"trung bình trùng với tâm quy cách\" → Cp = Cpk (chỉ cần tính một lần).\n- \"Biểu đồ kiểm soát có điểm ngoài giới hạn kiểm soát\", \"không ổn định\" → trước tiên loại bỏ nguyên nhân bất thường để đưa về trạng thái được kiểm soát. Chỉ số tính trong tình trạng đó không dùng để đánh giá được.\n- Đề cho σ → dùng σ. Chỉ có dữ liệu → S → V → s = √V (chia cho n − 1).\n\n#### Điểm dễ nhầm\n- **Giới hạn quy cách** (S_U, S_L: do thiết kế/khách hàng quyết định) và **giới hạn kiểm soát** (UCL, LCL: tính từ dữ liệu quá trình) là hai thứ khác nhau. Cp so sánh quy cách với quá trình; biểu đồ kiểm soát dùng để phán đoán quá trình có ổn định không.\n- Khoảng quy cách là **S_U − S_L** (không phải độ rộng một phía S_U − tâm).\n- s (độ lệch chuẩn mẫu) và σ (độ lệch chuẩn tổng thể): trong đề thi thường ghi \"dùng s = 0,05 làm giá trị ước lượng của σ\".\n\n#### Cách ra đề trong kỳ thi\nPhần đầu của bài lớn thường nối tiếp theo dạng \"Tính Cp → tính Cpk → đánh giá nào là phù hợp → đối sách nào là phù hợp\". Kỳ thi lần thứ 41 (tháng 3 năm 2026) có bài so sánh năng lực quá trình của 2 dây chuyền và của toàn thể (trình bày ở phần tiếp theo của B8.1). Mục tiêu tính toán trong vòng 2 phút mỗi câu.\n\n#### Hiểu lầm thường gặp\n- \"Quy cách một phía cũng chia cho 6s\" → một phía chia cho 3s.\n- \"Cp từ 1,33 trở lên thì hầu như không có sản phẩm không phù hợp\" → nếu trung bình bị lệch thì Cpk nhỏ đi và vẫn có sản phẩm ngoài quy cách.\n- \"Cpk nhỏ thì trước tiên giảm độ phân tán\" → nếu Cp đã đủ thì điều chỉnh trung bình về tâm trước sẽ hiệu quả hơn và dễ hơn."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "B8.1 工程能力指数 Cp・Cpk（続き）― 2ライン（層）と全体の比較、大問の流れ",
+          "vi": "B8.1 Chỉ số năng lực quá trình Cp, Cpk (tiếp theo) - so sánh 2 dây chuyền (tầng) với toàn thể, trình tự bài lớn trong đề thi"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### ひとことで\n同じ部品を2つのラインで作るとき、**ラインごとに見れば十分な工程能力でも、まとめた全体では能力が下がる**ことがある。原因はライン間の**平均の差**。全体のばらつき ＝ 各ラインの中のばらつき ＋ ライン間の平均の差によるばらつき。\n\n#### なぜ\nエレメント長を A・B 2台の切断機で切っているとする。A は 250.05 mm あたり、B は 249.95 mm あたりに集まり、それぞれのばらつきは小さい。お客さまに届くのは2台分が混ざった製品なので、お客さまから見た分布は「2つの山の位置の差」の分だけ横に広がる。だから全体の s は各ラインの s より大きくなり、全体の Cp は下がる。\n- 対策の向き：各ラインの Cp が十分で全体だけ低い → **ライン間の平均をそろえる**（層別して原因を見つける）。設備更新のようなばらつき対策ではない。\n- これは層別（B2.7）と同じ考え方。分散分析（群内・群間）の考え方の入口でもある。\n\n#### 公式（2ラインを合わせた全体）\n> x̄_T ＝ (n_A × x̄_A ＋ n_B × x̄_B) / (n_A ＋ n_B)\n> S_T ＝ S_A ＋ S_B ＋ n_A × (x̄_A − x̄_T)² ＋ n_B × (x̄_B − x̄_T)²\n> V_T ＝ S_T / (n_A ＋ n_B − 1)　s_T ＝ √V_T\n記号：n_A・n_B：各ラインのデータ数、x̄_A・x̄_B：各ラインの平均、x̄_T：全体の平均、S_A・S_B：各ラインの偏差平方和（S ＝ (n − 1) × V）、S_T：全体の偏差平方和、V_T：全体の不偏分散、s_T：全体の標準偏差（サンプルから計算した値）、Cp：工程能力指数（規格の幅 ÷ 6s）、Cpk：かたよりを考慮した工程能力指数（近い側の (規格値 − 平均) ÷ 3s）\n- 前の2項 S_A ＋ S_B ＝ ライン**内**のばらつき、後ろの2項 ＝ ライン**間**の平均の差によるばらつき。平均が等しければ後ろの2項は 0。\n- x̄_T はデータ数の重み付き平均。n_A ≠ n_B のとき (x̄_A ＋ x̄_B) / 2 にしない。\n- V_T の分母は全データ数 − 1（φ ＝ n_A ＋ n_B − 1）。\n\n#### 例題（2ラインと全体）\n規格 249.70〜250.30 mm。A：n_A ＝ 10、x̄_A ＝ 250.05、V_A ＝ 0.0025（s ＝ 0.05）。B：n_B ＝ 10、x̄_B ＝ 249.95、V_B ＝ 0.0025。\n> ライン A の Cp ＝ 0.60 / (6 × 0.05) ＝ 2.00　Cpk ＝ (250.30 − 250.05) / (3 × 0.05) ＝ 1.67（B も同じ）\n> x̄_T ＝ (10 × 250.05 ＋ 10 × 249.95) / 20 ＝ 250.00\n> S_A ＝ S_B ＝ 9 × 0.0025 ＝ 0.0225　ライン間 ＝ 10 × 0.05² ＋ 10 × 0.05² ＝ 0.05\n> S_T ＝ 0.0225 ＋ 0.0225 ＋ 0.05 ＝ 0.095　V_T ＝ 0.095 / 19 ＝ 0.005　s_T ＝ 0.0707\n> 全体の Cp ＝ 0.60 / (6 × 0.0707) ＝ 1.41（全体の平均は中心なので Cpk ＝ Cp ＝ 1.41）\n- 読み方：各ラインは 2.00 なのに全体は 1.41。差の原因はライン間の平均の差（0.10 mm）。A を 0.05 下げ、B を 0.05 上げれば全体も 2.00 に近づく。\n\n#### 電卓の手順\nS_T をメモリにためる（2乗の後に別の計算が続くので、全部打って = を押してから M+）：\n> MRC MRC 9 × 0.0025 = M+ 9 × 0.0025 = M+\n> 0.05 × 0.05 × 10 = M+ 0.05 × 0.05 × 10 = M+\n> MRC → 0.095　÷ 19 = → 0.005（V_T を紙にメモ）\n全体の Cp（√ の直後に = を押さない）：\n> MRC MRC 0.005 √ M+\n> 0.6 ÷ 6 ÷ MRC = → 1.4142\n\n#### 試験の大問の流れ（第41回型）\n1. 各ラインの x̄・s → Cp・Cpk（B8.1 前半の式）\n2. 全体の x̄_T・S_T・s_T → 全体の Cp・Cpk\n3. 評価（1.33・1.00 の区切り）\n4. 規格外れ率の推定（次のセクション B8.2）\n5. 対策の選択：「Cp 十分・Cpk 不足 → 平均の調整」「ライン別は十分・全体が不足 → ライン間の差をなくす」「Cp 不足 → ばらつき低減」\n- 1問 2 分以内。全体の S_T は「内 ＋ 間」と声に出して確認すると項の落としが防げる。\n\n#### 判断フロー\n- 「ライン別」「機械別」「全体（合わせた）」という言葉 → 全体は S_T ＝ 内 ＋ 間 で計算する（V_A と V_B を足して 2 で割るだけではない）。\n- 「データ数が異なる」→ x̄_T は重み付き平均。\n- 「全体の工程能力が低いのはなぜか」→ ライン間の平均の差（層別の考え方）。\n\n#### よくある誤解\n- 「全体の分散 ＝ (V_A ＋ V_B) / 2」→ ライン間の平均の差の分が抜けている。平均が同じときだけほぼ成り立つ。\n- 「各ラインの Cp が 1.33 以上なら全体も 1.33 以上」→ 平均がずれていれば全体は下がる。\n- 「全体の能力が低い → 設備を更新」→ まずライン間の平均差を調べる。",
+            "vi": "#### Tóm tắt một câu\nKhi cùng một linh kiện được sản xuất trên 2 dây chuyền, **có trường hợp từng dây chuyền riêng đủ năng lực nhưng gộp lại thì năng lực toàn thể giảm**. Nguyên nhân là **chênh lệch trung bình** giữa các dây chuyền. Phân tán toàn thể = phân tán bên trong từng dây chuyền + phân tán do chênh lệch trung bình giữa các dây chuyền.\n\n#### Vì sao\nGiả sử chiều dài thanh phần tử được cắt bằng 2 máy cắt A và B. A tập trung quanh 250,05 mm, B tập trung quanh 249,95 mm, độ phân tán của mỗi máy đều nhỏ. Sản phẩm đến tay khách hàng là hàng trộn của cả 2 máy, nên phân bố mà khách hàng thấy bị kéo rộng ra theo \"khoảng cách giữa vị trí hai đỉnh\". Vì vậy s toàn thể lớn hơn s của từng dây chuyền, và Cp toàn thể giảm xuống.\n- Hướng đối sách: Cp của từng dây chuyền đủ mà chỉ toàn thể thấp → **làm cho trung bình giữa các dây chuyền bằng nhau** (phân tầng để tìm nguyên nhân). Không phải đối sách giảm độ phân tán như thay mới thiết bị.\n- Đây là cùng cách suy nghĩ với phân tầng (B2.7). Đây cũng là bước đầu của cách suy nghĩ trong phân tích phương sai (trong nhóm, giữa các nhóm).\n\n#### Công thức (toàn thể gộp 2 dây chuyền)\n> x̄_T = (n_A × x̄_A + n_B × x̄_B) / (n_A + n_B)\n> S_T = S_A + S_B + n_A × (x̄_A − x̄_T)² + n_B × (x̄_B − x̄_T)²\n> V_T = S_T / (n_A + n_B − 1)   s_T = √V_T\nKý hiệu: n_A, n_B: số dữ liệu của từng dây chuyền, x̄_A, x̄_B: trung bình của từng dây chuyền, x̄_T: trung bình toàn thể, S_A, S_B: tổng bình phương độ lệch của từng dây chuyền (S = (n − 1) × V), S_T: tổng bình phương độ lệch toàn thể, V_T: phương sai không chệch toàn thể, s_T: độ lệch chuẩn toàn thể (giá trị tính từ mẫu), Cp: chỉ số năng lực quá trình (khoảng quy cách ÷ 6s), Cpk: chỉ số năng lực quá trình có xét độ lệch tâm ((giới hạn quy cách − trung bình) của phía gần hơn ÷ 3s)\n- Hai số hạng đầu S_A + S_B = phân tán **bên trong** dây chuyền; hai số hạng sau = phân tán do chênh lệch trung bình **giữa** các dây chuyền. Nếu trung bình bằng nhau thì hai số hạng sau bằng 0.\n- x̄_T là trung bình có trọng số theo số dữ liệu. Khi n_A ≠ n_B thì không được lấy (x̄_A + x̄_B) / 2.\n- Mẫu số của V_T là tổng số dữ liệu − 1 (φ = n_A + n_B − 1).\n\n#### Ví dụ (2 dây chuyền và toàn thể)\nQuy cách 249,70 - 250,30 mm. A: n_A = 10, x̄_A = 250,05, V_A = 0,0025 (s = 0,05). B: n_B = 10, x̄_B = 249,95, V_B = 0,0025.\n> Dây chuyền A: Cp = 0,60 / (6 × 0,05) = 2,00   Cpk = (250,30 − 250,05) / (3 × 0,05) = 1,67 (B cũng vậy)\n> x̄_T = (10 × 250,05 + 10 × 249,95) / 20 = 250,00\n> S_A = S_B = 9 × 0,0025 = 0,0225   giữa dây chuyền = 10 × 0,05² + 10 × 0,05² = 0,05\n> S_T = 0,0225 + 0,0225 + 0,05 = 0,095   V_T = 0,095 / 19 = 0,005   s_T = 0,0707\n> Cp toàn thể = 0,60 / (6 × 0,0707) = 1,41 (trung bình toàn thể ở tâm nên Cpk = Cp = 1,41)\n- Cách đọc: mỗi dây chuyền là 2,00 nhưng toàn thể chỉ 1,41. Nguyên nhân chênh lệch là chênh lệch trung bình giữa hai dây chuyền (0,10 mm). Nếu hạ A xuống 0,05 và nâng B lên 0,05 thì toàn thể cũng tiến gần 2,00.\n\n#### Thao tác máy tính cầm tay\nCộng dồn S_T vào bộ nhớ (sau bình phương còn phép tính khác nên bấm hết rồi bấm = rồi mới M+):\n> MRC MRC 9 × 0.0025 = M+ 9 × 0.0025 = M+\n> 0.05 × 0.05 × 10 = M+ 0.05 × 0.05 × 10 = M+\n> MRC → 0.095   ÷ 19 = → 0.005 (ghi V_T ra giấy)\nCp toàn thể (không bấm = ngay sau √):\n> MRC MRC 0.005 √ M+\n> 0.6 ÷ 6 ÷ MRC = → 1.4142\n\n#### Trình tự bài lớn trong đề thi (dạng kỳ thi lần thứ 41)\n1. x̄, s của từng dây chuyền → Cp, Cpk (công thức ở phần đầu B8.1)\n2. x̄_T, S_T, s_T toàn thể → Cp, Cpk toàn thể\n3. Đánh giá (ranh giới 1,33 và 1,00)\n4. Ước lượng tỉ lệ ngoài quy cách (mục tiếp theo B8.2)\n5. Chọn đối sách: \"Cp đủ, Cpk không đủ → điều chỉnh trung bình\", \"từng dây chuyền đủ, toàn thể không đủ → xóa chênh lệch giữa các dây chuyền\", \"Cp không đủ → giảm độ phân tán\"\n- Mỗi câu trong vòng 2 phút. Với S_T toàn thể, tự nhắc \"trong + giữa\" để không bỏ sót số hạng.\n\n#### Sơ đồ phán đoán\n- Có từ \"theo dây chuyền\", \"theo máy\", \"toàn thể (gộp lại)\" → toàn thể tính bằng S_T = trong + giữa (không chỉ cộng V_A và V_B rồi chia 2).\n- \"Số dữ liệu khác nhau\" → x̄_T là trung bình có trọng số.\n- \"Vì sao năng lực toàn thể thấp\" → do chênh lệch trung bình giữa các dây chuyền (cách suy nghĩ phân tầng).\n\n#### Hiểu lầm thường gặp\n- \"Phương sai toàn thể = (V_A + V_B) / 2\" → thiếu phần do chênh lệch trung bình giữa các dây chuyền. Chỉ gần đúng khi các trung bình bằng nhau.\n- \"Cp của từng dây chuyền từ 1,33 trở lên thì toàn thể cũng từ 1,33 trở lên\" → nếu trung bình lệch nhau thì toàn thể giảm.\n- \"Năng lực toàn thể thấp → thay mới thiết bị\" → trước tiên hãy điều tra chênh lệch trung bình giữa các dây chuyền."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "B8.2 規格外れ率の推定 ― 平均と s から u、正規分布表で P",
+          "vi": "B8.2 Ước lượng tỉ lệ ngoài quy cách - từ trung bình và s tính u, tra bảng phân phối chuẩn được P"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### ひとことで\n規格外れ率の推定とは、平均 x̄ から規格値までの距離が「標準偏差 s の何個分か」（u）を求め、**正規分布表**でその外側の確率を読むこと。工程能力指数を「何％はみ出すか」に言い換える計算。\n\n#### なぜ\n「Cpk ＝ 0.83」と言われても、お客さまや上司には伝わりにくい。「上限外れが約 0.62％（1000 個に約 6 個）」と言えば、受入検査の数や対策の優先度を決められる。分布が正規分布で、工程が管理状態にあることが前提（B8.1 の前提条件と同じ）。\n\n#### 定義\n- **規格外れ率**：製品の特性値が規格（S_U・S_L）の外に出る割合の推定値。不適合品率の推定値として使う（正規分布を仮定）。\n\n#### 公式\n> 上側：u_U ＝ (S_U − x̄) / s　→ 正規分布表(I) で P_U\n> 下側：u_L ＝ (x̄ − S_L) / s　→ 正規分布表(I) で P_L\n> 規格外れ率 ＝ P_U ＋ P_L（両側規格）\n記号：u_U・u_L：平均から上限・下限までの距離を s で割った値（標準化した値）、S_U：上限規格値、S_L：下限規格値、x̄：サンプルの平均、s：サンプルの標準偏差（σ が与えられていれば σ）、P_U・P_L：上側・下側に外れる確率（正規分布表(I) は K_P → P を読む表。K_P：上側確率 P に対応する標準正規分布の値）\n- 片側規格（「〜以下」だけ・「〜以上」だけ）なら、規格がある側の P だけ。\n- **工程能力指数とのつながり**：上側の指数 (S_U − x̄) / (3s) を 3 倍すると u_U。つまり **u ＝ 3 × （その側の指数）**。Cpk ＝ 1.00 → 近い側の u ＝ 3.00 → P ＝ 0.00135（0.135％）。Cpk ＝ 0.50 → u ＝ 1.50 → 0.0668。\n- 遠い側の u が 4 以上なら、その側の P は 0.0001 未満でほぼ 0（問題文の指示に従う）。\n\n#### 例題1（両側規格・片方がほぼ 0）\n規格 9.85〜10.15 mm、x̄ ＝ 10.05、s ＝ 0.04。\n> u_U ＝ (10.15 − 10.05) / 0.04 ＝ 2.50 → P_U ＝ 0.0062\n> u_L ＝ (10.05 − 9.85) / 0.04 ＝ 5.00 → P_L ≒ 0\n> 規格外れ率 ≒ 0.0062（0.62％）　参考：Cp ＝ 0.30 / 0.24 ＝ 1.25、Cpk ＝ 0.10 / 0.12 ＝ 0.83（3 × 0.83 ＝ 2.50 ＝ u_U）\n- 平均を中心 10.00 に戻すと u ＝ 0.15 / 0.04 ＝ 3.75 が両側 → 合計約 0.018％。平均の調整だけで約 1/35 に減る。\n\n#### 例題2（両側とも足す）\n規格 29.40〜30.50、x̄ ＝ 30.00、s ＝ 0.20。\n> u_U ＝ 0.50 / 0.20 ＝ 2.50 → 0.0062　u_L ＝ 0.60 / 0.20 ＝ 3.00 → 0.00135\n> 規格外れ率 ＝ 0.0062 ＋ 0.00135 ＝ 0.00755（約 0.76％）\n\n#### 電卓の手順\n> 30.5 − 30 ÷ 0.2 = → 2.5（表で 0.0062）\n> 30 − 29.4 ÷ 0.2 = → 3（表で 0.00135）\n> 0.0062 + 0.00135 = → 0.00755\n- 引き算 → ÷ s は左から順に計算されるので括弧は不要。\n\n#### 判断フロー\n- 「規格外れ率」「不適合品率を推定」「何％が規格を外れるか」→ u を求めて正規分布表(I)。\n- 規格が両側 → 上側と下側を**両方**計算して足す（片方がほぼ 0 でも確認する）。\n- 規格が片側 → その側だけ。\n- 指数（Cpk・片側の指数）だけが与えられている → u ＝ 3 × 指数。\n- 「平均 x̄ の分布」「x̄ が〜を超える確率」と書いてある → それは x̄ の分布（σ / √n で割る、B4.6）。**規格外れ率は個々の製品の話なので s で割る**（√n で割らない）。\n\n#### 混同しやすい点\n- 規格外れ率（個々の製品が規格外れ：s で割る）と x̄ の分布の確率（平均値：σ / √n で割る）。\n- 正規分布表(I)（K_P → P）と(II)（P → K_P）：ここでは u から P を読むので(I)。\n- 両側規格での Cp からの推定：平均が中心なら u ＝ 3 × Cp が両側、規格外れ率 ＝ 2 × P。\n\n#### よくある誤解\n- 「近い側だけ計算すればよい」→ 両側規格では両方足すのが原則。\n- 「u ＝ (S_U − S_L) / s」→ 規格幅ではなく**平均から各規格まで**の距離。\n- 「Cpk ＝ 1.00 なら規格外れ率 0.27％」→ 0.27％ は平均が中心にあり両側とも 3σ のとき。Cpk ＝ 1.00 で反対側が遠ければ約 0.135％。",
+            "vi": "#### Tóm tắt một câu\nƯớc lượng tỉ lệ ngoài quy cách là tìm xem khoảng cách từ trung bình x̄ đến giới hạn quy cách bằng \"bao nhiêu lần độ lệch chuẩn s\" (u), rồi tra **bảng phân phối chuẩn** để đọc xác suất phía ngoài. Đây là phép tính chuyển chỉ số năng lực quá trình thành \"bao nhiêu % vượt ra ngoài\".\n\n#### Vì sao\nNói \"Cpk = 0,83\" thì khách hàng hay cấp trên khó hình dung. Nói \"khoảng 0,62% vượt giới hạn trên (khoảng 6 cái trên 1000 cái)\" thì có thể quyết định số lượng kiểm tra nhận hàng hay mức ưu tiên của đối sách. Điều kiện tiên quyết là phân bố là phân phối chuẩn và quá trình ở trạng thái được kiểm soát (giống điều kiện tiên quyết ở B8.1).\n\n#### Định nghĩa\n- **Tỉ lệ ngoài quy cách**: giá trị ước lượng của tỉ lệ sản phẩm có giá trị đặc tính nằm ngoài quy cách (S_U, S_L). Được dùng làm giá trị ước lượng của tỉ lệ sản phẩm không phù hợp (giả định phân phối chuẩn).\n\n#### Công thức\n> Phía trên: u_U = (S_U − x̄) / s → tra bảng phân phối chuẩn (I) được P_U\n> Phía dưới: u_L = (x̄ − S_L) / s → tra bảng phân phối chuẩn (I) được P_L\n> Tỉ lệ ngoài quy cách = P_U + P_L (quy cách hai phía)\nKý hiệu: u_U, u_L: khoảng cách từ trung bình đến giới hạn trên, giới hạn dưới chia cho s (giá trị đã chuẩn hóa), S_U: giới hạn trên của quy cách, S_L: giới hạn dưới của quy cách, x̄: trung bình mẫu, s: độ lệch chuẩn mẫu (nếu đề cho σ thì dùng σ), P_U, P_L: xác suất vượt ra phía trên, phía dưới (bảng phân phối chuẩn (I) là bảng tra K_P → P. K_P: giá trị của phân phối chuẩn tắc ứng với xác suất phía trên P)\n- Quy cách một phía (chỉ \"từ … trở xuống\" hoặc chỉ \"từ … trở lên\") thì chỉ lấy P của phía có quy cách.\n- **Liên hệ với chỉ số năng lực quá trình**: nhân chỉ số phía trên (S_U − x̄) / (3s) với 3 thì được u_U. Tức là **u = 3 × (chỉ số của phía đó)**. Cpk = 1,00 → u của phía gần = 3,00 → P = 0,00135 (0,135%). Cpk = 0,50 → u = 1,50 → 0,0668.\n- Nếu u của phía xa từ 4 trở lên thì P của phía đó nhỏ hơn 0,0001, gần như bằng 0 (làm theo chỉ dẫn của đề bài).\n\n#### Ví dụ 1 (quy cách hai phía, một phía gần như bằng 0)\nQuy cách 9,85 - 10,15 mm, x̄ = 10,05, s = 0,04.\n> u_U = (10,15 − 10,05) / 0,04 = 2,50 → P_U = 0,0062\n> u_L = (10,05 − 9,85) / 0,04 = 5,00 → P_L ≒ 0\n> Tỉ lệ ngoài quy cách ≒ 0,0062 (0,62%)   Tham khảo: Cp = 0,30 / 0,24 = 1,25, Cpk = 0,10 / 0,12 = 0,83 (3 × 0,83 = 2,50 = u_U)\n- Nếu đưa trung bình về tâm 10,00 thì cả hai phía u = 0,15 / 0,04 = 3,75 → tổng khoảng 0,018%. Chỉ cần điều chỉnh trung bình là giảm còn khoảng 1/35.\n\n#### Ví dụ 2 (cộng cả hai phía)\nQuy cách 29,40 - 30,50, x̄ = 30,00, s = 0,20.\n> u_U = 0,50 / 0,20 = 2,50 → 0,0062   u_L = 0,60 / 0,20 = 3,00 → 0,00135\n> Tỉ lệ ngoài quy cách = 0,0062 + 0,00135 = 0,00755 (khoảng 0,76%)\n\n#### Thao tác máy tính cầm tay\n> 30.5 − 30 ÷ 0.2 = → 2.5 (tra bảng được 0,0062)\n> 30 − 29.4 ÷ 0.2 = → 3 (tra bảng được 0,00135)\n> 0.0062 + 0.00135 = → 0.00755\n- Phép trừ → ÷ s được tính lần lượt từ trái sang phải nên không cần ngoặc.\n\n#### Sơ đồ phán đoán\n- \"Tỉ lệ ngoài quy cách\", \"ước lượng tỉ lệ sản phẩm không phù hợp\", \"bao nhiêu % vượt quy cách\" → tính u rồi tra bảng phân phối chuẩn (I).\n- Quy cách hai phía → tính **cả hai** phía trên và phía dưới rồi cộng lại (dù một phía gần bằng 0 cũng phải kiểm tra).\n- Quy cách một phía → chỉ tính phía đó.\n- Đề chỉ cho chỉ số (Cpk, chỉ số một phía) → u = 3 × chỉ số.\n- Đề ghi \"phân phối của trung bình x̄\", \"xác suất x̄ vượt quá …\" → đó là phân phối của x̄ (chia cho σ / √n, B4.6). **Tỉ lệ ngoài quy cách là chuyện của từng sản phẩm nên chia cho s** (không chia cho √n).\n\n#### Điểm dễ nhầm\n- Tỉ lệ ngoài quy cách (từng sản phẩm ngoài quy cách: chia cho s) và xác suất của phân phối x̄ (giá trị trung bình: chia cho σ / √n).\n- Bảng phân phối chuẩn (I) (K_P → P) và (II) (P → K_P): ở đây đọc P từ u nên dùng bảng (I).\n- Ước lượng từ Cp với quy cách hai phía: nếu trung bình ở tâm thì cả hai phía u = 3 × Cp, tỉ lệ ngoài quy cách = 2 × P.\n\n#### Hiểu lầm thường gặp\n- \"Chỉ cần tính phía gần\" → với quy cách hai phía, nguyên tắc là cộng cả hai phía.\n- \"u = (S_U − S_L) / s\" → không phải khoảng quy cách mà là khoảng cách **từ trung bình đến từng giới hạn quy cách**.\n- \"Cpk = 1,00 thì tỉ lệ ngoài quy cách là 0,27%\" → 0,27% là khi trung bình ở tâm và cả hai phía đều là 3σ. Nếu Cpk = 1,00 mà phía bên kia ở xa thì khoảng 0,135%."
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "工程能力",
+        "こうていのうりょく",
+        "năng lực quá trình (độ phân tán 6σ khi ổn định)"
+      ],
+      [
+        "工程能力指数",
+        "こうていのうりょくしすう",
+        "chỉ số năng lực quá trình"
+      ],
+      [
+        "偏りを考慮した工程能力指数",
+        "かたよりをこうりょしたこうていのうりょくしすう",
+        "chỉ số năng lực có xét độ lệch tâm (Cpk)"
+      ],
+      [
+        "両側規格",
+        "りょうがわきかく",
+        "quy cách hai phía"
+      ],
+      [
+        "片側規格",
+        "かたがわきかく",
+        "quy cách một phía"
+      ],
+      [
+        "上限規格値",
+        "じょうげんきかくち",
+        "giới hạn trên của quy cách"
+      ],
+      [
+        "下限規格値",
+        "かげんきかくち",
+        "giới hạn dưới của quy cách"
+      ],
+      [
+        "規格幅",
+        "きかくはば",
+        "khoảng quy cách (dung sai)"
+      ],
+      [
+        "規格の中心",
+        "きかくのちゅうしん",
+        "tâm quy cách"
+      ],
+      [
+        "管理状態",
+        "かんりじょうたい",
+        "trạng thái được kiểm soát (ổn định)"
+      ],
+      [
+        "規格外れ率",
+        "きかくはずれりつ",
+        "tỉ lệ ngoài quy cách (ước lượng)"
+      ],
+      [
+        "標準化",
+        "ひょうじゅんか",
+        "chuẩn hóa u = (x − μ)/σ"
+      ],
+      [
+        "正規分布表(I)",
+        "せいきぶんぷひょう",
+        "bảng chuẩn (I): biết K_P → tìm P"
+      ],
+      [
+        "層別",
+        "そうべつ",
+        "phân tầng"
+      ],
+      [
+        "偏差平方和",
+        "へんさへいほうわ",
+        "tổng bình phương độ lệch"
+      ],
+      [
+        "群内変動",
+        "ぐんないへんどう",
+        "biến động trong nhóm"
+      ],
+      [
+        "群間変動",
+        "ぐんかんへんどう",
+        "biến động giữa các nhóm"
+      ],
+      [
+        "重み付き平均",
+        "おもみつきへいきん",
+        "trung bình có trọng số"
+      ],
+      [
+        "ppm",
+        "ピーピーエム",
+        "phần triệu"
+      ]
+    ]
   }
 }

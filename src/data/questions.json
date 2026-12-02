@@ -229,6 +229,13 @@
           "desc": "管理図の考え方と判定ルール、X̄-R・X̄-s・X-Rs・p・np・u・c管理図。",
           "domain": "shuho",
           "name_vi": "Biểu đồ kiểm soát"
+        },
+        {
+          "id": "b8",
+          "name": "工程能力指数",
+          "desc": "Cp・Cpk の計算と判断、規格外れ率の推定。",
+          "domain": "shuho",
+          "name_vi": "Chỉ số năng lực quy trình"
         }
       ]
     }
@@ -46198,6 +46205,653 @@
       "keep_order": true,
       "status": "checked",
       "id": "2-613"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "コネクタ用 PCB のパッド剥離強度の規格は「6.0 N 以上」だけである。安定した工程のデータから x̄ と s を求めた。工程能力を評価する式として正しいものはどれか。（x̄：サンプルの平均、s：サンプルの標準偏差、S_L ＝ 6.0）",
+      "choices": [
+        "(x̄ − S_L) / (6s)",
+        "(S_U − S_L) / (6s)",
+        "(x̄ − S_L) / (3s)",
+        "(x̄ − S_L) / s"
+      ],
+      "answer": 2,
+      "explanation": "「〜以上」だけ → 片側規格（下限）。平均から下限までの距離を、ばらつきの片側の幅 3s と比べる：(x̄ − S_L) / (3s)（x̄：平均、S_L：下限規格値、s：標準偏差）。6s で割るのは両側の幅と比べることになり、値が半分になる誤り。(S_U − S_L) / (6s)（S_U：上限規格値）は上限 S_U がないので計算できない。",
+      "explanation_vi": "Đề bài: Quy cách lực bóc pad của PCB dùng cho đầu nối chỉ có một điều kiện là \"từ 6,0 N trở lên\". Từ dữ liệu của quá trình ổn định đã tính được x̄ và s. Công thức đúng để đánh giá năng lực quá trình là công thức nào? (x̄: trung bình mẫu, s: độ lệch chuẩn mẫu, S_L = 6,0) Giải thích: Chỉ có \"từ … trở lên\" → quy cách một phía (giới hạn dưới). So sánh khoảng cách từ trung bình đến giới hạn dưới với nửa khoảng phân tán 3s: (x̄ − S_L) / (3s) (phương án 3). Chia cho 6s (phương án 1) là so với độ rộng cả hai phía, giá trị chỉ còn một nửa nên sai. (S_U − S_L) / (6s) (phương án 2, S_U: giới hạn trên của quy cách) không tính được vì không có giới hạn trên. Chia cho s (phương án 4) là giá trị u dùng để tra bảng phân phối chuẩn, không phải chỉ số năng lực.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-614"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "同軸ケーブルの切断長について、Cp ＝ 1.50、Cpk ＝ 0.90 であった（工程は安定）。最初にとるべき対策として最も適切なものはどれか。",
+      "choices": [
+        "規格幅を広げてもらうよう設計部門と交渉する",
+        "平均を規格の中心に近づけるよう切断位置を調整する",
+        "設備を更新してばらつきを小さくする",
+        "全数検査を追加して工程能力指数を上げる"
+      ],
+      "answer": 1,
+      "explanation": "Cp ＝ 1.50 は「ばらつきは十分小さい」、Cpk ＝ 0.90 は「平均が片方の規格に寄っている」ことを示す。平均を中心へ戻せば Cpk は Cp ＝ 1.50 近くまで上がる。ばらつきを減らす対策（設備更新）は Cp が不足しているときのもの。全数検査は不適合品を流出させない手段で、工程能力そのものは上がらない。",
+      "explanation_vi": "Đề bài: Về chiều dài cắt của cáp đồng trục, có Cp = 1,50 và Cpk = 0,90 (quá trình ổn định). Đối sách nên thực hiện đầu tiên phù hợp nhất là gì? Giải thích: Cp = 1,50 cho thấy \"độ phân tán đủ nhỏ\", Cpk = 0,90 cho thấy \"trung bình lệch về một phía quy cách\". Đưa trung bình về tâm thì Cpk tăng lên gần Cp = 1,50, nên đáp án là phương án 2. Đối sách giảm độ phân tán (thay mới thiết bị, phương án 3) dành cho khi Cp không đủ. Kiểm tra toàn bộ (phương án 4) là biện pháp ngăn sản phẩm không phù hợp lọt ra ngoài, không làm tăng năng lực quá trình. Xin nới rộng quy cách (phương án 1) không phải là cải tiến quá trình.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-615"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "X̄-R 管理図で寸法を管理していたところ、ここ2週間で管理限界外の点が3つ出た。上司から「この期間のデータで工程能力指数を求めて報告せよ」と言われた。最も適切な進め方はどれか。",
+      "choices": [
+        "管理限界外の点も含めて全データで Cp・Cpk を求め、そのまま報告する",
+        "管理限界外の点だけを除き、残りで Cp を求めて報告する",
+        "まず異常原因を調べて取り除き、管理状態になった工程のデータで工程能力指数を求める",
+        "管理限界を規格値の代わりに使って Cp を求める"
+      ],
+      "answer": 2,
+      "explanation": "工程能力は管理状態にある工程の実力。異常原因が残っていると s は工程の本来のばらつきを表さない。点を消すだけでは原因が残る。管理限界は工程のデータから決める線で、規格（顧客・設計が決める）の代わりにはならない。",
+      "explanation_vi": "Đề bài: Khi quản lý kích thước bằng biểu đồ kiểm soát X̄-R, trong 2 tuần gần đây xuất hiện 3 điểm nằm ngoài giới hạn kiểm soát. Cấp trên yêu cầu \"hãy tính chỉ số năng lực quá trình từ dữ liệu giai đoạn này và báo cáo\". Cách tiến hành phù hợp nhất là gì? Giải thích: Năng lực quá trình là thực lực của quá trình ở trạng thái được kiểm soát. Nếu còn nguyên nhân bất thường thì s không thể hiện độ phân tán vốn có của quá trình, nên phải tìm và loại bỏ nguyên nhân bất thường trước (phương án 3). Chỉ xóa các điểm (phương án 2) thì nguyên nhân vẫn còn. Giới hạn kiểm soát là đường tính từ dữ liệu quá trình, không thay thế được quy cách (do khách hàng, thiết kế quyết định) (phương án 4).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-616"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "インダクタのコイル線径の規格は 10.00 ± 0.12（単位 0.01 mm）である。安定した工程から s ＝ 0.03 を得た（s：サンプルの標準偏差）。Cp はいくらか。",
+      "choices": [
+        "0.67",
+        "2.67",
+        "1.00",
+        "1.33"
+      ],
+      "answer": 3,
+      "explanation": "規格幅 ＝ S_U（上限規格値）− S_L（下限規格値）＝ 10.12 − 9.88 ＝ 0.24。Cp ＝ 0.24 / (6 × 0.03) ＝ 0.24 / 0.18 ＝ 1.33。0.67 は規格幅を ± の片側 0.12 にした誤り（0.12 / 0.18）。2.67 は 3s で割った誤り（0.24 / 0.09）。電卓：10.12 − 9.88 ÷ 6 ÷ 0.03 = → 1.3333",
+      "explanation_vi": "Đề bài: Quy cách đường kính dây cuộn của cuộn cảm là 10,00 ± 0,12 (đơn vị 0,01 mm). Từ quá trình ổn định có s = 0,03 (s: độ lệch chuẩn mẫu). Cp bằng bao nhiêu? Giải thích: Khoảng quy cách = S_U (giới hạn trên) − S_L (giới hạn dưới) = 10,12 − 9,88 = 0,24. Cp = 0,24 / (6 × 0,03) = 0,24 / 0,18 = 1,33 (phương án 4). 0,67 là lấy nhầm khoảng quy cách bằng một phía 0,12 (0,12 / 0,18). 2,67 là chia nhầm cho 3s (0,24 / 0,09). Máy tính: 10.12 − 9.88 ÷ 6 ÷ 0.03 = → 1.3333",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-617"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "レドーム成形品の反り量の規格は「0.50 mm 以下」である。安定した工程で x̄ ＝ 0.32 mm、s ＝ 0.04 mm であった。工程能力指数はいくらか。",
+      "choices": [
+        "0.75",
+        "1.50",
+        "2.08",
+        "4.50"
+      ],
+      "answer": 1,
+      "explanation": "上限だけの片側規格：(S_U − x̄) / (3s)（S_U：上限規格値、x̄：平均、s：標準偏差） ＝ (0.50 − 0.32) / (3 × 0.04) ＝ 0.18 / 0.12 ＝ 1.50。0.75 は 6s で割った誤り（0.18 / 0.24）。2.08 は S_U を 6s で割った誤り（0.50 / 0.24）、4.50 は s だけで割った誤り。電卓：0.5 − 0.32 ÷ 3 ÷ 0.04 = → 1.5",
+      "explanation_vi": "Đề bài: Quy cách độ cong vênh của sản phẩm đúc vỏ chụp ăng-ten (radome) là \"từ 0,50 mm trở xuống\". Quá trình ổn định có x̄ = 0,32 mm, s = 0,04 mm. Chỉ số năng lực quá trình bằng bao nhiêu? Giải thích: Quy cách một phía chỉ có giới hạn trên: (S_U − x̄) / (3s) = (0,50 − 0,32) / (3 × 0,04) = 0,18 / 0,12 = 1,50 (phương án 2). 0,75 là chia nhầm cho 6s (0,18 / 0,24). 2,08 là lấy nhầm S_U chia cho 6s (0,50 / 0,24); 4,50 là chỉ chia cho s. Máy tính: 0.5 − 0.32 ÷ 3 ÷ 0.04 = → 1.5",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-618"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "工程能力指数に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "Cpk は Cp より大きくなることはない",
+        "平均が規格の中心と一致していれば Cp ＝ Cpk である",
+        "Cp は平均の位置に関係なく、規格幅とばらつきだけで決まる",
+        "Cp が 1.33 以上であれば、平均の位置にかかわらず規格外れはほとんど出ない",
+        "工程能力指数は、工程が管理状態にあることを確認してから求める"
+      ],
+      "answer": 3,
+      "explanation": "Cp はばらつきだけを見る指数なので、平均が規格の一方に寄っていれば Cp が大きくても規格外れが出る（そのとき Cpk が小さくなる）。他は正しい：Cpk（上側・下側の小さい方）≦ Cp、中心一致で等号、前提は管理状態。",
+      "explanation_vi": "Đề bài: Phát biểu nào SAI về chỉ số năng lực quá trình? Giải thích: Phương án 4 sai. Cp là chỉ số chỉ xét độ phân tán, nên nếu trung bình lệch về một phía quy cách thì dù Cp lớn vẫn có sản phẩm ngoài quy cách (khi đó Cpk nhỏ). Các phương án khác đúng: Cpk (giá trị nhỏ hơn của phía trên và phía dưới) ≤ Cp, bằng nhau khi trung bình trùng tâm, điều kiện tiên quyết là trạng thái được kiểm soát.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-619"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「正規分布では平均 ± 3σ の範囲に約 99.73％ が入るので、Cp ＝ 1.00 のとき規格幅は（①）σ に等しく、規格外れは両側合計で約（②）％ である。Cp ＝ 1.33 は規格幅が平均 ±（③）σ にあたる。」",
+      "choices": [
+        "① 3　② 0.27　③ 4",
+        "① 6　② 0.27　③ 4",
+        "① 6　② 2.7　③ 8",
+        "① 6　② 0.135　③ 5"
+      ],
+      "answer": 1,
+      "explanation": "Cp ＝ 規格幅 / 6σ（σ：母標準偏差） ＝ 1 → 規格幅 ＝ 6σ（± 3σ）。外側は 1 − 0.9973 ＝ 0.0027 ＝ 0.27％（片側 0.135％）。Cp ＝ 1.33 ＝ 8σ / 6σ → ± 4σ。① 3 は片側の幅、③ 8 は全体の幅で、問いは「平均 ± 何σ」。",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào chỗ trống trong câu sau?\n\n\"Với phân phối chuẩn, khoảng trung bình ± 3σ chứa khoảng 99,73%, nên khi Cp = 1,00 khoảng quy cách bằng (①)σ, và tỉ lệ ngoài quy cách tổng hai phía khoảng (②)%. Cp = 1,33 tương ứng với khoảng quy cách là trung bình ± (③)σ.\" Giải thích: Cp = khoảng quy cách / 6σ (σ: độ lệch chuẩn tổng thể) = 1 → khoảng quy cách = 6σ (± 3σ). Phía ngoài là 1 − 0,9973 = 0,0027 = 0,27% (một phía 0,135%). Cp = 1,33 = 8σ / 6σ → ± 4σ. Đáp án là phương án 2. ① = 3 là độ rộng một phía; ③ = 8 là độ rộng toàn bộ, trong khi câu hỏi là \"trung bình ± bao nhiêu σ\".",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-620"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "エレメント長の規格は 250.00 ± 0.30 mm である。平均を規格の中心に合わせたうえで Cp ≧ 4/3（≒ 1.33）を満たしたい。工程の標準偏差 s はいくら以下にする必要があるか。",
+      "choices": [
+        "0.050 mm",
+        "0.100 mm",
+        "0.075 mm",
+        "0.150 mm"
+      ],
+      "answer": 2,
+      "explanation": "Cp ＝ 0.60 / (6s)（s：工程の標準偏差） ≧ 4/3 → s ≦ 0.60 / (6 × 4/3) ＝ 0.60 / 8 ＝ 0.075 mm（規格幅 ＝ 8s）。0.100 は Cp ＝ 1.00（規格幅 ＝ 6s）の値、0.050 は Cp ＝ 2.00、0.150 は ± 0.30 を 2s とした誤り。",
+      "explanation_vi": "Đề bài: Quy cách chiều dài thanh phần tử là 250,00 ± 0,30 mm. Sau khi chỉnh trung bình về tâm quy cách, muốn thỏa mãn Cp ≥ 4/3 (≒ 1,33). Độ lệch chuẩn s của quá trình phải nhỏ hơn hoặc bằng bao nhiêu? Giải thích: Cp = 0,60 / (6s) (s: độ lệch chuẩn của quá trình) ≥ 4/3 → s ≤ 0,60 / (6 × 4/3) = 0,60 / 8 = 0,075 mm (khoảng quy cách = 8s), đáp án là phương án 3. 0,100 là giá trị ứng với Cp = 1,00 (khoảng quy cách = 6s), 0,050 ứng với Cp = 2,00, 0,150 là coi nhầm ± 0,30 là 2s.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-621"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "ある工程の Cp ＝ 1.45、Cpk ＝ 0.95 であった。この結果の読み方として最も適切なものはどれか。",
+      "choices": [
+        "ばらつきは十分小さいが、平均が規格の一方に偏っているため、偏りを考慮すると能力は 1.00 に届かない",
+        "ばらつきが大きすぎるため、平均を調整しても能力は 1.00 に届かない",
+        "Cp と Cpk の差が大きいので、計算を間違えている",
+        "Cpk ＜ 1.00 なので工程は管理状態ではない"
+      ],
+      "answer": 0,
+      "explanation": "Cp（ばらつきだけ）は 1.45 で十分。Cpk が小さいのは平均の偏りが原因。平均を中心へ戻せば Cpk は 1.45 近くまで上がる。工程能力の大小と管理状態（安定か）は別の判断（管理図で見る）。Cpk ＜ Cp はふつうのことで計算ミスではない。",
+      "explanation_vi": "Đề bài: Một quá trình có Cp = 1,45 và Cpk = 0,95. Cách hiểu kết quả này phù hợp nhất là gì? Giải thích: Cp (chỉ xét độ phân tán) bằng 1,45 là đủ. Cpk nhỏ là do trung bình bị lệch (phương án 1). Đưa trung bình về tâm thì Cpk tăng lên gần 1,45. Độ lớn của năng lực quá trình và trạng thái được kiểm soát (ổn định hay không) là hai phán đoán khác nhau (xem bằng biểu đồ kiểm soát), nên phương án 4 sai. Cpk < Cp là chuyện bình thường, không phải lỗi tính toán (phương án 3 sai).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-622"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "同軸ケーブルを2つのライン A・B で切断している。ライン別に求めた Cp はどちらも 1.80 だったが、2ラインのデータを合わせた全体の Cp は 1.10 だった。最も適切な読み方と対策はどれか。",
+      "choices": [
+        "各ラインのばらつきが大きいので、両ラインの設備を更新する",
+        "全体の Cp は各ラインの Cp の平均（1.80）になるはずなので、計算の誤りを疑う",
+        "ライン間で平均がずれているので、層別して平均の差の原因を調べ、平均をそろえる",
+        "全体の Cp が 1.33 未満なので、全数検査を追加すれば工程能力は上がる"
+      ],
+      "answer": 2,
+      "explanation": "全体の分散 ＝ ライン内（群内）＋ ライン間の平均の差（群間）。各ラインは 1.80 と十分なので、全体が下がった原因はライン間の平均の差。対策は平均をそろえること。設備更新はばらつき（ライン内）の対策で的外れ。全体の Cp が各ラインの平均になるという考えは誤り（群間の分が加わる）。全数検査は不適合品を流出させない対策で、工程能力そのものは上がらない。",
+      "explanation_vi": "Đề bài: Cáp đồng trục được cắt trên 2 dây chuyền A và B. Cp tính riêng cho từng dây chuyền đều là 1,80, nhưng Cp toàn thể khi gộp dữ liệu 2 dây chuyền là 1,10. Cách hiểu và đối sách phù hợp nhất là gì? Giải thích: Phương sai toàn thể = trong dây chuyền (trong nhóm) + do chênh lệch trung bình giữa các dây chuyền (giữa nhóm). Mỗi dây chuyền đạt 1,80 là đủ, nên nguyên nhân toàn thể giảm là chênh lệch trung bình giữa các dây chuyền. Đối sách là làm trung bình bằng nhau (phương án 3). Thay mới thiết bị (phương án 1) là đối sách cho độ phân tán bên trong dây chuyền nên không đúng trọng tâm. Nghĩ rằng Cp toàn thể bằng trung bình Cp của các dây chuyền (phương án 2) là sai (có thêm phần giữa nhóm). Kiểm tra toàn bộ (phương án 4) chỉ ngăn sản phẩm không phù hợp lọt ra ngoài, không làm tăng năng lực quá trình.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-623"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "インダクタの巻線抵抗を2ラインで測った。ライン A：n_A ＝ 30 個、平均 x̄_A ＝ 12.40 Ω。ライン B：n_B ＝ 20 個、平均 x̄_B ＝ 12.15 Ω。2ラインを合わせた全体の平均 x̄_T はいくらか。",
+      "choices": [
+        "12.275 Ω",
+        "12.30 Ω",
+        "12.35 Ω",
+        "12.25 Ω"
+      ],
+      "answer": 1,
+      "explanation": "x̄_T ＝ (n_A × x̄_A ＋ n_B × x̄_B) / (n_A ＋ n_B) ＝ (30 × 12.40 ＋ 20 × 12.15) / 50 ＝ (372 ＋ 243) / 50 ＝ 12.30。12.275 は (12.40 ＋ 12.15) / 2 の単純平均で、データ数の違いを無視した誤り。電卓：30 × 12.4 = M+ 20 × 12.15 = M+ MRC ÷ 50 = → 12.3（最初に MRC MRC でメモリを消す）。",
+      "explanation_vi": "Đề bài: Điện trở cuộn dây của cuộn cảm được đo trên 2 dây chuyền. Dây chuyền A: n_A = 30 cái, trung bình x̄_A = 12,40 Ω. Dây chuyền B: n_B = 20 cái, trung bình x̄_B = 12,15 Ω. Trung bình toàn thể x̄_T của 2 dây chuyền gộp lại bằng bao nhiêu? Giải thích: x̄_T = (n_A × x̄_A + n_B × x̄_B) / (n_A + n_B) = (30 × 12,40 + 20 × 12,15) / 50 = (372 + 243) / 50 = 12,30 (phương án 2). 12,275 (phương án 1) là trung bình đơn giản (12,40 + 12,15) / 2, sai vì bỏ qua sự khác nhau về số dữ liệu. Máy tính: 30 × 12.4 = M+ 20 × 12.15 = M+ MRC ÷ 50 = → 12.3 (trước tiên bấm MRC MRC để xóa bộ nhớ).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-624"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "（発展）2つの成形機 A・B で同じ部品を作った。A：n_A ＝ 5、平均 x̄_A ＝ 20.3、偏差平方和 S_A ＝ 0.16。B：n_B ＝ 5、平均 x̄_B ＝ 19.7、偏差平方和 S_B ＝ 0.20。2台を合わせた全体の不偏分散 V_T はいくらか。",
+      "choices": [
+        "0.040",
+        "0.045",
+        "0.126",
+        "0.140"
+      ],
+      "answer": 3,
+      "explanation": "x̄_T ＝ (5 × 20.3 ＋ 5 × 19.7) / 10 ＝ 20.0。S_T ＝ S_A ＋ S_B ＋ 5 × (20.3 − 20.0)² ＋ 5 × (19.7 − 20.0)² ＝ 0.16 ＋ 0.20 ＋ 0.45 ＋ 0.45 ＝ 1.26。V_T ＝ S_T / (10 − 1) ＝ 0.140（φ ＝ 9）。0.040 は群間の項を忘れて 0.36 / 9、0.045 は 0.36 / 8（各ラインの V を合併した値で、ライン内だけのばらつき）、0.126 は 1.26 / 10 と n で割った誤り。",
+      "explanation_vi": "Đề bài: (Nâng cao) Cùng một linh kiện được sản xuất trên 2 máy đúc A và B. A: n_A = 5, trung bình x̄_A = 20,3, tổng bình phương độ lệch S_A = 0,16. B: n_B = 5, trung bình x̄_B = 19,7, tổng bình phương độ lệch S_B = 0,20. Phương sai không chệch toàn thể V_T của 2 máy gộp lại bằng bao nhiêu? Giải thích: x̄_T = (5 × 20,3 + 5 × 19,7) / 10 = 20,0. S_T = S_A + S_B + 5 × (20,3 − 20,0)² + 5 × (19,7 − 20,0)² = 0,16 + 0,20 + 0,45 + 0,45 = 1,26. V_T = S_T / (10 − 1) = 0,140 (φ = 9), đáp án là phương án 4. 0,040 là quên số hạng giữa nhóm: 0,36 / 9; 0,045 là 0,36 / 8 (phương sai gộp của từng máy, chỉ là phân tán bên trong máy); 0,126 là 1,26 / 10, chia nhầm cho n.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-625"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "2つのラインのデータと、それらを合わせた全体のデータの工程能力に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "全体の偏差平方和は、各ラインの偏差平方和の合計に、ライン平均と全体平均の差による平方和を加えたものである",
+        "2ラインの平均が等しければ、全体の偏差平方和は各ラインの偏差平方和の合計に等しい",
+        "各ラインの Cp がともに 1.33 以上であれば、全体の Cp も必ず 1.33 以上になる",
+        "全体の Cp が各ラインの Cp より小さいときは、ラインで層別して平均の違いを調べるのが有効である"
+      ],
+      "answer": 2,
+      "explanation": "ライン間で平均がずれていると、全体には群間の分が加わり s_T が大きくなるので、各ラインが 1.33 以上でも全体は 1.33 未満になりうる。他の3つは正しい（平均が等しいと群間の項が 0）。",
+      "explanation_vi": "Đề bài: Phát biểu nào SAI về năng lực quá trình của dữ liệu 2 dây chuyền và dữ liệu toàn thể gộp lại? Giải thích: Phương án 3 sai. Nếu trung bình giữa các dây chuyền lệch nhau, toàn thể có thêm phần giữa nhóm nên s_T lớn hơn, do đó dù mỗi dây chuyền từ 1,33 trở lên thì toàn thể vẫn có thể dưới 1,33. Ba phương án còn lại đúng (nếu trung bình bằng nhau thì số hạng giữa nhóm bằng 0).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-626"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "PCB の反り量の規格は「5.00 以下」（単位 0.1 mm）だけである。安定した工程で x̄ ＝ 4.60、s ＝ 0.20 であった（s：サンプルの標準偏差）。正規分布を仮定したとき、規格外れ率の推定値はいくらか。正規分布表より K_P ＝ 2.00 → P ＝ 0.0228。",
+      "choices": [
+        "4.56％",
+        "0.0228％",
+        "2.28％",
+        "1.14％"
+      ],
+      "answer": 2,
+      "explanation": "片側（上限だけ）。u ＝ (S_U − x̄) / s ＝ (5.00 − 4.60) / 0.20 ＝ 2.00 → P ＝ 0.0228 ＝ 2.28％。4.56％ は下限がないのに2倍した誤り。0.0228％ は小数のまま％を付けた誤り（0.0228 ＝ 2.28％）。電卓：5 − 4.6 ÷ 0.2 = → 2。",
+      "explanation_vi": "Đề bài: Quy cách độ cong vênh của PCB chỉ là \"từ 5,00 trở xuống\" (đơn vị 0,1 mm). Quá trình ổn định có x̄ = 4,60, s = 0,20 (s: độ lệch chuẩn mẫu). Giả định phân phối chuẩn, giá trị ước lượng của tỉ lệ ngoài quy cách là bao nhiêu? Theo bảng phân phối chuẩn, K_P = 2,00 → P = 0,0228. Giải thích: Một phía (chỉ có giới hạn trên). u = (S_U − x̄) / s = (5,00 − 4,60) / 0,20 = 2,00 → P = 0,0228 = 2,28% (phương án 3). 4,56% là nhân đôi sai dù không có giới hạn dưới. 0,0228% là để nguyên số thập phân rồi thêm dấu % (0,0228 = 2,28%). Máy tính: 5 − 4.6 ÷ 0.2 = → 2.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-627"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "給電ピンの長さの規格は 29.40〜30.50 mm である。安定した工程で x̄ ＝ 30.00 mm、s ＝ 0.20 mm であった。規格外れ率の推定値に最も近いものはどれか。正規分布表より K_P ＝ 2.50 → 0.0062、K_P ＝ 3.00 → 0.00135。",
+      "choices": [
+        "0.62％",
+        "0.76％",
+        "1.24％",
+        "0.135％"
+      ],
+      "answer": 1,
+      "explanation": "上側 u ＝ (30.50 − 30.00) / 0.20 ＝ 2.50 → 0.0062。下側 u ＝ (30.00 − 29.40) / 0.20 ＝ 3.00 → 0.00135。両側規格なので足して 0.00755 ≒ 0.76％。0.62％ は上側だけ、1.24％ は上側を2倍、0.135％ は下側だけ。",
+      "explanation_vi": "Đề bài: Quy cách chiều dài chân cấp điện là 29,40 - 30,50 mm. Quá trình ổn định có x̄ = 30,00 mm, s = 0,20 mm. Giá trị ước lượng tỉ lệ ngoài quy cách gần nhất là bao nhiêu? Theo bảng phân phối chuẩn, K_P = 2,50 → 0,0062, K_P = 3,00 → 0,00135. Giải thích: Phía trên u = (30,50 − 30,00) / 0,20 = 2,50 → 0,0062. Phía dưới u = (30,00 − 29,40) / 0,20 = 3,00 → 0,00135. Quy cách hai phía nên cộng lại: 0,00755 ≒ 0,76% (phương án 2). 0,62% là chỉ phía trên, 1,24% là nhân đôi phía trên, 0,135% là chỉ phía dưới.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-628"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "両側規格の部品について、問題文で「正規分布を仮定して規格外れ率を推定せよ」と問われた。x̄ と s はデータから求めてある。手順として正しいものはどれか。",
+      "choices": [
+        "u ＝ (S_U − S_L) / s を求め、正規分布表で P を読む",
+        "上側 (S_U − x̄) / s と下側 (x̄ − S_L) / s をそれぞれ正規分布表で P にし、2つを足す",
+        "s / √n を使って u を求め、正規分布表で P を読む",
+        "Cp を求め、u ＝ 3 × Cp として片側の P だけを答える"
+      ],
+      "answer": 1,
+      "explanation": "規格外れ率は「平均から各規格までの距離」を s で割って両側の P を足す。規格幅を s で割るのは誤り。s / √n は平均 x̄ の分布の話（B4.6）で、個々の製品の規格外れ率には使わない。u ＝ 3 × Cp は平均が中心にあるときだけ成り立ち、その場合も両側を足す（2倍）。",
+      "explanation_vi": "Đề bài: Với một linh kiện có quy cách hai phía, đề bài hỏi \"giả định phân phối chuẩn, hãy ước lượng tỉ lệ ngoài quy cách\". x̄ và s đã được tính từ dữ liệu. Quy trình đúng là gì? Giải thích: Tỉ lệ ngoài quy cách: lấy \"khoảng cách từ trung bình đến từng giới hạn quy cách\" chia cho s, tra P của hai phía rồi cộng lại (phương án 2). Lấy khoảng quy cách chia cho s (phương án 1) là sai. s / √n (phương án 3) dùng cho phân phối của trung bình x̄ (B4.6), không dùng cho tỉ lệ ngoài quy cách của từng sản phẩm. u = 3 × Cp (phương án 4) chỉ đúng khi trung bình ở tâm, và khi đó cũng phải cộng hai phía (nhân 2).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-629"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "レドームの肉厚のばらつきは s ＝ 0.05 mm で安定している。規格は「1.00 mm 以下」（上限だけ）である。規格外れ率を 0.135％ 以下にするには、平均 x̄ をいくら以下に設定すればよいか。正規分布表より K_P ＝ 3.00 → P ＝ 0.00135。",
+      "choices": [
+        "0.85 mm",
+        "0.90 mm",
+        "0.70 mm",
+        "0.95 mm"
+      ],
+      "answer": 0,
+      "explanation": "0.135％ ＝ 0.00135 → u ＝ 3.00 が必要。(1.00 − x̄) / 0.05 ≧ 3.00 → x̄ ≦ 1.00 − 3 × 0.05 ＝ 0.85。0.90 は 2s しか離さない誤り（約 2.28％）、0.70 は 6s 離した値で厳しすぎる、0.95 は 1s。",
+      "explanation_vi": "Đề bài: Độ phân tán độ dày thành vỏ chụp ăng-ten (radome) ổn định ở s = 0,05 mm. Quy cách là \"từ 1,00 mm trở xuống\" (chỉ có giới hạn trên). Để tỉ lệ ngoài quy cách không quá 0,135%, cần đặt trung bình x̄ không quá bao nhiêu? Theo bảng phân phối chuẩn, K_P = 3,00 → P = 0,00135. Giải thích: 0,135% = 0,00135 → cần u = 3,00. (1,00 − x̄) / 0,05 ≥ 3,00 → x̄ ≤ 1,00 − 3 × 0,05 = 0,85 (phương án 1). 0,90 chỉ cách 2s nên sai (khoảng 2,28%), 0,70 là cách 6s, quá chặt; 0,95 chỉ cách 1s.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-630"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「上側の工程能力指数 (S_U − x̄) / (3s) と、上側の標準化した値 u ＝ (S_U − x̄) / s の間には u ＝（①）×（指数）の関係がある。したがって、反対側の規格が十分遠いとき、Cpk ＝ 1.00 の工程の規格外れ率は約（②）％ である。」",
+      "choices": [
+        "① 6　② 0.27",
+        "① 3　② 0.27",
+        "① 6　② 0.135",
+        "① 3　② 0.135"
+      ],
+      "answer": 3,
+      "explanation": "(S_U − x̄) / s ＝ 3 × (S_U − x̄) / (3s) なので ① ＝ 3。Cpk ＝ 1.00 → u ＝ 3.00 → P ＝ 0.00135 ＝ 0.135％。0.27％ は平均が中心で両側とも 3σ のとき（Cp ＝ 1.00）の合計。",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào chỗ trống trong câu sau?\n\n\"Giữa chỉ số năng lực quá trình phía trên (S_U − x̄) / (3s) và giá trị chuẩn hóa phía trên u = (S_U − x̄) / s có quan hệ u = (①) × (chỉ số). Do đó, khi giới hạn quy cách phía bên kia ở đủ xa, tỉ lệ ngoài quy cách của quá trình có Cpk = 1,00 là khoảng (②)%.\" Giải thích: (S_U − x̄) / s = 3 × (S_U − x̄) / (3s) nên ① = 3. Cpk = 1,00 → u = 3,00 → P = 0,00135 = 0,135%. Đáp án là phương án 4. 0,27% là tổng hai phía khi trung bình ở tâm và cả hai phía đều cách 3σ (Cp = 1,00).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-631"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "ある工程で Cp ＝ 1.25、Cpk ＝ 0.83 であり、規格外れ率は上側 0.62％、下側ほぼ 0 と推定された（工程は安定）。最も効果的な最初の対策とその効果の組合せはどれか。",
+      "choices": [
+        "ばらつきを半分にする設備更新を行う ― 効果は確実だが費用と時間がかかる",
+        "全数検査を追加する ― 工程の規格外れ率が 0 になる",
+        "平均を規格の中心へ下げる ― 規格外れ率は両側合計で約 0.02％ に下がる",
+        "管理限界を規格値に合わせて引き直す ― 異常が見つけやすくなる"
+      ],
+      "answer": 2,
+      "explanation": "Cp ＝ 1.25 はばらつきとしてはまずまずなので、まず平均を中心へ戻す（Cpk → Cp ＝ 1.25、u ＝ 3 × 1.25 ＝ 3.75 が両側 → 約 0.009％ × 2 ≒ 0.02％）。設備更新は費用が大きく、最初の対策ではない。全数検査は流出防止で、工程の規格外れ率そのものは変わらない。管理限界と規格値は別物で、合わせてはいけない。",
+      "explanation_vi": "Đề bài: Một quá trình có Cp = 1,25, Cpk = 0,83, tỉ lệ ngoài quy cách được ước lượng là phía trên 0,62%, phía dưới gần như 0 (quá trình ổn định). Tổ hợp đối sách đầu tiên hiệu quả nhất và hiệu quả của nó là gì? Giải thích: Cp = 1,25 là độ phân tán tạm được, nên trước tiên đưa trung bình về tâm (Cpk → Cp = 1,25, u = 3 × 1,25 = 3,75 ở cả hai phía → khoảng 0,009% × 2 ≒ 0,02%), đáp án là phương án 3. Thay mới thiết bị (phương án 1) tốn kém, không phải đối sách đầu tiên. Kiểm tra toàn bộ (phương án 2) là ngăn lọt ra ngoài, không làm thay đổi tỉ lệ ngoài quy cách của quá trình. Giới hạn kiểm soát và quy cách là hai thứ khác nhau, không được đặt cho bằng nhau (phương án 4).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-632"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "コネクタのピン長の規格は 29.86〜30.26 mm、x̄ ＝ 30.08 mm、s ＝ 0.10 mm（s：サンプルの標準偏差）である。正規分布表(I) の一部：K_P ＝ 1.80 → 0.0359、2.20 → 0.0139。規格外れ率の推定値はいくらか。",
+      "choices": [
+        "3.59％",
+        "1.39％",
+        "4.98％",
+        "7.18％"
+      ],
+      "answer": 2,
+      "explanation": "上側 u ＝ (30.26 − 30.08) / 0.10 ＝ 1.80 → 0.0359、下側 u ＝ (30.08 − 29.86) / 0.10 ＝ 2.20 → 0.0139。両側規格なので足して 0.0498 ＝ 4.98％。3.59％ は上側だけ、7.18％ は上側を2倍した誤り（平均が中心にないので左右は同じでない）。",
+      "explanation_vi": "Đề bài: Quy cách chiều dài chân đầu nối là 29,86 - 30,26 mm, x̄ = 30,08 mm, s = 0,10 mm (s: độ lệch chuẩn mẫu). Một phần bảng phân phối chuẩn (I): K_P = 1,80 → 0,0359, 2,20 → 0,0139. Giá trị ước lượng tỉ lệ ngoài quy cách là bao nhiêu? Giải thích: Phía trên u = (30,26 − 30,08) / 0,10 = 1,80 → 0,0359, phía dưới u = (30,08 − 29,86) / 0,10 = 2,20 → 0,0139. Quy cách hai phía nên cộng lại: 0,0498 = 4,98% (phương án 3). 3,59% là chỉ phía trên, 1,39% là chỉ phía dưới, 7,18% là nhân đôi phía trên (trung bình không ở tâm nên hai phía không như nhau).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-633"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "同軸コネクタの外導体の厚さの規格は 2.40〜3.00 mm、x̄ ＝ 2.62 mm、s ＝ 0.05 mm（s：サンプルの標準偏差）である。Cp と Cpk の組合せとして正しいものはどれか。",
+      "choices": [
+        "Cp ＝ 2.00、Cpk ＝ 2.53",
+        "Cp ＝ 4.00、Cpk ＝ 1.47",
+        "Cp ＝ 2.00、Cpk ＝ 1.47",
+        "Cp ＝ 2.00、Cpk ＝ 0.73"
+      ],
+      "answer": 2,
+      "explanation": "Cp ＝ (3.00 − 2.40) / (6 × 0.05) ＝ 0.60 / 0.30 ＝ 2.00。Cpk は規格に近い側（下側）：(2.62 − 2.40) / (3 × 0.05) ＝ 0.22 / 0.15 ＝ 1.47。アは遠い側（上側 2.53）、イは Cp を 3s で割った誤り、エは Cpk を 6s で割った誤り。\n記号：Cpk：かたよりを考えた工程能力指数、Cp：工程能力指数",
+      "explanation_vi": "Đề bài: Quy cách độ dày lớp dẫn ngoài của đầu nối đồng trục là 2,40 - 3,00 mm, x̄ = 2,62 mm, s = 0,05 mm (s: độ lệch chuẩn mẫu). Tổ hợp Cp và Cpk đúng là gì? Giải thích: Cp = (3,00 − 2,40) / (6 × 0,05) = 0,60 / 0,30 = 2,00. Cpk tính ở phía gần quy cách (phía dưới): (2,62 − 2,40) / (3 × 0,05) = 0,22 / 0,15 = 1,47. Đáp án là phương án 3. Phương án 1 lấy phía xa (phía trên 2,53), phương án 2 chia nhầm Cp cho 3s, phương án 4 chia nhầm Cpk cho 6s.\nKý hiệu: Cpk: chỉ số năng lực quá trình có xét độ lệch tâm, Cp: chỉ số năng lực quá trình",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-634"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "工程能力指数に関する記述として、正しいものはどれか。",
+      "choices": [
+        "平均を規格の中心に合わせると、Cpk は Cp と等しくなる",
+        "Cpk は Cp より大きくなることがある",
+        "Cp は平均の位置が変わると変わる",
+        "片側規格（上限だけ）の工程では Cp を使って評価する"
+      ],
+      "answer": 0,
+      "explanation": "Cpk は近い側の (規格 − 平均) / 3s なので、平均が中心のとき両側とも (S_U − S_L) / 6s になり Cp と等しい。Cpk ≦ Cp（イは誤り）。Cp は平均を使わない（ウ）。片側規格では (S_U − x̄) / 3s を使う（エ）。\n記号：S_U・S_L：上限・下限規格値、x̄：平均、s：サンプルの標準偏差、S_U：上限規格値、Cpk：かたよりを考えた工程能力指数、Cp：工程能力指数",
+      "explanation_vi": "Đề bài: Phát biểu nào ĐÚNG về chỉ số năng lực quá trình? Giải thích: Cpk là (giới hạn quy cách − trung bình) / 3s của phía gần, nên khi trung bình ở tâm thì cả hai phía đều bằng (S_U − S_L) / 6s, tức là bằng Cp (phương án 1 đúng). Luôn có Cpk ≤ Cp (phương án 2 sai). Cp không dùng trung bình (phương án 3 sai). Quy cách một phía dùng (S_U − x̄) / 3s (phương án 4 sai).\nKý hiệu: S_U, S_L: giới hạn trên, giới hạn dưới của quy cách, x̄: trung bình, s: độ lệch chuẩn mẫu, Cpk: chỉ số năng lực quá trình có xét độ lệch tâm, Cp: chỉ số năng lực quá trình",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-635"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "コネクタピンの長さの規格は 10.00 ± 0.30 mm である。工程の平均 x̄ ＝ 10.06 mm、標準偏差 s ＝ 0.08 mm のとき、Cp と Cpk の組合せとして正しいものはどれか。",
+      "choices": [
+        "Cp ＝ 1.25、Cpk ＝ 1.00",
+        "Cp ＝ 2.50、Cpk ＝ 2.00",
+        "Cp ＝ 1.25、Cpk ＝ 1.50",
+        "Cp ＝ 1.25、Cpk ＝ 1.25"
+      ],
+      "answer": 0,
+      "explanation": "Cp ＝ (10.30 − 9.70) / (6 × 0.08) ＝ 0.60 / 0.48 ＝ 1.25。上側 (10.30 − 10.06) / (3 × 0.08) ＝ 0.24 / 0.24 ＝ 1.00、下側 (10.06 − 9.70) / 0.24 ＝ 1.50。上側 1.00 ＜ 下側 1.50 → 小さい方をとって Cpk ＝ 1.00。ウは大きい方をとった誤り。イは 3s・1.5s で割った誤り。\n記号：S_U・S_L：上限・下限規格値（10.30・9.70）、x̄：平均、s：標準偏差",
+      "explanation_vi": "Đề bài: Quy cách chiều dài chân đầu nối là 10,00 ± 0,30 mm. Khi trung bình quá trình x̄ = 10,06 mm, độ lệch chuẩn s = 0,08 mm, tổ hợp Cp và Cpk đúng là gì? Giải thích: Cp = (10,30 − 9,70) / (6 × 0,08) = 0,60 / 0,48 = 1,25. Phía trên (10,30 − 10,06) / (3 × 0,08) = 0,24 / 0,24 = 1,00, phía dưới (10,06 − 9,70) / 0,24 = 1,50. Phía trên 1,00 < phía dưới 1,50 → lấy giá trị nhỏ hơn: Cpk = 1,00 (phương án 1). Phương án 3 là lấy nhầm giá trị lớn hơn. Phương án 2 là chia nhầm cho 3s và 1,5s.\nKý hiệu: S_U, S_L: giới hạn trên, giới hạn dưới của quy cách (10,30 và 9,70), x̄: trung bình, s: độ lệch chuẩn",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-636"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "ある工程で Cp ＝ 1.50、Cpk ＝ 0.90 であった。最初にとるべき処置として最も適切なものはどれか。",
+      "choices": [
+        "工程のばらつきを小さくするために設備を更新する",
+        "平均を規格の中心に近づけるよう調整する",
+        "規格幅を広げるよう顧客と交渉する",
+        "全数検査に切り替えて工程はそのままにする"
+      ],
+      "answer": 1,
+      "explanation": "Cp は十分（ばらつき自体は小さい）だが Cpk が小さい → 平均が規格の片側に寄っている。まず平均を中心へ調整すれば Cpk は Cp（1.50）に近づく。アは Cp が不足のときの処置。\n記号：Cp：規格幅とばらつきの比、Cpk：平均のかたよりも考えた指数",
+      "explanation_vi": "Đề bài: Một quá trình có Cp = 1,50, Cpk = 0,90. Biện pháp nên làm đầu tiên phù hợp nhất là gì? Giải thích: Cp đủ (bản thân độ phân tán nhỏ) nhưng Cpk nhỏ → trung bình lệch về một phía quy cách. Trước tiên điều chỉnh trung bình về tâm thì Cpk tiến gần Cp (1,50), đáp án là phương án 2. Phương án 1 là biện pháp khi Cp không đủ.\nKý hiệu: Cp: tỉ số giữa khoảng quy cách và độ phân tán, Cpk: chỉ số có xét cả độ lệch của trung bình",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-637"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "ケーブル被覆のはく離力には上限規格 S_U ＝ 50 N だけがある。x̄ ＝ 44 N、s ＝ 1.5 N のとき、工程能力指数に最も近いものはどれか。",
+      "choices": [
+        "0.67",
+        "4.00",
+        "2.00",
+        "1.33"
+      ],
+      "answer": 3,
+      "explanation": "片側規格（上限だけ）：(S_U − x̄) / (3s) ＝ (50 − 44) / 4.5 ＝ 1.33。アは 6s で割った誤り（両側規格の Cp の形）。イは s で割っただけ。\n記号：S_U：上限規格値、x̄：平均、s：標準偏差",
+      "explanation_vi": "Đề bài: Lực bóc lớp vỏ bọc cáp chỉ có giới hạn trên của quy cách S_U = 50 N. Khi x̄ = 44 N, s = 1,5 N, chỉ số năng lực quá trình gần nhất là bao nhiêu? Giải thích: Quy cách một phía (chỉ có giới hạn trên): (S_U − x̄) / (3s) = (50 − 44) / 4,5 = 1,33 (phương án 4). Phương án 1 là chia nhầm cho 6s (dạng Cp của quy cách hai phía). Phương án 2 là chỉ chia cho s.\nKý hiệu: S_U: giới hạn trên của quy cách, x̄: trung bình, s: độ lệch chuẩn",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-638"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "工程能力指数に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "Cp ＝ 1.00 のとき、規格幅は 6σ に等しい。",
+        "平均の位置がかたよると、Cpk は Cp より大きくなることがある。",
+        "Cp は平均の位置に関係しない。",
+        "Cp ＝ 1.33 のとき、規格幅は 8σ に等しい。"
+      ],
+      "answer": 1,
+      "explanation": "イが誤り。Cpk は規格に近い側で計算するので、いつも Cpk ≦ Cp（平均が中心のとき等しい）。アウエは正しい（1.33 × 6 ＝ 8σ）。\n記号：Cp・Cpk：工程能力指数、σ：標準偏差",
+      "explanation_vi": "Đề bài: Phát biểu nào SAI về chỉ số năng lực quá trình? Giải thích: Phương án 2 sai. Cpk được tính ở phía gần quy cách nên luôn có Cpk ≤ Cp (bằng nhau khi trung bình ở tâm). Phương án 1, 3, 4 đúng (1,33 × 6 = 8σ).\nKý hiệu: Cp, Cpk: chỉ số năng lực quá trình, σ: độ lệch chuẩn",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-639"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "2つのライン A・B で同じ部品を作っている。A：n ＝ 10、x̄_A ＝ 20.0、S_A ＝ 0.90。B：n ＝ 10、x̄_B ＝ 20.6、S_B ＝ 0.72。2ラインを合わせた 20 個の不偏分散 V に最も近いものはどれか。",
+      "choices": [
+        "0.085",
+        "0.190",
+        "0.090",
+        "0.180"
+      ],
+      "answer": 3,
+      "explanation": "全体の平均 ＝ 20.3。全体の S ＝ S_A ＋ S_B ＋ 10 × (20.0 − 20.3)² ＋ 10 × (20.6 − 20.3)² ＝ 1.62 ＋ 0.9 ＋ 0.9 ＝ 3.42。V ＝ 3.42 / (20 − 1) ＝ 0.180。アは平均の差（ライン間）を入れ忘れた誤り（1.62 / 19）。イは 18 で割った誤り（全体は1つの集まりなので φ ＝ 19）。\n記号：S_A・S_B：各ラインの偏差平方和、x̄_A・x̄_B：各ラインの平均、V：不偏分散、S：2ラインを合わせた全体の偏差平方和、φ：自由度\n電卓：MRC MRC 0.9 M+ 0.72 M+ 0.3 × 0.3 × 20 = M+ MRC ÷ 19 = → 0.18",
+      "explanation_vi": "Đề bài: Cùng một linh kiện được sản xuất trên 2 dây chuyền A và B. A: n = 10, x̄_A = 20,0, S_A = 0,90. B: n = 10, x̄_B = 20,6, S_B = 0,72. Phương sai không chệch V của 20 cái khi gộp 2 dây chuyền gần nhất là bao nhiêu? Giải thích: Trung bình toàn thể = 20,3. S toàn thể = S_A + S_B + 10 × (20,0 − 20,3)² + 10 × (20,6 − 20,3)² = 1,62 + 0,9 + 0,9 = 3,42. V = 3,42 / (20 − 1) = 0,180 (phương án 4). Phương án 1 là quên phần chênh lệch trung bình (giữa dây chuyền) (1,62 / 19). Phương án 2 là chia nhầm cho 18 (toàn thể là một tập hợp nên φ = 19).\nKý hiệu: S_A, S_B: tổng bình phương độ lệch của từng dây chuyền, x̄_A, x̄_B: trung bình của từng dây chuyền, V: phương sai không chệch, S: tổng bình phương độ lệch toàn thể của 2 dây chuyền, φ: bậc tự do\nMáy tính: MRC MRC 0.9 M+ 0.72 M+ 0.3 × 0.3 × 20 = M+ MRC ÷ 19 = → 0.18",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-640"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "部品の寸法が正規分布 N(50.0, 0.5²) に従う。規格が 48.75〜51.0 のとき、規格外れ率（上下の合計）に最も近いものはどれか。正規分布表(I)：K_P ＝ 2.00 → 0.0228、2.50 → 0.0062。",
+      "choices": [
+        "0.0228",
+        "0.0290",
+        "0.0456",
+        "0.0124"
+      ],
+      "answer": 1,
+      "explanation": "上側 u ＝ (51.0 − 50.0) / 0.5 ＝ 2.00 → 0.0228。下側 u ＝ (50.0 − 48.75) / 0.5 ＝ 2.50 → 0.0062。合計 0.0290。ウは上側を 2 倍した誤り（平均が中心のときだけ 2 倍してよい）。\n記号：u：標準化した値、K_P：上側確率 P の値",
+      "explanation_vi": "Đề bài: Kích thước linh kiện tuân theo phân phối chuẩn N(50,0; 0,5²). Khi quy cách là 48,75 - 51,0, tỉ lệ ngoài quy cách (tổng trên và dưới) gần nhất là bao nhiêu? Bảng phân phối chuẩn (I): K_P = 2,00 → 0,0228, 2,50 → 0,0062. Giải thích: Phía trên u = (51,0 − 50,0) / 0,5 = 2,00 → 0,0228. Phía dưới u = (50,0 − 48,75) / 0,5 = 2,50 → 0,0062. Tổng 0,0290 (phương án 2). Phương án 3 là nhân đôi phía trên (chỉ được nhân đôi khi trung bình ở tâm).\nKý hiệu: u: giá trị chuẩn hóa, K_P: giá trị ứng với xác suất phía trên P",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-641"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "ある工程の上側の工程能力指数 (S_U − x̄) / (3s) が 0.50 であった。上側の規格外れ率に最も近いものはどれか。正規分布表(I)：K_P ＝ 0.50 → 0.3085、1.50 → 0.0668。",
+      "choices": [
+        "0.0668",
+        "0.3085",
+        "0.1336",
+        "0.0228"
+      ],
+      "answer": 0,
+      "explanation": "(S_U − x̄) / s ＝ 3 × 0.50 ＝ 1.50 → u ＝ 1.50 → 0.0668。イは指数をそのまま u とした誤り（3 を掛け忘れ）。\n記号：S_U：上限規格値、x̄：平均、s：標準偏差、u：標準化した値",
+      "explanation_vi": "Đề bài: Chỉ số năng lực quá trình phía trên (S_U − x̄) / (3s) của một quá trình là 0,50. Tỉ lệ ngoài quy cách phía trên gần nhất là bao nhiêu? Bảng phân phối chuẩn (I): K_P = 0,50 → 0,3085, 1,50 → 0,0668. Giải thích: (S_U − x̄) / s = 3 × 0,50 = 1,50 → u = 1,50 → 0,0668 (phương án 1). Phương án 2 là dùng luôn chỉ số làm u (quên nhân 3).\nKý hiệu: S_U: giới hạn trên của quy cách, x̄: trung bình, s: độ lệch chuẩn, u: giá trị chuẩn hóa",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-642"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "上限規格 S_U ＝ 30.0 の特性で、σ ＝ 0.4 である。上限を超える確率を 0.0228 以下にするには、平均 μ をいくら以下にすればよいか。正規分布表(I)：K_P ＝ 2.00 → 0.0228。",
+      "choices": [
+        "29.6",
+        "30.8",
+        "29.2",
+        "29.34"
+      ],
+      "answer": 2,
+      "explanation": "上側確率 0.0228 ↔ K_P ＝ 2.00。μ ≦ S_U − K_P × σ ＝ 30.0 − 2.00 × 0.4 ＝ 29.2。エは 1.645（0.05 の値）を使った誤り。イは足し算した誤り。\n記号：S_U：上限規格値、σ：標準偏差、K_P：上側確率 P の値",
+      "explanation_vi": "Đề bài: Đặc tính có giới hạn trên của quy cách S_U = 30,0, σ = 0,4. Để xác suất vượt giới hạn trên không quá 0,0228, trung bình μ phải không quá bao nhiêu? Bảng phân phối chuẩn (I): K_P = 2,00 → 0,0228. Giải thích: Xác suất phía trên 0,0228 ↔ K_P = 2,00. μ ≤ S_U − K_P × σ = 30,0 − 2,00 × 0,4 = 29,2 (phương án 3). Phương án 4 là dùng nhầm 1,645 (giá trị của 0,05). Phương án 2 là cộng nhầm.\nKý hiệu: S_U: giới hạn trên của quy cách, σ: độ lệch chuẩn, K_P: giá trị ứng với xác suất phía trên P",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-643"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "規格外れ率の推定に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "両側規格では、上側と下側の規格外れ率を別々に求めて足す。",
+        "平均が規格の中心にあり Cp ＝ 1.00 のとき、規格外れ率は約 0.27％ である。",
+        "規格外れ率は Cp の値だけで決まり、平均の位置には関係しない。",
+        "この推定は、データが正規分布に従うことを前提にしている。"
+      ],
+      "answer": 2,
+      "explanation": "ウが誤り。同じ Cp でも平均がかたよれば、近い側の規格外れが増える（Cpk が小さくなる）。イは u ＝ 3 の両側で約 0.0027。\n記号：Cp・Cpk：工程能力指数",
+      "explanation_vi": "Đề bài: Phát biểu nào SAI về ước lượng tỉ lệ ngoài quy cách? Giải thích: Phương án 3 sai. Cùng một Cp nhưng nếu trung bình lệch thì tỉ lệ ngoài quy cách ở phía gần tăng lên (Cpk nhỏ đi). Phương án 2 đúng: u = 3 ở cả hai phía, tổng khoảng 0,0027.\nKý hiệu: Cp, Cpk: chỉ số năng lực quá trình",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-644"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "同軸コネクタの中心導体の長さの規格は 10.00 ± 0.30 mm（S_L ＝ 9.70、S_U ＝ 10.30）。工程から x̄ ＝ 10.08 mm、s ＝ 0.050 mm を得た。Cpk とその評価の組合せとして正しいものはどれか。",
+      "choices": [
+        "Cpk ＝ 2.00、非常に十分",
+        "Cpk ＝ 2.53、非常に十分",
+        "Cpk ＝ 1.47、十分",
+        "Cpk ＝ 1.47、まあまあ"
+      ],
+      "answer": 2,
+      "explanation": "上側：(S_U − x̄) / (3s) ＝ (10.30 − 10.08) / 0.15 ＝ 1.47。下側：(x̄ − S_L) / (3s) ＝ (10.08 − 9.70) / 0.15 ＝ 2.53。上側 1.47 ＜ 下側 2.53 → 小さい方をとって Cpk ＝ 1.47。1.33 以上 1.67 未満 → 「十分」。アは Cp ＝ 0.60 / (6 × 0.05) ＝ 2.00（かたよりを無視）。イは大きい方をとった値。エは評価の誤り（「まあまあ」は 1.00 以上 1.33 未満）。\n記号：Cpk：かたよりを考えた工程能力指数、Cp：工程能力指数、S_U：上限規格値、S_L：下限規格値、x̄：サンプルの平均、s：サンプルの標準偏差",
+      "explanation_vi": "Đề bài: Quy cách chiều dài dây dẫn trung tâm của đầu nối đồng trục là 10,00 ± 0,30 mm (S_L = 9,70, S_U = 10,30). Từ quá trình có x̄ = 10,08 mm, s = 0,050 mm. Tổ hợp Cpk và đánh giá đúng là gì? Giải thích: Phía trên: (S_U − x̄) / (3s) = (10,30 − 10,08) / 0,15 = 1,47. Phía dưới: (x̄ − S_L) / (3s) = (10,08 − 9,70) / 0,15 = 2,53. Phía trên 1,47 < phía dưới 2,53 → lấy giá trị nhỏ hơn: Cpk = 1,47. Từ 1,33 đến dưới 1,67 → \"đủ\" (phương án 3). Phương án 1 là Cp = 0,60 / (6 × 0,05) = 2,00 (bỏ qua độ lệch tâm). Phương án 2 là lấy giá trị lớn hơn. Phương án 4 đánh giá sai mức (\"tạm được\" là từ 1,00 đến dưới 1,33).\nKý hiệu: Cpk: chỉ số năng lực quá trình có xét độ lệch tâm, Cp: chỉ số năng lực quá trình, S_U: giới hạn trên của quy cách, S_L: giới hạn dưới của quy cách, x̄: trung bình mẫu, s: độ lệch chuẩn mẫu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-645"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "ある工程の下側の工程能力指数 (x̄ − S_L) / (3s) は 0.60 であった。下側の規格外れ率に最も近いものはどれか。正規分布表(I)：K_P ＝ 0.60 → 0.2743、K_P ＝ 1.80 → 0.0359。",
+      "choices": [
+        "0.2743",
+        "0.0718",
+        "0.0359",
+        "0.0228"
+      ],
+      "answer": 2,
+      "explanation": "(x̄ − S_L) / s ＝ 3 × 0.60 ＝ 1.80 → u ＝ 1.80 → 0.0359。アは指数をそのまま u にした誤り（3 を掛け忘れ）。イは片側の値を2倍した誤り（下側だけを聞いている）。\n記号：x̄：平均、S_L：下限規格値、s：サンプルの標準偏差、u：標準化した値、K_P：上側確率 P に対応する標準正規分布の値",
+      "explanation_vi": "Đề bài: Chỉ số năng lực quá trình phía dưới (x̄ − S_L) / (3s) của một quá trình là 0,60. Tỉ lệ ngoài quy cách phía dưới gần nhất là bao nhiêu? Bảng phân phối chuẩn (I): K_P = 0,60 → 0,2743, K_P = 1,80 → 0,0359. Giải thích: (x̄ − S_L) / s = 3 × 0,60 = 1,80 → u = 1,80 → 0,0359 (phương án 3). Phương án 1 là dùng luôn chỉ số làm u (quên nhân 3). Phương án 2 là nhân đôi giá trị một phía (đề chỉ hỏi phía dưới).\nKý hiệu: x̄: trung bình, S_L: giới hạn dưới của quy cách, s: độ lệch chuẩn mẫu, u: giá trị chuẩn hóa, K_P: giá trị của phân phối chuẩn tắc ứng với xác suất phía trên P",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-646"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "規格外れ率の推定に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "上限規格だけが決められているときは、上側の規格外れ率だけを求める。",
+        "Cp が同じでも、平均が規格の中心からかたよるほど、規格外れ率は大きくなる。",
+        "平均が規格の中心にあり Cp ＝ 1.00 のとき、規格外れ率は約 0.27％ である。",
+        "上側の u ＝ (S_U − x̄) / s が 2.00 のとき、上側の規格外れ率は 2 × 0.0228 ＝ 0.0456 である。"
+      ],
+      "answer": 3,
+      "explanation": "エが誤り。正規分布表(I)の 0.0228 は片側の確率なので、上側の規格外れ率は 0.0228 のまま。2倍するのは、上側と下側が同じ距離のときに両側の合計を出す場合だけ。アイウは正しい（ウは u ＝ 3 の両側で 2 × 0.00135 ≒ 0.0027）。\n記号：Cp：工程能力指数、S_U：上限規格値、x̄：平均、s：サンプルの標準偏差、u：標準化した値",
+      "explanation_vi": "Đề bài: Phát biểu nào SAI về ước lượng tỉ lệ ngoài quy cách? Giải thích: Phương án 4 sai. Giá trị 0,0228 trong bảng phân phối chuẩn (I) là xác suất một phía, nên tỉ lệ ngoài quy cách phía trên vẫn là 0,0228. Chỉ nhân đôi khi tính tổng hai phía trong trường hợp phía trên và phía dưới cách trung bình bằng nhau. Phương án 1, 2, 3 đúng (phương án 3: u = 3 ở cả hai phía, 2 × 0,00135 ≒ 0,0027).\nKý hiệu: Cp: chỉ số năng lực quá trình, S_U: giới hạn trên của quy cách, x̄: trung bình, s: độ lệch chuẩn mẫu, u: giá trị chuẩn hóa",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-647"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "工程能力指数に関する記述として、誤っているものはどれか（S_U：上限規格値、S_L：下限規格値、x̄：平均、s：サンプルの標準偏差）。",
+      "choices": [
+        "Cp ＝ (S_U − S_L) / (6s) は、平均が規格の中心からずれても値が変わらない",
+        "平均が規格の中心と一致していれば、Cpk は Cp と等しい",
+        "Cpk は Cp より大きくなることがある",
+        "片側規格（上限だけ）のときは (S_U − x̄) / (3s) で評価する"
+      ],
+      "answer": 2,
+      "explanation": "Cpk は上側 (S_U − x̄) / (3s) と下側 (x̄ − S_L) / (3s) のうち小さい方の値。平均が中心にあるとき Cp と等しく、ずれると小さくなるので、Cpk が Cp より大きくなることはない（Cpk ≦ Cp）。アイエは正しい。\n記号：Cp：工程能力指数、Cpk：かたよりを考慮した工程能力指数、S_U・S_L：規格値、x̄：平均、s：サンプルの標準偏差",
+      "explanation_vi": "Đề bài: Phát biểu nào SAI về chỉ số năng lực quá trình (S_U: giới hạn trên của quy cách, S_L: giới hạn dưới của quy cách, x̄: trung bình, s: độ lệch chuẩn mẫu)? Giải thích: Cpk là giá trị nhỏ hơn giữa phía trên (S_U − x̄) / (3s) và phía dưới (x̄ − S_L) / (3s). Khi trung bình ở tâm thì bằng Cp, lệch đi thì nhỏ hơn, nên Cpk không bao giờ lớn hơn Cp (Cpk ≤ Cp). Phương án 3 sai; phương án 1, 2, 4 đúng.\nKý hiệu: Cp: chỉ số năng lực quá trình, Cpk: chỉ số năng lực quá trình có xét độ lệch tâm, S_U, S_L: giới hạn quy cách, x̄: trung bình, s: độ lệch chuẩn mẫu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-648"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "同軸コネクタの外径の規格は 48.9 〜 51.0 mm である。工程は正規分布に従い、x̄ ＝ 50.0 mm、s ＝ 0.50 mm とみなせる。規格外れ率（上側と下側の合計）の推定値に最も近いものはどれか。正規分布表：K ＝ 2.00 → 0.0228、K ＝ 2.20 → 0.0139。",
+      "choices": [
+        "2.28％",
+        "1.39％",
+        "3.67％",
+        "4.56％"
+      ],
+      "answer": 2,
+      "explanation": "上側：K ＝ (S_U − x̄) / s ＝ (51.0 − 50.0) / 0.50 ＝ 2.00 → 0.0228。下側：K ＝ (x̄ − S_L) / s ＝ (50.0 − 48.9) / 0.50 ＝ 2.20 → 0.0139。合計 0.0367 ＝ 3.67％（ウ）。アは上側だけ、イは下側だけ。エは上側の値を2倍にした誤り（中心が規格の真ん中にないので左右は同じでない）。\n記号：S_U：上限規格値、S_L：下限規格値、x̄：サンプルの平均、s：サンプルの標準偏差、K：標準正規分布の値",
+      "explanation_vi": "Đề bài: Quy cách đường kính ngoài của đầu nối đồng trục là 48,9 - 51,0 mm. Quá trình tuân theo phân phối chuẩn, có thể coi x̄ = 50,0 mm, s = 0,50 mm. Giá trị ước lượng tỉ lệ ngoài quy cách (tổng phía trên và phía dưới) gần nhất là bao nhiêu? Bảng phân phối chuẩn: K = 2,00 → 0,0228, K = 2,20 → 0,0139. Giải thích: Phía trên: K = (S_U − x̄) / s = (51,0 − 50,0) / 0,50 = 2,00 → 0,0228. Phía dưới: K = (x̄ − S_L) / s = (50,0 − 48,9) / 0,50 = 2,20 → 0,0139. Tổng 0,0367 = 3,67% (phương án 3). Phương án 1 là chỉ phía trên, phương án 2 là chỉ phía dưới. Phương án 4 là nhân đôi giá trị phía trên (trung bình không ở tâm quy cách nên hai phía không như nhau).\nKý hiệu: S_U: giới hạn trên của quy cách, S_L: giới hạn dưới của quy cách, x̄: trung bình mẫu, s: độ lệch chuẩn mẫu, K: giá trị của phân phối chuẩn tắc",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-649"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "アンテナ取付けブラケットの穴径の規格は 10.00 ± 0.30 mm である。工程が安定しているときのデータから x̄ ＝ 10.06 mm、s ＝ 0.060 mm を得た（s：サンプルの標準偏差）。Cp と Cpk の組合せとして正しいものはどれか。",
+      "choices": [
+        "Cp ＝ 1.67、Cpk ＝ 2.00",
+        "Cp ＝ 3.33、Cpk ＝ 2.67",
+        "Cp ＝ 1.67、Cpk ＝ 1.33",
+        "Cp ＝ 1.33、Cpk ＝ 1.33"
+      ],
+      "answer": 2,
+      "explanation": "ウが正しい。S_U ＝ 10.30（上限規格値）、S_L ＝ 9.70（下限規格値）。\n> Cp ＝ (S_U − S_L) / (6s) ＝ 0.60 / 0.36 ＝ 1.67\n> 上側：(S_U − x̄) / (3s) ＝ 0.24 / 0.18 ＝ 1.33\n> 下側：(x̄ − S_L) / (3s) ＝ 0.36 / 0.18 ＝ 2.00\n- 上側 1.33 ＜ 下側 2.00 → 小さい方をとって Cpk ＝ 1.33。\n- アは大きい方（下側）を選んだ誤り。\n- イは 6s・3s ではなく 3s・1.5s で割った誤り（分母を半分にした）。\n- エは Cp も片側の値にした誤り。",
+      "explanation_vi": "Đề bài: Quy cách đường kính lỗ của giá đỡ lắp ăng-ten là 10,00 ± 0,30 mm. Từ dữ liệu khi quá trình ổn định có x̄ = 10,06 mm, s = 0,060 mm (s: độ lệch chuẩn mẫu). Tổ hợp Cp và Cpk đúng là gì? Giải thích: Phương án 3 đúng. S_U = 10,30 (giới hạn trên của quy cách), S_L = 9,70 (giới hạn dưới của quy cách).\n> Cp = (S_U − S_L) / (6s) = 0,60 / 0,36 = 1,67\n> Phía trên: (S_U − x̄) / (3s) = 0,24 / 0,18 = 1,33\n> Phía dưới: (x̄ − S_L) / (3s) = 0,36 / 0,18 = 2,00\n- Phía trên 1,33 < phía dưới 2,00 → lấy giá trị nhỏ hơn: Cpk = 1,33.\n- Phương án 1 là chọn nhầm giá trị lớn hơn (phía dưới).\n- Phương án 2 là chia cho 3s và 1,5s thay vì 6s và 3s (mẫu số bị giảm một nửa).\n- Phương án 4 là lấy cả Cp bằng giá trị một phía.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-650"
+    },
+    {
+      "level": 2,
+      "topic": "b8",
+      "question": "アンテナ取付け穴の位置寸法は上限規格 S_U ＝ 10.30 mm だけが決められている。工程は正規分布に従い、平均 μ ＝ 10.18 mm で、上限規格を超える割合は 2.28％ であった。この工程の母標準偏差 σ はいくつか。K_P ＝ 2.00 に対応する上側確率は P ＝ 0.0228 とする。",
+      "choices": [
+        "0.12 mm",
+        "0.06 mm",
+        "0.04 mm",
+        "0.24 mm"
+      ],
+      "answer": 1,
+      "explanation": "上側確率 0.0228 → K ＝ 2.00 ＝ (S_U − μ) / σ。σ ＝ (10.30 − 10.18) / 2.00 ＝ 0.12 / 2.00 ＝ 0.06 mm（イ）。アは 2.00 で割り忘れ。ウは 3 で割った（3σ と混同）。エは 2.00 を掛けた。\n記号：S_U：上限規格値、μ：母平均、σ：母標準偏差、K_P：上側確率 P に対応する標準正規分布の値",
+      "explanation_vi": "Đề bài: Kích thước vị trí lỗ lắp ăng-ten chỉ có giới hạn trên của quy cách S_U = 10,30 mm. Quá trình tuân theo phân phối chuẩn, trung bình μ = 10,18 mm, tỉ lệ vượt giới hạn trên là 2,28%. Độ lệch chuẩn tổng thể σ của quá trình này bằng bao nhiêu? Cho biết xác suất phía trên ứng với K_P = 2,00 là P = 0,0228. Giải thích: Xác suất phía trên 0,0228 → K = 2,00 = (S_U − μ) / σ. σ = (10,30 − 10,18) / 2,00 = 0,12 / 2,00 = 0,06 mm (phương án 2). Phương án 1 là quên chia cho 2,00. Phương án 3 là chia cho 3 (nhầm với 3σ). Phương án 4 là nhân với 2,00.\nKý hiệu: S_U: giới hạn trên của quy cách, μ: trung bình tổng thể, σ: độ lệch chuẩn tổng thể, K_P: giá trị của phân phối chuẩn tắc ứng với xác suất phía trên P",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-651"
     }
   ]
 }
