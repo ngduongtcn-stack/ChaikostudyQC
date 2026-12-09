@@ -236,6 +236,13 @@
           "desc": "Cp・Cpk の計算と判断、規格外れ率の推定。",
           "domain": "shuho",
           "name_vi": "Chỉ số năng lực quy trình"
+        },
+        {
+          "id": "b10",
+          "name": "実験計画法",
+          "desc": "フィッシャーの3原則、一元配置・二元配置実験。",
+          "domain": "shuho",
+          "name_vi": "Thiết kế thí nghiệm"
         }
       ]
     }
@@ -46852,6 +46859,1587 @@
       "keep_order": true,
       "status": "checked",
       "id": "2-651"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "フィッシャーの3原則の組合せとして正しいものはどれか。",
+      "choices": [
+        "反復・無作為化・局所管理",
+        "反復・層別・標準化",
+        "無作為化・交絡・直交化",
+        "局所管理・プーリング・反復"
+      ],
+      "answer": 0,
+      "explanation": "①が正しい。反復（誤差の大きさを評価）・無作為化（系統誤差を偶然誤差に）・局所管理（ブロックに分けて比べる）。\n- ②層別はデータを分けて分析する道具（B2.7）、標準化は作業や方法を決めること。名前が似た「よさそうな言葉」のひっかけ。\n- ③④交絡・直交化・プーリングは実験計画法の言葉だが、3原則ではない。",
+      "explanation_vi": "Đề bài: Tổ hợp nào sau đây là đúng cho 3 nguyên tắc Fisher? Giải thích: Phương án 1 đúng: lặp lại (đánh giá độ lớn sai số), ngẫu nhiên hóa (biến sai số hệ thống thành sai số ngẫu nhiên), kiểm soát cục bộ (chia khối rồi so sánh).\n- Phương án 2: phân tầng là công cụ chia dữ liệu để phân tích (B2.7), tiêu chuẩn hóa là quy định cách làm việc, phương pháp. Đây là bẫy dùng \"từ nghe có vẻ đúng\".\n- Phương án 3, 4: lẫn lộn hiệu quả, trực giao hóa, gộp (pooling) là thuật ngữ của thiết kế thí nghiệm nhưng không phải 3 nguyên tắc.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-652"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "アンテナ素子のめっき実験で、めっき液温度 A を 3 水準（A₁・A₂・A₃）、各 4 回、計 12 回の実験を 1 日で行う。工場の室温は朝から夕方に向かって少しずつ上がり、めっき厚さにも影響すると考えられる。A の効果に室温の影響がかたよって混ざらないようにするために、最も適切な方法はどれか。",
+      "choices": [
+        "A₁ を 4 回、次に A₂ を 4 回、最後に A₃ を 4 回と、水準の順にまとめて行う",
+        "各水準を 1 回ずつにして、実験回数を 3 回に減らす",
+        "室温の影響は誤差なので、何もしなくてよい",
+        "12 回の実験の順序を乱数などでランダムに決める"
+      ],
+      "answer": 3,
+      "explanation": "④が正しい。無作為化：順序をランダムにすると、室温の上昇（系統誤差）がどの水準にもかたよらずにばらまかれ、偶然誤差として扱える。\n- ①は A₃ が夕方に集まり、室温の影響が A₃ の効果に混ざる（いちばんやってしまいがち）。\n- ②反復をやめると誤差の大きさが評価できなくなる。\n- ③かたよりのある誤差（系統誤差）は効果と区別できなくなる。",
+      "explanation_vi": "Đề bài: Trong thí nghiệm mạ phần tử ăng-ten, nhiệt độ dung dịch mạ A lấy 3 mức (A₁, A₂, A₃), mỗi mức 4 lần, tổng 12 lần thí nghiệm làm trong 1 ngày. Nhiệt độ phòng của xưởng tăng dần từ sáng đến chiều và được cho là cũng ảnh hưởng đến độ dày mạ. Để ảnh hưởng của nhiệt độ phòng không bị trộn lệch vào hiệu quả của A, phương pháp nào thích hợp nhất? Giải thích: Phương án 4 đúng. Ngẫu nhiên hóa: làm thứ tự ngẫu nhiên thì sự tăng nhiệt độ phòng (sai số hệ thống) được rải đều, không lệch về mức nào, và có thể xử lý như sai số ngẫu nhiên.\n- Phương án 1: A₃ dồn vào buổi chiều, ảnh hưởng của nhiệt độ phòng trộn vào hiệu quả của A₃ (lỗi hay mắc nhất).\n- Phương án 2: bỏ lặp lại thì không đánh giá được độ lớn sai số.\n- Phương án 3: sai số có độ chệch (sai số hệ thống) sẽ không phân biệt được với hiệu quả.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-653"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "コネクタの圧着条件 B を 4 水準比べたい。圧着に使う端子材料は 1 ロットで 4 回分しかなく、ロットによって硬さが少しちがう。3 ロットを使って計 12 回の実験を行うとき、ロットの差を誤差から分けて取り除くための計画として最も適切なものはどれか。この考え方の名前も含めて選べ。",
+      "choices": [
+        "ロット1 で B₁ を 4 回、ロット2 で B₂ を 4 回…と、水準ごとにロットを分ける（無作為化）",
+        "各ロットの中で B₁〜B₄ を 1 回ずつ行い、ロットをブロックとして扱う（局所管理）",
+        "ロットのちがいを無視し、12 回を同じロットから取ったものとして解析する（反復）",
+        "ロットの硬さを測り、硬さで層別したヒストグラムを描く（層別）"
+      ],
+      "answer": 1,
+      "explanation": "②が正しい。局所管理：条件がそろった小さなかたまり（ここでは1ロット）をブロックとし、その中で全水準を比べる。ロット間の差はブロックの差として誤差から分けられる。ブロックの中での順序はランダムに決める（無作為化と組み合わせる）。\n- ①は水準とロットが完全に重なり、B の効果かロットの差か区別できない（いちばん危ない計画）。\n- ③ロット差が誤差に入り、誤差が大きくなる。\n- ④層別は分析の道具で、実験の計画ではない。",
+      "explanation_vi": "Đề bài: Muốn so sánh 4 mức của điều kiện bấm cos B cho connector. Vật liệu đầu cốt dùng để bấm mỗi lô chỉ đủ cho 4 lần, và độ cứng hơi khác nhau theo lô. Khi dùng 3 lô để làm tổng 12 lần thí nghiệm, kế hoạch nào thích hợp nhất để tách và loại chênh lệch giữa các lô ra khỏi sai số? Hãy chọn kèm cả tên của cách nghĩ này. Giải thích: Phương án 2 đúng. Kiểm soát cục bộ: lấy khối nhỏ có điều kiện đồng đều (ở đây là 1 lô) làm khối và so sánh mọi mức bên trong đó. Chênh lệch giữa các lô được tách khỏi sai số như chênh lệch giữa các khối. Thứ tự bên trong khối quyết định ngẫu nhiên (kết hợp với ngẫu nhiên hóa).\n- Phương án 1: mức và lô trùng hoàn toàn, không phân biệt được là hiệu quả của B hay chênh lệch lô (kế hoạch nguy hiểm nhất).\n- Phương án 3: chênh lệch lô đi vào sai số, sai số lớn lên.\n- Phương án 4: phân tầng là công cụ phân tích, không phải kế hoạch thí nghiệm.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-654"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「同じ条件で実験を2回以上行うことを（①）といい、これにより（②）の大きさを評価できる。また、実験の順序を（③）に決めることにより、時間とともに変わる要因による（④）を偶然誤差に変えることができる。」",
+      "choices": [
+        "① 局所管理　② 系統誤差　③ ランダム　④ 偶然誤差",
+        "① 反復　② 効果　③ 水準の順　④ 系統誤差",
+        "① 反復　② 誤差　③ ランダム　④ 系統誤差",
+        "① 無作為化　② 誤差　③ ランダム　④ 測定誤差"
+      ],
+      "answer": 2,
+      "explanation": "③が正しい。①反復 → ②誤差の大きさを評価、③ランダムな順序（無作為化）→ ④系統誤差を偶然誤差に変える。\n- ②「水準の順」に並べると時間の影響が効果に混ざる。\n- ④①が無作為化だと ③ と同じ原則が2回出てしまい、反復の説明にならない。\n- ①局所管理はブロックに分けること。",
+      "explanation_vi": "Đề bài: Tổ hợp nào sau đây đúng cho các chỗ trống trong câu?\n\n\"Việc làm thí nghiệm cùng điều kiện từ 2 lần trở lên gọi là (1), nhờ đó đánh giá được độ lớn của (2). Ngoài ra, bằng cách quyết định thứ tự thí nghiệm một cách (3), có thể biến (4) do các yếu tố thay đổi theo thời gian thành sai số ngẫu nhiên.\" Giải thích: Phương án 3 đúng. (1) lặp lại → đánh giá độ lớn của (2) sai số; thứ tự (3) ngẫu nhiên (ngẫu nhiên hóa) → biến (4) sai số hệ thống thành sai số ngẫu nhiên.\n- Phương án 2: sắp theo \"thứ tự mức\" thì ảnh hưởng của thời gian trộn vào hiệu quả.\n- Phương án 4: nếu (1) là ngẫu nhiên hóa thì cùng một nguyên tắc với (3) xuất hiện 2 lần, không giải thích được việc lặp lại.\n- Phương án 1: kiểm soát cục bộ là chia khối.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-655"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "実験計画法の考え方に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "実験計画法は、効率よく実験を行い、得られたデータを統計的に解析して、因子の効果について妥当な結論を得るための方法である。",
+        "特性値に影響すると考えて実験で取り上げる要因を因子といい、因子を変える段階を水準という。",
+        "局所管理は、実験の場を条件のなるべくそろったブロックに分け、ブロックの中で比べることである。",
+        "実験の順序を無作為化すれば、反復を行わなくても誤差の大きさを評価できる。"
+      ],
+      "answer": 3,
+      "explanation": "④が誤り。誤差の大きさを評価するのは反復の役目。無作為化は系統誤差を偶然誤差に変えるだけで、同じ条件のデータが1つしかなければ誤差は評価できない。3原則は代わりにならない。\n- ①②③は正しい（定義どおり）。②は「因子 ＝ 変えるもの、特性値 ＝ 測る結果」の区別がポイント。",
+      "explanation_vi": "Đề bài: Phát biểu nào về cách nghĩ của thiết kế thí nghiệm là sai? Giải thích: Phương án 4 sai. Đánh giá độ lớn sai số là vai trò của lặp lại. Ngẫu nhiên hóa chỉ biến sai số hệ thống thành sai số ngẫu nhiên; nếu mỗi điều kiện chỉ có 1 dữ liệu thì không đánh giá được sai số. 3 nguyên tắc không thay thế cho nhau.\n- Phương án 1, 2, 3 đúng (đúng như định nghĩa). Ở phương án 2, điểm mấu chốt là phân biệt \"nhân tố = cái thay đổi, giá trị đặc tính = kết quả đo\".",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-656"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "水準が技術的に意味をもち、指定・再現することができ、各水準の母平均を推定して最適水準を選ぶことが目的である因子を何というか。",
+      "choices": [
+        "変量因子",
+        "ブロック因子",
+        "母数因子",
+        "誤差因子"
+      ],
+      "answer": 2,
+      "explanation": "③が正しい。「指定・再現できる」「各水準の母平均を推定」「最適水準」→ 母数因子。\n- ①変量因子は、多くの中から無作為に選んだ水準で、ばらつきの大きさを知るのが目的（いちばん迷いやすい対）。\n- ②ブロック因子は局所管理のための因子で、効果そのものには興味がない。\n- ④誤差因子は現場で管理できないばらつきの原因。",
+      "explanation_vi": "Đề bài: Nhân tố mà mức có ý nghĩa kỹ thuật, có thể chỉ định và tái lập, với mục đích ước lượng trung bình tổng thể của từng mức để chọn mức tối ưu, gọi là gì? Giải thích: Phương án 3 đúng. \"Chỉ định, tái lập được\", \"ước lượng trung bình tổng thể từng mức\", \"mức tối ưu\" → nhân tố cố định.\n- Phương án 1: nhân tố ngẫu nhiên là mức chọn ngẫu nhiên từ rất nhiều, mục đích là biết độ lớn của độ phân tán (cặp dễ nhầm nhất).\n- Phương án 2: nhân tố khối là nhân tố dùng cho kiểm soát cục bộ, không quan tâm đến bản thân hiệu quả của nó.\n- Phương án 4: nhân tố nhiễu là nguyên nhân gây phân tán mà hiện trường không quản lý được.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-657"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "アンテナ組立工場で、サプライヤーから入るインダクタの多数の入荷ロットの中からランダムに 5 ロットを選び、各ロットから 4 個ずつインダクタンスを測った。知りたいのは「ロットによってインダクタンスがどれくらいばらつくか」である。このときロットは、どのような因子として扱うのが最も適切か。",
+      "choices": [
+        "変量因子（ロット間のばらつきの大きさを知るため）",
+        "母数因子（最もよいロットを選ぶため）",
+        "制御因子（最適水準を指定するため）",
+        "標示因子（使用条件ごとの最適条件を知るため）"
+      ],
+      "answer": 0,
+      "explanation": "①が正しい。「多数の中からランダムに選んだ」「ばらつきの大きさを知りたい」→ 変量因子。\n- ②：ロットは二度と同じものが入らず再現できないので、「最もよいロットを選ぶ」意味がない。いちばんのわな。\n- ③：ロットはこちらで水準を指定できない。\n- ④：標示因子は装置・品種（機種）・使用環境など、水準を指定でき再現性があるもの。",
+      "explanation_vi": "Đề bài: Ở nhà máy lắp ráp ăng-ten, chọn ngẫu nhiên 5 lô từ rất nhiều lô nhập cuộn cảm (inductor) từ nhà cung cấp, mỗi lô đo độ tự cảm của 4 chiếc. Điều muốn biết là \"độ tự cảm phân tán theo lô đến mức nào\". Khi đó, lô nên được xử lý như loại nhân tố nào là thích hợp nhất? Giải thích: Phương án 1 đúng. \"Chọn ngẫu nhiên từ rất nhiều\", \"muốn biết độ lớn của độ phân tán\" → nhân tố ngẫu nhiên.\n- Phương án 2: lô sẽ không bao giờ nhập lại y hệt, không tái lập được, nên \"chọn lô tốt nhất\" không có ý nghĩa. Đây là bẫy lớn nhất.\n- Phương án 3: mình không chỉ định được mức của lô.\n- Phương án 4: nhân tố chỉ định là những thứ chỉ định được mức và có tính tái lập như thiết bị, chủng loại (mẫu máy), môi trường sử dụng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-658"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "同じ組立ラインで 3 機種（P・Q・R）のアンテナを作っている。はんだごて温度 A（3 水準）の最適条件が機種によって変わるかどうかを調べるため、機種も因子として取り上げた。機種は顧客の注文で決まり、こちらで選ぶことはない。機種はどの因子にあたるか。",
+      "choices": [
+        "制御因子",
+        "ブロック因子",
+        "誤差因子",
+        "標示因子"
+      ],
+      "answer": 3,
+      "explanation": "④が正しい。機種（品種）は水準を指定でき再現性もあるが、生産の場でこちらが最適な機種を選ぶことはできない（その機種ばかり作るわけにはいかない）。制御因子 A との交互作用（機種ごとの最適条件）を知るために取り上げる → 標示因子（例：装置・品種・使用環境・試験条件）。\n- ①制御因子は指定も選択もでき、最適水準を採用する因子（ここでは温度 A）。\n- ②ブロック因子は、日・ロットなど誤差から差を除くための因子で、制御因子との交互作用はないと仮定する。機種ごとの最適条件には興味があるので違う。\n- ③誤差因子は指定も選択もできないばらつきの原因（使用条件の違いなど）。機種は注文ではっきり指定されている。",
+      "explanation_vi": "Đề bài: Cùng một dây chuyền lắp ráp làm ăng-ten của 3 mẫu máy (P, Q, R). Để khảo sát xem điều kiện tối ưu của nhiệt độ mỏ hàn A (3 mức) có thay đổi theo mẫu máy hay không, mẫu máy cũng được đưa vào làm nhân tố. Mẫu máy do đơn hàng của khách quyết định, phía mình không chọn. Mẫu máy thuộc loại nhân tố nào? Giải thích: Phương án 4 đúng. Mẫu máy (chủng loại) chỉ định được mức và có tính tái lập, nhưng ở nơi sản xuất mình không thể chọn mẫu máy tối ưu (không thể chỉ làm mẫu đó). Được đưa vào để biết tương tác với nhân tố điều khiển A (điều kiện tối ưu theo từng mẫu máy) → nhân tố chỉ định (ví dụ: thiết bị, chủng loại, môi trường sử dụng, điều kiện thử).\n- Phương án 1: nhân tố điều khiển là nhân tố chỉ định và chọn được, áp dụng mức tối ưu (ở đây là nhiệt độ A).\n- Phương án 2: nhân tố khối là nhân tố như ngày, lô để loại chênh lệch khỏi sai số, giả định không có tương tác với nhân tố điều khiển. Ở đây có quan tâm đến điều kiện tối ưu theo mẫu máy nên không phải.\n- Phương án 3: nhân tố nhiễu là nguyên nhân phân tán không chỉ định cũng không chọn được (sự khác nhau về điều kiện sử dụng...). Mẫu máy được đơn hàng chỉ định rõ ràng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-659"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「同軸ケーブルの押出し条件 A を比べる実験を 4 日に分けて行い、毎日 A の全水準を 1 回ずつ行った。このとき日は（①）因子であり、日の効果そのものには興味はなく、日による差を誤差から分けるために取り上げるので、フィッシャーの3原則の（②）にあたる。日は再現できないので、ふつう（③）因子として扱う。」",
+      "choices": [
+        "① 制御　② 無作為化　③ 母数",
+        "① 標示　② 反復　③ 変量",
+        "① ブロック　② 局所管理　③ 変量",
+        "① ブロック　② 無作為化　③ 母数"
+      ],
+      "answer": 2,
+      "explanation": "③が正しい。日ごとに全水準 → 日がブロック（①ブロック）、ブロックの中で比べる → ②局所管理、日は再現できない → ③変量因子。\n- ④：「無作為化」は順序をランダムにすること。日ごとにかたまりを作るのは局所管理。日は再現できないので母数因子でもない。\n- ①②：日は最適水準を選ぶ制御因子でも、装置・品種・使用環境のような標示因子でもない。",
+      "explanation_vi": "Đề bài: Tổ hợp nào sau đây đúng cho các chỗ trống trong câu?\n\n\"Thí nghiệm so sánh điều kiện đùn A của cáp đồng trục được chia làm 4 ngày, mỗi ngày làm mọi mức của A mỗi mức 1 lần. Khi đó ngày là nhân tố (1); không quan tâm đến bản thân hiệu quả của ngày mà đưa vào để tách chênh lệch theo ngày khỏi sai số, nên tương ứng với (2) trong 3 nguyên tắc Fisher. Vì ngày không tái lập được nên thường xử lý như nhân tố (3).\" Giải thích: Phương án 3 đúng. Mỗi ngày làm mọi mức → ngày là khối ((1) khối), so sánh bên trong khối → (2) kiểm soát cục bộ, ngày không tái lập được → (3) nhân tố ngẫu nhiên.\n- Phương án 4: \"ngẫu nhiên hóa\" là làm thứ tự ngẫu nhiên. Tạo khối theo ngày là kiểm soát cục bộ. Ngày không tái lập được nên cũng không phải nhân tố cố định.\n- Phương án 1, 2: ngày không phải nhân tố điều khiển để chọn mức tối ưu, cũng không phải nhân tố chỉ định như thiết bị, chủng loại, môi trường sử dụng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-660"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "はんだ温度 A を 3 水準、各 2 回、2 日間で計 6 回の実験を行う。実験の計画として、A の効果と日の効果が交絡しているものはどれか。",
+      "choices": [
+        "1 日目：A₁ A₁ A₂、2 日目：A₂ A₃ A₃",
+        "1 日目：A₂ A₃ A₁、2 日目：A₃ A₁ A₂（日の中は乱数で順序を決めた）",
+        "1 日目：A₃ A₁ A₂、2 日目：A₁ A₂ A₃（日の中は乱数で順序を決めた）",
+        "6 回をすべて 1 日の中で、乱数で順序を決めて行った"
+      ],
+      "answer": 0,
+      "explanation": "①が正しい（交絡している）。A₁ は 1 日目だけ、A₃ は 2 日目だけ → A₃ と A₁ の差に日の差がそのまま入り、分けられない。\n- ②③：どの水準も各日に 1 回ずつ → 日の効果は全水準に同じだけ入り、差をとると消える（局所管理 ＋ 無作為化）。\n- ④：1 日の中で完全無作為化しているので日との交絡は起きない。\n記号：A₁・A₂・A₃：因子 A の水準",
+      "explanation_vi": "Đề bài: Nhiệt độ hàn A lấy 3 mức, mỗi mức 2 lần, làm tổng 6 lần trong 2 ngày. Kế hoạch thí nghiệm nào có hiệu quả của A và hiệu quả của ngày bị lẫn lộn? Giải thích: Phương án 1 đúng (bị lẫn lộn). A₁ chỉ ở ngày 1, A₃ chỉ ở ngày 2 → chênh lệch theo ngày đi thẳng vào hiệu A₃ − A₁, không tách được.\n- Phương án 2, 3: mức nào cũng có mỗi ngày 1 lần → hiệu quả ngày đi vào mọi mức như nhau, lấy hiệu thì biến mất (kiểm soát cục bộ + ngẫu nhiên hóa).\n- Phương án 4: ngẫu nhiên hóa hoàn toàn trong 1 ngày nên không xảy ra lẫn lộn với ngày.\nKý hiệu: A₁, A₂, A₃: các mức của nhân tố A",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-661"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "圧着ハンドの新しい治具 A₂ と従来の治具 A₁ を、端子の引張強さで比べる。1 日目に A₁ を 4 回、2 日目に A₂ を 4 回行った。本当の治具の効果は「A₂ は A₁ より 1.0 N 強い」、また 2 日目は湿度のため全体が 2.5 N 高く出るとする（誤差は 0 と考える）。\nこの計画で得られる「A₂ の平均 − A₁ の平均」と、毎日 A₁・A₂ を 2 回ずつ行う計画に変えた場合の「A₂ の平均 − A₁ の平均」の組合せとして正しいものはどれか。",
+      "choices": [
+        "1.0 N と 1.0 N",
+        "2.5 N と 1.0 N",
+        "3.5 N と 2.5 N",
+        "3.5 N と 1.0 N"
+      ],
+      "answer": 3,
+      "explanation": "④が正しい。\n> まとめた計画：A₂ の平均 − A₁ の平均 ＝ 1.0 ＋ 2.5 ＝ 3.5 N（日の効果が交絡）\n> 毎日 2 回ずつ：A₁ も A₂ も 2 日目を半分含む → どちらも ＋1.25 → 差 ＝ 1.0 N\n- ①：まとめた計画でも日の効果が消えると考えた誤り。\n- ②：日の効果 2.5 だけを答えた誤り（治具の効果も入っている）。\n- ③：毎日 2 回ずつにしても日の効果が残ると考えた誤り。\n> 1 + 2.5 = → 3.5",
+      "explanation_vi": "Đề bài: So sánh đồ gá mới A₂ và đồ gá cũ A₁ của tay bấm cos theo độ bền kéo của đầu cốt. Đã làm ngày 1 A₁ 4 lần, ngày 2 A₂ 4 lần. Giả sử hiệu quả thật của đồ gá là \"A₂ mạnh hơn A₁ 1.0 N\", và ngày 2 do độ ẩm nên toàn bộ ra cao hơn 2.5 N (coi sai số bằng 0).\nTổ hợp nào đúng cho \"trung bình A₂ − trung bình A₁\" thu được với kế hoạch này, và \"trung bình A₂ − trung bình A₁\" khi đổi sang kế hoạch mỗi ngày làm A₁, A₂ mỗi loại 2 lần? Giải thích: Phương án 4 đúng.\n> Kế hoạch làm gộp: trung bình A₂ − trung bình A₁ = 1.0 + 2.5 = 3.5 N (hiệu quả ngày bị lẫn lộn)\n> Mỗi ngày 2 lần: cả A₁ và A₂ đều có một nửa ở ngày 2 → đều +1.25 → hiệu = 1.0 N\n- Phương án 1: nghĩ rằng kế hoạch làm gộp cũng làm mất hiệu quả ngày.\n- Phương án 2: chỉ trả lời hiệu quả ngày 2.5 (thực ra còn hiệu quả đồ gá).\n- Phương án 3: nghĩ rằng mỗi ngày 2 lần thì hiệu quả ngày vẫn còn.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-662"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "因子の種類に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "作業者は、どのような実験でも変量因子として扱わなければならない。",
+        "母数因子は、水準を指定・再現でき、各水準の母平均を推定することが目的である。",
+        "変量因子は、水準を多くの中から無作為に選んだもので、水準間のばらつきの大きさを知ることが目的である。",
+        "ブロック因子は、局所管理のために取り上げる因子であり、その効果そのものには興味がない。"
+      ],
+      "answer": 0,
+      "explanation": "①が誤り。決まった 3 人の作業者を比べて、だれのやり方がよいかを知りたいなら母数因子。多くの作業者からランダムに選び、作業者によるばらつきの大きさを知りたいなら変量因子。分類は水準の選び方と目的で決まる。\n- ②③④は正しい定義。",
+      "explanation_vi": "Đề bài: Phát biểu nào về các loại nhân tố là sai? Giải thích: Phương án 1 sai. Nếu so sánh 3 người thao tác cố định để biết cách làm của ai tốt thì là nhân tố cố định. Nếu chọn ngẫu nhiên từ nhiều người thao tác và muốn biết độ lớn của độ phân tán theo người thì là nhân tố ngẫu nhiên. Phân loại được quyết định bởi cách chọn mức và mục đích.\n- Phương án 2, 3, 4 là định nghĩa đúng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-663"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "交絡に関する記述として、正しいものはどれか。",
+      "choices": [
+        "交絡とは、因子 A の効果が因子 B の水準によって変わることである。",
+        "実験を水準の順にまとめて行うと、作業が楽になり、交絡も防ぐことができる。",
+        "交絡していても、分散分析を行えば 2 つの効果を必ず分けて求めることができる。",
+        "交絡とは、2 つ以上の効果が混ざり合って、分けて評価できない状態のことである。"
+      ],
+      "answer": 3,
+      "explanation": "④が正しい。\n- ①は交互作用の説明（いちばんのわな。名前が似ている）。\n- ②：水準の順にまとめると、時間・日の効果と因子の効果が交絡する。\n- ③：交絡した効果は、解析では分けられない。だから計画の段階で防ぐ。",
+      "explanation_vi": "Đề bài: Phát biểu nào về lẫn lộn hiệu quả là đúng? Giải thích: Phương án 4 đúng.\n- Phương án 1 là giải thích của tương tác (bẫy lớn nhất vì tên gần giống).\n- Phương án 2: làm gộp theo thứ tự mức thì hiệu quả của thời gian, ngày bị lẫn lộn với hiệu quả của nhân tố.\n- Phương án 3: hiệu quả đã bị lẫn lộn thì phân tích cũng không tách được. Vì vậy phải ngăn ngay từ giai đoạn lập kế hoạch.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-664"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "PCB のはんだ接合強度を上げるため、次の実験を計画した。\n- 因子 A：はんだごて温度（340・360・380℃）。どの温度でも設定でき、最適な温度を決めたい。\n- 因子 B：はんだ線のロット。倉庫にある多数のロットからランダムに 3 ロット選んだ。ロットによる強度のばらつきの大きさを知りたい。\n- 因子 C：実験日（3 日間）。毎日 A と B のすべての組合せを 1 回ずつ行い、日の中では乱数で順序を決める。日の効果そのものには興味がない。\n因子 A・B・C の分類の組合せとして、最も適切なものはどれか。",
+      "choices": [
+        "A 制御因子（母数）　B 母数因子　C 制御因子",
+        "A 制御因子（母数）　B 変量因子　C ブロック因子",
+        "A 変量因子　B 変量因子　C 標示因子",
+        "A 標示因子　B 制御因子　C ブロック因子"
+      ],
+      "answer": 1,
+      "explanation": "②が正しい。\n- A：設定でき最適値を決めたい → 制御因子（母数因子）。\n- B：多数からランダムに選び、ばらつきを知りたい → 変量因子。\n- C：毎日すべての組合せを行い、日の効果には興味がない → ブロック因子（局所管理）。\n- ①：B を母数因子、C を制御因子とした誤り（日は選べない）。\n- ③：A は温度を指定できるので変量因子ではない。C は装置・品種・使用環境のように指定でき再現できるものではないので、標示因子ではない。\n- ④：A は最適水準を選んで採用できるので標示因子ではない。",
+      "explanation_vi": "Đề bài: Để tăng độ bền mối hàn PCB, đã lập kế hoạch thí nghiệm sau.\n- Nhân tố A: nhiệt độ mỏ hàn (340, 360, 380°C). Nhiệt độ nào cũng đặt được, muốn quyết định nhiệt độ tối ưu.\n- Nhân tố B: lô dây hàn. Chọn ngẫu nhiên 3 lô từ rất nhiều lô trong kho. Muốn biết độ lớn của độ phân tán độ bền theo lô.\n- Nhân tố C: ngày thí nghiệm (3 ngày). Mỗi ngày làm mọi tổ hợp của A và B mỗi tổ hợp 1 lần, thứ tự trong ngày quyết định bằng số ngẫu nhiên. Không quan tâm đến bản thân hiệu quả của ngày.\nTổ hợp phân loại nhân tố A, B, C nào thích hợp nhất? Giải thích: Phương án 2 đúng.\n- A: đặt được và muốn quyết định giá trị tối ưu → nhân tố điều khiển (nhân tố cố định).\n- B: chọn ngẫu nhiên từ rất nhiều, muốn biết độ phân tán → nhân tố ngẫu nhiên.\n- C: mỗi ngày làm mọi tổ hợp, không quan tâm hiệu quả ngày → nhân tố khối (kiểm soát cục bộ).\n- Phương án 1: sai vì coi B là nhân tố cố định, C là nhân tố điều khiển (ngày không chọn được).\n- Phương án 3: A chỉ định được nhiệt độ nên không phải nhân tố ngẫu nhiên. C không phải thứ chỉ định và tái lập được như thiết bị, chủng loại, môi trường sử dụng, nên không phải nhân tố chỉ định.\n- Phương án 4: A chọn được mức tối ưu để áp dụng nên không phải nhân tố chỉ định.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-665"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "一元配置実験の分散分析で、全データの合計を T、全データ数を N とするとき、T² / N を何というか。",
+      "choices": [
+        "総平方和",
+        "誤差分散",
+        "修正項",
+        "分散比"
+      ],
+      "answer": 2,
+      "explanation": "③が正しい。修正項 CT ＝ T² / N。Σx² から CT を引くと総平均からのずれの2乗和（総平方和 S_T）になる。\n- ①総平方和は S_T ＝ ΣΣx² − CT で、CT そのものではない（いちばん迷いやすい）。\n- ②誤差分散は V_E ＝ S_E / φ_E。\n- ④分散比は F₀ ＝ V_A / V_E。",
+      "explanation_vi": "Đề bài: Trong phân tích phương sai của thí nghiệm một nhân tố, gọi tổng toàn bộ dữ liệu là T, tổng số dữ liệu là N. T² / N gọi là gì? Giải thích: Phương án 3 đúng. Số hạng hiệu chỉnh CT = T² / N. Lấy Σx² trừ CT thì được tổng bình phương độ lệch so với trung bình chung (tổng bình phương toàn bộ S_T).\n- Phương án 1: tổng bình phương toàn bộ là S_T = ΣΣx² − CT, không phải bản thân CT (dễ nhầm nhất).\n- Phương án 2: phương sai sai số là V_E = S_E / φ_E.\n- Phương án 4: tỷ số phương sai là F₀ = V_A / V_E.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-666"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "インダクタを 4 社のサプライヤーから購入している（4 社は取引先として決まっている）。各社から 6 個ずつ取り、インダクタンスを測った。「サプライヤーによってインダクタンスの母平均にちがいがあるか」を調べる方法として、最も適切なものはどれか。",
+      "choices": [
+        "2 社ずつ組にして、2つの母平均の差の t 検定を 6 回行う",
+        "一元配置の分散分析を行い、F₀ ＝ V_A / V_E を F(3, 20; 0.05) と比べる",
+        "4 社の分散の比 F₀ ＝ V_最大 / V_最小 を F 表と比べる",
+        "4 社のデータで分割表を作り χ² 検定を行う"
+      ],
+      "answer": 1,
+      "explanation": "②が正しい。「3つ以上の水準」の「母平均の差」→ 一元配置の分散分析。a ＝ 4、r ＝ 6、N ＝ 24 → φ_A ＝ 3、φ_E ＝ 24 − 4 ＝ 20。\n- ①t 検定を何回もくり返すと、全体として第1種の誤り（差がないのに有意とする誤り）が大きくなる（いちばん迷いやすい）。\n- ③は分散（ばらつき）のちがいを見る方法で、平均の比較ではない。\n- ④χ² 検定は良品・不適合品のような分類した数のデータに使う。\n- 記号：φ_A：因子 A の自由度（a − 1）、φ_E：誤差の自由度（N − a）、a：水準数、r：繰返し数、N：全データ数、V_A・V_E：A・誤差の分散",
+      "explanation_vi": "Đề bài: Công ty mua cuộn cảm từ 4 nhà cung cấp (4 công ty là đối tác cố định). Lấy mỗi công ty 6 chiếc và đo độ tự cảm. Phương pháp nào thích hợp nhất để khảo sát \"trung bình tổng thể của độ tự cảm có khác nhau theo nhà cung cấp không\"? Giải thích: Phương án 2 đúng. \"Từ 3 mức trở lên\", \"hiệu trung bình tổng thể\" → phân tích phương sai một nhân tố. a = 4, r = 6, N = 24 → φ_A = 3, φ_E = 24 − 4 = 20.\n- Phương án 1: lặp lại kiểm định t nhiều lần thì tính chung sai lầm loại 1 (sai lầm kết luận có ý nghĩa khi thực ra không khác nhau) sẽ lớn lên (dễ nhầm nhất).\n- Phương án 3: là phương pháp xem khác nhau về phương sai (độ phân tán), không phải so sánh trung bình.\n- Phương án 4: kiểm định χ² dùng cho dữ liệu đếm đã phân loại như hàng tốt, hàng không phù hợp.\n- Ký hiệu: φ_A: bậc tự do của nhân tố A (a − 1), φ_E: bậc tự do sai số (N − a), a: số mức, r: số lần lặp, N: tổng số dữ liệu, V_A, V_E: phương sai của A, của sai số",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-667"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「因子 A を a 水準とり、各水準で r 回ずつ実験した一元配置実験では、S_T ＝ S_A ＋ S_E と分解できる。自由度は φ_A ＝（①）、φ_E ＝（②）であり、F₀ ＝（③）を F(φ_A, φ_E; 0.05) と比べる。」",
+      "choices": [
+        "① a　② a(r − 1)　③ S_A / S_E",
+        "① a − 1　② ar − 1　③ V_A / V_E",
+        "① a − 1　② a(r − 1)　③ V_A / V_E",
+        "① a − 1　② a(r − 1)　③ V_E / V_A"
+      ],
+      "answer": 2,
+      "explanation": "③が正しい。φ_A ＝ a − 1、φ_E ＝ a(r − 1)（＝ N − a、N ＝ ar）、F₀ ＝ V_A / V_E（V：分散 ＝ 平方和 ÷ 自由度）。\n- ①F₀ を平方和のまま S_A / S_E とするのは典型的なまちがい。\n- ②ar − 1 は φ_T（総自由度）。\n- ④分子と分母が逆。水準間の分散 V_A が分子。\n- 記号：φ：自由度、a：水準数、r：繰返し数、S_A・S_E：A・誤差の平方和",
+      "explanation_vi": "Đề bài: Tổ hợp nào sau đây đúng cho các chỗ trống trong câu?\n\n\"Trong thí nghiệm một nhân tố lấy nhân tố A a mức, mỗi mức thí nghiệm r lần, có thể phân tách S_T = S_A + S_E. Bậc tự do là φ_A = (1), φ_E = (2), và so sánh F₀ = (3) với F(φ_A, φ_E; 0.05).\" Giải thích: Phương án 3 đúng. φ_A = a − 1, φ_E = a(r − 1) (= N − a, N = ar), F₀ = V_A / V_E (V: phương sai = tổng bình phương ÷ bậc tự do).\n- Phương án 1: để F₀ là tỷ số tổng bình phương S_A / S_E là lỗi điển hình.\n- Phương án 2: ar − 1 là φ_T (bậc tự do toàn bộ).\n- Phương án 4: tử số và mẫu số bị ngược. Phương sai giữa các mức V_A là tử số.\n- Ký hiệu: φ: bậc tự do, a: số mức, r: số lần lặp, S_A, S_E: tổng bình phương của A, của sai số",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-668"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "コネクタの圧着高さ A を 4 水準とり、各水準 3 回ずつ（計 12 回）ランダムな順序で引張強さ（変換済み）を測った。各水準の合計は T₁ ＝ 39、T₂ ＝ 48、T₃ ＝ 36、T₄ ＝ 45、全データの2乗の和は ΣΣx² ＝ 2390 であった。S_A と S_E の組合せとして正しいものはどれか。",
+      "choices": [
+        "S_A ＝ 30.0、S_E ＝ 8.0",
+        "S_A ＝ 38.0、S_E ＝ 30.0",
+        "S_A ＝ 30.0、S_E ＝ 38.0",
+        "S_A ＝ 7146、S_E ＝ 4756"
+      ],
+      "answer": 0,
+      "explanation": "①が正しい。T：総合計、N：全データ数、CT：修正項、T_i：水準 i の合計、r：繰返し数。\n- T ＝ 39 ＋ 48 ＋ 36 ＋ 45 ＝ 168、CT ＝ 168² / 12 ＝ 2352\n- S_T ＝ 2390 − 2352 ＝ 38\n- S_A ＝ (39² ＋ 48² ＋ 36² ＋ 45²) / 3 − 2352 ＝ 7146 / 3 − 2352 ＝ 2382 − 2352 ＝ 30\n- S_E ＝ 38 − 30 ＝ 8\n- ②は S_T を S_A と取りちがえた組合せ。③は S_T を S_E と取りちがえた。④は r で割らず CT も引いていない値。",
+      "explanation_vi": "Đề bài: Chiều cao bấm cos A của connector lấy 4 mức, mỗi mức 3 lần (tổng 12 lần), đo độ bền kéo (đã biến đổi) theo thứ tự ngẫu nhiên. Tổng mỗi mức là T₁ = 39, T₂ = 48, T₃ = 36, T₄ = 45, tổng bình phương của toàn bộ dữ liệu là ΣΣx² = 2390. Tổ hợp S_A và S_E nào đúng? Giải thích: Phương án 1 đúng. T: tổng chung, N: tổng số dữ liệu, CT: số hạng hiệu chỉnh, T_i: tổng mức i, r: số lần lặp.\n- T = 39 + 48 + 36 + 45 = 168, CT = 168² / 12 = 2352\n- S_T = 2390 − 2352 = 38\n- S_A = (39² + 48² + 36² + 45²) / 3 − 2352 = 7146 / 3 − 2352 = 2382 − 2352 = 30\n- S_E = 38 − 30 = 8\n- Phương án 2 là nhầm S_T thành S_A. Phương án 3 là nhầm S_T thành S_E. Phương án 4 là giá trị không chia r và cũng không trừ CT.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-669"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "因子 A を 4 水準、各 4 回（N ＝ 16）とした一元配置実験で、S_A ＝ 24.0、S_E ＝ 36.0 を得た。F₀ と有意水準 5％ での判定の組合せとして正しいものはどれか。ただし F(3, 12; 0.05) ＝ 3.49 とする。",
+      "choices": [
+        "F₀ ＝ 0.67、有意でない",
+        "F₀ ＝ 2.67、有意でない",
+        "F₀ ＝ 2.67、有意である",
+        "F₀ ＝ 3.33、有意でない"
+      ],
+      "answer": 1,
+      "explanation": "②が正しい。φ（自由度）：φ_A ＝ 4 − 1 ＝ 3、φ_E ＝ 16 − 4 ＝ 12。V（分散）：V_A ＝ 24.0 / 3 ＝ 8.0、V_E ＝ 36.0 / 12 ＝ 3.0。F₀ ＝ 8.0 / 3.0 ＝ 2.67 ＜ 3.49 → 有意でない（差があるとはいえない）。\n- ①0.67 は平方和のまま 24 / 36 とした値。\n- ③F₀ ＜ 3.49 なので有意ではない。\n- ④3.33 は φ_E を N − 1 ＝ 15 とした値（V_E ＝ 2.4）。",
+      "explanation_vi": "Đề bài: Trong thí nghiệm một nhân tố với nhân tố A 4 mức, mỗi mức 4 lần (N = 16), thu được S_A = 24.0, S_E = 36.0. Tổ hợp F₀ và kết luận ở mức ý nghĩa 5% nào đúng? Cho F(3, 12; 0.05) = 3.49. Giải thích: Phương án 2 đúng. φ (bậc tự do): φ_A = 4 − 1 = 3, φ_E = 16 − 4 = 12. V (phương sai): V_A = 24.0 / 3 = 8.0, V_E = 36.0 / 12 = 3.0. F₀ = 8.0 / 3.0 = 2.67 < 3.49 → không có ý nghĩa (không thể nói là có khác nhau).\n- Phương án 1: 0.67 là giá trị để nguyên tổng bình phương 24 / 36.\n- Phương án 3: F₀ < 3.49 nên không có ý nghĩa.\n- Phương án 4: 3.33 là giá trị khi lấy φ_E = N − 1 = 15 (V_E = 2.4).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-670"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "一元配置実験（a ＝ 3、r ＝ 5）の分散分析で F₀ ＝ 4.10 を得た。有意水準 5％ で判定するとき、比べる F 表の値として正しいものはどれか。",
+      "choices": [
+        "F(2, 12; 0.025)（両側なので 0.05 の半分）",
+        "F(12, 2; 0.05)",
+        "F(2, 14; 0.05)",
+        "F(2, 12; 0.05)"
+      ],
+      "answer": 3,
+      "explanation": "④が正しい。φ_A ＝ 3 − 1 ＝ 2（分子）、φ_E ＝ 3 × (5 − 1) ＝ 12（分母）。分散分析の F 検定は上側だけを見る片側検定なので F(2, 12; 0.05) ＝ 3.89 と比べ、4.10 ≧ 3.89 → 有意。\n- ①両側にするのは2つの母分散の比の検定（どちらが大きいか決めていないとき）。分散分析では差があると F₀ が大きくなる方向にしか外れないので上側だけ（いちばん迷いやすい）。\n- ②分子と分母の自由度が逆。\n- ③14 は φ_T（N − 1）。\n- 記号：φ_A：因子 A の自由度（分子）、φ_E：誤差の自由度（分母）、φ_T：総自由度、F₀：分散比",
+      "explanation_vi": "Đề bài: Trong phân tích phương sai của thí nghiệm một nhân tố (a = 3, r = 5) thu được F₀ = 4.10. Khi phán đoán ở mức ý nghĩa 5%, giá trị bảng F dùng để so sánh nào là đúng? Giải thích: Phương án 4 đúng. φ_A = 3 − 1 = 2 (tử số), φ_E = 3 × (5 − 1) = 12 (mẫu số). Kiểm định F trong phân tích phương sai là kiểm định một phía chỉ xét phía trên, nên so sánh với F(2, 12; 0.05) = 3.89; 4.10 ≥ 3.89 → có ý nghĩa.\n- Phương án 1: dùng hai phía là kiểm định tỷ số 2 phương sai tổng thể (khi chưa quyết định cái nào lớn hơn). Trong phân tích phương sai, khi có khác nhau F₀ chỉ lệch theo hướng lớn lên, nên chỉ xét phía trên (dễ nhầm nhất).\n- Phương án 2: bậc tự do tử số và mẫu số bị ngược.\n- Phương án 3: 14 là φ_T (N − 1).\n- Ký hiệu: φ_A: bậc tự do của nhân tố A (tử số), φ_E: bậc tự do sai số (mẫu số), φ_T: bậc tự do toàn bộ, F₀: tỷ số phương sai",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-671"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "一元配置実験の分散分析に関する記述として、正しいものはどれか。",
+      "choices": [
+        "F₀ が有意になれば、すべての水準の母平均がたがいに異なるといえる",
+        "誤差は互いに独立で正規分布に従い、どの水準でも分散が等しいことを前提としている",
+        "実験の順序は、水準ごとにまとめて行うほうが誤差が小さくなるのでよい",
+        "V_E は因子 A の効果の大きさを表す"
+      ],
+      "answer": 1,
+      "explanation": "②が正しい。構造式 x_ij ＝ μ ＋ a_i ＋ ε_ij の誤差 ε_ij は、独立・正規分布・等分散（平均 0、分散 σ²）を前提とする。\n- ①有意になっても「少なくとも1つの水準がちがう」まで。どの水準がちがうかは推定で見る（いちばん迷いやすい）。\n- ③水準ごとにまとめると時間の影響と交絡する。一元配置は完全無作為化。\n- ④V_E は誤差分散 σ² の推定値。A の効果は V_A に表れる。\n- 記号：x_ij：水準 A_i の j 番目のデータ、μ：全体の母平均、a_i：水準 A_i の効果、ε_ij：誤差、σ²：誤差分散、V_A・V_E：A・誤差の分散",
+      "explanation_vi": "Đề bài: Phát biểu nào về phân tích phương sai của thí nghiệm một nhân tố là đúng? Giải thích: Phương án 2 đúng. Sai số ε_ij trong phương trình cấu trúc x_ij = μ + a_i + ε_ij được giả thiết là độc lập, phân phối chuẩn, đồng phương sai (trung bình 0, phương sai σ²).\n- Phương án 1: dù có ý nghĩa cũng chỉ đến mức \"ít nhất 1 mức khác\". Mức nào khác thì xem bằng ước lượng (dễ nhầm nhất).\n- Phương án 3: làm gộp theo mức thì bị lẫn lộn với ảnh hưởng của thời gian. Thí nghiệm một nhân tố là ngẫu nhiên hóa hoàn toàn.\n- Phương án 4: V_E là giá trị ước lượng của phương sai sai số σ². Hiệu quả của A thể hiện ở V_A.\n- Ký hiệu: x_ij: dữ liệu thứ j của mức A_i, μ: trung bình tổng thể chung, a_i: hiệu quả của mức A_i, ε_ij: sai số, σ²: phương sai sai số, V_A, V_E: phương sai của A, của sai số",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-672"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "次の一元配置実験の分散分析表の空欄①②と F₀ の組合せとして正しいものはどれか。\n\n- 要因 A：S ＝ 45.0、φ ＝（①）、V ＝（②）、F₀ ＝（③）\n- 要因 E：S ＝ 30.0、φ ＝ 15、V ＝ 2.0\n- 計 T：S ＝ 75.0、φ ＝ 19",
+      "choices": [
+        "① 4　② 11.25　③ 5.63",
+        "① 5　② 9.00　③ 4.50",
+        "① 4　② 11.25　③ 1.50",
+        "① 19　② 2.37　③ 1.18"
+      ],
+      "answer": 0,
+      "explanation": "①が正しい。φ（自由度）：φ_A ＝ φ_T − φ_E ＝ 19 − 15 ＝ 4（水準数 a ＝ 5）。V（分散）：V_A ＝ 45.0 / 4 ＝ 11.25。F₀ ＝ V_A / V_E ＝ 11.25 / 2.0 ＝ 5.63。\n- ②φ_A を水準数 a ＝ 5 とした。φ_A ＝ a − 1。\n- ③F₀ を S_A / S_E ＝ 1.50 とした。\n- ④φ_T をそのまま使った。",
+      "explanation_vi": "Đề bài: Tổ hợp nào đúng cho các ô trống (1), (2) và F₀ (3) của bảng phân tích phương sai thí nghiệm một nhân tố sau?\n\n- Yếu tố A: S = 45.0, φ = (1), V = (2), F₀ = (3)\n- Yếu tố E: S = 30.0, φ = 15, V = 2.0\n- Tổng T: S = 75.0, φ = 19 Giải thích: Phương án 1 đúng. φ (bậc tự do): φ_A = φ_T − φ_E = 19 − 15 = 4 (số mức a = 5). V (phương sai): V_A = 45.0 / 4 = 11.25. F₀ = V_A / V_E = 11.25 / 2.0 = 5.63.\n- Phương án 2: lấy φ_A bằng số mức a = 5. Đúng ra φ_A = a − 1.\n- Phương án 3: lấy F₀ là S_A / S_E = 1.50.\n- Phương án 4: dùng nguyên φ_T.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-673"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "一元配置実験の平方和と自由度に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "S_A は、各水準の平均と総平均とのずれの2乗に繰返し数 r をかけて合計したものである",
+        "S_E は、各データとその水準の平均とのずれの2乗を全データについて合計したものである",
+        "φ_T ＝ φ_A ＋ φ_E が成り立つ",
+        "各水準の繰返し数 r を増やすと φ_A が大きくなる"
+      ],
+      "answer": 3,
+      "explanation": "④が誤り。φ_A ＝ a − 1 は水準数 a だけで決まり、r を増やしても変わらない。r を増やして大きくなるのは φ_E ＝ a(r − 1)（誤差の自由度が増え、F 表の値が小さくなって差を見つけやすくなる）。\n- ①S_A ＝ Σ r × (x̄_i − x̿)²（x̄_i：水準の平均、x̿：総平均）で正しい。\n- ②S_E ＝ ΣΣ(x_ij − x̄_i)² で正しい。\n- ③(a − 1) ＋ (N − a) ＝ N − 1 で正しい。\n- 記号：φ_A・φ_E・φ_T：A・誤差・総の自由度、a：水準数、N：全データ数、S_A・S_E：A・誤差の平方和",
+      "explanation_vi": "Đề bài: Phát biểu nào về tổng bình phương và bậc tự do của thí nghiệm một nhân tố là sai? Giải thích: Phương án 4 sai. φ_A = a − 1 chỉ phụ thuộc số mức a, tăng r cũng không đổi. Cái tăng khi tăng r là φ_E = a(r − 1) (bậc tự do sai số tăng, giá trị bảng F nhỏ đi, dễ phát hiện khác nhau hơn).\n- Phương án 1: S_A = Σ r × (x̄_i − x̿)² (x̄_i: trung bình mức, x̿: trung bình chung), đúng.\n- Phương án 2: S_E = ΣΣ(x_ij − x̄_i)², đúng.\n- Phương án 3: (a − 1) + (N − a) = N − 1, đúng.\n- Ký hiệu: φ_A, φ_E, φ_T: bậc tự do của A, sai số, toàn bộ, a: số mức, N: tổng số dữ liệu, S_A, S_E: tổng bình phương của A, của sai số",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-674"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "（発展）アンテナ素子のめっき工程で、めっき液の条件 A を 4 水準（A₁〜A₄）とり、各水準 4 個ずつ、計 16 個を完全にランダムな順序でめっきして、めっき厚さ x（μm）を測った。計算を楽にするため u ＝ (x − 5.00) × 10 と変換し、次の値を得た。\n\n> u の水準ごとの合計：T₁ ＝ 12　T₂ ＝ 21　T₃ ＝ 8　T₄ ＝ 15　Σu² ＝ 226\n\n元のデータ x で分散分析をしたときの F₀ と、有意水準 5％ での判定の組合せとして正しいものはどれか。ただし F(3, 12; 0.05) ＝ 3.49 とする。",
+      "choices": [
+        "F₀ ＝ 0.12、有意でない",
+        "F₀ ＝ 3.0、有意でない",
+        "F₀ ＝ 12.0、有意である",
+        "F₀ ＝ 1200、有意である"
+      ],
+      "answer": 2,
+      "explanation": "③が正しい。変換データ u で計算する：T：u の総合計、CT：修正項。\n- T ＝ 12 ＋ 21 ＋ 8 ＋ 15 ＝ 56、CT ＝ 56² / 16 ＝ 196\n- S_T(u) ＝ 226 − 196 ＝ 30、S_A(u) ＝ (12² ＋ 21² ＋ 8² ＋ 15²) / 4 − 196 ＝ 874 / 4 − 196 ＝ 22.5、S_E(u) ＝ 7.5\n- V_A ＝ 22.5 / 3 ＝ 7.5、V_E ＝ 7.5 / 12 ＝ 0.625、F₀ ＝ 12.0 ≧ 3.49 → 有意\n- x ＝ 5.00 ＋ u / 10 なので、元のデータの平方和は u の平方和の (1/10)² 倍（S_A(x) ＝ 0.225、S_E(x) ＝ 0.075）。分子と分母が同じ倍率で変わるので F₀ は変換しても変わらない。\n- ①は (1/10)² 倍を F₀ にもかけてしまった値。②は S_A / S_E ＝ 3.0（平方和のままの比）。④は 100 倍をかけた値。",
+      "explanation_vi": "Đề bài: (Nâng cao) Ở công đoạn mạ phần tử ăng-ten, điều kiện dung dịch mạ A lấy 4 mức (A₁ ~ A₄), mỗi mức 4 chiếc, tổng 16 chiếc được mạ theo thứ tự hoàn toàn ngẫu nhiên, đo độ dày mạ x (µm). Để tính cho dễ, biến đổi u = (x − 5.00) × 10 và được các giá trị sau.\n\n> Tổng u theo từng mức: T₁ = 12    T₂ = 21    T₃ = 8    T₄ = 15    Σu² = 226\n\nTổ hợp nào đúng cho F₀ khi phân tích phương sai bằng dữ liệu gốc x, và kết luận ở mức ý nghĩa 5%? Cho F(3, 12; 0.05) = 3.49. Giải thích: Phương án 3 đúng. Tính bằng dữ liệu biến đổi u: T: tổng chung của u, CT: số hạng hiệu chỉnh.\n- T = 12 + 21 + 8 + 15 = 56, CT = 56² / 16 = 196\n- S_T(u) = 226 − 196 = 30, S_A(u) = (12² + 21² + 8² + 15²) / 4 − 196 = 874 / 4 − 196 = 22.5, S_E(u) = 7.5\n- V_A = 22.5 / 3 = 7.5, V_E = 7.5 / 12 = 0.625, F₀ = 12.0 ≥ 3.49 → có ý nghĩa\n- Vì x = 5.00 + u / 10 nên tổng bình phương của dữ liệu gốc bằng tổng bình phương của u nhân (1/10)² (S_A(x) = 0.225, S_E(x) = 0.075). Tử số và mẫu số thay đổi cùng một tỷ lệ nên F₀ không đổi khi biến đổi.\n- Phương án 1 là giá trị đã nhân cả (1/10)² vào F₀. Phương án 2 là S_A / S_E = 3.0 (tỷ số tổng bình phương). Phương án 4 là giá trị đã nhân 100.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-675"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "同軸ケーブルの被覆押出し温度 A を 4 水準、各 5 回（N ＝ 20）の一元配置実験で、A は有意になり、誤差分散 V_E ＝ 1.60（φ_E ＝ 16）を得た。引張強さが最も大きい A₃ の平均は x̄₃ ＝ 32.4 である。A₃ の母平均の 95％ 信頼区間として正しいものはどれか。t(16, 0.05) ＝ 2.120、t(16, 0.10) ＝ 1.746（両側確率）とする。",
+      "choices": [
+        "29.7 〜 35.1",
+        "30.7 〜 34.1",
+        "31.2 〜 33.6",
+        "31.4 〜 33.4"
+      ],
+      "answer": 2,
+      "explanation": "③が正しい。V_E：誤差分散、r：繰返し数。半幅 ＝ t(16, 0.05) × √(V_E / r) ＝ 2.120 × √(1.60 / 5) ＝ 2.120 × 0.566 ＝ 1.20 → 32.4 ± 1.20。\n- ④は t(16, 0.10) ＝ 1.746 を使った幅（信頼率 90％）。95％ は両側確率 0.05 の列。\n- ②は √(2V_E / r)（差の推定の式）を使った幅。\n- ①は r で割らずに √V_E を使った幅（いちばん多いまちがい）。\n- 記号：φ_E：誤差の自由度（N − a ＝ 20 − 4 ＝ 16）、x̄₃：水準 A₃ の平均",
+      "explanation_vi": "Đề bài: Thí nghiệm một nhân tố với nhiệt độ đùn vỏ bọc cáp đồng trục A 4 mức, mỗi mức 5 lần (N = 20): A có ý nghĩa, thu được phương sai sai số V_E = 1.60 (φ_E = 16). Trung bình của A₃ — mức có độ bền kéo lớn nhất — là x̄₃ = 32.4. Khoảng tin cậy 95% của trung bình tổng thể A₃ nào đúng? Cho t(16, 0.05) = 2.120, t(16, 0.10) = 1.746 (xác suất hai phía). Giải thích: Phương án 3 đúng. V_E: phương sai sai số, r: số lần lặp. Nửa biên độ = t(16, 0.05) × √(V_E / r) = 2.120 × √(1.60 / 5) = 2.120 × 0.566 = 1.20 → 32.4 ± 1.20.\n- Phương án 4 là biên độ dùng t(16, 0.10) = 1.746 (độ tin cậy 90%). 95% là cột xác suất hai phía 0.05.\n- Phương án 2 là biên độ dùng √(2V_E / r) (công thức ước lượng hiệu).\n- Phương án 1 là biên độ dùng √V_E không chia r (lỗi hay gặp nhất).\n- Ký hiệu: φ_E: bậc tự do sai số (N − a = 20 − 4 = 16), x̄₃: trung bình mức A₃",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-676"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "インダクタの巻線張力 A を 3 水準、各 6 回（N ＝ 18）で一元配置実験を行い、V_E ＝ 2.40（φ_E ＝ 15）を得た。x̄₁ ＝ 20.5、x̄₂ ＝ 23.7 である。A₂ と A₁ の母平均の差の 95％ 信頼区間と判断の組合せとして正しいものはどれか。t(15, 0.05) ＝ 2.131（両側確率）とする。",
+      "choices": [
+        "1.3 〜 5.1、0 を含まないので差がある",
+        "1.9 〜 4.5、0 を含まないので差がある",
+        "−1.5 〜 7.9、0 を含むので差があるとはいえない",
+        "1.3 〜 5.1、0 を含まないので差があるとはいえない"
+      ],
+      "answer": 0,
+      "explanation": "①が正しい。差 ＝ 23.7 − 20.5 ＝ 3.2。半幅 ＝ t(15, 0.05) × √(2V_E / r) ＝ 2.131 × √(2 × 2.40 / 6) ＝ 2.131 × 0.894 ＝ 1.91 → 1.29 〜 5.11。0 を含まないので、A₂ と A₁ の母平均には差があるといえる。\n- ②は √(V_E / r)（1つの平均の式）を使った幅。差は2つの平均の分散が足されるので 2 がつく。\n- ③は r で割らずに √(2V_E) を使った幅。\n- ④は区間は正しいが判断が逆。\n- 記号：V_E：誤差分散、φ_E：誤差の自由度（N − a）、r：各水準の繰返し数、x̄_i：水準 A_i の平均",
+      "explanation_vi": "Đề bài: Thí nghiệm một nhân tố với lực căng quấn dây cuộn cảm A 3 mức, mỗi mức 6 lần (N = 18), thu được V_E = 2.40 (φ_E = 15). x̄₁ = 20.5, x̄₂ = 23.7. Tổ hợp nào đúng cho khoảng tin cậy 95% của hiệu trung bình tổng thể A₂ và A₁ và phán đoán? Cho t(15, 0.05) = 2.131 (xác suất hai phía). Giải thích: Phương án 1 đúng. Hiệu = 23.7 − 20.5 = 3.2. Nửa biên độ = t(15, 0.05) × √(2V_E / r) = 2.131 × √(2 × 2.40 / 6) = 2.131 × 0.894 = 1.91 → 1.29 ~ 5.11. Không chứa 0 nên có thể nói trung bình tổng thể của A₂ và A₁ khác nhau.\n- Phương án 2 là biên độ dùng √(V_E / r) (công thức của 1 trung bình). Hiệu thì phương sai của 2 trung bình cộng lại nên có số 2.\n- Phương án 3 là biên độ dùng √(2V_E) không chia r.\n- Phương án 4: khoảng đúng nhưng phán đoán ngược.\n- Ký hiệu: V_E: phương sai sai số, φ_E: bậc tự do sai số (N − a), r: số lần lặp mỗi mức, x̄_i: trung bình mức A_i",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-677"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "一元配置実験（各水準 r 回）の分散分析で A が有意になった。品質保証課から「A₂ と A₄ の母平均の差を信頼率 95％ で知りたい」と頼まれた。使う式として最も適切なものはどれか。V_E：誤差分散、φ_E：誤差の自由度。",
+      "choices": [
+        "(x̄₂ − x̄₄) ± t(φ_E, 0.05) × √(V_E / r)",
+        "(x̄₂ − x̄₄) ± 1.960 × √(2V_E / r)",
+        "(x̄₂ − x̄₄) ± t(φ_E, 0.05) × √(2V_E / r)",
+        "(x̄₂ − x̄₄) ± t(N − 1, 0.05) × √(2V_E / r)"
+      ],
+      "answer": 2,
+      "explanation": "③が正しい。「2つの水準の母平均の差」→ 分散は σ²/r ＋ σ²/r ＝ 2σ²/r なので √(2V_E / r)、σ² の推定値 V_E の自由度 φ_E で t 表を引く。\n- ①は1つの水準の母平均の式（2 がない）。\n- ②の 1.960 は σ 既知のときの値。σ² を V_E で推定しているので t。\n- ④の自由度 N − 1 は誤り。V_E の自由度 φ_E ＝ N − a。",
+      "explanation_vi": "Đề bài: Trong phân tích phương sai của thí nghiệm một nhân tố (mỗi mức r lần), A có ý nghĩa. Phòng đảm bảo chất lượng yêu cầu \"muốn biết hiệu trung bình tổng thể của A₂ và A₄ với độ tin cậy 95%\". Công thức nào thích hợp nhất? V_E: phương sai sai số, φ_E: bậc tự do sai số. Giải thích: Phương án 3 đúng. \"Hiệu trung bình tổng thể của 2 mức\" → phương sai là σ²/r + σ²/r = 2σ²/r nên dùng √(2V_E / r), bảng t tra theo bậc tự do φ_E của giá trị ước lượng σ² là V_E.\n- Phương án 1 là công thức trung bình tổng thể của 1 mức (thiếu số 2).\n- Phương án 2: 1.960 là giá trị khi biết σ. Ở đây ước lượng σ² bằng V_E nên dùng t.\n- Phương án 4: bậc tự do N − 1 là sai. Bậc tự do của V_E là φ_E = N − a.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-678"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "一元配置実験で、A₁ は 4 回、A₂ は 6 回の測定となった（繰返し数が不ぞろい）。A₁ と A₂ の母平均の差の区間推定で、t(φ_E, 0.05) にかける値として正しいものはどれか。",
+      "choices": [
+        "√(2V_E / 5)",
+        "√(V_E × (1/4 ＋ 1/6))",
+        "√(V_E / 10)",
+        "√(V_E × (1/4 − 1/6))"
+      ],
+      "answer": 1,
+      "explanation": "②が正しい。x̄₁ の分散は σ²/4、x̄₂ の分散は σ²/6。差の分散は足し算で σ²(1/4 ＋ 1/6)。σ² を V_E で推定する。\n- ①は繰返し数を平均の 5 にそろえた形。不ぞろいのときは、それぞれの r_i を使う。\n- ③は全部のデータ数で割った形（1つの平均の式とも差の式ともちがう）。\n- ④は引き算。独立な2つの平均の差でも分散は足し算。\n- 記号：V_E：誤差分散、φ_E：誤差の自由度（N − a）、r_i：水準 A_i の繰返し数",
+      "explanation_vi": "Đề bài: Trong thí nghiệm một nhân tố, A₁ đo 4 lần, A₂ đo 6 lần (số lần lặp không đều). Trong ước lượng khoảng của hiệu trung bình tổng thể A₁ và A₂, giá trị nhân với t(φ_E, 0.05) nào là đúng? Giải thích: Phương án 2 đúng. Phương sai của x̄₁ là σ²/4, của x̄₂ là σ²/6. Phương sai của hiệu là tổng σ²(1/4 + 1/6). Ước lượng σ² bằng V_E.\n- Phương án 1 là dạng đưa số lần lặp về trung bình 5. Khi không đều, dùng r_i của từng mức.\n- Phương án 3 là dạng chia cho tổng số dữ liệu (không phải công thức của 1 trung bình, cũng không phải của hiệu).\n- Phương án 4 là phép trừ. Dù là hiệu của 2 trung bình độc lập, phương sai vẫn cộng.\n- Ký hiệu: V_E: phương sai sai số, φ_E: bậc tự do sai số (N − a), r_i: số lần lặp của mức A_i",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-679"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "アンテナ素子のめっき液 A を 3 種類とり、めっき厚さを測った。一部の試料が測定できなかったため、繰返し数は A₁ ＝ 3、A₂ ＝ 4、A₃ ＝ 5（N ＝ 12）となった。各水準の合計は T₁ ＝ 30、T₂ ＝ 48、T₃ ＝ 72、全データの2乗の和は 1935 である。S_A と φ_E の組合せとして正しいものはどれか。",
+      "choices": [
+        "S_A ＝ 222.0、φ_E ＝ 9",
+        "S_A ＝ 37.8、φ_E ＝ 11",
+        "S_A ＝ 37.8、φ_E ＝ 9",
+        "S_A ＝ 60.0、φ_E ＝ 9"
+      ],
+      "answer": 2,
+      "explanation": "③が正しい。T：総合計 ＝ 150、CT（修正項）＝ 150² / 12 ＝ 1875。\n> S_A ＝ 30² / 3 ＋ 48² / 4 ＋ 72² / 5 − 1875 ＝ 300 ＋ 576 ＋ 1036.8 − 1875 ＝ 37.8\n- φ_E ＝ N − a ＝ 12 − 3 ＝ 9。\n- ①は T_i² の和をまとめて 4（平均の繰返し数）で割った値。不ぞろいのときはそれぞれの r_i で割る。\n- ②の φ_E ＝ 11 は N − 1（総平方和の自由度）。\n- ④の 60.0 は S_T（＝ 1935 − 1875）。\n- 記号：S_A：因子 A の平方和、φ_E：誤差の自由度、N：全データ数、a：水準数、T_i：水準 A_i の合計、r_i：水準 A_i の繰返し数",
+      "explanation_vi": "Đề bài: Lấy 3 loại dung dịch mạ A cho phần tử ăng-ten và đo độ dày mạ. Do một số mẫu không đo được, số lần lặp thành A₁ = 3, A₂ = 4, A₃ = 5 (N = 12). Tổng mỗi mức là T₁ = 30, T₂ = 48, T₃ = 72, tổng bình phương của toàn bộ dữ liệu là 1935. Tổ hợp S_A và φ_E nào đúng? Giải thích: Phương án 3 đúng. T: tổng chung = 150, CT (số hạng hiệu chỉnh) = 150² / 12 = 1875.\n> S_A = 30² / 3 + 48² / 4 + 72² / 5 − 1875 = 300 + 576 + 1036.8 − 1875 = 37.8\n- φ_E = N − a = 12 − 3 = 9.\n- Phương án 1 là giá trị lấy tổng các T_i² rồi chia chung cho 4 (số lần lặp trung bình). Khi không đều thì chia cho r_i của từng mức.\n- Phương án 2: φ_E = 11 là N − 1 (bậc tự do của tổng bình phương toàn bộ).\n- Phương án 4: 60.0 là S_T (= 1935 − 1875).\n- Ký hiệu: S_A: tổng bình phương của nhân tố A, φ_E: bậc tự do sai số, N: tổng số dữ liệu, a: số mức, T_i: tổng của mức A_i, r_i: số lần lặp của mức A_i",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-680"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「一元配置実験で A が有意になったとき、水準 A_i の母平均の点推定値は（①）である。区間推定では、σ² の推定値として（②）を用い、t 表は自由度（③）の値を用いる。」",
+      "choices": [
+        "① x̿　② V_E　③ φ_E",
+        "① x̄_i　② V_T　③ N − 1",
+        "① x̄_i　② V_E　③ r − 1",
+        "① x̄_i　② V_E　③ φ_E"
+      ],
+      "answer": 3,
+      "explanation": "④が正しい。x̄_i：水準 A_i の平均、x̿：総平均、V_E：誤差分散、φ_E：誤差の自由度、V_T ＝ S_T / (N − 1)。\n- ①の x̿ は全体の平均で、水準 A_i の推定値ではない。\n- ②の V_T には水準間の差（S_A）が入っているので、σ² を大きく見積もってしまう。\n- ③の r − 1 は1つの水準だけで分散を出したときの自由度。一元配置では全水準をまとめた V_E を使うので φ_E（＝ N − a）。",
+      "explanation_vi": "Đề bài: Tổ hợp nào sau đây đúng cho các chỗ trống trong câu?\n\n\"Trong thí nghiệm một nhân tố, khi A có ý nghĩa, giá trị ước lượng điểm của trung bình tổng thể mức A_i là (1). Trong ước lượng khoảng, dùng (2) làm giá trị ước lượng của σ², và dùng giá trị bảng t với bậc tự do (3).\" Giải thích: Phương án 4 đúng. x̄_i: trung bình mức A_i, x̿: trung bình chung, V_E: phương sai sai số, φ_E: bậc tự do sai số, V_T = S_T / (N − 1).\n- Phương án 1: x̿ là trung bình toàn bộ, không phải giá trị ước lượng của mức A_i.\n- Phương án 2: V_T chứa cả chênh lệch giữa các mức (S_A), nên ước lượng σ² quá lớn.\n- Phương án 3: r − 1 là bậc tự do khi tính phương sai chỉ từ 1 mức. Thí nghiệm một nhân tố dùng V_E gộp mọi mức nên là φ_E (= N − a).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-681"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "一元配置実験の推定に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "繰返し数 r を大きくすると、水準の母平均の信頼区間の幅は狭くなる",
+        "2つの水準の母平均の差の信頼区間が 0 を含むときは、その2水準の母平均に差があるといえる",
+        "区間推定に使う t 表の値は、誤差の自由度 φ_E と両側確率 0.05 から求める",
+        "2つの水準の平均の差の絶対値が最小有意差より大きければ、その2水準の母平均に差があると判断できる"
+      ],
+      "answer": 1,
+      "explanation": "②が誤り（これが答え）。差の信頼区間が 0 を含む → 「差が 0 でもおかしくない」→ 差があるとはいえない。\n- ①は正しい。幅は √(V_E / r) に比例するので r が大きいほど狭い。\n- ③は正しい。95％ 区間は両側 5％ の点 t(φ_E, 0.05)。\n- ④は正しい。最小有意差 ＝ t(φ_E, 0.05)√(2V_E / r)。差がこれを超えることは、差の区間が 0 を含まないことと同じ。\n- 記号：V_E：誤差分散、φ_E：誤差の自由度（N − a）、r：繰返し数",
+      "explanation_vi": "Đề bài: Phát biểu nào về ước lượng trong thí nghiệm một nhân tố là sai? Giải thích: Phương án 2 sai (đây là đáp án). Khoảng tin cậy của hiệu chứa 0 → \"hiệu bằng 0 cũng không lạ\" → không thể nói là có khác nhau.\n- Phương án 1 đúng. Biên độ tỷ lệ với √(V_E / r) nên r càng lớn càng hẹp.\n- Phương án 3 đúng. Khoảng 95% là điểm 5% hai phía t(φ_E, 0.05).\n- Phương án 4 đúng. Sai khác nhỏ nhất có ý nghĩa = t(φ_E, 0.05)√(2V_E / r). Hiệu vượt giá trị này cùng nghĩa với việc khoảng của hiệu không chứa 0.\n- Ký hiệu: V_E: phương sai sai số, φ_E: bậc tự do sai số (N − a), r: số lần lặp",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-682"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "4 水準 × 各 4 回の一元配置実験の分散分析表の一部である。\n\n- 要因 A：S ＝ 36.0、φ ＝ 3\n- 要因 E：S ＝ 24.0、φ ＝ 12\n\nA は有意であった。1つの水準の母平均の 95％ 信頼区間の半幅（± の部分）として正しいものはどれか。t(12, 0.05) ＝ 2.179（両側確率）とする。",
+      "choices": [
+        "1.39",
+        "1.54",
+        "2.18",
+        "3.08"
+      ],
+      "answer": 1,
+      "explanation": "②が正しい。V_E ＝ S_E / φ_E ＝ 24.0 / 12 ＝ 2.0。半幅 ＝ 2.179 × √(2.0 / 4) ＝ 2.179 × 0.707 ＝ 1.54。\n- ①は t のかわりに 1.960 を使った値（σ 既知の式）。\n- ③は √(2V_E / r) ＝ 1 を使った値（差の式）。\n- ④は r で割らずに √V_E を使った値。\n- 記号：S_E：誤差平方和、φ_E：誤差の自由度、V_E：誤差分散、r：繰返し数（ここでは 4）",
+      "explanation_vi": "Đề bài: Đây là một phần bảng phân tích phương sai của thí nghiệm một nhân tố 4 mức × mỗi mức 4 lần.\n\n- Yếu tố A: S = 36.0, φ = 3\n- Yếu tố E: S = 24.0, φ = 12\n\nA có ý nghĩa. Nửa biên độ (phần ±) của khoảng tin cậy 95% của trung bình tổng thể 1 mức nào đúng? Cho t(12, 0.05) = 2.179 (xác suất hai phía). Giải thích: Phương án 2 đúng. V_E = S_E / φ_E = 24.0 / 12 = 2.0. Nửa biên độ = 2.179 × √(2.0 / 4) = 2.179 × 0.707 = 1.54.\n- Phương án 1 là giá trị dùng 1.960 thay cho t (công thức khi biết σ).\n- Phương án 3 là giá trị dùng √(2V_E / r) = 1 (công thức của hiệu).\n- Phương án 4 là giá trị dùng √V_E không chia r.\n- Ký hiệu: S_E: tổng bình phương sai số, φ_E: bậc tự do sai số, V_E: phương sai sai số, r: số lần lặp (ở đây là 4)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-683"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "一元配置実験で、2つの水準の平均の差の絶対値が t(φ_E, 0.05) × √(2V_E / r) 以上であれば、その2水準の母平均に差があると判断する。この t(φ_E, 0.05) × √(2V_E / r) を何というか。",
+      "choices": [
+        "管理限界",
+        "最小有意差",
+        "信頼率",
+        "修正項"
+      ],
+      "answer": 1,
+      "explanation": "②最小有意差。2つの水準の差がこの値以上なら有意（差がある）と判断する。\n- ①管理限界は管理図の線（中心線 ± 3σ）。\n- ③信頼率は区間が母数を含む確率（95％ など）で、幅の値ではない。\n- ④修正項は CT ＝ T² / N。\n- 記号：V_E：誤差分散、φ_E：誤差の自由度、r：繰返し数、t(φ_E, 0.05)：自由度 φ_E の t 表の値（両側確率 0.05）",
+      "explanation_vi": "Đề bài: Trong thí nghiệm một nhân tố, nếu giá trị tuyệt đối của hiệu trung bình 2 mức bằng hoặc lớn hơn t(φ_E, 0.05) × √(2V_E / r) thì phán đoán trung bình tổng thể của 2 mức đó khác nhau. Giá trị t(φ_E, 0.05) × √(2V_E / r) này gọi là gì? Giải thích: Phương án 2: sai khác nhỏ nhất có ý nghĩa. Nếu hiệu của 2 mức bằng hoặc lớn hơn giá trị này thì phán đoán có ý nghĩa (có khác nhau).\n- Phương án 1: giới hạn kiểm soát là đường trên biểu đồ kiểm soát (đường trung tâm ± 3σ).\n- Phương án 3: độ tin cậy là xác suất khoảng chứa tham số (95%...), không phải giá trị biên độ.\n- Phương án 4: số hạng hiệu chỉnh là CT = T² / N.\n- Ký hiệu: V_E: phương sai sai số, φ_E: bậc tự do sai số, r: số lần lặp, t(φ_E, 0.05): giá trị bảng t với bậc tự do φ_E (xác suất hai phía 0.05)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-684"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "（発展）アンテナ用コネクタの圧着条件 A を 4 水準とり、引抜き強さ（N、大きいほどよい）を測った。測定できなかった試料があり、繰返し数は不ぞろいになった。\n\n- A₁：r₁ ＝ 4、x̄₁ ＝ 52.0\n- A₂：r₂ ＝ 4、x̄₂ ＝ 55.5\n- A₃：r₃ ＝ 5、x̄₃ ＝ 58.2\n- A₄：r₄ ＝ 3、x̄₄ ＝ 56.0\n\n分散分析の結果 A は有意で、S_E ＝ 26.0 であった（N ＝ 16）。最適水準とその母平均の 95％ 信頼区間の組合せとして正しいものはどれか。t(12, 0.05) ＝ 2.179、t(15, 0.05) ＝ 2.131（両側確率）とする。",
+      "choices": [
+        "A₃、56.6 〜 59.8",
+        "A₃、57.0 〜 59.4",
+        "A₄、54.4 〜 57.6",
+        "A₃、56.8 〜 59.6"
+      ],
+      "answer": 3,
+      "explanation": "④が正しい。\n- 最適水準：大きいほどよいので平均が最大の A₃（58.2）。\n- φ_E ＝ N − a ＝ 16 − 4 ＝ 12、V_E ＝ S_E / φ_E ＝ 26.0 / 12 ＝ 2.167。\n> 半幅 ＝ 2.179 × √(2.167 / 5) ＝ 2.179 × 0.658 ＝ 1.43 → 58.2 ± 1.43 → 56.8 〜 59.6\n- ①は A₃ の r₃ ＝ 5 ではなく 4 で割った幅（不ぞろいのときはその水準の r_i）。\n- ②は V_E を S_E / N ＝ 26.0 / 16 とした幅。分散は平方和を自由度で割る。\n- ③の A₄ は r が小さいだけで、平均は A₃ より小さい。\n- 記号：S_E：誤差平方和、V_E：誤差分散、φ_E：誤差の自由度、r_i：水準 A_i の繰返し数、x̄_i：水準 A_i の平均、N：全データ数",
+      "explanation_vi": "Đề bài: (Nâng cao) Lấy 4 mức điều kiện bấm cos A cho connector ăng-ten, đo lực kéo tuột (N, càng lớn càng tốt). Có mẫu không đo được nên số lần lặp không đều.\n\n- A₁: r₁ = 4, x̄₁ = 52.0\n- A₂: r₂ = 4, x̄₂ = 55.5\n- A₃: r₃ = 5, x̄₃ = 58.2\n- A₄: r₄ = 3, x̄₄ = 56.0\n\nKết quả phân tích phương sai: A có ý nghĩa, S_E = 26.0 (N = 16). Tổ hợp nào đúng cho mức tối ưu và khoảng tin cậy 95% của trung bình tổng thể của nó? Cho t(12, 0.05) = 2.179, t(15, 0.05) = 2.131 (xác suất hai phía). Giải thích: Phương án 4 đúng.\n- Mức tối ưu: càng lớn càng tốt nên là A₃ có trung bình lớn nhất (58.2).\n- φ_E = N − a = 16 − 4 = 12, V_E = S_E / φ_E = 26.0 / 12 = 2.167.\n> Nửa biên độ = 2.179 × √(2.167 / 5) = 2.179 × 0.658 = 1.43 → 58.2 ± 1.43 → 56.8 ~ 59.6\n- Phương án 1 là biên độ chia cho 4 chứ không phải r₃ = 5 của A₃ (khi không đều dùng r_i của mức đó).\n- Phương án 2 là biên độ lấy V_E = S_E / N = 26.0 / 16. Phương sai là tổng bình phương chia cho bậc tự do.\n- Phương án 3: A₄ chỉ có r nhỏ, trung bình nhỏ hơn A₃.\n- Ký hiệu: S_E: tổng bình phương sai số, V_E: phương sai sai số, φ_E: bậc tự do sai số, r_i: số lần lặp của mức A_i, x̄_i: trung bình mức A_i, N: tổng số dữ liệu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-685"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「実験の順序をランダムに決めるのは（①）の原則で、時間とともに変わる室温などの影響（系統誤差）を（②）に変えるためである。同じ条件で2回以上実験するのは（③）の原則で、誤差の大きさを評価するためである。」",
+      "choices": [
+        "① 局所管理　② 偶然誤差　③ 反復",
+        "① 無作為化　② 偶然誤差　③ 反復",
+        "① 無作為化　② かたより　③ 局所管理",
+        "① 反復　② 偶然誤差　③ 無作為化"
+      ],
+      "answer": 1,
+      "explanation": "②が正しい。フィッシャーの3原則：反復（誤差の評価）、無作為化（系統誤差を偶然誤差に変える）、局所管理（ブロック内の条件をそろえる）。\n- ①の局所管理は、時間や原料ロットでブロックに分ける原則。順序をランダムにする原則ではない。\n- ③の「かたより」は無作為化で消したい系統誤差の側で、変えた後の姿ではない。\n- ④は①と③が逆。",
+      "explanation_vi": "Đề bài: Tổ hợp nào sau đây đúng cho các chỗ trống trong câu?\n\n\"Quyết định thứ tự thí nghiệm một cách ngẫu nhiên là nguyên tắc (1), nhằm biến ảnh hưởng của nhiệt độ phòng... thay đổi theo thời gian (sai số hệ thống) thành (2). Làm thí nghiệm cùng điều kiện từ 2 lần trở lên là nguyên tắc (3), nhằm đánh giá độ lớn của sai số.\" Giải thích: Phương án 2 đúng. 3 nguyên tắc Fisher: lặp lại (đánh giá sai số), ngẫu nhiên hóa (biến sai số hệ thống thành sai số ngẫu nhiên), kiểm soát cục bộ (làm đồng đều điều kiện bên trong khối).\n- Phương án 1: kiểm soát cục bộ là nguyên tắc chia khối theo thời gian hay lô nguyên liệu, không phải nguyên tắc làm thứ tự ngẫu nhiên.\n- Phương án 3: \"độ chệch\" thuộc về phía sai số hệ thống muốn xóa bằng ngẫu nhiên hóa, không phải hình dạng sau khi biến đổi.\n- Phương án 4: (1) và (3) bị ngược.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-686"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "コネクタ端子の引抜き強さを、u ＝ (x − 3.50) / 0.01 と変換したデータで一元配置の分散分析をして、F₀ ＝ 6.20 を得た（x：元のデータ kN）。有意水準 5％ の判定のしかたとして正しいものはどれか。",
+      "choices": [
+        "F₀ ＝ 6.20 × 0.01² に直してから F(φ_A, φ_E; 0.05) と比べる",
+        "F₀ ＝ 6.20 × 0.01 に直してから F(φ_A, φ_E; 0.05) と比べる",
+        "F₀ ＝ 6.20 をそのまま F(φ_A, φ_E; 0.05) と比べる",
+        "F₀ に 3.50 を足してから F(φ_A, φ_E; 0.05) と比べる"
+      ],
+      "answer": 2,
+      "explanation": "F₀ ＝ V_A / V_E は分子・分母とも同じ h² 倍になるので、変換しても値は変わらない → そのまま F 表と比べる（③）。①は平方和・分散の戻し方（h² 倍）を F₀ に当てはめた誤り。②は区間の幅の戻し方（h 倍）。④の x₀ は平均にだけ足す。\n記号：F₀：分散比、V_A・V_E：因子 A・誤差の分散、h：割った値（0.01）、x₀：引いた値（3.50）、φ_A・φ_E：自由度",
+      "explanation_vi": "Đề bài: Phân tích phương sai một nhân tố với dữ liệu lực kéo tuột của đầu cốt connector đã biến đổi u = (x − 3.50) / 0.01, thu được F₀ = 6.20 (x: dữ liệu gốc, kN). Cách phán đoán ở mức ý nghĩa 5% nào đúng? Giải thích: F₀ = V_A / V_E có tử số và mẫu số cùng nhân h² nên giá trị không đổi khi biến đổi → so sánh nguyên như vậy với bảng F (phương án 3). Phương án 1 là áp dụng cách đổi về của tổng bình phương, phương sai (nhân h²) cho F₀. Phương án 2 là cách đổi về của biên độ khoảng (nhân h). Phương án 4: x₀ chỉ cộng vào trung bình.\nKý hiệu: F₀: tỷ số phương sai, V_A, V_E: phương sai của nhân tố A, của sai số, h: giá trị đã chia (0.01), x₀: giá trị đã trừ (3.50), φ_A, φ_E: bậc tự do",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-687"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "はんだごての温度 A（3水準）とフラックスの種類 B（2種類）で、はんだ接合強度を調べる。「最適な温度がフラックスの種類によってちがうかもしれないので、その組合せの効果も確かめたい」。実験の計画として最も適切なものはどれか。",
+      "choices": [
+        "A の一元配置と B の一元配置を別々に行う",
+        "A と B の繰返しのない二元配置（6 回）を行い、A×B を F 検定する",
+        "フラックスごとに温度の 2つの母平均の差の t 検定をくり返す",
+        "A と B の繰返しのある二元配置（各組合せ 2 回以上、全部の順序をランダム）を行う"
+      ],
+      "answer": 3,
+      "explanation": "「組合せの効果」＝ 交互作用 A×B。交互作用を誤差と分けて F 検定するには各組合せで繰返しが必要 → 繰返しのある二元配置（④）。②は繰返しがないので A×B は誤差と交絡し、F 検定できない。①は組合せの効果が見えない。③は t 検定のくり返しで第1種の誤りが大きくなる。\n記号：A×B：交互作用、F 検定：分散比 F₀ による検定",
+      "explanation_vi": "Đề bài: Khảo sát độ bền mối hàn theo nhiệt độ mỏ hàn A (3 mức) và loại chất trợ hàn B (2 loại). \"Nhiệt độ tối ưu có thể khác nhau theo loại chất trợ hàn, nên muốn xác nhận cả hiệu quả của tổ hợp\". Kế hoạch thí nghiệm nào thích hợp nhất? Giải thích: \"Hiệu quả của tổ hợp\" = tương tác A×B. Để kiểm định F tương tác tách khỏi sai số thì mỗi tổ hợp cần lặp lại → thí nghiệm hai nhân tố có lặp (phương án 4). Phương án 2 không lặp nên A×B lẫn lộn với sai số, không kiểm định F được. Phương án 1 không thấy được hiệu quả tổ hợp. Phương án 3 lặp lại kiểm định t nên sai lầm loại 1 lớn lên.\nKý hiệu: A×B: tương tác, kiểm định F: kiểm định bằng tỷ số phương sai F₀",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-688"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "圧着高さ A（4水準）の最適水準を知りたい。電線の材料ロット B（3ロット）によって強度の水準が変わるが、ロットの効果そのものは知る必要がなく、A とロットの交互作用は考えなくてよいことがわかっている。実験回数はできるだけ少なくしたい。最も適切な計画はどれか。",
+      "choices": [
+        "ロットを無視して A の一元配置を 12 回、全部ランダムに行う",
+        "A と B の繰返しのない二元配置（12 回）。ロットはブロックとして扱い、A×B は誤差に含まれるとみなす",
+        "A と B の繰返しのある二元配置（各 2 回、24 回）",
+        "ロットごとに A の一元配置を行い、3つの分散分析表を別々に作る"
+      ],
+      "answer": 1,
+      "explanation": "交互作用を考えなくてよく、回数を少なくしたい → 繰返しのない二元配置（②）。ロット間の差を B として分けるので誤差が小さくなる（局所管理）。①はロット間の差が誤差に入り、A の効果が見えにくくなる。③は交互作用を調べないなら回数が多すぎる。④は誤差の自由度が小さい表が3つになり、まとめて判断できない。\n記号：A×B：交互作用、ブロック：局所管理のために条件をそろえる単位",
+      "explanation_vi": "Đề bài: Muốn biết mức tối ưu của chiều cao bấm cos A (4 mức). Độ bền thay đổi theo lô vật liệu dây B (3 lô), nhưng không cần biết bản thân hiệu quả của lô, và đã biết không cần xét tương tác giữa A và lô. Muốn số lần thí nghiệm càng ít càng tốt. Kế hoạch nào thích hợp nhất? Giải thích: Không cần xét tương tác và muốn ít lần → hai nhân tố không lặp (phương án 2). Chênh lệch giữa các lô được tách ra thành B nên sai số nhỏ đi (kiểm soát cục bộ). Phương án 1: chênh lệch giữa các lô vào sai số, khó thấy hiệu quả của A. Phương án 3: nếu không khảo sát tương tác thì số lần quá nhiều. Phương án 4: thành 3 bảng có bậc tự do sai số nhỏ, không phán đoán gộp được.\nKý hiệu: A×B: tương tác, khối: đơn vị làm đồng đều điều kiện cho kiểm soát cục bộ",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-689"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "繰返しのある二元配置実験で、交互作用 A×B が有意になった。特性値は大きいほどよい。最適条件を選び、その母平均を点推定するときに使う値として正しいものはどれか。",
+      "choices": [
+        "A の各水準の平均と B の各水準の平均から、それぞれ最大の水準を別々に選び、x̄_Ai ＋ x̄_Bj − x̿ で推定する",
+        "全データの平均 x̿",
+        "A_i と B_j の組合せごとのデータの平均 x̄_ij が最大の組合せを選び、その x̄_ij で推定する",
+        "A の平均が最大の水準を選び、x̄_Ai で推定する"
+      ],
+      "answer": 2,
+      "explanation": "交互作用があると A の効果が B の水準で変わるので、組合せごとの平均 x̄_ij で選び、x̄_ij で推定する（③）。①は交互作用がない（プールした）ときの考え方。④は B を無視している。\n記号：x̄_ij：A_i B_j の組合せのデータの平均、x̄_Ai・x̄_Bj：A_i・B_j の水準の平均、x̿：総平均",
+      "explanation_vi": "Đề bài: Trong thí nghiệm hai nhân tố có lặp, tương tác A×B có ý nghĩa. Giá trị đặc tính càng lớn càng tốt. Khi chọn điều kiện tối ưu và ước lượng điểm trung bình tổng thể của nó, giá trị nào đúng để sử dụng? Giải thích: Khi có tương tác, hiệu quả của A thay đổi theo mức của B, nên chọn bằng trung bình của từng tổ hợp x̄_ij và ước lượng bằng x̄_ij (phương án 3). Phương án 1 là cách nghĩ khi không có tương tác (đã gộp). Phương án 4 bỏ qua B.\nKý hiệu: x̄_ij: trung bình dữ liệu của tổ hợp A_iB_j, x̄_Ai, x̄_Bj: trung bình mức A_i, B_j, x̿: trung bình chung",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-690"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "同軸コネクタの引抜き強さ x（kN）について、圧着条件 A を 3 水準とり各 5 回（N ＝ 15）測った。u ＝ (x − 3.50) / 0.01 と変換し、u の水準ごとの合計 T₁ ＝ 10、T₂ ＝ 30、T₃ ＝ 20、ΣΣu² ＝ 300 を得た。元の単位（kN²）での因子 A の平方和 S_A はいくらか。",
+      "choices": [
+        "40",
+        "0.40",
+        "0.0040",
+        "0.040"
+      ],
+      "answer": 2,
+      "explanation": "CT ＝ 60² / 15 ＝ 240。S_A(u) ＝ (10² ＋ 30² ＋ 20²) / 5 − 240 ＝ 280 − 240 ＝ 40。元の単位は h² ＝ 0.01² ＝ 0.0001 をかけて S_A ＝ 40 × 0.0001 ＝ 0.0040（③）。①は戻し忘れ。②は h（0.01）を1回しかかけていない。\n記号：CT：修正項、T_i：水準 A_i の合計、r：繰返し数、h：割った値、S_A：因子 A の平方和",
+      "explanation_vi": "Đề bài: Về lực kéo tuột x (kN) của connector đồng trục, lấy điều kiện bấm A 3 mức, mỗi mức đo 5 lần (N = 15). Biến đổi u = (x − 3.50) / 0.01, được tổng u theo từng mức T₁ = 10, T₂ = 30, T₃ = 20, ΣΣu² = 300. Tổng bình phương S_A của nhân tố A theo đơn vị gốc (kN²) là bao nhiêu? Giải thích: CT = 60² / 15 = 240. S_A(u) = (10² + 30² + 20²) / 5 − 240 = 280 − 240 = 40. Đơn vị gốc thì nhân h² = 0.01² = 0.0001: S_A = 40 × 0.0001 = 0.0040 (phương án 3). Phương án 1 là quên đổi về. Phương án 2 chỉ nhân h (0.01) một lần.\nKý hiệu: CT: số hạng hiệu chỉnh, T_i: tổng mức A_i, r: số lần lặp, h: giá trị đã chia, S_A: tổng bình phương của nhân tố A",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-691"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "u ＝ (x − 3.50) / 0.01 と変換した一元配置実験のデータ（a ＝ 3、r ＝ 5、S_A(u) ＝ 40、ΣΣu² ＝ 300、CT ＝ 240）で分散分析を行う。F₀ と有意水準の判定の組合せとして正しいものはどれか。F(2, 12; 0.05) ＝ 3.89、F(2, 12; 0.01) ＝ 6.93。",
+      "choices": [
+        "F₀ ＝ 12.0、高度に有意（1％）",
+        "F₀ ＝ 12.0、5％ で有意だが 1％ では有意でない",
+        "F₀ ＝ 2.00、有意でない",
+        "F₀ ＝ 0.0012、有意でない"
+      ],
+      "answer": 0,
+      "explanation": "S_T ＝ 300 − 240 ＝ 60、S_E ＝ 60 − 40 ＝ 20。φ_A ＝ 2、φ_E ＝ 3 × 4 ＝ 12。V_A ＝ 20、V_E ＝ 20 / 12 ＝ 1.667、F₀ ＝ 20 / 1.667 ＝ 12.0（φ_A ＝ 2、φ_E ＝ 12）。6.93 ≦ 12.0 → 高度に有意（①）。③は S_A / S_E。④は F₀ に h² をかけた誤り（F₀ は変換しても変わらない）。\n記号：S_T・S_E：総・誤差の平方和、φ：自由度、V：分散、F₀：分散比、CT：修正項、S_A：因子 A の平方和",
+      "explanation_vi": "Đề bài: Với dữ liệu thí nghiệm một nhân tố đã biến đổi u = (x − 3.50) / 0.01 (a = 3, r = 5, S_A(u) = 40, ΣΣu² = 300, CT = 240), tiến hành phân tích phương sai. Tổ hợp F₀ và kết luận về mức ý nghĩa nào đúng? F(2, 12; 0.05) = 3.89, F(2, 12; 0.01) = 6.93. Giải thích: S_T = 300 − 240 = 60, S_E = 60 − 40 = 20. φ_A = 2, φ_E = 3 × 4 = 12. V_A = 20, V_E = 20 / 12 = 1.667, F₀ = 20 / 1.667 = 12.0 (φ_A = 2, φ_E = 12). 6.93 ≤ 12.0 → có ý nghĩa cao (phương án 1). Phương án 3 là S_A / S_E. Phương án 4 là lỗi nhân h² vào F₀ (F₀ không đổi khi biến đổi).\nKý hiệu: S_T, S_E: tổng bình phương toàn bộ, của sai số, φ: bậc tự do, V: phương sai, F₀: tỷ số phương sai, CT: số hạng hiệu chỉnh, S_A: tổng bình phương của nhân tố A",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-692"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "u ＝ (x − 3.50) / 0.01 と変換した一元配置実験のデータ（x：kN）で、A₂ が最適水準である（ū₂ ＝ 30 / 5 ＝ 6.0、V_E(u) ＝ 1.667、φ_E ＝ 12、r ＝ 5）。元の単位で A₂ の母平均の信頼率 95％ の信頼区間として正しいものはどれか。t(12, 0.05) ＝ 2.179。",
+      "choices": [
+        "3.56 ± 0.126",
+        "3.56 ± 0.013",
+        "0.06 ± 0.013",
+        "3.56 ± 0.028"
+      ],
+      "answer": 1,
+      "explanation": "x̄₂ ＝ 3.50 ＋ 0.01 × 6.0 ＝ 3.56 kN。半幅（u）＝ 2.179 × √(1.667 / 5) ＝ 1.258 → 元の単位は h 倍で 0.0126 → 3.56 ± 0.013（②）。①は V_E を h 倍（0.01 倍）しか戻さず √ した値。③は x₀ ＝ 3.50 を足し忘れ。④は r で割らずに √(V_E)（元の単位）を使った。\n記号：ū₂：A₂ の変換データの平均、V_E：誤差分散、φ_E：誤差の自由度、t(φ, P)：t 表の値（両側確率 P）、x₀：引いた値（3.50）、h：割った値（0.01）、x̄₂：A₂ の元の単位の平均",
+      "explanation_vi": "Đề bài: Với dữ liệu thí nghiệm một nhân tố đã biến đổi u = (x − 3.50) / 0.01 (x: kN), A₂ là mức tối ưu (ū₂ = 30 / 5 = 6.0, V_E(u) = 1.667, φ_E = 12, r = 5). Khoảng tin cậy 95% của trung bình tổng thể A₂ theo đơn vị gốc nào đúng? t(12, 0.05) = 2.179. Giải thích: x̄₂ = 3.50 + 0.01 × 6.0 = 3.56 kN. Nửa biên độ (u) = 2.179 × √(1.667 / 5) = 1.258 → đơn vị gốc nhân h được 0.0126 → 3.56 ± 0.013 (phương án 2). Phương án 1 là giá trị chỉ đổi V_E về bằng nhân h (0.01) rồi lấy √. Phương án 3 quên cộng x₀ = 3.50. Phương án 4 dùng √(V_E) (đơn vị gốc) không chia r.\nKý hiệu: ū₂: trung bình dữ liệu biến đổi của A₂, V_E: phương sai sai số, φ_E: bậc tự do sai số, t(φ, P): giá trị bảng t (xác suất hai phía P), x₀: giá trị đã trừ (3.50), h: giá trị đã chia (0.01), x̄₂: trung bình A₂ theo đơn vị gốc",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-693"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "4 水準 × 各 5 回（N ＝ 20）の一元配置実験の分散分析表で、総平方和 S_T ＝ 70.0 と誤差分散 V_E ＝ 2.50 だけが読み取れた。F₀ と有意水準 5％ の判定の組合せとして正しいものはどれか。F(3, 16; 0.05) ＝ 3.24、F(3, 16; 0.01) ＝ 5.29。",
+      "choices": [
+        "F₀ ＝ 0.75、有意でない",
+        "F₀ ＝ 4.00、5％ で有意（1％ では有意でない）",
+        "F₀ ＝ 9.33、高度に有意",
+        "F₀ ＝ 4.00、有意でない"
+      ],
+      "answer": 1,
+      "explanation": "φ_A ＝ 3、φ_E ＝ 19 − 3 ＝ 16。S_E ＝ 2.50 × 16 ＝ 40.0、S_A ＝ 70.0 − 40.0 ＝ 30.0、V_A ＝ 10.0、F₀ ＝ 10.0 / 2.50 ＝ 4.00（φ_A ＝ 3、φ_E ＝ 16）。3.24 ≦ 4.00 ＜ 5.29 → 5％ で有意（②）。①は S_A / S_E。③は V_A を S_A / φ_A でなく S_T / φ_A から作った。④は比べる値を取りちがえた。\n記号：S_T・S_A・S_E：平方和、V：分散、φ：自由度、F₀：分散比",
+      "explanation_vi": "Đề bài: Trong bảng phân tích phương sai của thí nghiệm một nhân tố 4 mức × mỗi mức 5 lần (N = 20), chỉ đọc được tổng bình phương toàn bộ S_T = 70.0 và phương sai sai số V_E = 2.50. Tổ hợp F₀ và kết luận ở mức ý nghĩa 5% nào đúng? F(3, 16; 0.05) = 3.24, F(3, 16; 0.01) = 5.29. Giải thích: φ_A = 3, φ_E = 19 − 3 = 16. S_E = 2.50 × 16 = 40.0, S_A = 70.0 − 40.0 = 30.0, V_A = 10.0, F₀ = 10.0 / 2.50 = 4.00 (φ_A = 3, φ_E = 16). 3.24 ≤ 4.00 < 5.29 → có ý nghĩa ở 5% (phương án 2). Phương án 1 là S_A / S_E. Phương án 3 tạo V_A từ S_T / φ_A chứ không phải S_A / φ_A. Phương án 4 so sánh nhầm giá trị.\nKý hiệu: S_T, S_A, S_E: tổng bình phương, V: phương sai, φ: bậc tự do, F₀: tỷ số phương sai",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-694"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「データを u ＝ (x − x₀) / h と変換して一元配置の分散分析をした。元の単位の平方和は S(x) ＝（①）× S(u) で、分散比 F₀ は（②）。水準 A_i の平均は x̄_i ＝（③）で元に戻す。」",
+      "choices": [
+        "① h　② h² 倍になる　③ x₀ ＋ ū_i",
+        "① h²　② 変わらない　③ x₀ ＋ h × ū_i",
+        "① h²　② h² 倍になる　③ h × ū_i",
+        "① 1 / h²　② 変わらない　③ x₀ ＋ ū_i / h"
+      ],
+      "answer": 1,
+      "explanation": "平方和は h² 倍、F₀ は比なので変わらない、平均は x₀ ＋ h × ū_i（②）。④は u ＝ (x − x₀) / h を逆に解いた形になっていない（x ＝ x₀ ＋ h u）。\n記号：x₀：引いた値、h：割った値、ū_i：水準 A_i の変換データの平均、S：平方和、F₀：分散比",
+      "explanation_vi": "Đề bài: Tổ hợp nào sau đây đúng cho các chỗ trống trong câu?\n\n\"Đã biến đổi dữ liệu u = (x − x₀) / h rồi phân tích phương sai một nhân tố. Tổng bình phương theo đơn vị gốc là S(x) = (1) × S(u), tỷ số phương sai F₀ thì (2). Trung bình của mức A_i được đổi về bằng x̄_i = (3).\" Giải thích: Tổng bình phương nhân h², F₀ là tỷ số nên không đổi, trung bình là x₀ + h × ū_i (phương án 2). Phương án 4 không phải dạng giải ngược của u = (x − x₀) / h (x = x₀ + hu).\nKý hiệu: x₀: giá trị đã trừ, h: giá trị đã chia, ū_i: trung bình dữ liệu biến đổi của mức A_i, S: tổng bình phương, F₀: tỷ số phương sai",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-695"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "一元配置実験の分散分析に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "φ_T ＝ φ_A ＋ φ_E が成り立つ",
+        "誤差分散 V_E は、誤差の母分散 σ² の推定値である",
+        "繰返し数が水準ごとに異なっていても解析できる",
+        "データを 10 倍して計算すると、F₀ も 100 倍になるので元に戻す必要がある"
+      ],
+      "answer": 3,
+      "explanation": "データを 10 倍すると V_A も V_E も 100 倍になり、比 F₀ は変わらない → ④が誤り。①②③は正しい（不ぞろいのときは S_A ＝ Σ(T_i² / r_i) − CT、φ_E ＝ N − a）。\n記号：φ：自由度、V_E：誤差分散、σ²：誤差の母分散、F₀：分散比、S_A：因子 A の平方和、T_i：水準 A_i の合計、r_i：水準 A_i の繰返し数、CT：修正項、N：全データ数、a：水準数",
+      "explanation_vi": "Đề bài: Phát biểu nào về phân tích phương sai của thí nghiệm một nhân tố là sai? Giải thích: Nhân dữ liệu lên 10 lần thì cả V_A và V_E đều nhân 100, tỷ số F₀ không đổi → phương án 4 sai. Phương án 1, 2, 3 đúng (khi không đều thì S_A = Σ(T_i² / r_i) − CT, φ_E = N − a).\nKý hiệu: φ: bậc tự do, V_E: phương sai sai số, σ²: phương sai tổng thể của sai số, F₀: tỷ số phương sai, S_A: tổng bình phương của nhân tố A, T_i: tổng mức A_i, r_i: số lần lặp của mức A_i, CT: số hạng hiệu chỉnh, N: tổng số dữ liệu, a: số mức",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-696"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "アンテナケーブルの押出し温度 A を 4 水準、各 5 回の一元配置実験で A が有意になった（V_E ＝ 2.0、φ_E ＝ 16）。各水準の平均は x̄₁ ＝ 20.1、x̄₂ ＝ 22.8、x̄₃ ＝ 21.0、x̄₄ ＝ 23.9 である。最小有意差を用いたとき、次の組のうち母平均に差があるといえるものはどれか。t(16, 0.05) ＝ 2.120。",
+      "choices": [
+        "A₂ と A₃",
+        "A₁ と A₃",
+        "A₂ と A₄",
+        "A₁ と A₂"
+      ],
+      "answer": 3,
+      "explanation": "最小有意差 ＝ 2.120 × √(2 × 2.0 / 5) ＝ 2.120 × 0.894 ＝ 1.90。差：A₁ と A₂ ＝ 2.7 ≧ 1.90 → 差がある（④）。A₂ と A₃ ＝ 1.8、A₁ と A₃ ＝ 0.9、A₂ と A₄ ＝ 1.1 はどれも 1.90 未満。2 を忘れて 2.120 × √(2.0 / 5) ＝ 1.34 と比べると A₂ と A₃ も「差がある」と誤る（①のわな）。\n記号：V_E：誤差分散、r：繰返し数、t(φ_E, 0.05)：t 表の値（両側確率 0.05）",
+      "explanation_vi": "Đề bài: Trong thí nghiệm một nhân tố với nhiệt độ đùn cáp ăng-ten A 4 mức, mỗi mức 5 lần, A có ý nghĩa (V_E = 2.0, φ_E = 16). Trung bình các mức là x̄₁ = 20.1, x̄₂ = 22.8, x̄₃ = 21.0, x̄₄ = 23.9. Khi dùng sai khác nhỏ nhất có ý nghĩa, cặp nào sau đây có thể nói trung bình tổng thể khác nhau? t(16, 0.05) = 2.120. Giải thích: Sai khác nhỏ nhất có ý nghĩa = 2.120 × √(2 × 2.0 / 5) = 2.120 × 0.894 = 1.90. Hiệu: A₁ và A₂ = 2.7 ≥ 1.90 → có khác nhau (phương án 4). A₂ và A₃ = 1.8, A₁ và A₃ = 0.9, A₂ và A₄ = 1.1 đều nhỏ hơn 1.90. Nếu quên số 2 mà so với 2.120 × √(2.0 / 5) = 1.34 thì sẽ nhầm A₂ và A₃ cũng \"có khác nhau\" (bẫy của phương án 1).\nKý hiệu: V_E: phương sai sai số, r: số lần lặp, t(φ_E, 0.05): giá trị bảng t (xác suất hai phía 0.05)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-697"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "繰返し数が不ぞろい（r₁ ＝ 4、r₂ ＝ 5、r₃ ＝ 6、N ＝ 15）の一元配置実験の分散分析表の一部である。\n\n- 要因 A：S ＝ 24.0、φ ＝（①）、V ＝（②）\n- 要因 E：S ＝ 30.0、φ ＝（③）\n\n①②③の組合せとして正しいものはどれか。",
+      "choices": [
+        "① 2　② 12.0　③ 14",
+        "① 3　② 8.0　③ 11",
+        "① 2　② 12.0　③ 12",
+        "① 2　② 24.0　③ 12"
+      ],
+      "answer": 2,
+      "explanation": "φ_A ＝ a − 1 ＝ 2、V_A ＝ 24.0 / 2 ＝ 12.0、φ_E ＝ N − a ＝ 15 − 3 ＝ 12（③）。①は φ_E を N − 1 とした誤り（それは φ_T）。②は φ_A ＝ a、φ_E ＝ N − 4 とした。④は V を S のままにした。F₀ ＝ 12.0 / 2.5 ＝ 4.8 になる。\n記号：r_i：水準 A_i の繰返し数、N：全データ数、a：水準数、φ：自由度、V：分散、F₀：分散比",
+      "explanation_vi": "Đề bài: Đây là một phần bảng phân tích phương sai của thí nghiệm một nhân tố có số lần lặp không đều (r₁ = 4, r₂ = 5, r₃ = 6, N = 15).\n\n- Yếu tố A: S = 24.0, φ = (1), V = (2)\n- Yếu tố E: S = 30.0, φ = (3)\n\nTổ hợp (1), (2), (3) nào đúng? Giải thích: φ_A = a − 1 = 2, V_A = 24.0 / 2 = 12.0, φ_E = N − a = 15 − 3 = 12 (phương án 3). Phương án 1 lấy φ_E là N − 1 (đó là φ_T). Phương án 2 lấy φ_A = a, φ_E = N − 4. Phương án 4 để V nguyên bằng S. F₀ sẽ là 12.0 / 2.5 = 4.8.\nKý hiệu: r_i: số lần lặp của mức A_i, N: tổng số dữ liệu, a: số mức, φ: bậc tự do, V: phương sai, F₀: tỷ số phương sai",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-698"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "（発展）アンテナ素子のめっき工程で、めっき液 A を 3 種類（A₁〜A₃）とり、各 4 個、計 12 個を完全にランダムな順序でめっきして厚さ x（µm、大きいほどよい）を測った。計算を楽にするため u ＝ (x − 2.00) / 0.05 と変換し、次の値を得た。\n\n> T₁ ＝ 8　T₂ ＝ 20　T₃ ＝ 14　ΣΣu² ＝ 174\n\nF₀ と判定、および元の単位での最適水準の母平均の 95％ 信頼区間の組合せとして正しいものはどれか。F(2, 9; 0.05) ＝ 4.26、F(2, 9; 0.01) ＝ 8.02、t(9, 0.05) ＝ 2.262。",
+      "choices": [
+        "F₀ ＝ 9.0（高度に有意）、2.25 ± 0.057 µm",
+        "F₀ ＝ 9.0（5％ で有意、1％ では有意でない）、2.25 ± 0.057 µm",
+        "F₀ ＝ 0.0225（有意でない）、推定しない",
+        "F₀ ＝ 9.0（高度に有意）、2.25 ± 1.13 µm"
+      ],
+      "answer": 0,
+      "explanation": "CT ＝ 42² / 12 ＝ 147。S_T ＝ 174 − 147 ＝ 27、S_A ＝ (8² ＋ 20² ＋ 14²) / 4 − 147 ＝ 165 − 147 ＝ 18、S_E ＝ 9。φ_A ＝ 2、φ_E ＝ 9、V_A ＝ 9、V_E ＝ 1.0、F₀ ＝ 9.0 ≧ 8.02 → 高度に有意。最適は A₂：ū₂ ＝ 5 → x̄₂ ＝ 2.00 ＋ 0.05 × 5 ＝ 2.25 µm。半幅 ＝ 2.262 × √(1.0 / 4) × 0.05 ＝ 1.131 × 0.05 ＝ 0.057 µm（①）。②は 8.02 との比較を見落とした。③は F₀ に h² をかけた誤り。④は幅を元の単位に戻していない（u の単位のまま）。\n記号：T_i：変換データの水準合計、CT：修正項、V_A・V_E：分散、ū₂・x̄₂：A₂ の平均（変換・元）、h：0.05、x₀：2.00、S_T・S_A・S_E：総・A・誤差の平方和、F₀：分散比、φ：自由度、t(φ, P)：t 表の値（両側確率 P）",
+      "explanation_vi": "Đề bài: (Nâng cao) Ở công đoạn mạ phần tử ăng-ten, lấy 3 loại dung dịch mạ A (A₁ ~ A₃), mỗi loại 4 chiếc, tổng 12 chiếc mạ theo thứ tự hoàn toàn ngẫu nhiên, đo độ dày x (µm, càng lớn càng tốt). Để tính cho dễ, biến đổi u = (x − 2.00) / 0.05 và được các giá trị sau.\n\n> T₁ = 8    T₂ = 20    T₃ = 14    ΣΣu² = 174\n\nTổ hợp nào đúng cho F₀ và kết luận, cùng với khoảng tin cậy 95% của trung bình tổng thể mức tối ưu theo đơn vị gốc? F(2, 9; 0.05) = 4.26, F(2, 9; 0.01) = 8.02, t(9, 0.05) = 2.262. Giải thích: CT = 42² / 12 = 147. S_T = 174 − 147 = 27, S_A = (8² + 20² + 14²) / 4 − 147 = 165 − 147 = 18, S_E = 9. φ_A = 2, φ_E = 9, V_A = 9, V_E = 1.0, F₀ = 9.0 ≥ 8.02 → có ý nghĩa cao. Mức tối ưu là A₂: ū₂ = 5 → x̄₂ = 2.00 + 0.05 × 5 = 2.25 µm. Nửa biên độ = 2.262 × √(1.0 / 4) × 0.05 = 1.131 × 0.05 = 0.057 µm (phương án 1). Phương án 2 bỏ sót việc so sánh với 8.02. Phương án 3 là lỗi nhân h² vào F₀. Phương án 4 không đổi biên độ về đơn vị gốc (vẫn là đơn vị u).\nKý hiệu: T_i: tổng mức của dữ liệu biến đổi, CT: số hạng hiệu chỉnh, V_A, V_E: phương sai, ū₂, x̄₂: trung bình A₂ (biến đổi, gốc), h: 0.05, x₀: 2.00, S_T, S_A, S_E: tổng bình phương toàn bộ, của A, của sai số, F₀: tỷ số phương sai, φ: bậc tự do, t(φ, P): giá trị bảng t (xác suất hai phía P)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-699"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "「ある因子の効果が、他の因子の水準によって異なること」を何というか。",
+      "choices": [
+        "交絡",
+        "主効果",
+        "交互作用",
+        "系列相関"
+      ],
+      "answer": 2,
+      "explanation": "交互作用（③）。A×B と書く。交絡は2つの効果が分けられないこと、主効果は1つの因子の平均的な効果、系列相関は時系列データの相関。\n記号：A×B：A と B の交互作用",
+      "explanation_vi": "Đề bài: \"Hiệu quả của một nhân tố khác nhau tùy theo mức của nhân tố khác\" gọi là gì? Giải thích: Tương tác (phương án 3). Viết là A×B. Lẫn lộn hiệu quả là 2 hiệu quả không tách được, hiệu quả chính là hiệu quả trung bình của 1 nhân tố, tương quan chuỗi là tương quan của dữ liệu chuỗi thời gian.\nKý hiệu: A×B: tương tác của A và B",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-700"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "因子 A（4 水準）と因子 B（3 水準）の二元配置実験を、各組合せで 2 回ずつ繰り返して行った（N ＝ 24）。交互作用 A×B の自由度 φ_A×B と誤差の自由度 φ_E の組合せとして正しいものはどれか。",
+      "choices": [
+        "φ_A×B ＝ 12、φ_E ＝ 6",
+        "φ_A×B ＝ 6、φ_E ＝ 12",
+        "φ_A×B ＝ 6、φ_E ＝ 18",
+        "φ_A×B ＝ 5、φ_E ＝ 13"
+      ],
+      "answer": 1,
+      "explanation": "φ_A×B ＝ (4 − 1)(3 − 1) ＝ 6、φ_E ＝ ab(r − 1) ＝ 12 × 1 ＝ 12（②）。検算：φ_A ＋ φ_B ＋ φ_A×B ＋ φ_E ＝ 3 ＋ 2 ＋ 6 ＋ 12 ＝ 23 ＝ N − 1。③は φ_E を N − 6 とした誤り。\n記号：a・b：A・B の水準数、r：繰返し数、φ：自由度",
+      "explanation_vi": "Đề bài: Thí nghiệm hai nhân tố với nhân tố A (4 mức) và nhân tố B (3 mức), mỗi tổ hợp lặp 2 lần (N = 24). Tổ hợp nào đúng cho bậc tự do của tương tác φ_A×B và bậc tự do sai số φ_E? Giải thích: φ_A×B = (4 − 1)(3 − 1) = 6, φ_E = ab(r − 1) = 12 × 1 = 12 (phương án 2). Kiểm tra: φ_A + φ_B + φ_A×B + φ_E = 3 + 2 + 6 + 12 = 23 = N − 1. Phương án 3 là lỗi lấy φ_E = N − 6.\nKý hiệu: a, b: số mức của A, B, r: số lần lặp, φ: bậc tự do",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-701"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "因子 A（3 水準）と因子 B（5 水準）の繰返しのない二元配置実験（N ＝ 15）で、A の F₀ と比べる F 表の値として正しいものはどれか（有意水準 5％）。",
+      "choices": [
+        "F(2, 12; 0.05)",
+        "F(2, 14; 0.05)",
+        "F(8, 2; 0.05)",
+        "F(2, 8; 0.05)"
+      ],
+      "answer": 3,
+      "explanation": "φ_A ＝ 2、φ_B ＝ 4、φ_E ＝ (3 − 1)(5 − 1) ＝ 8 → F(2, 8; 0.05)（④、＝ 4.46）。①は一元配置の φ_E ＝ N − a ＝ 12 と混同。②は φ_T ＝ 14。③は分子と分母の自由度が逆。\n記号：φ_A・φ_B・φ_E：自由度、F(φ₁, φ₂; P)：F 表の値（上側確率 P）",
+      "explanation_vi": "Đề bài: Trong thí nghiệm hai nhân tố không lặp với nhân tố A (3 mức) và nhân tố B (5 mức) (N = 15), giá trị bảng F dùng để so sánh với F₀ của A (mức ý nghĩa 5%) nào đúng? Giải thích: φ_A = 2, φ_B = 4, φ_E = (3 − 1)(5 − 1) = 8 → F(2, 8; 0.05) (phương án 4, = 4.46). Phương án 1 nhầm với φ_E = N − a = 12 của thí nghiệm một nhân tố. Phương án 2 là φ_T = 14. Phương án 3 bị ngược bậc tự do tử số và mẫu số.\nKý hiệu: φ_A, φ_B, φ_E: bậc tự do, F(φ₁, φ₂; P): giá trị bảng F (xác suất phía trên P)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-702"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "圧着高さ A（A₁、A₂）と電線の種類 B（B₁、B₂、B₃）の繰返し 2 回の二元配置で、組合せごとの平均（引抜き強さ N）は次のとおりであった。\n\n- A₁：B₁ 30、B₂ 34、B₃ 38\n- A₂：B₁ 36、B₂ 40、B₃ 44\n\n横軸に B、A の水準ごとに線を引いたグラフから読み取れることとして、最も適切なものはどれか。",
+      "choices": [
+        "2本の線は平行で、A₂ はどの B でも 6 大きい → 交互作用はほとんどなく、A・B とも効果がありそう",
+        "2本の線は交差している → 交互作用がある",
+        "B を変えても強さはほとんど変わらない → B の効果はない",
+        "A の効果は B の水準によって異なる"
+      ],
+      "answer": 0,
+      "explanation": "A₂ − A₁ ＝ 6、6、6 でどの B でも同じ → 平行 → 交互作用はほとんどない。A の差（6）も B の差（4 ずつ増える）もある（①）。②④は交互作用ありの読み方で誤り。③は B₁ → B₃ で 8 増えているので誤り。最終的な有無は F 検定で判断する。\n記号：A×B：交互作用",
+      "explanation_vi": "Đề bài: Trong thí nghiệm hai nhân tố lặp 2 lần với chiều cao bấm A (A₁, A₂) và loại dây B (B₁, B₂, B₃), trung bình của từng tổ hợp (lực kéo tuột N) như sau.\n\n- A₁: B₁ 30, B₂ 34, B₃ 38\n- A₂: B₁ 36, B₂ 40, B₃ 44\n\nTừ đồ thị lấy trục hoành là B và vẽ mỗi mức A một đường, điều đọc được nào thích hợp nhất? Giải thích: A₂ − A₁ = 6, 6, 6, như nhau ở mọi B → song song → hầu như không có tương tác. Có cả chênh lệch theo A (6) lẫn theo B (tăng 4 mỗi bậc) (phương án 1). Phương án 2, 4 là cách đọc khi có tương tác nên sai. Phương án 3 sai vì từ B₁ → B₃ tăng 8. Có hay không cuối cùng phán đoán bằng kiểm định F.\nKý hiệu: A×B: tương tác",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-703"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「繰返しのない二元配置のデータの構造式は x_ij ＝ μ ＋ a_i ＋ b_j ＋ ε_ij であり、交互作用は誤差と（①）している。交互作用を誤差と分けて評価するには、各組合せで（②）が必要である。繰返しのある二元配置の誤差の自由度は（③）である。」",
+      "choices": [
+        "① 交絡　② 繰返し　③ ab(r − 1)",
+        "① 交互作用　② ランダム化　③ (a − 1)(b − 1)",
+        "① 交絡　② ブロック化　③ abr − 1",
+        "① 相関　② 繰返し　③ (a − 1)(b − 1)(r − 1)"
+      ],
+      "answer": 0,
+      "explanation": "繰返しがないと交互作用は誤差と交絡（①）、分けるには繰返し（②）、φ_E ＝ ab(r − 1)（③）。(a − 1)(b − 1) は φ_A×B（繰返しなしでは φ_E）。abr − 1 は φ_T。\n記号：a・b：水準数、r：繰返し数、φ_E：誤差の自由度",
+      "explanation_vi": "Đề bài: Tổ hợp nào sau đây đúng cho các chỗ trống trong câu?\n\n\"Phương trình cấu trúc dữ liệu của thí nghiệm hai nhân tố không lặp là x_ij = μ + a_i + b_j + ε_ij, và tương tác bị (1) với sai số. Để đánh giá tương tác tách khỏi sai số, mỗi tổ hợp cần có (2). Bậc tự do sai số của thí nghiệm hai nhân tố có lặp là (3).\" Giải thích: Không lặp thì tương tác bị lẫn lộn với sai số ((1) lẫn lộn hiệu quả), để tách thì cần lặp lại ((2) lặp lại), φ_E = ab(r − 1) ((3)) — phương án 1. (a − 1)(b − 1) là φ_A×B (khi không lặp thì là φ_E). abr − 1 là φ_T.\nKý hiệu: a, b: số mức, r: số lần lặp, φ_E: bậc tự do sai số",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-704"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "二元配置実験に関する記述として、正しいものはどれか。",
+      "choices": [
+        "繰返しのない二元配置でも、交互作用 A×B を F 検定できる",
+        "交互作用があるときでも、A と B の最適水準を別々に選べば最適条件になる",
+        "繰返しのある二元配置では、abr 回の実験の順序を全部ランダムに決める",
+        "交互作用は、横軸に A をとったグラフで B ごとの線が平行なときに大きい"
+      ],
+      "answer": 2,
+      "explanation": "完全無作為化で全部の順序をランダムに決める（③）。①は交絡のため不可。②は交互作用があると組合せで選ぶ。④は逆で、平行なら交互作用はない。\n記号：a・b：水準数、r：繰返し数、A×B：交互作用",
+      "explanation_vi": "Đề bài: Phát biểu nào về thí nghiệm hai nhân tố là đúng? Giải thích: Ngẫu nhiên hóa hoàn toàn, quyết định ngẫu nhiên thứ tự của toàn bộ (phương án 3). Phương án 1 không được vì bị lẫn lộn hiệu quả. Phương án 2: khi có tương tác thì chọn theo tổ hợp. Phương án 4 ngược lại: song song thì không có tương tác.\nKý hiệu: a, b: số mức, r: số lần lặp, A×B: tương tác",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-705"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "アンテナ用コネクタの圧着工程で、圧着高さ A（3 水準）とダイスの種類 B（4 種類）の繰返し 2 回の二元配置実験を行った。分散分析の結果、交互作用 A×B の F₀ ＝ 0.9 で有意でなかった。主効果 A・B を精度よく検定するために、次に行うこととして最も適切なものはどれか。",
+      "choices": [
+        "A×B の平方和と自由度を誤差に足して（プーリング）、V_E′ で A・B の F₀ を計算し直す",
+        "A×B が有意でないので、A と B も有意でないと判断する",
+        "主効果 A も誤差にプールして、B だけを検定する",
+        "繰返しのない二元配置として、各組合せの1回目のデータだけで計算し直す"
+      ],
+      "answer": 0,
+      "explanation": "交互作用が有意でなく F₀ が 2 より小さいので、S_A×B と φ_A×B を誤差に足して（プーリング）V_E′ ＝ S_E′ / φ_E′ を作り、A・B の F₀ を F(φ, φ_E′; α) と比べ直す（①）。②：交互作用と主効果は別の要因で、一方が有意でなくても他方は決まらない。③：主効果は調べたい効果なのでプールしない。④：データを捨てると誤差の自由度が減り、精度が下がる。\n記号：S_A×B・φ_A×B：交互作用の平方和・自由度、S_E′・φ_E′・V_E′：プール後の誤差の平方和・自由度・分散、F₀：分散比",
+      "explanation_vi": "Đề bài: Ở công đoạn bấm cos connector ăng-ten, làm thí nghiệm hai nhân tố lặp 2 lần với chiều cao bấm A (3 mức) và loại khuôn B (4 loại). Kết quả phân tích phương sai: F₀ của tương tác A×B = 0.9, không có ý nghĩa. Để kiểm định hiệu quả chính A, B chính xác hơn, việc nên làm tiếp theo nào thích hợp nhất? Giải thích: Tương tác không có ý nghĩa và F₀ nhỏ hơn 2, nên cộng S_A×B và φ_A×B vào sai số (gộp), tạo V_E′ = S_E′ / φ_E′, rồi so sánh lại F₀ của A, B với F(φ, φ_E′; α) (phương án 1). Phương án 2: tương tác và hiệu quả chính là các yếu tố khác nhau, một cái không có ý nghĩa không quyết định cái kia. Phương án 3: hiệu quả chính là hiệu quả muốn khảo sát nên không gộp. Phương án 4: bỏ dữ liệu thì bậc tự do sai số giảm, độ chính xác giảm.\nKý hiệu: S_A×B, φ_A×B: tổng bình phương, bậc tự do của tương tác, S_E′, φ_E′, V_E′: tổng bình phương, bậc tự do, phương sai sai số sau khi gộp, F₀: tỷ số phương sai",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-706"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "因子 A（3 水準）と因子 B（4 水準）の繰返しのない二元配置実験（N ＝ 12）で、A の水準ごとの合計は T₁· ＝ 48、T₂· ＝ 60、T₃· ＝ 54、総合計 T ＝ 162 であった（CT ＝ 162² / 12 ＝ 2187）。A の平方和 S_A はいくらか。",
+      "choices": [
+        "6.0",
+        "753",
+        "18.0",
+        "4.5"
+      ],
+      "answer": 2,
+      "explanation": "A_i の行には B の水準数 b ＝ 4 個のデータが入っているので、T_i·² を 4 で割る：S_A ＝ (48² ＋ 60² ＋ 54²) / 4 − 2187 ＝ 8820 / 4 − 2187 ＝ 2205 − 2187 ＝ 18.0（③）。②の 753 は a ＝ 3 で割ったまちがい（8820 / 3 − 2187）。①の 6.0 は S_A を水準数 a ＝ 3 で割った誤り（V_A ＝ S_A ÷ φ_A ＝ 18.0 ÷ 2 ＝ 9.0 で、6.0 ではない）。\n記号：T_i·：A_i の行の合計、CT：修正項（T² / N）、S_A：A の平方和、a・b：A・B の水準数、φ_A：A の自由度、V_A：A の分散\n> MRC MRC → 48 × = M+ 60 × = M+ 54 × = M+ MRC ÷ 4 − 2187 = → 18",
+      "explanation_vi": "Đề bài: Trong thí nghiệm hai nhân tố không lặp với nhân tố A (3 mức) và nhân tố B (4 mức) (N = 12), tổng theo từng mức A là T₁· = 48, T₂· = 60, T₃· = 54, tổng chung T = 162 (CT = 162² / 12 = 2187). Tổng bình phương S_A của A là bao nhiêu? Giải thích: Hàng A_i chứa b = 4 dữ liệu (số mức của B), nên T_i·² chia 4: S_A = (48² + 60² + 54²) / 4 − 2187 = 8820 / 4 − 2187 = 2205 − 2187 = 18.0 (phương án 3). Phương án 2: 753 là lỗi chia cho a = 3 (8820 / 3 − 2187). Phương án 1: 6.0 là lỗi chia S_A cho số mức a = 3 (V_A = S_A ÷ φ_A = 18.0 ÷ 2 = 9.0, không phải 6.0).\nKý hiệu: T_i·: tổng hàng A_i, CT: số hạng hiệu chỉnh (T² / N), S_A: tổng bình phương của A, a, b: số mức của A, B, φ_A: bậc tự do của A, V_A: phương sai của A\n> MRC MRC → 48 × = M+ 60 × = M+ 54 × = M+ MRC ÷ 4 − 2187 = → 18",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-707"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "圧着高さ A（2 水準）と電線の種類 B（3 種類）の繰返し 3 回の二元配置実験（N ＝ 18）で、組合せごとの合計 T_ij は次のとおりであった。\n\n- A₁：B₁ 30、B₂ 36、B₃ 42\n- A₂：B₁ 36、B₂ 45、B₃ 57\n\nCT ＝ 3362、S_A ＝ 50.0、S_B ＝ 91.0 である。交互作用の平方和 S_A×B はいくらか。",
+      "choices": [
+        "148",
+        "98.0",
+        "57.0",
+        "7.0"
+      ],
+      "answer": 3,
+      "explanation": "まずマスの合計から S_AB ＝ Σ(T_ij² / r) − CT ＝ (30² ＋ 36² ＋ 42² ＋ 36² ＋ 45² ＋ 57²) / 3 − 3362 ＝ 10530 / 3 − 3362 ＝ 3510 − 3362 ＝ 148。交互作用は S_A×B ＝ S_AB − S_A − S_B ＝ 148 − 50 − 91 ＝ 7.0（④）。①の 148 は S_AB そのもの（A・B・交互作用を全部含む）。②は S_AB − S_A、③は S_AB − S_B で、引き忘れ。\n記号：T_ij：A_iB_j のマスの合計、r：繰返し数、CT：修正項、S_AB：組合せの平方和、S_A・S_B：A・B の平方和、S_A×B：交互作用の平方和\n> MRC MRC → 30 × = M+ 36 × = M+ 42 × = M+ 36 × = M+ 45 × = M+ 57 × = M+ MRC ÷ 3 − 3362 = → 148",
+      "explanation_vi": "Đề bài: Trong thí nghiệm hai nhân tố lặp 3 lần với chiều cao bấm A (2 mức) và loại dây B (3 loại) (N = 18), tổng của từng tổ hợp T_ij như sau.\n\n- A₁: B₁ 30, B₂ 36, B₃ 42\n- A₂: B₁ 36, B₂ 45, B₃ 57\n\nCT = 3362, S_A = 50.0, S_B = 91.0. Tổng bình phương tương tác S_A×B là bao nhiêu? Giải thích: Trước hết từ tổng các ô: S_AB = Σ(T_ij² / r) − CT = (30² + 36² + 42² + 36² + 45² + 57²) / 3 − 3362 = 10530 / 3 − 3362 = 3510 − 3362 = 148. Tương tác S_A×B = S_AB − S_A − S_B = 148 − 50 − 91 = 7.0 (phương án 4). Phương án 1: 148 chính là S_AB (chứa cả A, B và tương tác). Phương án 2 là S_AB − S_A, phương án 3 là S_AB − S_B, quên trừ.\nKý hiệu: T_ij: tổng ô A_iB_j, r: số lần lặp, CT: số hạng hiệu chỉnh, S_AB: tổng bình phương giữa các tổ hợp, S_A, S_B: tổng bình phương của A, B, S_A×B: tổng bình phương tương tác\n> MRC MRC → 30 × = M+ 36 × = M+ 42 × = M+ 36 × = M+ 45 × = M+ 57 × = M+ MRC ÷ 3 − 3362 = → 148",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-708"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "A（3 水準）× B（4 水準）× 繰返し 2 回の二元配置（N ＝ 24）の分散分析表で、次の値だけが読み取れた。\n\n- S_A ＝ 24.0、S_B ＝ 36.0、S_A×B ＝ 30.0、S_E ＝ 24.0\n\n交互作用 A×B の F₀ と、有意水準 5％ の判定の組合せとして正しいものはどれか。F(6, 12; 0.05) ＝ 3.00。",
+      "choices": [
+        "F₀ ＝ 1.25、有意でない",
+        "F₀ ＝ 2.50、有意でない",
+        "F₀ ＝ 5.00、有意である",
+        "F₀ ＝ 2.50、有意である"
+      ],
+      "answer": 1,
+      "explanation": "まず φ を埋める：φ_A×B ＝ (3 − 1)(4 − 1) ＝ 6、φ_E ＝ 3 × 4 × (2 − 1) ＝ 12。V_A×B ＝ 30.0 / 6 ＝ 5.00、V_E ＝ 24.0 / 12 ＝ 2.00、F₀ ＝ 5.00 / 2.00 ＝ 2.50 ＜ 3.00 → 有意でない（②）。③は V_A×B を F₀ と取り違え。①は S_A×B / S_E（自由度で割っていない）。④は判定の向きの誤り（F₀ が F 表の値以上で有意）。\n記号：φ_A×B・φ_E：交互作用・誤差の自由度、V_A×B・V_E：交互作用・誤差の分散、F₀：分散比、F(φ₁, φ₂; P)：F 表の値（上側確率 P）",
+      "explanation_vi": "Đề bài: Trong bảng phân tích phương sai của thí nghiệm hai nhân tố A (3 mức) × B (4 mức) × lặp 2 lần (N = 24), chỉ đọc được các giá trị sau.\n\n- S_A = 24.0, S_B = 36.0, S_A×B = 30.0, S_E = 24.0\n\nTổ hợp nào đúng cho F₀ của tương tác A×B và kết luận ở mức ý nghĩa 5%? F(6, 12; 0.05) = 3.00. Giải thích: Trước hết điền φ: φ_A×B = (3 − 1)(4 − 1) = 6, φ_E = 3 × 4 × (2 − 1) = 12. V_A×B = 30.0 / 6 = 5.00, V_E = 24.0 / 12 = 2.00, F₀ = 5.00 / 2.00 = 2.50 < 3.00 → không có ý nghĩa (phương án 2). Phương án 3 nhầm V_A×B thành F₀. Phương án 1 là S_A×B / S_E (không chia bậc tự do). Phương án 4 sai hướng phán đoán (có ý nghĩa khi F₀ lớn hơn hoặc bằng giá trị bảng F).\nKý hiệu: φ_A×B, φ_E: bậc tự do của tương tác, sai số, V_A×B, V_E: phương sai của tương tác, sai số, F₀: tỷ số phương sai, F(φ₁, φ₂; P): giá trị bảng F (xác suất phía trên P)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-709"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "二元配置（3 × 4 × 2、φ_A×B ＝ 6、φ_E ＝ 12）で、交互作用 A×B を誤差にプールした。そのあと主効果 A の F₀ と比べる F 表の値（有意水準 5％）として正しいものはどれか。",
+      "choices": [
+        "F(2, 12; 0.05) ＝ 3.89",
+        "F(6, 12; 0.05) ＝ 3.00",
+        "F(2, 18; 0.05) ＝ 3.55",
+        "F(2, 6; 0.05) ＝ 5.14"
+      ],
+      "answer": 2,
+      "explanation": "プール後の誤差の自由度は φ_E′ ＝ φ_E ＋ φ_A×B ＝ 12 ＋ 6 ＝ 18。A の自由度は φ_A ＝ 2 なので F(2, 18; 0.05) ＝ 3.55（③）。①はプール前の φ_E のまま（プールした意味がない）。②は交互作用の検定に使う値。④は φ_A×B を分母にしたまちがい。\n記号：φ_E′：プール後の誤差の自由度、φ_A：A の自由度、F(φ₁, φ₂; P)：F 表の値（φ₁ ＝ 分子、φ₂ ＝ 分母）",
+      "explanation_vi": "Đề bài: Trong thí nghiệm hai nhân tố (3 × 4 × 2, φ_A×B = 6, φ_E = 12), đã gộp tương tác A×B vào sai số. Sau đó, giá trị bảng F (mức ý nghĩa 5%) dùng để so sánh với F₀ của hiệu quả chính A nào đúng? Giải thích: Bậc tự do sai số sau khi gộp là φ_E′ = φ_E + φ_A×B = 12 + 6 = 18. Bậc tự do của A là φ_A = 2 nên là F(2, 18; 0.05) = 3.55 (phương án 3). Phương án 1 giữ nguyên φ_E trước khi gộp (gộp không có ý nghĩa). Phương án 2 là giá trị dùng cho kiểm định tương tác. Phương án 4 là lỗi lấy φ_A×B làm mẫu số.\nKý hiệu: φ_E′: bậc tự do sai số sau khi gộp, φ_A: bậc tự do của A, F(φ₁, φ₂; P): giá trị bảng F (φ₁ = tử số, φ₂ = mẫu số)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-710"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「繰返しのある二元配置では、組合せごとの合計 T_ij から S_AB ＝ Σ(T_ij² / （①）) − CT を求める。交互作用の平方和は S_A×B ＝ （②）であり、誤差平方和は S_E ＝ （③）である。」",
+      "choices": [
+        "① r　② S_AB − S_A − S_B　③ S_T − S_A − S_B",
+        "① ab　② S_AB − S_A − S_B　③ S_T − S_AB",
+        "① r　② S_AB − S_A − S_B　③ S_T − S_AB",
+        "① r　② S_T − S_AB　③ S_AB − S_A − S_B"
+      ],
+      "answer": 2,
+      "explanation": "マスには r 個のデータ → ① r。S_AB は A・B・交互作用を含むので ② S_A×B ＝ S_AB − S_A − S_B。マスの中のばらつきが誤差 → ③ S_E ＝ S_T − S_AB（③）。①の S_T − S_A − S_B は S_A×B ＋ S_E（繰返しなしの S_E の式）。④は②と③が逆。\n記号：T_ij：マスの合計、r：繰返し数、S_AB：組合せの平方和、S_A×B：交互作用の平方和、S_E：誤差平方和、S_T：総平方和",
+      "explanation_vi": "Đề bài: Tổ hợp nào sau đây đúng cho các chỗ trống trong câu?\n\n\"Trong thí nghiệm hai nhân tố có lặp, từ tổng của từng tổ hợp T_ij tính S_AB = Σ(T_ij² / (1)) − CT. Tổng bình phương tương tác là S_A×B = (2), và tổng bình phương sai số là S_E = (3).\" Giải thích: Mỗi ô có r dữ liệu → (1) r. S_AB chứa A, B và tương tác nên (2) S_A×B = S_AB − S_A − S_B. Độ phân tán bên trong ô là sai số → (3) S_E = S_T − S_AB (phương án 3). Ở phương án 1, S_T − S_A − S_B là S_A×B + S_E (công thức S_E của trường hợp không lặp). Phương án 4 bị ngược (2) và (3).\nKý hiệu: T_ij: tổng ô, r: số lần lặp, S_AB: tổng bình phương giữa các tổ hợp, S_A×B: tổng bình phương tương tác, S_E: tổng bình phương sai số, S_T: tổng bình phương toàn bộ",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-711"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "繰返しのない二元配置実験（A が a 水準、B が b 水準）の計算に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "誤差平方和は S_E ＝ S_T − S_A − S_B で求める",
+        "B の平方和は、B の水準ごとの合計の2乗を a で割って足し、CT を引いて求める",
+        "誤差の自由度は φ_E ＝ (a − 1)(b − 1) である",
+        "交互作用の平方和 S_A×B を求め、F₀ ＝ V_A×B / V_E で検定する"
+      ],
+      "answer": 3,
+      "explanation": "繰返しがないと交互作用は誤差と交絡していて分けられず、S_A×B の行は作れない（④が誤り）。①②③は正しい：B_j の列には a 個のデータがあるので a で割る。φ_E ＝ (a − 1)(b − 1)。\n記号：S_T・S_A・S_B・S_E：総・A・B・誤差の平方和、φ_E：誤差の自由度、a・b：水準数",
+      "explanation_vi": "Đề bài: Phát biểu nào về tính toán của thí nghiệm hai nhân tố không lặp (A có a mức, B có b mức) là sai? Giải thích: Không lặp thì tương tác bị lẫn lộn với sai số, không tách được, không lập được hàng S_A×B (phương án 4 sai). Phương án 1, 2, 3 đúng: cột B_j có a dữ liệu nên chia a. φ_E = (a − 1)(b − 1).\nKý hiệu: S_T, S_A, S_B, S_E: tổng bình phương toàn bộ, của A, B, sai số, φ_E: bậc tự do sai số, a, b: số mức",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-712"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "はんだ付け温度 A（3 水準）とフラックス B（5 種類）の繰返しのない二元配置（N ＝ 15）で、S_B ＝ 24.0、S_E ＝ 12.0 であった。B の F₀ と判定の組合せとして正しいものはどれか。F(4, 8; 0.05) ＝ 3.84、F(4, 8; 0.01) ＝ 7.01。",
+      "choices": [
+        "F₀ ＝ 2.00、有意でない",
+        "F₀ ＝ 4.00、有意（*）",
+        "F₀ ＝ 4.00、高度に有意（**）",
+        "F₀ ＝ 6.00、有意（*）"
+      ],
+      "answer": 1,
+      "explanation": "φ_B ＝ 5 − 1 ＝ 4、φ_E ＝ (3 − 1)(5 − 1) ＝ 8。V_B ＝ 24.0 / 4 ＝ 6.00、V_E ＝ 12.0 / 8 ＝ 1.50、F₀ ＝ 6.00 / 1.50 ＝ 4.00。3.84 ≦ 4.00 ＜ 7.01 → 有意（*）（②）。①は S_B / S_E（φ で割っていない）。④は V_B を F₀ と取り違え。③は 1％ の値 7.01 と比べていない。\n記号：φ_B・φ_E：B・誤差の自由度、V_B・V_E：B・誤差の分散、F₀：分散比\n> MRC MRC → 12 ÷ 8 M+ 24 ÷ 4 ÷ MRC = → 4",
+      "explanation_vi": "Đề bài: Trong thí nghiệm hai nhân tố không lặp với nhiệt độ hàn A (3 mức) và chất trợ hàn B (5 loại) (N = 15), S_B = 24.0, S_E = 12.0. Tổ hợp F₀ của B và kết luận nào đúng? F(4, 8; 0.05) = 3.84, F(4, 8; 0.01) = 7.01. Giải thích: φ_B = 5 − 1 = 4, φ_E = (3 − 1)(5 − 1) = 8. V_B = 24.0 / 4 = 6.00, V_E = 12.0 / 8 = 1.50, F₀ = 6.00 / 1.50 = 4.00. 3.84 ≤ 4.00 < 7.01 → có ý nghĩa (*) (phương án 2). Phương án 1 là S_B / S_E (không chia φ). Phương án 4 nhầm V_B thành F₀. Phương án 3 không so sánh với giá trị 1% là 7.01.\nKý hiệu: φ_B, φ_E: bậc tự do của B, sai số, V_B, V_E: phương sai của B, sai số, F₀: tỷ số phương sai\n> MRC MRC → 12 ÷ 8 M+ 24 ÷ 4 ÷ MRC = → 4",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-713"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "（発展）アンテナ素子の接着工程で、接着剤 A（A₁、A₂）と硬化温度 B（B₁、B₂）を取り上げ、各組合せで 2 回ずつ、計 8 回をランダムな順序で実験した。接着強度（変換済み）は次のとおりである。\n\n- A₁B₁：5、7　A₁B₂：8、10\n- A₂B₁：9、11　A₂B₂：6、8\n\n総合計 T ＝ 64、全データの2乗和 ＝ 540 である。交互作用の F₀ と、有意水準 5％ の判定の組合せとして正しいものはどれか。F(1, 4; 0.05) ＝ 7.71。",
+      "choices": [
+        "F₀ ＝ 2.25、有意でない",
+        "F₀ ＝ 9.00、有意",
+        "F₀ ＝ 18.0、有意",
+        "F₀ ＝ 4.50、有意でない"
+      ],
+      "answer": 1,
+      "explanation": "CT ＝ 64² / 8 ＝ 512、S_T ＝ 540 − 512 ＝ 28。マスの合計 12、18、20、14 → S_AB ＝ (12² ＋ 18² ＋ 20² ＋ 14²) / 2 − 512 ＝ 1064 / 2 − 512 ＝ 20。行の合計 30、34 → S_A ＝ (30² ＋ 34²) / 4 − 512 ＝ 2.0。列の合計 32、32 → S_B ＝ 0。S_A×B ＝ 20 − 2.0 − 0 ＝ 18.0、S_E ＝ 28 − 20 ＝ 8.0。φ_A×B ＝ 1、φ_E ＝ 4 × (2 − 1) ＝ 4、V_E ＝ 2.0、F₀ ＝ 18.0 / 2.0 ＝ 9.00 ≧ 7.71 → 有意（②）。③は S_A×B を F₀ とした誤り、①は S_E（8.0）で割った誤り、④は φ_E（4）で割った誤り。A₁ では B₂ が強く、A₂ では B₁ が強い ＝ 線が交差する典型的な交互作用。\n記号：CT：修正項、S_T・S_AB・S_A・S_B・S_A×B・S_E：各平方和、φ：自由度、V_E：誤差分散、F₀：分散比",
+      "explanation_vi": "Đề bài: (Nâng cao) Ở công đoạn dán phần tử ăng-ten, đưa vào keo dán A (A₁, A₂) và nhiệt độ đóng rắn B (B₁, B₂), mỗi tổ hợp 2 lần, tổng 8 lần thí nghiệm theo thứ tự ngẫu nhiên. Độ bền dán (đã biến đổi) như sau.\n\n- A₁B₁: 5, 7    A₁B₂: 8, 10\n- A₂B₁: 9, 11    A₂B₂: 6, 8\n\nTổng chung T = 64, tổng bình phương toàn bộ dữ liệu = 540. Tổ hợp nào đúng cho F₀ của tương tác và kết luận ở mức ý nghĩa 5%? F(1, 4; 0.05) = 7.71. Giải thích: CT = 64² / 8 = 512, S_T = 540 − 512 = 28. Tổng các ô 12, 18, 20, 14 → S_AB = (12² + 18² + 20² + 14²) / 2 − 512 = 1064 / 2 − 512 = 20. Tổng hàng 30, 34 → S_A = (30² + 34²) / 4 − 512 = 2.0. Tổng cột 32, 32 → S_B = 0. S_A×B = 20 − 2.0 − 0 = 18.0, S_E = 28 − 20 = 8.0. φ_A×B = 1, φ_E = 4 × (2 − 1) = 4, V_E = 2.0, F₀ = 18.0 / 2.0 = 9.00 ≥ 7.71 → có ý nghĩa (phương án 2). Phương án 3 là lỗi lấy S_A×B làm F₀, phương án 1 là lỗi chia cho S_E (8.0), phương án 4 là lỗi chia cho φ_E (4). Ở A₁ thì B₂ mạnh, ở A₂ thì B₁ mạnh = tương tác điển hình với các đường cắt nhau.\nKý hiệu: CT: số hạng hiệu chỉnh, S_T, S_AB, S_A, S_B, S_A×B, S_E: các tổng bình phương, φ: bậc tự do, V_E: phương sai sai số, F₀: tỷ số phương sai",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-714"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "一元配置実験（4 水準 × 各 5 回、N ＝ 20）で、全データの合計 T ＝ 200、全データの2乗和 ΣΣx² ＝ 2090 であった。修正項 CT と総平方和 S_T の組合せとして正しいものはどれか。",
+      "choices": [
+        "CT ＝ 2000、S_T ＝ 90",
+        "CT ＝ 10、S_T ＝ 2080",
+        "CT ＝ 2000、S_T ＝ 4.74",
+        "CT ＝ 40000、S_T ＝ −37910"
+      ],
+      "answer": 0,
+      "explanation": "CT ＝ T² / N ＝ 200² / 20 ＝ 2000、S_T ＝ ΣΣx² − CT ＝ 2090 − 2000 ＝ 90（①）。②は T / N（平均）を CT とした誤り。③は S_T を φ_T ＝ 19 で割った値（分散）。④は N で割り忘れ。\n記号：T：総合計、N：全データ数、CT：修正項、S_T：総平方和",
+      "explanation_vi": "Đề bài: Trong thí nghiệm một nhân tố (4 mức × mỗi mức 5 lần, N = 20), tổng toàn bộ dữ liệu T = 200, tổng bình phương toàn bộ dữ liệu ΣΣx² = 2090. Tổ hợp số hạng hiệu chỉnh CT và tổng bình phương toàn bộ S_T nào đúng? Giải thích: CT = T² / N = 200² / 20 = 2000, S_T = ΣΣx² − CT = 2090 − 2000 = 90 (phương án 1). Phương án 2 là lỗi lấy T / N (trung bình) làm CT. Phương án 3 là giá trị chia S_T cho φ_T = 19 (phương sai). Phương án 4 quên chia N.\nKý hiệu: T: tổng chung, N: tổng số dữ liệu, CT: số hạng hiệu chỉnh, S_T: tổng bình phương toàn bộ",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-715"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "一元配置実験（4 水準 × 各 5 回）の分散分析表で、F₀ ＝ 4.00、V_E ＝ 1.50 だけが読み取れた。因子 A の平方和 S_A はいくらか。",
+      "choices": [
+        "6.00",
+        "24.0",
+        "18.0",
+        "96.0"
+      ],
+      "answer": 2,
+      "explanation": "V_A ＝ F₀ × V_E ＝ 4.00 × 1.50 ＝ 6.00。φ_A ＝ 4 − 1 ＝ 3 なので S_A ＝ V_A × φ_A ＝ 6.00 × 3 ＝ 18.0（③）。①は V_A で止めた。②は φ_A を 4（水準数）にした誤り。④は φ_E ＝ 16 をかけた誤り。\n記号：F₀：分散比（V_A / V_E）、V_A・V_E：A・誤差の分散、S_A：A の平方和、φ_A：A の自由度（a − 1）",
+      "explanation_vi": "Đề bài: Trong bảng phân tích phương sai của thí nghiệm một nhân tố (4 mức × mỗi mức 5 lần), chỉ đọc được F₀ = 4.00 và V_E = 1.50. Tổng bình phương S_A của nhân tố A là bao nhiêu? Giải thích: V_A = F₀ × V_E = 4.00 × 1.50 = 6.00. φ_A = 4 − 1 = 3 nên S_A = V_A × φ_A = 6.00 × 3 = 18.0 (phương án 3). Phương án 1 dừng ở V_A. Phương án 2 là lỗi lấy φ_A = 4 (số mức). Phương án 4 là lỗi nhân φ_E = 16.\nKý hiệu: F₀: tỷ số phương sai (V_A / V_E), V_A, V_E: phương sai của A, sai số, S_A: tổng bình phương của A, φ_A: bậc tự do của A (a − 1)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-716"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "ケーブル外径 x（mm）を u ＝ (x − 2.40) / 0.01 と変換して一元配置の分散分析をしたところ、誤差分散は V_E(u) ＝ 4.0 であった。元の単位の誤差分散 V_E(x) はいくらか。",
+      "choices": [
+        "0.04 mm²",
+        "0.0004 mm²",
+        "400 mm²",
+        "4.0 mm²"
+      ],
+      "answer": 1,
+      "explanation": "分散は h² 倍で戻す：V_E(x) ＝ 0.01² × 4.0 ＝ 0.0001 × 4.0 ＝ 0.0004 mm²（②）。①は h 倍（標準偏差の戻し方）。③は h で割った誤り（4.0 ÷ 0.01 ＝ 400。h² で割ると 40000）。④は戻し忘れ。x₀ ＝ 2.40 は平行移動なので分散には関係しない。\n記号：x：元のデータ、u：変換したデータ、x₀：引いた値、h：割った値、V_E：誤差分散",
+      "explanation_vi": "Đề bài: Biến đổi đường kính ngoài của cáp x (mm) thành u = (x − 2.40) / 0.01 rồi phân tích phương sai một nhân tố, phương sai sai số là V_E(u) = 4.0. Phương sai sai số theo đơn vị gốc V_E(x) là bao nhiêu? Giải thích: Phương sai đổi về bằng nhân h²: V_E(x) = 0.01² × 4.0 = 0.0001 × 4.0 = 0.0004 mm² (phương án 2). Phương án 1 là nhân h (cách đổi về của độ lệch chuẩn). Phương án 3 là lỗi chia h (4.0 ÷ 0.01 = 400; chia h² thì là 40000). Phương án 4 quên đổi về. x₀ = 2.40 chỉ là tịnh tiến nên không liên quan đến phương sai.\nKý hiệu: x: dữ liệu gốc, u: dữ liệu biến đổi, x₀: giá trị đã trừ, h: giá trị đã chia, V_E: phương sai sai số",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-717"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "一元配置実験（3 水準 × 各 5 回）で A が有意になり、最適水準 A₃ の平均は 18.6 であった。V_E ＝ 1.20（φ_E ＝ 12）である。A₃ の母平均の信頼率 95％ の信頼区間として最も近いものはどれか。t(12, 0.05) ＝ 2.179。",
+      "choices": [
+        "17.53 〜 19.67",
+        "16.21 〜 20.99",
+        "18.11 〜 19.09",
+        "17.09 〜 20.11"
+      ],
+      "answer": 0,
+      "explanation": "半幅 ＝ t(12, 0.05) × √(V_E / r) ＝ 2.179 × √(1.20 / 5) ＝ 2.179 × 0.490 ＝ 1.07 → 18.6 ± 1.07 → 17.53 〜 19.67（①）。②は r で割り忘れ（2.179 × √1.20 ＝ 2.39）。④は √(2V_E / r)（差の区間の式）を使った誤り。③は t をかけ忘れ。\n記号：V_E：誤差分散、r：繰返し数、φ_E：誤差の自由度、t(φ, P)：t 表の値（両側確率 P）\n> 1.2 ÷ 5 = √ × 2.179 = M+ → 1.0675　18.6 − MRC = → 17.53",
+      "explanation_vi": "Đề bài: Trong thí nghiệm một nhân tố (3 mức × mỗi mức 5 lần), A có ý nghĩa, trung bình của mức tối ưu A₃ là 18.6. V_E = 1.20 (φ_E = 12). Khoảng tin cậy 95% của trung bình tổng thể A₃ gần nhất với giá trị nào? t(12, 0.05) = 2.179. Giải thích: Nửa biên độ = t(12, 0.05) × √(V_E / r) = 2.179 × √(1.20 / 5) = 2.179 × 0.490 = 1.07 → 18.6 ± 1.07 → 17.53 ~ 19.67 (phương án 1). Phương án 2 quên chia r (2.179 × √1.20 = 2.39). Phương án 4 dùng √(2V_E / r) (công thức khoảng của hiệu). Phương án 3 quên nhân t.\nKý hiệu: V_E: phương sai sai số, r: số lần lặp, φ_E: bậc tự do sai số, t(φ, P): giá trị bảng t (xác suất hai phía P)\n> 1.2 ÷ 5 = √ × 2.179 = M+ → 1.0675    18.6 − MRC = → 17.53",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-718"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "PCB のサプライヤー 4 社について、銅箔のはく離強さの母平均に違いがあるかを調べたい。各社から 6 枚ずつランダムに選んで測定した。最も適切な方法はどれか。",
+      "choices": [
+        "2社ずつ組み合わせて t 検定を6回くり返す",
+        "一元配置実験の分散分析で F₀ ＝ V_A / V_E を求めて検定する",
+        "各社の不偏分散を F 検定で比べる",
+        "分割表による χ² 検定を行う"
+      ],
+      "answer": 1,
+      "explanation": "3つ以上の水準の母平均を比べる → 一元配置の分散分析（②）。①は t 検定をくり返すと全体として第1種の誤りが大きくなる。③は分散（ばらつき）の比較で、平均の比較ではない。④は計数値（個数）の表に使う方法。\n記号：F₀：分散比、V_A：水準間の分散、V_E：誤差分散",
+      "explanation_vi": "Đề bài: Muốn khảo sát xem trung bình tổng thể của độ bền bóc lá đồng PCB từ 4 nhà cung cấp có khác nhau không. Chọn ngẫu nhiên mỗi công ty 6 tấm để đo. Phương pháp nào thích hợp nhất? Giải thích: So sánh trung bình tổng thể của từ 3 mức trở lên → phân tích phương sai một nhân tố (phương án 2). Phương án 1: lặp lại kiểm định t thì tính chung sai lầm loại 1 lớn lên. Phương án 3 là so sánh phương sai (độ phân tán), không phải so sánh trung bình. Phương án 4 là phương pháp dùng cho bảng giá trị đếm (số lượng).\nKý hiệu: F₀: tỷ số phương sai, V_A: phương sai giữa các mức, V_E: phương sai sai số",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-719"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "繰返し数が不ぞろいの一元配置実験（水準 A_i の繰返し数 r_i、全データ数 N、水準数 a）に関する記述として、正しいものはどれか。",
+      "choices": [
+        "S_A は各水準の合計の2乗をすべて平均の繰返し数で割って求める",
+        "誤差の自由度は φ_E ＝ a(r − 1) で、r には最も多い繰返し数を使う",
+        "誤差の自由度は φ_E ＝ N − a である",
+        "繰返し数が不ぞろいのときは F 検定ができない"
+      ],
+      "answer": 2,
+      "explanation": "不ぞろいでも φ_E ＝ N − a（③）。S_A ＝ Σ(T_i² / r_i) − CT で、T_i² はそれぞれ自分の r_i で割る（①は誤り）。②の a(r − 1) は全部 r 回のときの形。④：F 検定はそのままできる。\n記号：S_A：A の平方和、T_i：水準 A_i の合計、r_i：水準 A_i の繰返し数、CT：修正項、N：全データ数、a：水準数、φ_E：誤差の自由度",
+      "explanation_vi": "Đề bài: Phát biểu nào về thí nghiệm một nhân tố có số lần lặp không đều (số lần lặp của mức A_i là r_i, tổng số dữ liệu N, số mức a) là đúng? Giải thích: Dù không đều vẫn là φ_E = N − a (phương án 3). S_A = Σ(T_i² / r_i) − CT, T_i² chia cho r_i của chính mức đó (phương án 1 sai). Phương án 2: a(r − 1) là dạng khi mọi mức đều r lần. Phương án 4: kiểm định F vẫn làm được bình thường.\nKý hiệu: S_A: tổng bình phương của A, T_i: tổng mức A_i, r_i: số lần lặp của mức A_i, CT: số hạng hiệu chỉnh, N: tổng số dữ liệu, a: số mức, φ_E: bậc tự do sai số",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-720"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "実験の場を日・原料ロットなどのブロックに分け、ブロックの中では条件をそろえて実験することで、ブロック間の違いを誤差から取り除き精度を上げる考え方を何というか。",
+      "choices": [
+        "反復",
+        "無作為化",
+        "局所管理",
+        "交絡"
+      ],
+      "answer": 2,
+      "explanation": "ブロックに分けて中の条件をそろえる → 局所管理（③）。反復（①）は誤差の大きさを評価するために同じ条件をくり返すこと。無作為化（②）は順序や割付けをランダムにして系統的な誤差を偶然誤差に変えること。交絡（④）は2つの効果が分けられない状態で、原則の名前ではない。",
+      "explanation_vi": "Đề bài: Cách nghĩ chia nơi thí nghiệm thành các khối như ngày, lô nguyên liệu, làm thí nghiệm với điều kiện đồng đều bên trong khối, nhờ đó loại chênh lệch giữa các khối khỏi sai số và nâng cao độ chính xác, gọi là gì? Giải thích: Chia khối và làm đồng đều điều kiện bên trong → kiểm soát cục bộ (phương án 3). Lặp lại (phương án 1) là lặp cùng điều kiện để đánh giá độ lớn sai số. Ngẫu nhiên hóa (phương án 2) là làm thứ tự, phân bổ ngẫu nhiên để biến sai số hệ thống thành sai số ngẫu nhiên. Lẫn lộn hiệu quả (phương án 4) là trạng thái 2 hiệu quả không tách được, không phải tên nguyên tắc.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-721"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "フィッシャーの3原則とそのねらいの組合せとして、誤っているものはどれか。",
+      "choices": [
+        "反復 ― 誤差の大きさ（誤差分散）を評価できるようにする",
+        "無作為化 ― 実験の順序などをランダムにして、系統的な誤差を偶然誤差に変える",
+        "局所管理 ― 実験の場をブロックに分け、ブロック間の違いを誤差から取り除く",
+        "無作為化 ― 同じ条件を何回もくり返し、平均の精度を上げる"
+      ],
+      "answer": 3,
+      "explanation": "同じ条件をくり返すのは反復の説明（④が誤り）。①②③は正しい組合せ。",
+      "explanation_vi": "Đề bài: Tổ hợp nào giữa nguyên tắc Fisher và mục đích của nó là sai? Giải thích: Lặp lại cùng điều kiện là giải thích của lặp lại (phương án 4 sai). Phương án 1, 2, 3 là tổ hợp đúng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-722"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "圧着高さ A（3 水準）の最適値を調べる実験を、4 日間にわたって行う。日によって室温が変わり強度に影響するが、日の効果そのものを知る必要はない。日の扱いとして最も適切なものはどれか。",
+      "choices": [
+        "日をブロック因子として取り上げ、各日の中で A の3水準をランダムな順序で実験する",
+        "A₁ を1日目、A₂ を2日目、A₃ を3日目にまとめて実験する",
+        "日の影響は誤差なので、何も考えずに好きな順で実験する",
+        "日を母数因子として取り上げ、最適な日を選ぶ"
+      ],
+      "answer": 0,
+      "explanation": "効果を知る必要はないが影響がある → ブロック因子（局所管理）にして、日の中では無作為化（①）。②は A の効果と日の効果が交絡する。③は日の差が誤差を大きくし精度が落ちる。④：日は再現できず、最適な日を選ぶ意味がない。",
+      "explanation_vi": "Đề bài: Thí nghiệm tìm giá trị tối ưu của chiều cao bấm A (3 mức) kéo dài 4 ngày. Nhiệt độ phòng thay đổi theo ngày và ảnh hưởng đến độ bền, nhưng không cần biết bản thân hiệu quả của ngày. Cách xử lý ngày nào thích hợp nhất? Giải thích: Không cần biết hiệu quả nhưng có ảnh hưởng → lấy làm nhân tố khối (kiểm soát cục bộ), bên trong ngày thì ngẫu nhiên hóa (phương án 1). Phương án 2: hiệu quả của A và hiệu quả của ngày bị lẫn lộn. Phương án 3: chênh lệch theo ngày làm sai số lớn, độ chính xác giảm. Phương án 4: ngày không tái lập được, chọn ngày tối ưu không có ý nghĩa.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-723"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "ケーブルの押出し工程で、樹脂温度 A を 3 水準（A₁ ＜ A₂ ＜ A₃）とり、各 4 回、計 12 回の実験を行った。作業の都合で、午前に A₁ と A₂ の 8 回、午後に A₃ の 4 回をまとめて実施した。午後は工場の気温が上がることがわかっている。解析の結果、A₃ の外径が他より大きかった。この実験についての記述として、最も適切なものはどれか。",
+      "choices": [
+        "A₃ の効果と午後の気温の効果が交絡しているので、A₃ の差が温度 A によるものか気温によるものか区別できない",
+        "繰返しが 4 回あるので、気温の影響は誤差として打ち消されている",
+        "A₃ が有意なので、A₃ の樹脂温度が外径を大きくしたと結論してよい",
+        "午前と午後に分けたのは局所管理なので、正しい計画である"
+      ],
+      "answer": 0,
+      "explanation": "A₃ がすべて午後に行われたので、A₃ の効果と午後の効果（気温）が分けられない＝交絡（①）。②：反復は誤差を評価するためで、系統的なずれは打ち消さない。③は交絡を見落とした結論。④：局所管理なら各ブロック（午前・午後）の中に全水準を入れて比べる必要がある。ここでは無作為化もされていない。",
+      "explanation_vi": "Đề bài: Ở công đoạn đùn cáp, lấy nhiệt độ nhựa A 3 mức (A₁ < A₂ < A₃), mỗi mức 4 lần, tổng 12 lần thí nghiệm. Vì lý do công việc, buổi sáng làm gộp 8 lần của A₁ và A₂, buổi chiều làm gộp 4 lần của A₃. Đã biết buổi chiều nhiệt độ xưởng tăng lên. Kết quả phân tích: đường kính ngoài của A₃ lớn hơn các mức khác. Phát biểu nào về thí nghiệm này thích hợp nhất? Giải thích: A₃ đều làm vào buổi chiều nên hiệu quả của A₃ và hiệu quả buổi chiều (nhiệt độ xưởng) không tách được = lẫn lộn hiệu quả (phương án 1). Phương án 2: lặp lại để đánh giá sai số, không triệt tiêu độ lệch có hệ thống. Phương án 3 là kết luận bỏ sót lẫn lộn hiệu quả. Phương án 4: nếu là kiểm soát cục bộ thì phải đưa mọi mức vào bên trong mỗi khối (sáng, chiều) để so sánh. Ở đây cũng không ngẫu nhiên hóa.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-724"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「実験の順序を（①）に決めると、時間とともに変わる要因の影響は（②）誤差として扱える。同じ条件を（③）すると、誤差分散を推定でき、F 検定ができる。」",
+      "choices": [
+        "① 計画的　② 系統的な　③ 局所管理",
+        "① ランダム　② 偶然の　③ 反復",
+        "① ランダム　② 系統的な　③ 反復",
+        "① 計画的　② 偶然の　③ 交絡"
+      ],
+      "answer": 1,
+      "explanation": "無作為化（① ランダム）によって系統的な誤差を（② 偶然の）誤差に変える。（③ 反復）によって誤差分散を推定できる（②）。",
+      "explanation_vi": "Đề bài: Tổ hợp nào sau đây đúng cho các chỗ trống trong câu?\n\n\"Nếu quyết định thứ tự thí nghiệm một cách (1), ảnh hưởng của các yếu tố thay đổi theo thời gian có thể xử lý như sai số (2). Nếu (3) cùng điều kiện thì ước lượng được phương sai sai số và kiểm định F được.\" Giải thích: Bằng ngẫu nhiên hóa ((1) ngẫu nhiên), biến sai số hệ thống thành sai số ((2) ngẫu nhiên). Nhờ ((3) lặp lại) mà ước lượng được phương sai sai số (phương án 2).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-725"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "PCB のリフロー条件で、ピーク温度 A（4 水準）と搬送速度 B（3 水準）の繰返しのない二元配置実験を行った。ボイド率（％、小さいほどよい）の分散分析で A・B とも有意だった。水準ごとの平均は A₁ 12.4、A₂ 11.0、A₃ 13.2、A₄ 11.8、B₁ 12.9、B₂ 11.1、B₃ 12.3、総平均 x̿ ＝ 12.1 である。最適条件の母平均の点推定値はいくらか。",
+      "choices": [
+        "14.0",
+        "11.05",
+        "10.0",
+        "22.1"
+      ],
+      "answer": 2,
+      "explanation": "③が正しい。小さいほどよいので A₂（11.0）と B₂（11.1）。\n> μ̂(A₂B₂) ＝ x̄_A₂ ＋ x̄_B₂ − x̿ ＝ 11.0 ＋ 11.1 − 12.1 ＝ 10.0\n- ④は総平均を引き忘れた（22.1）。2つの平均を足すと全体の水準が2回入るので、1回分を引く。\n- ②は2つの平均の平均（11.05）。推定の式ではない。\n- ①は大きい方（A₃・B₁）を選んだ（13.2 ＋ 12.9 − 12.1 ＝ 14.0）。特性の向きを最初に確認する。\n- 記号：x̄_Ai・x̄_Bj：A_i・B_j の水準の平均、x̿：総平均、μ̂：点推定値",
+      "explanation_vi": "Đề bài: Với điều kiện reflow PCB, làm thí nghiệm hai nhân tố không lặp với nhiệt độ đỉnh A (4 mức) và tốc độ băng tải B (3 mức). Trong phân tích phương sai tỷ lệ rỗ khí (%, càng nhỏ càng tốt), cả A và B đều có ý nghĩa. Trung bình các mức là A₁ 12.4, A₂ 11.0, A₃ 13.2, A₄ 11.8, B₁ 12.9, B₂ 11.1, B₃ 12.3, trung bình chung x̿ = 12.1. Giá trị ước lượng điểm của trung bình tổng thể ở điều kiện tối ưu là bao nhiêu? Giải thích: Phương án 3 đúng. Càng nhỏ càng tốt nên chọn A₂ (11.0) và B₂ (11.1).\n> μ̂(A₂B₂) = x̄_A₂ + x̄_B₂ − x̿ = 11.0 + 11.1 − 12.1 = 10.0\n- Phương án 4 quên trừ trung bình chung (22.1). Cộng 2 trung bình thì mức chung vào 2 lần, nên trừ đi 1 lần.\n- Phương án 2 là trung bình của 2 trung bình (11.05). Không phải công thức ước lượng.\n- Phương án 1 chọn phía lớn (A₃, B₁) (13.2 + 12.9 − 12.1 = 14.0). Đầu tiên hãy xác nhận hướng của đặc tính.\n- Ký hiệu: x̄_Ai, x̄_Bj: trung bình mức A_i, B_j, x̿: trung bình chung, μ̂: giá trị ước lượng điểm",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-726"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "因子 A（3 水準）と因子 B（5 水準）の繰返しのない二元配置（N ＝ 15）で、A・B とも有意だった。最適条件 A_iB_j の母平均を x̄_Ai ＋ x̄_Bj − x̿ で推定するときの有効反復数 n_e はいくらか。",
+      "choices": [
+        "2.14",
+        "1.88",
+        "2.50",
+        "7.50"
+      ],
+      "answer": 0,
+      "explanation": "①が正しい。A_i の平均は b ＝ 5 個、B_j の平均は a ＝ 3 個、総平均は 15 個のデータの平均。\n> 伊奈：1 / n_e ＝ 1 / 5 ＋ 1 / 3 − 1 / 15 ＝ (3 ＋ 5 − 1) / 15 ＝ 7 / 15　n_e ＝ 15 / 7 ＝ 2.14\n> 田口：n_e ＝ 15 / (1 ＋ 2 ＋ 4) ＝ 15 / 7 ＝ 2.14（φ_A ＝ 2、φ_B ＝ 4）\n- ②は −1/15 を忘れた（1/5 ＋ 1/3 ＝ 8/15 → 1.88）。伊奈の式は点推定の式と同じ符号で足す。\n- ③は田口の式の「1 ＋」を忘れた（15 / 6）。\n- ④は 15 / 2（因子の数 2 で割った根拠のない値）。\n- 記号：n_e：有効反復数、x̄_Ai・x̄_Bj：水準の平均、x̿：総平均、φ_A・φ_B：A・B の自由度",
+      "explanation_vi": "Đề bài: Trong thí nghiệm hai nhân tố không lặp với nhân tố A (3 mức) và nhân tố B (5 mức) (N = 15), cả A và B đều có ý nghĩa. Số lặp hiệu dụng n_e khi ước lượng trung bình tổng thể của điều kiện tối ưu A_iB_j bằng x̄_Ai + x̄_Bj − x̿ là bao nhiêu? Giải thích: Phương án 1 đúng. Trung bình A_i là trung bình của b = 5 dữ liệu, trung bình B_j của a = 3 dữ liệu, trung bình chung của 15 dữ liệu.\n> Ina: 1 / n_e = 1 / 5 + 1 / 3 − 1 / 15 = (3 + 5 − 1) / 15 = 7 / 15    n_e = 15 / 7 = 2.14\n> Taguchi: n_e = 15 / (1 + 2 + 4) = 15 / 7 = 2.14 (φ_A = 2, φ_B = 4)\n- Phương án 2 quên −1/15 (1/5 + 1/3 = 8/15 → 1.88). Công thức Ina cộng cùng dấu với công thức ước lượng điểm.\n- Phương án 3 quên \"1 +\" trong công thức Taguchi (15 / 6).\n- Phương án 4 là 15 / 2 (giá trị vô căn cứ chia cho số nhân tố là 2).\n- Ký hiệu: n_e: số lặp hiệu dụng, x̄_Ai, x̄_Bj: trung bình mức, x̿: trung bình chung, φ_A, φ_B: bậc tự do của A, B",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-727"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "A（3 水準）× B（4 水準）× 繰返し 2 回（N ＝ 24）の二元配置で、交互作用 A×B は有意でなかったので誤差にプールし、V_E′ ＝ 2.40 を得た。A・B とも有意で、最適条件 A₂B₄ の点推定値は 35.0 である。この母平均の 95％ 信頼区間はどれか。t(18, 0.05) ＝ 2.101（両側確率）とする。",
+      "choices": [
+        "32.7 〜 37.3",
+        "33.8 〜 36.2",
+        "31.7 〜 38.3",
+        "33.4 〜 36.6"
+      ],
+      "answer": 3,
+      "explanation": "④が正しい。プール後の自由度 φ_E′ ＝ φ_E ＋ φ_A×B ＝ 3 × 4 × (2 − 1) ＋ 2 × 3 ＝ 12 ＋ 6 ＝ 18（t 表の 18 はこれ）。\n> n_e ＝ 24 / (1 ＋ 2 ＋ 3) ＝ 4（田口）\n> 半幅 ＝ 2.101 × √(2.40 / 4) ＝ 2.101 × 0.7746 ＝ 1.63 → 33.4〜36.6\n- ①は n_e のかわりに繰返し数 r ＝ 2 で割った（交互作用ありの式）。\n- ②は A_i のデータ数 br ＝ 8 で割った（A だけの推定の式）。\n- ③は n_e で割らずに √V_E′ を使った。\n- 記号：V_E′・φ_E′：プール後の誤差分散と自由度、n_e：有効反復数、t(φ, 0.05)：t 表の値（両側確率 0.05）",
+      "explanation_vi": "Đề bài: Trong thí nghiệm hai nhân tố A (3 mức) × B (4 mức) × lặp 2 lần (N = 24), tương tác A×B không có ý nghĩa nên gộp vào sai số, được V_E′ = 2.40. A và B đều có ý nghĩa, giá trị ước lượng điểm của điều kiện tối ưu A₂B₄ là 35.0. Khoảng tin cậy 95% của trung bình tổng thể này là khoảng nào? Cho t(18, 0.05) = 2.101 (xác suất hai phía). Giải thích: Phương án 4 đúng. Bậc tự do sau khi gộp φ_E′ = φ_E + φ_A×B = 3 × 4 × (2 − 1) + 2 × 3 = 12 + 6 = 18 (đây là số 18 của bảng t).\n> n_e = 24 / (1 + 2 + 3) = 4 (Taguchi)\n> Nửa biên độ = 2.101 × √(2.40 / 4) = 2.101 × 0.7746 = 1.63 → 33.4 ~ 36.6\n- Phương án 1 chia cho số lần lặp r = 2 thay cho n_e (công thức khi có tương tác).\n- Phương án 2 chia cho số dữ liệu của A_i là br = 8 (công thức ước lượng chỉ của A).\n- Phương án 3 dùng √V_E′ không chia n_e.\n- Ký hiệu: V_E′, φ_E′: phương sai và bậc tự do sai số sau khi gộp, n_e: số lặp hiệu dụng, t(φ, 0.05): giá trị bảng t (xác suất hai phía 0.05)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-728"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "同軸ケーブルの押出し工程で、樹脂温度 A（3 水準）と引取り速度 B（3 水準）の繰返し 2 回の二元配置を行った。A は有意、B は有意でなく、交互作用 A×B は高度に有意だった。最適条件の母平均を推定する方法として最も適切なものはどれか。",
+      "choices": [
+        "A と B の水準の平均から x̄_Ai ＋ x̄_Bj − x̿ で推定し、n_e は伊奈の式で求める",
+        "最もよい組合せのマスの平均 x̄_ij で推定し、区間の幅は t(φ_E, 0.05)√(V_E / r) とする",
+        "B は有意でないので、A の水準の平均 x̄_Ai だけで推定し、n_e ＝ br とする",
+        "交互作用を誤差にプールしてから x̄_Ai ＋ x̄_Bj − x̿ で推定する"
+      ],
+      "answer": 1,
+      "explanation": "②が正しい。交互作用が有意 ＝ A の効果が B の水準で変わる → 組合せ（マス）の平均で最適条件を選び、x̄_ij（r 個の平均）で推定する。n_e ＝ r。\n- ①は交互作用がない（プールした）ときの式。交互作用の分を見落とす。\n- ③ B 単独が有意でなくても、A×B が有意なら B の水準によって結果が変わるので、B の水準も選ぶ必要がある。\n- ④ 有意な交互作用はプールしない。\n- 記号：x̄_ij：A_iB_j のマスの平均、V_E：誤差分散、φ_E：誤差の自由度 ab(r − 1)、r：繰返し数",
+      "explanation_vi": "Đề bài: Ở công đoạn đùn cáp đồng trục, làm thí nghiệm hai nhân tố lặp 2 lần với nhiệt độ nhựa A (3 mức) và tốc độ kéo B (3 mức). A có ý nghĩa, B không có ý nghĩa, tương tác A×B có ý nghĩa cao. Phương pháp nào thích hợp nhất để ước lượng trung bình tổng thể của điều kiện tối ưu? Giải thích: Phương án 2 đúng. Tương tác có ý nghĩa = hiệu quả của A thay đổi theo mức của B → chọn điều kiện tối ưu bằng trung bình tổ hợp (ô), ước lượng bằng x̄_ij (trung bình của r dữ liệu). n_e = r.\n- Phương án 1 là công thức khi không có tương tác (đã gộp). Bỏ sót phần tương tác.\n- Phương án 3: dù riêng B không có ý nghĩa, nếu A×B có ý nghĩa thì kết quả thay đổi theo mức của B, nên cũng cần chọn mức của B.\n- Phương án 4: tương tác có ý nghĩa thì không gộp.\n- Ký hiệu: x̄_ij: trung bình ô A_iB_j, V_E: phương sai sai số, φ_E: bậc tự do sai số ab(r − 1), r: số lần lặp",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-729"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "繰返しのある二元配置で、交互作用 A×B の F₀ が 0.8 だったので誤差にプールし、A・B とも有意になった。最適条件の母平均の 95％ 信頼区間を求めるときの組合せとして正しいものはどれか。",
+      "choices": [
+        "プール前の V_E と φ_E、n_e ＝ r",
+        "プール後の V_E′ と φ_E′、n_e は伊奈の式または田口の式",
+        "プール後の V_E′ と φ_E′、n_e ＝ r",
+        "プール前の V_E、プール後の φ_E′、n_e ＝ abr"
+      ],
+      "answer": 1,
+      "explanation": "②が正しい。プールしたら、その後の F₀ も推定も作り直した誤差 V_E′・φ_E′ を使う。交互作用がない形なので点推定は x̄_Ai ＋ x̄_Bj − x̿、n_e は伊奈・田口の式。\n- ①はプール前の誤差（自由度が小さく、t 表の値が大きすぎる）。\n- ③ n_e ＝ r は交互作用があるとき（マスの平均）の値。\n- ④ V と φ を混ぜてはいけない。n_e ＝ abr は総平均の精度。\n- 記号：V_E′・φ_E′：プール後の誤差分散・自由度、n_e：有効反復数、r：繰返し数",
+      "explanation_vi": "Đề bài: Trong thí nghiệm hai nhân tố có lặp, F₀ của tương tác A×B là 0.8 nên đã gộp vào sai số, và A, B đều có ý nghĩa. Khi tìm khoảng tin cậy 95% của trung bình tổng thể ở điều kiện tối ưu, tổ hợp nào đúng? Giải thích: Phương án 2 đúng. Đã gộp thì F₀ và ước lượng sau đó đều dùng sai số đã làm lại V_E′, φ_E′. Là dạng không có tương tác nên ước lượng điểm là x̄_Ai + x̄_Bj − x̿, n_e theo công thức Ina hoặc Taguchi.\n- Phương án 1 là sai số trước khi gộp (bậc tự do nhỏ, giá trị bảng t quá lớn).\n- Phương án 3: n_e = r là giá trị khi có tương tác (trung bình ô).\n- Phương án 4: không được trộn V và φ. n_e = abr là độ chính xác của trung bình chung.\n- Ký hiệu: V_E′, φ_E′: phương sai, bậc tự do sai số sau khi gộp, n_e: số lặp hiệu dụng, r: số lần lặp",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-730"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「交互作用を無視できる二元配置で、最適条件 A_iB_j の母平均は μ̂ ＝ x̄_Ai ＋ x̄_Bj −（①）で点推定する。有効反復数は田口の式で n_e ＝（②）÷（1 ＋（③））として求める。」",
+      "choices": [
+        "① x̿　② N（総データ数）　③ φ_A ＋ φ_B ＋ φ_E",
+        "① x̄_ij　② r　③ φ_A ＋ φ_B",
+        "① x̿　② φ_T　③ φ_A × φ_B",
+        "① x̿　② N（総データ数）　③ φ_A ＋ φ_B"
+      ],
+      "answer": 3,
+      "explanation": "④が正しい。μ̂ ＝ x̄_Ai ＋ x̄_Bj − x̿（総平均を1回引く）。田口の式 n_e ＝ N / (1 ＋ 点推定に使った要因の自由度の和) ＝ N / (1 ＋ φ_A ＋ φ_B)。「1」は一般平均の分。\n- ①は誤差の自由度まで足している（誤差は推定に使わない）。\n- ②は交互作用があるときの推定（x̄_ij、n_e ＝ r）と混ざっている。\n- ③ 分子は自由度ではなくデータ数、分母は自由度の「和」。\n- 記号：x̿：総平均、N：総データ数、φ_A・φ_B：A・B の自由度",
+      "explanation_vi": "Đề bài: Tổ hợp nào sau đây đúng cho các chỗ trống trong câu?\n\n\"Trong thí nghiệm hai nhân tố có thể bỏ qua tương tác, trung bình tổng thể của điều kiện tối ưu A_iB_j được ước lượng điểm bằng μ̂ = x̄_Ai + x̄_Bj − (1). Số lặp hiệu dụng tính bằng công thức Taguchi n_e = (2) ÷ (1 + (3)).\" Giải thích: Phương án 4 đúng. μ̂ = x̄_Ai + x̄_Bj − x̿ (trừ trung bình chung 1 lần). Công thức Taguchi n_e = N / (1 + tổng bậc tự do của các yếu tố dùng trong ước lượng điểm) = N / (1 + φ_A + φ_B). Số \"1\" là phần của trung bình chung.\n- Phương án 1 cộng cả bậc tự do sai số (sai số không dùng trong ước lượng).\n- Phương án 2 bị trộn với ước lượng khi có tương tác (x̄_ij, n_e = r).\n- Phương án 3: tử số là số dữ liệu chứ không phải bậc tự do, mẫu số là \"tổng\" các bậc tự do.\n- Ký hiệu: x̿: trung bình chung, N: tổng số dữ liệu, φ_A, φ_B: bậc tự do của A, B",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-731"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "二元配置実験の分散分析のあとの推定に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "交互作用が有意なとき、最適条件の母平均はマスの平均 x̄_ij で推定し、有効反復数は繰返し数 r になる",
+        "交互作用がないとき、A_iB_j の母平均は x̄_Ai ＋ x̄_Bj で点推定する",
+        "交互作用をプールしたときは、区間推定の t 表の値をプール後の誤差の自由度で引く",
+        "有効反復数 n_e が大きいほど、母平均の信頼区間の幅は狭くなる"
+      ],
+      "answer": 1,
+      "explanation": "②が誤り。2つの平均を足すと全体の水準（一般平均）が2回入るので、総平均 x̿ を1回引く：x̄_Ai ＋ x̄_Bj − x̿。\n- ① 正しい（田口の式で交互作用の自由度まで足すと abr / ab ＝ r）。\n- ③ 正しい（V_E′ と φ_E′ をセットで使う）。\n- ④ 正しい（幅は √(V_E / n_e) に比例）。\n- 記号：x̄_ij：マスの平均、n_e：有効反復数、r：繰返し数",
+      "explanation_vi": "Đề bài: Phát biểu nào về ước lượng sau phân tích phương sai của thí nghiệm hai nhân tố là sai? Giải thích: Phương án 2 sai. Cộng 2 trung bình thì mức chung (trung bình chung) vào 2 lần, nên phải trừ trung bình chung x̿ 1 lần: x̄_Ai + x̄_Bj − x̿.\n- Phương án 1 đúng (trong công thức Taguchi, cộng cả bậc tự do tương tác thì abr / ab = r).\n- Phương án 3 đúng (dùng V_E′ và φ_E′ thành một bộ).\n- Phương án 4 đúng (biên độ tỷ lệ với √(V_E / n_e)).\n- Ký hiệu: x̄_ij: trung bình ô, n_e: số lặp hiệu dụng, r: số lần lặp",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-732"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "端子めっきの前処理時間 A（3 水準）と乾燥温度 B（2 水準）の繰返し 3 回の二元配置で、交互作用 A×B が有意だった。誤差分散 V_E ＝ 0.90（φ_E ＝ 12）、接触抵抗（小さいほどよい）が最小のマス A₂B₁ の平均は 4.2 である。A₂B₁ の母平均の 95％ 信頼区間はどれか。t(12, 0.05) ＝ 2.179（両側確率）とする。",
+      "choices": [
+        "3.0 〜 5.4",
+        "3.5 〜 4.9",
+        "2.1 〜 6.3",
+        "2.5 〜 5.9"
+      ],
+      "answer": 0,
+      "explanation": "①が正しい。交互作用が有意 → マスの平均、n_e ＝ r ＝ 3。\n> 半幅 ＝ 2.179 × √(0.90 / 3) ＝ 2.179 × 0.5477 ＝ 1.19 → 3.0〜5.4\n- ②は B₁ の水準のデータ数 ar ＝ 9 で割った（√(0.90 / 9)）。マスの平均は r ＝ 3 個のデータの平均。\n- ③は r で割らずに √V_E を使った。\n- ④は差の推定の式 √(2V_E / r) を使った。\n- 記号：V_E：誤差分散、φ_E：誤差の自由度 ab(r − 1) ＝ 6 × 2 ＝ 12、r：繰返し数",
+      "explanation_vi": "Đề bài: Trong thí nghiệm hai nhân tố lặp 3 lần với thời gian xử lý trước khi mạ đầu cốt A (3 mức) và nhiệt độ sấy B (2 mức), tương tác A×B có ý nghĩa. Phương sai sai số V_E = 0.90 (φ_E = 12), trung bình của ô A₂B₁ — nơi điện trở tiếp xúc (càng nhỏ càng tốt) nhỏ nhất — là 4.2. Khoảng tin cậy 95% của trung bình tổng thể A₂B₁ là khoảng nào? Cho t(12, 0.05) = 2.179 (xác suất hai phía). Giải thích: Phương án 1 đúng. Tương tác có ý nghĩa → trung bình ô, n_e = r = 3.\n> Nửa biên độ = 2.179 × √(0.90 / 3) = 2.179 × 0.5477 = 1.19 → 3.0 ~ 5.4\n- Phương án 2 chia cho số dữ liệu của mức B₁ là ar = 9 (√(0.90 / 9)). Trung bình ô là trung bình của r = 3 dữ liệu.\n- Phương án 3 dùng √V_E không chia r.\n- Phương án 4 dùng công thức ước lượng hiệu √(2V_E / r).\n- Ký hiệu: V_E: phương sai sai số, φ_E: bậc tự do sai số ab(r − 1) = 6 × 2 = 12, r: số lần lặp",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-733"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "（発展）アンテナ部品の接着工程で、接着剤 A（3 種類）と硬化温度 B（3 水準）の繰返しのない二元配置実験を行った。接着強さ x（MPa）を u ＝ (x − 12.0) / 0.1 と変換して分散分析し、A・B とも有意、誤差分散 V_E(u) ＝ 1.5（φ_E ＝ 4）を得た。u の平均は A₁ 6.0、A₂ 9.0、A₃ 7.5、B₁ 9.0、B₂ 5.0、B₃ 8.5、総平均 7.5 である。接着強さは大きいほどよい。最適条件の母平均の点推定値と 95％ 信頼区間（元の単位 MPa）として正しいものはどれか。t(4, 0.05) ＝ 2.776（両側確率）とする。",
+      "choices": [
+        "13.05 ± 0.03",
+        "1.05 ± 0.25",
+        "13.05 ± 0.25",
+        "22.50 ± 2.53"
+      ],
+      "answer": 2,
+      "explanation": "③が正しい。最適条件は A₂（9.0）・B₁（9.0）。\n> û ＝ 9.0 ＋ 9.0 − 7.5 ＝ 10.5　x̂ ＝ 12.0 ＋ 0.1 × 10.5 ＝ 13.05\n> n_e ＝ 9 / (1 ＋ 2 ＋ 2) ＝ 1.8\n> 半幅(u) ＝ 2.776 × √(1.5 / 1.8) ＝ 2.776 × 0.9129 ＝ 2.534　半幅(x) ＝ 0.1 × 2.534 ＝ 0.25\n- 幅は h 倍（V は h² 倍だが √ をとるので h 倍）。②は x₀ ＝ 12.0 を足し忘れた。\n- ①は幅に h² ＝ 0.01 をかけた（0.025 → 0.03）。\n- ④は h をかけずに 12.0 ＋ 10.5 とした。\n- 記号：u：変換したデータ、x₀ ＝ 12.0・h ＝ 0.1：変換の基準値と割る値、V_E(u)：u での誤差分散、n_e：有効反復数",
+      "explanation_vi": "Đề bài: (Nâng cao) Ở công đoạn dán linh kiện ăng-ten, làm thí nghiệm hai nhân tố không lặp với keo dán A (3 loại) và nhiệt độ đóng rắn B (3 mức). Biến đổi độ bền dán x (MPa) thành u = (x − 12.0) / 0.1 rồi phân tích phương sai: A và B đều có ý nghĩa, phương sai sai số V_E(u) = 1.5 (φ_E = 4). Trung bình u là A₁ 6.0, A₂ 9.0, A₃ 7.5, B₁ 9.0, B₂ 5.0, B₃ 8.5, trung bình chung 7.5. Độ bền dán càng lớn càng tốt. Giá trị ước lượng điểm và khoảng tin cậy 95% của trung bình tổng thể ở điều kiện tối ưu (đơn vị gốc MPa) nào đúng? Cho t(4, 0.05) = 2.776 (xác suất hai phía). Giải thích: Phương án 3 đúng. Điều kiện tối ưu là A₂ (9.0) và B₁ (9.0).\n> û = 9.0 + 9.0 − 7.5 = 10.5    x̂ = 12.0 + 0.1 × 10.5 = 13.05\n> n_e = 9 / (1 + 2 + 2) = 1.8\n> Nửa biên độ(u) = 2.776 × √(1.5 / 1.8) = 2.776 × 0.9129 = 2.534    Nửa biên độ(x) = 0.1 × 2.534 = 0.25\n- Biên độ nhân h (V nhân h² nhưng lấy √ nên nhân h). Phương án 2 quên cộng x₀ = 12.0.\n- Phương án 1 nhân h² = 0.01 vào biên độ (0.025 → 0.03).\n- Phương án 4 không nhân h mà lấy 12.0 + 10.5.\n- Ký hiệu: u: dữ liệu biến đổi, x₀ = 12.0, h = 0.1: giá trị chuẩn và số chia của phép biến đổi, V_E(u): phương sai sai số theo u, n_e: số lặp hiệu dụng",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-734"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "コネクタの接触抵抗（小さいほどよい）について、A（2 水準）× B（3 水準）× 繰返し 2 回の実験を行い、交互作用 A×B が高度に有意だった。組合せごとの平均は次のとおりである。\n\n- A₁：B₁ 3.5　B₂ 6.0　B₃ 7.0（A₁ の平均 5.50）\n- A₂：B₁ 6.5　B₂ 5.5　B₃ 4.0（A₂ の平均 5.33）\n- B の平均：B₁ 5.00、B₂ 5.75、B₃ 5.50、総平均 5.42\n\n最適条件と、その母平均の点推定値の組合せとして正しいものはどれか。",
+      "choices": [
+        "A₂B₁、6.5",
+        "A₂B₁、4.92",
+        "A₁B₁、3.5",
+        "A₂B₃、4.0"
+      ],
+      "answer": 2,
+      "explanation": "③が正しい。交互作用が有意なのでマスの平均で選ぶ：最小は A₁B₁ の 3.5、点推定値も x̄₁₁ ＝ 3.5。\n- ①は主効果で A₂（5.33）と B₁（5.00）を選んだ。実際の A₂B₁ のマスは 6.5 で悪い。\n- ②は主効果で選び、交互作用なしの式 5.33 ＋ 5.00 − 5.42 ＝ 4.92 で推定した。\n- ④は A₂ の行の中だけで最小を選んだ。\n- 記号：x̄_ij：マスの平均",
+      "explanation_vi": "Đề bài: Về điện trở tiếp xúc của connector (càng nhỏ càng tốt), làm thí nghiệm A (2 mức) × B (3 mức) × lặp 2 lần, và tương tác A×B có ý nghĩa cao. Trung bình của từng tổ hợp như sau.\n\n- A₁: B₁ 3.5    B₂ 6.0    B₃ 7.0 (trung bình A₁ là 5.50)\n- A₂: B₁ 6.5    B₂ 5.5    B₃ 4.0 (trung bình A₂ là 5.33)\n- Trung bình B: B₁ 5.00, B₂ 5.75, B₃ 5.50, trung bình chung 5.42\n\nTổ hợp nào đúng cho điều kiện tối ưu và giá trị ước lượng điểm trung bình tổng thể của nó? Giải thích: Phương án 3 đúng. Tương tác có ý nghĩa nên chọn bằng trung bình ô: nhỏ nhất là A₁B₁ với 3.5, giá trị ước lượng điểm cũng là x̄₁₁ = 3.5.\n- Phương án 1 chọn bằng hiệu quả chính A₂ (5.33) và B₁ (5.00). Ô A₂B₁ thực tế là 6.5, kém.\n- Phương án 2 chọn bằng hiệu quả chính và ước lượng bằng công thức không có tương tác 5.33 + 5.00 − 5.42 = 4.92.\n- Phương án 4 chỉ chọn nhỏ nhất bên trong hàng A₂.\n- Ký hiệu: x̄_ij: trung bình ô",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-735"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "ケーブルの外被材料は顧客の指定で 3 種類（M₁・M₂・M₃）あり、こちらで選ぶことはできない。押出し温度 A（3 水準）の最適条件が材料によって変わるかどうかを調べるため、材料も因子として取り上げた。材料はどの因子にあたるか。",
+      "choices": [
+        "制御因子",
+        "標示因子",
+        "ブロック因子",
+        "誤差因子"
+      ],
+      "answer": 1,
+      "explanation": "②。水準をこちらで選べない（顧客の指定で決まる）が、制御因子との交互作用（最適条件が材料ごとに変わるか）を知るために取り上げる因子 → 標示因子。\n- ①制御因子は、最適水準を選んで指定できる因子（ここでは押出し温度 A）。\n- ③ブロック因子は、日・ロットのように差を誤差から分けるためだけに取り上げる因子（局所管理）。それ自体にも交互作用にも興味はない。\n- ④誤差因子は、使用条件の違い・外気温の変動などのばらつきの原因で、指定も選択もできない因子（頑健性を見るときに使う）。",
+      "explanation_vi": "Đề bài: Vật liệu vỏ bọc ngoài của cáp có 3 loại (M₁, M₂, M₃) do khách hàng chỉ định, phía mình không chọn được. Để khảo sát xem điều kiện tối ưu của nhiệt độ đùn A (3 mức) có thay đổi theo vật liệu không, vật liệu cũng được đưa vào làm nhân tố. Vật liệu thuộc loại nhân tố nào? Giải thích: Phương án 2. Nhân tố mà mức chỉ định được nhưng phía mình không chọn được (do khách hàng quyết định), được đưa vào để biết tương tác với nhân tố điều khiển (điều kiện tối ưu có thay đổi theo vật liệu không) → nhân tố chỉ định.\n- Phương án 1: nhân tố điều khiển là nhân tố chọn và chỉ định được mức tối ưu (ở đây là nhiệt độ đùn A).\n- Phương án 3: nhân tố khối là nhân tố như ngày, lô chỉ đưa vào để tách chênh lệch khỏi sai số (kiểm soát cục bộ). Không quan tâm đến bản thân nó lẫn tương tác.\n- Phương án 4: nhân tố nhiễu là nguyên nhân phân tán không chỉ định cũng không chọn được như sự khác nhau về điều kiện sử dụng, dao động nhiệt độ bên ngoài (dùng khi xem tính bền vững).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-736"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "フィッシャーの3原則に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "同じ条件の実験を2回以上くり返す（反復）ことにより、誤差の大きさを評価できる。",
+        "実験の順序を乱数で決める（無作為化）ことにより、時間とともに変わる要因による系統誤差を偶然誤差に変えられる。",
+        "実験の場を条件のそろったブロックに分け、その中で比べる（局所管理）ことにより、ブロック間の差を誤差から取り除ける。",
+        "誤差の大きさを評価するには無作為化を行えば十分で、同じ条件の実験をくり返す必要はない。"
+      ],
+      "answer": 3,
+      "explanation": "④が誤り。誤差の大きさ（誤差分散）を見積もるのは反復の役目。無作為化は誤差を「かたよりのない偶然誤差」にするだけで、誤差の大きさを出す働きはない。\n- ①②③はそれぞれ反復・無作為化・局所管理の役目を正しく述べている。\n- 覚え方：反復＝誤差を測る、無作為化＝誤差を偶然にする、局所管理＝誤差を小さくする（分ける）。",
+      "explanation_vi": "Đề bài: Phát biểu nào về 3 nguyên tắc Fisher là sai? Giải thích: Phương án 4 sai. Ước tính độ lớn sai số (phương sai sai số) là vai trò của lặp lại. Ngẫu nhiên hóa chỉ làm sai số thành \"sai số ngẫu nhiên không có độ chệch\", không có tác dụng cho ra độ lớn sai số.\n- Phương án 1, 2, 3 mô tả đúng vai trò của lặp lại, ngẫu nhiên hóa, kiểm soát cục bộ.\n- Cách nhớ: lặp lại = đo sai số, ngẫu nhiên hóa = làm sai số thành ngẫu nhiên, kiểm soát cục bộ = làm nhỏ (tách) sai số.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-737"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "はんだ付け条件で、A（3 水準）× B（4 水準）、各組合せ 2 回ずつの二元配置実験（N ＝ 24）を行った。交互作用 A×B の自由度 φ_A×B と誤差の自由度 φ_E の組合せとして正しいものはどれか。",
+      "choices": [
+        "φ_A×B ＝ 12、φ_E ＝ 6",
+        "φ_A×B ＝ 7、φ_E ＝ 11",
+        "φ_A×B ＝ 5、φ_E ＝ 13",
+        "φ_A×B ＝ 6、φ_E ＝ 12"
+      ],
+      "answer": 3,
+      "explanation": "④。\n> φ_A ＝ 3 − 1 ＝ 2　φ_B ＝ 4 − 1 ＝ 3　φ_A×B ＝ 2 × 3 ＝ 6\n> φ_E ＝ ab(r − 1) ＝ 3 × 4 × (2 − 1) ＝ 12　φ_T ＝ 24 − 1 ＝ 23（2 ＋ 3 ＋ 6 ＋ 12 ＝ 23 で検算）\n- ①は逆。②は φ_A×B を (a − 1) ＋ (b − 1) ＋ 2 のように足し算で出した。交互作用の自由度はかけ算。\n- 記号：φ：自由度、a・b：A・B の水準数、r：繰返し数",
+      "explanation_vi": "Đề bài: Với điều kiện hàn, làm thí nghiệm hai nhân tố A (3 mức) × B (4 mức), mỗi tổ hợp 2 lần (N = 24). Tổ hợp nào đúng cho bậc tự do của tương tác φ_A×B và bậc tự do sai số φ_E? Giải thích: Phương án 4.\n> φ_A = 3 − 1 = 2    φ_B = 4 − 1 = 3    φ_A×B = 2 × 3 = 6\n> φ_E = ab(r − 1) = 3 × 4 × (2 − 1) = 12    φ_T = 24 − 1 = 23 (kiểm tra bằng 2 + 3 + 6 + 12 = 23)\n- Phương án 1 bị ngược. Phương án 2 tính φ_A×B bằng phép cộng như (a − 1) + (b − 1) + 2. Bậc tự do của tương tác là phép nhân.\n- Ký hiệu: φ: bậc tự do, a, b: số mức của A, B, r: số lần lặp",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-738"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "次の2つの状況 (a)(b) を表す言葉の組合せとして正しいものはどれか。\n(a) 圧着高さ A の最適水準が、端子メーカー B₁ では A₂、B₂ では A₃ と、B の水準によって変わった。\n(b) 1 日目に A₁ だけを 6 回、2 日目に A₂ だけを 6 回行ったので、A の効果と日の差が混ざって分けられない。",
+      "choices": [
+        "(a) 交絡　(b) 交互作用",
+        "(a) 交互作用　(b) 交絡",
+        "(a) 交互作用　(b) 局所管理",
+        "(a) 主効果　(b) 無作為化"
+      ],
+      "answer": 1,
+      "explanation": "②。交互作用：ある因子の効果が、別の因子の水準によって変わること（a）。交絡：2つ以上の効果が混ざり合って分けて評価できない状態（b）。\n- ①は逆。名前が似ているので「変わる＝交互作用」「混ざる＝交絡」と覚える。\n- (b) を防ぐには、毎日 A の全水準を行い日をブロックにする（局所管理）か、順序をランダムにする（無作為化）。(b) そのものは局所管理ではない。",
+      "explanation_vi": "Đề bài: Tổ hợp từ ngữ nào đúng để mô tả 2 tình huống (a), (b) sau?\n(a) Mức tối ưu của chiều cao bấm A thay đổi theo mức của B: với nhà sản xuất đầu cốt B₁ là A₂, với B₂ là A₃.\n(b) Ngày 1 chỉ làm A₁ 6 lần, ngày 2 chỉ làm A₂ 6 lần, nên hiệu quả của A và chênh lệch theo ngày trộn vào nhau, không tách được. Giải thích: Phương án 2. Tương tác: hiệu quả của một nhân tố thay đổi theo mức của nhân tố khác (a). Lẫn lộn hiệu quả: hai hay nhiều hiệu quả trộn vào nhau, không thể đánh giá tách riêng (b).\n- Phương án 1 bị ngược. Vì tên gần giống nhau, hãy nhớ \"thay đổi = tương tác\", \"trộn lẫn = lẫn lộn hiệu quả\".\n- Để ngăn (b), mỗi ngày làm mọi mức của A và lấy ngày làm khối (kiểm soát cục bộ), hoặc làm thứ tự ngẫu nhiên (ngẫu nhiên hóa). Bản thân (b) không phải kiểm soát cục bộ.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-739"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "リフロー温度 A を 3 水準とり、各水準 5 回ずつ（計 15 回）ランダムな順序で実験し、はんだ接合強度を測った。S_A ＝ 30、S_E ＝ 36 であった。F₀ と有意水準 5％ の判定の組合せとして正しいものはどれか。F(2, 12; 0.05) ＝ 3.89 とする。",
+      "choices": [
+        "F₀ ＝ 0.83、有意でない",
+        "F₀ ＝ 5.00、有意でない",
+        "F₀ ＝ 10.0、有意である",
+        "F₀ ＝ 5.00、有意である"
+      ],
+      "answer": 3,
+      "explanation": "④。\n> φ_A ＝ 3 − 1 ＝ 2　φ_E ＝ 15 − 3 ＝ 12\n> V_A ＝ 30 / 2 ＝ 15　V_E ＝ 36 / 12 ＝ 3\n> F₀ ＝ V_A / V_E ＝ 15 / 3 ＝ 5.00（φ₁ ＝ 2、φ₂ ＝ 12）\n5.00 ＞ F(2, 12; 0.05) ＝ 3.89 → 有意（A の水準間に差がある）。\n- ①は S_A / S_E（平方和の比）。③は S_A を φ_A で割らずに V_E で割った値（30 / 3）。F は分散（V）の比。\n- 記号：S_A：A の平方和、S_E：誤差の平方和、φ_A・φ_E：自由度、V_A・V_E：不偏分散（平均平方）、F₀：検定統計量",
+      "explanation_vi": "Đề bài: Lấy nhiệt độ reflow A 3 mức, mỗi mức 5 lần (tổng 15 lần), thí nghiệm theo thứ tự ngẫu nhiên và đo độ bền mối hàn. S_A = 30, S_E = 36. Tổ hợp F₀ và kết luận ở mức ý nghĩa 5% nào đúng? Cho F(2, 12; 0.05) = 3.89. Giải thích: Phương án 4.\n> φ_A = 3 − 1 = 2    φ_E = 15 − 3 = 12\n> V_A = 30 / 2 = 15    V_E = 36 / 12 = 3\n> F₀ = V_A / V_E = 15 / 3 = 5.00 (φ₁ = 2, φ₂ = 12)\n5.00 > F(2, 12; 0.05) = 3.89 → có ý nghĩa (giữa các mức của A có khác nhau).\n- Phương án 1 là S_A / S_E (tỷ số tổng bình phương). Phương án 3 là giá trị không chia S_A cho φ_A mà chia cho V_E (30 / 3). F là tỷ số giữa các phương sai (V).\n- Ký hiệu: S_A: tổng bình phương của A, S_E: tổng bình phương sai số, φ_A, φ_E: bậc tự do, V_A, V_E: phương sai không chệch (bình phương trung bình), F₀: thống kê kiểm định",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-740"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "一元配置実験で、水準 A₁・A₃ は各 5 回、水準 A₂ だけ材料不足で 3 回しか実験できなかった（繰返し数が不ぞろい）。A が有意となり、A₂ の母平均を 95％ 信頼区間で推定する。区間の幅（±の部分）を表す式として正しいものはどれか。",
+      "choices": [
+        "t(φ_E, 0.05) × √(V_E / 3)",
+        "t(φ_E, 0.05) × √(V_E / 5)",
+        "t(φ_E, 0.05) × √(V_E / 13)",
+        "t(φ_E, 0.05) × √(2V_E / 3)"
+      ],
+      "answer": 0,
+      "explanation": "①。水準 A_i の平均 x̄_i は r_i 個のデータの平均なので、その分散は σ² / r_i。σ² を V_E で推定し、その水準の繰返し数 r₂ ＝ 3 で割る。\n- ②は他の水準の回数、③は全データ数 N で割った（総平均の式と混同）。④の 2V_E は2つの水準の差の式。\n- 記号：x̄_i：水準 A_i のデータの平均、r_i：水準 A_i の繰返し数、σ²：誤差の母分散、t(φ_E, 0.05)：自由度 φ_E の t 表の値（両側確率 0.05）、V_E：誤差分散、φ_E：誤差の自由度（ここでは N − a ＝ 13 − 3 ＝ 10）",
+      "explanation_vi": "Đề bài: Trong thí nghiệm một nhân tố, mức A₁ và A₃ mỗi mức 5 lần, chỉ riêng mức A₂ do thiếu vật liệu nên chỉ làm được 3 lần (số lần lặp không đều). A có ý nghĩa, ước lượng trung bình tổng thể của A₂ bằng khoảng tin cậy 95%. Công thức nào đúng cho biên độ khoảng (phần ±)? Giải thích: Phương án 1. Trung bình x̄_i của mức A_i là trung bình của r_i dữ liệu, nên phương sai là σ² / r_i. Ước lượng σ² bằng V_E, và chia cho số lần lặp của chính mức đó r₂ = 3.\n- Phương án 2 là số lần của mức khác, phương án 3 chia cho tổng số dữ liệu N (nhầm với công thức trung bình chung). Phương án 4 có 2V_E là công thức hiệu của 2 mức.\n- Ký hiệu: x̄_i: trung bình dữ liệu của mức A_i, r_i: số lần lặp của mức A_i, σ²: phương sai tổng thể của sai số, t(φ_E, 0.05): giá trị bảng t với bậc tự do φ_E (xác suất hai phía 0.05), V_E: phương sai sai số, φ_E: bậc tự do sai số (ở đây N − a = 13 − 3 = 10)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-741"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "同軸ケーブルの被覆押出し速度 B を 3 水準で比べる。押出機は毎朝清掃するので、日によって全体の値が少し変わる。3 日間で計 9 回の実験を行うとき、日による差を誤差から分けて取り除く計画と、その考え方の名前の組合せとして最も適切なものはどれか。",
+      "choices": [
+        "1 日目に B₁ を 3 回、2 日目に B₂ を 3 回、3 日目に B₃ を 3 回行う（無作為化）",
+        "9 回の順序を 3 日間を通して乱数で決める（局所管理）",
+        "毎日 B₁・B₂・B₃ を 1 回ずつ、日の中の順序は乱数で決めて行い、日をブロックとする（局所管理）",
+        "毎日 B₁ だけを 3 回くり返す（反復）"
+      ],
+      "answer": 2,
+      "explanation": "③。毎日すべての水準を行えば、日の差はどの水準にも同じように入るので、日をブロック因子として分離できる → 局所管理。日の中の順序は無作為化。\n- ①は B の効果と日の差が混ざる（交絡）。名前も無作為化ではない。\n- ②は無作為化。日の差は偶然誤差になるが、誤差から分けて取り除くことはできない（誤差が大きいまま）。\n- ④では B の比較そのものができない。\n- 記号：B₁〜B₃：因子 B の水準",
+      "explanation_vi": "Đề bài: So sánh tốc độ đùn vỏ bọc B của cáp đồng trục ở 3 mức. Máy đùn được vệ sinh mỗi sáng nên giá trị chung thay đổi một chút theo ngày. Khi làm tổng 9 lần thí nghiệm trong 3 ngày, tổ hợp nào thích hợp nhất giữa kế hoạch tách và loại chênh lệch theo ngày khỏi sai số và tên của cách nghĩ đó? Giải thích: Phương án 3. Mỗi ngày làm mọi mức thì chênh lệch theo ngày đi vào mọi mức như nhau, nên tách được ngày ra như nhân tố khối → kiểm soát cục bộ. Thứ tự trong ngày là ngẫu nhiên hóa.\n- Phương án 1: hiệu quả của B và chênh lệch theo ngày trộn vào nhau (lẫn lộn hiệu quả). Tên cũng không phải ngẫu nhiên hóa.\n- Phương án 2 là ngẫu nhiên hóa. Chênh lệch theo ngày thành sai số ngẫu nhiên, nhưng không tách và loại khỏi sai số được (sai số vẫn lớn).\n- Phương án 4 không so sánh được B.\n- Ký hiệu: B₁ ~ B₃: các mức của nhân tố B",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-742"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「フェライトコアの焼成温度 A を比べる実験で、原料ロットごとに A の全水準を 1 回ずつ行った。原料ロットは、その効果そのものには興味がなく、ロット間の差を誤差から分けるために取り上げたので（①）因子であり、フィッシャーの3原則の（②）にあたる。原料ロットは同じものを再び用意できないので、ふつう（③）因子として扱う。」",
+      "choices": [
+        "① 標示　② 無作為化　③ 母数",
+        "① ブロック　② 局所管理　③ 母数",
+        "① 制御　② 反復　③ 変量",
+        "① ブロック　② 局所管理　③ 変量"
+      ],
+      "answer": 3,
+      "explanation": "④。効果そのものに興味がなく、差を分けるためだけに入れる → ブロック因子、3原則では局所管理。再現できない（同じロットは二度と用意できない）→ ふつう変量因子（集団因子ともいう）。\n- ②は母数としたのが誤り（母数因子は水準を指定・再現でき、各水準の母平均に興味がある因子）。\n- ①標示因子は、水準の指定はできるが選択できず、制御因子との交互作用を見るために取り上げる因子（例：機種・使用環境）。",
+      "explanation_vi": "Đề bài: Tổ hợp nào sau đây đúng cho các chỗ trống trong câu?\n\n\"Trong thí nghiệm so sánh nhiệt độ nung lõi ferrite A, mỗi lô nguyên liệu làm mọi mức của A mỗi mức 1 lần. Lô nguyên liệu không được quan tâm về bản thân hiệu quả mà được đưa vào để tách chênh lệch giữa các lô khỏi sai số, nên là nhân tố (1), tương ứng với (2) trong 3 nguyên tắc Fisher. Vì không thể chuẩn bị lại đúng lô nguyên liệu đó, thường xử lý như nhân tố (3).\" Giải thích: Phương án 4. Không quan tâm đến bản thân hiệu quả, chỉ đưa vào để tách chênh lệch → nhân tố khối, trong 3 nguyên tắc là kiểm soát cục bộ. Không tái lập được (không bao giờ chuẩn bị lại được cùng lô) → thường là nhân tố ngẫu nhiên (còn gọi là nhân tố tập hợp).\n- Phương án 2 sai ở chỗ coi là nhân tố cố định (nhân tố cố định là nhân tố chỉ định, tái lập được mức và quan tâm đến trung bình tổng thể từng mức).\n- Phương án 1: nhân tố chỉ định là nhân tố chỉ định được mức nhưng không chọn được, đưa vào để xem tương tác với nhân tố điều khiển (ví dụ: mẫu máy, môi trường sử dụng).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-743"
+    },
+    {
+      "level": 2,
+      "topic": "b10",
+      "question": "4 種類のフラックス B₁〜B₄ のはんだ付け性を比べる。1 日にできる実験は 4 回で、3 日間（計 12 回）かかる。日によって工場の湿度が違い、結果に影響すると考えられる。B の比較に日の違いがかたよって入らず、日の差を誤差から分けられる計画として最も適切なものはどれか。",
+      "choices": [
+        "1 日目に B₁・B₂、2 日目に B₃、3 日目に B₄ を集中して行う",
+        "毎日 B₁〜B₄ を 1 回ずつ行い、日の中の順序は乱数で決め、日をブロックとして扱う",
+        "12 回の順序を乱数で決めるが、日は記録しない",
+        "湿度の高い日を避けるため、1 日で 12 回すべてを行うまで待つ"
+      ],
+      "answer": 1,
+      "explanation": "②。日をブロックにして各日に全水準を 1 回ずつ（局所管理）、日の中の順序は無作為化。日の差を分けて取り除けるので、B の比較の精度が上がる。\n- ①は B と日が交絡する（B の差なのか日の差なのか分からない）。\n- ③は無作為化でかたよりは防げるが、日の差が誤差に入って誤差が大きくなる。\n- ④は 1 日 4 回しかできないという条件に合わない。\n- フィッシャーの3原則：反復・無作為化・局所管理",
+      "explanation_vi": "Đề bài: So sánh tính hàn của 4 loại chất trợ hàn B₁ ~ B₄. Mỗi ngày làm được 4 lần thí nghiệm, mất 3 ngày (tổng 12 lần). Độ ẩm của xưởng khác nhau theo ngày và được cho là ảnh hưởng đến kết quả. Kế hoạch nào thích hợp nhất để chênh lệch theo ngày không đi lệch vào việc so sánh B, và tách được chênh lệch theo ngày khỏi sai số? Giải thích: Phương án 2. Lấy ngày làm khối, mỗi ngày làm mọi mức mỗi mức 1 lần (kiểm soát cục bộ), thứ tự trong ngày thì ngẫu nhiên hóa. Tách và loại được chênh lệch theo ngày nên độ chính xác so sánh B tăng.\n- Phương án 1: B và ngày bị lẫn lộn hiệu quả (không biết là chênh lệch của B hay của ngày).\n- Phương án 3: ngẫu nhiên hóa ngăn được độ chệch, nhưng chênh lệch theo ngày vào sai số làm sai số lớn.\n- Phương án 4 không phù hợp với điều kiện mỗi ngày chỉ làm được 4 lần.\n- 3 nguyên tắc Fisher: lặp lại, ngẫu nhiên hóa, kiểm soát cục bộ",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-744"
     }
   ]
 }
