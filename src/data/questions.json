@@ -238,6 +238,13 @@
           "name_vi": "Chỉ số năng lực quy trình"
         },
         {
+          "id": "b9",
+          "name": "抜取検査",
+          "desc": "OC曲線、計数規準型・計量規準型抜取検査。",
+          "domain": "shuho",
+          "name_vi": "Kiểm tra lấy mẫu"
+        },
+        {
           "id": "b10",
           "name": "実験計画法",
           "desc": "フィッシャーの3原則、一元配置・二元配置実験。",
@@ -48440,6 +48447,1332 @@
       "keep_order": true,
       "status": "checked",
       "id": "2-744"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "抜取検査に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "抜取検査は、ロットからサンプルを抜き取って試験し、その結果をロット判定基準と比べてロットの合格・不合格を判定する検査である。",
+        "抜取検査を行うには、サンプルをロットからランダムに抜き取れることが必要である。",
+        "抜取検査で合格と判定されたロットには、不適合品は含まれていない。",
+        "抜取検査は、合格したロットの中にある程度の不適合品が混じることが許される場合に適用できる。"
+      ],
+      "answer": 2,
+      "explanation": "ウが誤り。抜取検査の合格は「ロットの品質が判定基準を満たすとみなした」だけで、不適合品が混じらないことの保証ではない。不適合品の混入をある程度許すこと（エ）が、抜取検査の前提そのもの。\n- アは抜取検査の定義どおり。イ：ランダムに抜き取れないとサンプルがロットを代表しない。\n- エを誤りと選んだ人は「前提」と「欠点」を混同している。",
+      "explanation_vi": "Đề bài: Về kiểm tra lấy mẫu, mô tả nào sau đây là sai? Giải thích: Phương án 3 sai. Chấp nhận trong kiểm tra lấy mẫu chỉ là \"coi như chất lượng của lô đáp ứng tiêu chuẩn phán định\", không bảo đảm rằng không lẫn sản phẩm không phù hợp. Cho phép lẫn một mức sản phẩm không phù hợp nhất định (phương án 4) chính là tiền đề của kiểm tra lấy mẫu.\n- Phương án 1 đúng như định nghĩa kiểm tra lấy mẫu. Phương án 2 đúng: nếu không lấy ngẫu nhiên được thì mẫu không đại diện cho lô.\n- Nếu chọn phương án 4 là sai tức là đã nhầm \"tiền đề\" với \"nhược điểm\".",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-745"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "同軸ケーブル（1ロット 5,000 m）の受入で、導体の引張強さを確認したい。引張試験をするとケーブルは切れて使えなくなる。ロットの判定として最も適切な検査の方法はどれか。",
+      "choices": [
+        "全数検査",
+        "無試験検査",
+        "抜取検査",
+        "間接検査（ただし供給者は検査をしていない）"
+      ],
+      "answer": 2,
+      "explanation": "ウ。「切れて使えなくなる」＝破壊検査、しかもケーブルは連続体 → 全数検査はできないので抜取検査。\n- ア：全数検査をすると全部こわれて出荷できない。\n- イ：無試験検査は工程が安定し実績が良好で試験をしなくてよいという情報があるとき。問題文にその情報はない。\n- エ：間接検査は供給者の検査成績を使うもの。供給者が検査していなければ使えない。",
+      "explanation_vi": "Đề bài: Khi nhận cáp đồng trục (1 lô 5,000 m), cần xác nhận độ bền kéo của dây dẫn. Thử kéo thì cáp bị đứt và không dùng được nữa. Phương pháp kiểm tra nào phù hợp nhất để phán định lô? Giải thích: Phương án 3 (kiểm tra lấy mẫu). \"Bị đứt và không dùng được nữa\" = kiểm tra phá hủy, hơn nữa cáp là vật liên tục → không thể kiểm tra toàn bộ nên dùng kiểm tra lấy mẫu.\n- Phương án 1: nếu kiểm tra toàn bộ thì hỏng hết, không xuất hàng được.\n- Phương án 2: kiểm tra không thử nghiệm chỉ dùng khi có thông tin rằng quá trình ổn định, thành tích tốt, không cần thử. Đề không có thông tin đó.\n- Phương án 4: kiểm tra gián tiếp dùng kết quả kiểm tra của nhà cung cấp. Nhà cung cấp không kiểm tra thì không dùng được.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-746"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "ある工場で、PCB 供給者 S 社は工程能力が十分で、出荷のたびにロットごとの検査成績書を添付してくる。受入側はこの成績書の内容を確認するだけで、自社での受入試験は行わずに受け入れることにした。この検査の方法を何というか。",
+      "choices": [
+        "無試験検査",
+        "間接検査",
+        "抜取検査",
+        "全数検査"
+      ],
+      "answer": 1,
+      "explanation": "イ。供給者の検査成績を確認して受入検査を代用する → 間接検査。\n- ア：無試験検査も「自分では試験しない」点は同じだが、供給者の検査結果ではなく、工程の安定・過去の実績などの品質情報・技術情報で合格とするもの。決め手は「相手の検査結果（成績書）を使うかどうか」。\n- ウ・エは受入側が自分で試験する方法。",
+      "explanation_vi": "Đề bài: Một nhà máy nhận PCB từ nhà cung cấp S có năng lực quá trình đầy đủ; mỗi lần giao hàng, nhà cung cấp này gửi kèm phiếu kết quả kiểm tra của từng lô. Bên nhận quyết định chỉ xác nhận nội dung phiếu này rồi nhận hàng, không tự thử nghiệm khi nhận. Phương pháp kiểm tra này gọi là gì? Giải thích: Phương án 2. Xác nhận kết quả kiểm tra của nhà cung cấp để thay cho kiểm tra nhận hàng → kiểm tra gián tiếp.\n- Phương án 1: kiểm tra không thử nghiệm cũng giống ở chỗ \"mình không thử\", nhưng chấp nhận lô dựa trên thông tin chất lượng, kỹ thuật như quá trình ổn định, thành tích quá khứ, không phải kết quả kiểm tra của nhà cung cấp. Điểm quyết định là \"có dùng kết quả kiểm tra (phiếu kết quả) của đối tác hay không\".\n- Phương án 3 và 4 là phương pháp bên nhận tự thử nghiệm.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-747"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「OC 曲線は、横軸に（①）、縦軸に（②）をとった曲線である。なるべく合格させたい品質 p₀ のロットが不合格になる確率を（③）といい、なるべく不合格にしたい品質 p₁ のロットが合格になる確率を（④）という。」",
+      "choices": [
+        "① ロットが合格する確率　② ロットの不適合品率　③ 生産者危険　④ 消費者危険",
+        "① ロットの不適合品率　② ロットが合格する確率　③ 消費者危険　④ 生産者危険",
+        "① サンプルの大きさ　② ロットが合格する確率　③ 生産者危険　④ 消費者危険",
+        "① ロットの不適合品率　② ロットが合格する確率　③ 生産者危険　④ 消費者危険"
+      ],
+      "answer": 3,
+      "explanation": "エ。横軸 p（ロットの不適合品率）、縦軸 L(p)（合格する確率）。良いロットが不合格＝売り手の損＝生産者危険 α、悪いロットが合格＝買い手の損＝消費者危険 β。\n- アは軸が逆。イは α と β が逆（いちばん多いまちがい）。ウの横軸は n ではなく p。\n- 記号：p₀：合格させたい不適合品率、p₁：不合格にしたい不適合品率、L(p)：合格する確率",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Đường OC là đường cong có trục hoành là (①), trục tung là (②). Xác suất lô có chất lượng p₀ mà ta muốn cố gắng chấp nhận bị loại gọi là (③), xác suất lô có chất lượng p₁ mà ta muốn cố gắng loại được chấp nhận gọi là (④).\" Giải thích: Phương án 4. Trục hoành là p (tỉ lệ không phù hợp của lô), trục tung là L(p) (xác suất chấp nhận). Lô tốt bị loại = thiệt hại của bên bán = rủi ro nhà sản xuất α; lô xấu được chấp nhận = thiệt hại của bên mua = rủi ro người tiêu dùng β.\n- Phương án 1 đảo ngược hai trục. Phương án 2 đảo α và β (lỗi hay gặp nhất). Phương án 3: trục hoành không phải n mà là p.\n- Ký hiệu: p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, L(p): xác suất lô có tỉ lệ không phù hợp p được chấp nhận",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-748"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "アンテナ素子のロット（N ＝ 2,000 個）から n ＝ 15 個を抜き取り、不適合品が 1 個もなければ合格（c ＝ 0）とする。ロットの不適合品率 p ＝ 4％ のとき、このロットが合格する確率 L(p) はいくらか。0.96¹⁵ ＝ 0.542 とする。",
+      "choices": [
+        "0.040",
+        "0.542",
+        "0.458",
+        "0.600"
+      ],
+      "answer": 1,
+      "explanation": "イ。c ＝ 0 なので「15 個すべて適合品」の確率。\n> L(p) ＝ (1 − p)^n ＝ 0.96¹⁵ ＝ 0.542\n- ウは不合格になる確率（1 − 0.542）。問われているのは合格する確率。\n- アは p をそのまま答えた。エは 1 − 0.04 × 10 のような根拠のない計算。\n- 記号：n：サンプルの大きさ、c：合格判定個数、p：ロットの不適合品率、L(p)：合格する確率",
+      "explanation_vi": "Đề bài: Từ một lô phần tử ăng-ten (N = 2,000 cái), lấy n = 15 cái, nếu không có sản phẩm không phù hợp nào thì chấp nhận (c = 0). Khi tỉ lệ không phù hợp của lô là p = 4%, xác suất L(p) lô này được chấp nhận là bao nhiêu? Cho 0.96¹⁵ = 0.542. Giải thích: Phương án 2. Vì c = 0 nên đây là xác suất \"cả 15 cái đều phù hợp\".\n> L(p) = (1 − p)^n = 0.96¹⁵ = 0.542\n- Phương án 3 là xác suất bị loại (1 − 0.542). Đề hỏi xác suất được chấp nhận.\n- Phương án 1 trả lời nguyên giá trị p. Phương án 4 là phép tính không có căn cứ như 1 − 0.04 × 10.\n- Ký hiệu: n: cỡ mẫu, c: số chấp nhận, p: tỉ lệ không phù hợp của lô, L(p): xác suất lô có tỉ lệ không phù hợp p được chấp nhận",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-749"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "n ＝ 100、c ＝ 2 の計数1回抜取検査で、p₀ ＝ 1％、p₁ ＝ 4％ とする。合格する確率をポアソン分布で近似するとき、生産者危険 α と消費者危険 β の組合せとして最も近いものはどれか。e^(−1) ＝ 0.368、e^(−4) ＝ 0.0183 とする。",
+      "choices": [
+        "α ＝ 0.920、β ＝ 0.238",
+        "α ＝ 0.080、β ＝ 0.238",
+        "α ＝ 0.080、β ＝ 0.762",
+        "α ＝ 0.368、β ＝ 0.018"
+      ],
+      "answer": 1,
+      "explanation": "イ。m ＝ np として c ＝ 2 までの確率を足す。\n> p₀：m ＝ 1　L(p₀) ≒ e^(−1) × (1 ＋ 1 ＋ 1² / 2) ＝ 0.368 × 2.5 ＝ 0.920　α ＝ 1 − 0.920 ＝ 0.080\n> p₁：m ＝ 4　L(p₁) ≒ e^(−4) × (1 ＋ 4 ＋ 4² / 2) ＝ 0.0183 × 13 ＝ 0.238　β ＝ 0.238\n- アは α に L(p₀)（合格する確率）をそのまま入れた。α は不合格になる確率。\n- ウは β を 1 − L(p₁) とした。β は悪いロットが合格する確率なので L(p₁) そのもの。\n- エは x ＝ 0 の項だけ（c ＝ 2 なので x ＝ 0, 1, 2 を足す）。\n- 記号：m ＝ np：サンプル中の不適合品数の平均、e：自然対数の底",
+      "explanation_vi": "Đề bài: Trong kiểm tra lấy mẫu một lần kiểu đếm với n = 100, c = 2, đặt p₀ = 1%, p₁ = 4%. Khi xấp xỉ xác suất chấp nhận bằng phân phối Poisson, tổ hợp rủi ro nhà sản xuất α và rủi ro người tiêu dùng β nào gần đúng nhất? Cho e^(−1) = 0.368, e^(−4) = 0.0183. Giải thích: Phương án 2. Đặt m = np, cộng xác suất đến c = 2.\n> p₀: m = 1    L(p₀) ≒ e^(−1) × (1 + 1 + 1² / 2) = 0.368 × 2.5 = 0.920    α = 1 − 0.920 = 0.080\n> p₁: m = 4    L(p₁) ≒ e^(−4) × (1 + 4 + 4² / 2) = 0.0183 × 13 = 0.238    β = 0.238\n- Phương án 1 đưa thẳng L(p₀) (xác suất chấp nhận) vào α. α là xác suất bị loại.\n- Phương án 3 lấy β = 1 − L(p₁). β là xác suất lô xấu được chấp nhận nên chính là L(p₁).\n- Phương án 4 chỉ lấy số hạng x = 0 (c = 2 nên phải cộng x = 0, 1, 2).\n- Ký hiệu: m: trung bình số sản phẩm không phù hợp trong mẫu (np), e: cơ số logarit tự nhiên",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-750"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "計数1回抜取検査で、合格判定個数 c を一定にしたまま、サンプルの大きさ n を大きくした。OC 曲線と危険の変化として正しいものはどれか。",
+      "choices": [
+        "曲線は右へ移り、生産者危険は小さく、消費者危険は大きくなる。",
+        "曲線はほとんど変わらない。OC 曲線はロットの大きさ N で決まるからである。",
+        "曲線は左へ移って傾きが急になり、生産者危険は大きく、消費者危険は小さくなる。",
+        "曲線は左へ移り、生産者危険も消費者危険も小さくなる。"
+      ],
+      "answer": 2,
+      "explanation": "ウ。c が同じで調べる個数が増えると、不適合品が c 個を超えやすくなる → どの p でも L(p) が下がる（きびしい）。良いロットも落ちやすくなるので α は大きく、悪いロットは通りにくくなるので β は小さくなる。\n- アは c を大きくしたときの変化。\n- イ：OC 曲線は N がサンプルより十分大きければ N にほとんどよらず、n と c で決まる。\n- エ：α・β がともに小さくなるのは、n と c を同じ割合で大きくしたとき。",
+      "explanation_vi": "Đề bài: Trong kiểm tra lấy mẫu một lần kiểu đếm, giữ nguyên số chấp nhận c và tăng cỡ mẫu n. Mô tả nào đúng về sự thay đổi của đường OC và các rủi ro? Giải thích: Phương án 3. c không đổi mà số cái kiểm tra tăng thì số sản phẩm không phù hợp dễ vượt quá c → L(p) giảm ở mọi p (ngặt hơn). Lô tốt cũng dễ bị loại hơn nên α lớn lên; lô xấu khó lọt hơn nên β nhỏ đi.\n- Phương án 1 là thay đổi khi tăng c.\n- Phương án 2: nếu N đủ lớn so với mẫu thì đường OC hầu như không phụ thuộc N mà do n và c quyết định.\n- Phương án 4: α và β cùng nhỏ đi là khi tăng n và c theo cùng tỉ lệ.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-751"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "コネクタの買い手と売り手が話し合い、「良いロットが不合格になる危険も、悪いロットが合格してしまう危険も、両方とも今より小さくしたい」という結論になった。抜取検査方式の変え方として最も適切なものはどれか。",
+      "choices": [
+        "n を大きくし、c も n とほぼ同じ割合で大きくする",
+        "n はそのままで c を小さくする",
+        "n はそのままで c を大きくする",
+        "n を小さくし、c を 0 にする"
+      ],
+      "answer": 0,
+      "explanation": "ア。α と β を同時に小さくするには OC 曲線の傾きを急にするしかなく、それには n（と c）を大きくする＝検査の情報量を増やす必要がある。\n- イ：c だけ小さくすると曲線が左へ移り、β は小さくなるが α は大きくなる。\n- ウ：c だけ大きくすると α は小さくなるが β は大きくなる。\n- エ：n を小さくすると傾きがゆるくなり、見分ける力が落ちる。c ＝ 0 だからきびしいとは限らない。",
+      "explanation_vi": "Đề bài: Bên mua và bên bán đầu nối bàn bạc và đi đến kết luận: \"muốn giảm cả rủi ro lô tốt bị loại lẫn rủi ro lô xấu được chấp nhận so với hiện nay\". Cách thay đổi phương thức lấy mẫu nào phù hợp nhất? Giải thích: Phương án 1. Muốn giảm đồng thời α và β thì chỉ có cách làm đường OC dốc hơn, tức là phải tăng n (và c) = tăng lượng thông tin của kiểm tra.\n- Phương án 2: chỉ giảm c thì đường cong dịch sang trái, β nhỏ đi nhưng α lớn lên.\n- Phương án 3: chỉ tăng c thì α nhỏ đi nhưng β lớn lên.\n- Phương án 4: giảm n thì đường cong thoải hơn, khả năng phân biệt giảm. c = 0 không có nghĩa là chắc chắn ngặt.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-752"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "ある工場では「各ロットからロットの大きさの 10％ を抜き取り、不適合品が 0 個なら合格」というルールで受入検査をしている。このルールについての記述として、正しいものはどれか。ロットの大きさは 200 個〜5,000 個とする。",
+      "choices": [
+        "ロットの大きさにかかわらず、同じ品質のロットは同じ確率で合格するので、公平なルールである。",
+        "大きいロットほど n が大きくなるので、同じ不適合品率でも大きいロットほど不合格になりやすい。",
+        "小さいロットほど n が小さくなるので、きびしい検査になる。",
+        "c ＝ 0 なので、合格したロットには不適合品が含まれない。"
+      ],
+      "answer": 1,
+      "explanation": "イ。OC 曲線はおもに n と c で決まる。ロットの 10％ にすると、5,000 個のロットは n ＝ 500、200 個のロットは n ＝ 20 となり、同じ品質でも大きいロットはきびしく、小さいロットは甘くなる。\n> 例：p ＝ 1％、c ＝ 0　n ＝ 20：0.99²⁰ ≒ 0.82　n ＝ 500：0.99⁵⁰⁰ ≒ 0.007\n- ア：同じ品質でもロットの大きさによって合格する確率が変わるので誤り。ウは逆。エ：c ＝ 0 でも、たまたまサンプルに不適合品が入らなかっただけ。\n- 記号：p：ロットの不適合品率、c：合格判定個数、n：サンプルの大きさ（ここではロットの 10％）",
+      "explanation_vi": "Đề bài: Một nhà máy kiểm tra nhận hàng theo quy tắc \"từ mỗi lô lấy 10% cỡ lô, nếu có 0 sản phẩm không phù hợp thì chấp nhận\". Mô tả nào về quy tắc này là đúng? Cỡ lô từ 200 đến 5,000 cái. Giải thích: Phương án 2 (lô càng lớn thì n càng lớn nên cùng tỉ lệ không phù hợp vẫn dễ bị loại hơn). Đường OC chủ yếu do n và c quyết định. Lấy 10% của lô thì lô 5,000 cái có n = 500, lô 200 cái có n = 20; cùng chất lượng mà lô lớn bị kiểm tra ngặt, lô nhỏ thì lỏng.\n> Ví dụ: p = 1%, c = 0    n = 20: 0.99²⁰ ≒ 0.82    n = 500: 0.99⁵⁰⁰ ≒ 0.007\n- Phương án 1 sai vì cùng chất lượng mà xác suất chấp nhận thay đổi theo cỡ lô. Phương án 3 nói ngược.\n- Phương án 4: dù c = 0, có thể chỉ là ngẫu nhiên trong mẫu không có sản phẩm không phù hợp.\n- Ký hiệu: p: tỉ lệ không phù hợp của lô, c: số chấp nhận, n: cỡ mẫu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-753"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "（発展）n ＝ 20、c ＝ 1 の計数1回抜取検査で、ロットの不適合品率 p ＝ 10％ のとき、合格する確率 L(p) を二項分布で求めよ。0.9¹⁹ ＝ 0.1351 とする。",
+      "choices": [
+        "0.122",
+        "0.270",
+        "0.392",
+        "0.608"
+      ],
+      "answer": 2,
+      "explanation": "ウ。x ＝ 0 と x ＝ 1 の確率を足す。\n> x ＝ 0：(1 − p)^n ＝ 0.9²⁰ ＝ 0.9 × 0.1351 ＝ 0.1216\n> x ＝ 1：n p (1 − p)^(n − 1) ＝ 20 × 0.1 × 0.1351 ＝ 0.2702\n> L(0.10) ＝ 0.1216 ＋ 0.2702 ＝ 0.3918 ≒ 0.392\n- アは x ＝ 0 だけ（c ＝ 0 の答え）。イは x ＝ 1 だけ。エは不合格の確率。\n- 0.9²⁰ が与えられていなくても、0.9¹⁹ に 0.9 をかければよい。\n- 記号：x：サンプル中の不適合品数、n：サンプルの大きさ、p：ロットの不適合品率",
+      "explanation_vi": "Đề bài: (Nâng cao) Trong kiểm tra lấy mẫu một lần kiểu đếm với n = 20, c = 1, khi tỉ lệ không phù hợp của lô là p = 10%, hãy tính xác suất chấp nhận L(p) bằng phân phối nhị thức. Cho 0.9¹⁹ = 0.1351. Giải thích: Phương án 3. Cộng xác suất của x = 0 và x = 1.\n> x = 0: (1 − p)^n = 0.9²⁰ = 0.9 × 0.1351 = 0.1216\n> x = 1: n p (1 − p)^(n − 1) = 20 × 0.1 × 0.1351 = 0.2702\n> L(0.10) = 0.1216 + 0.2702 = 0.3918 ≒ 0.392\n- Phương án 1 chỉ có x = 0 (đáp án khi c = 0). Phương án 2 chỉ có x = 1. Phương án 4 là xác suất bị loại.\n- Dù đề không cho 0.9²⁰, chỉ cần nhân 0.9¹⁹ với 0.9.\n- Ký hiệu: x: số sản phẩm không phù hợp trong mẫu, n: cỡ mẫu, p: tỉ lệ không phù hợp của lô",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-754"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "ケーブル用コネクタの受入で、方式 A（n ＝ 50、c ＝ 1）と方式 B（n ＝ 100、c ＝ 2）の合格する確率 L(p) を求めたところ、次の表になった。p₀ ＝ 1％、p₁ ＝ 6％ とするとき、記述として正しいものはどれか。\n- p ＝ 1％：A 0.911、B 0.921\n- p ＝ 2％：A 0.736、B 0.677\n- p ＝ 4％：A 0.401、B 0.232\n- p ＝ 6％：A 0.190、B 0.057\n- p ＝ 8％：A 0.083、B 0.011",
+      "choices": [
+        "方式 A の生産者危険 α は 0.911 である",
+        "方式 B は α・β ともに方式 A より小さい",
+        "方式 B は c が大きいので、表のどの p でも方式 A より合格しやすい",
+        "方式 A の消費者危険 β は 1 − 0.190 ＝ 0.810 である"
+      ],
+      "answer": 1,
+      "explanation": "イ。α ＝ 1 − L(p₀)、β ＝ L(p₁)。\n> A：α ＝ 1 − 0.911 ＝ 0.089　β ＝ 0.190\n> B：α ＝ 1 − 0.921 ＝ 0.079　β ＝ 0.057\n- アは L(p₀)（合格する確率）を α とした。α は不合格の確率。\n- ウは p ＝ 2％ 以上で B のほうが L(p) が小さい（0.677 ＜ 0.736 など）。n も 2 倍なので傾きが急になった。\n- エの β は悪いロットが合格する確率なので L(p₁) ＝ 0.190 そのもの。\n- 記号：L(p)：合格する確率、p₀：合格させたい不適合品率、p₁：不合格にしたい不適合品率",
+      "explanation_vi": "Đề bài: Khi nhận đầu nối dùng cho cáp, tính xác suất chấp nhận L(p) của phương thức A (n = 50, c = 1) và phương thức B (n = 100, c = 2) được kết quả sau. Với p₀ = 1%, p₁ = 6%, mô tả nào là đúng?\n- p = 1%: A 0.911, B 0.921\n- p = 2%: A 0.736, B 0.677\n- p = 4%: A 0.401, B 0.232\n- p = 6%: A 0.190, B 0.057\n- p = 8%: A 0.083, B 0.011 Giải thích: Phương án 2 (phương thức B có cả α và β nhỏ hơn phương thức A). α = 1 − L(p₀), β = L(p₁).\n> A: α = 1 − 0.911 = 0.089    β = 0.190\n> B: α = 1 − 0.921 = 0.079    β = 0.057\n- Phương án 1 lấy L(p₀) (xác suất chấp nhận) làm α. α là xác suất bị loại.\n- Phương án 3: từ p = 2% trở lên, L(p) của B nhỏ hơn (0.677 < 0.736...). Vì n cũng gấp 2 nên đường cong dốc hơn.\n- Phương án 4: β là xác suất lô xấu được chấp nhận nên chính là L(p₁) = 0.190.\n- Ký hiệu: L(p): xác suất lô có tỉ lệ không phù hợp p được chấp nhận, p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-755"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "n ＝ 80、c ＝ 2 の計数1回抜取検査で、ロットの不適合品率が p ＝ 2.5％ のとき、このロットが不合格になる確率をポアソン分布で近似して求めよ。e^(−2) ＝ 0.1353 とする。",
+      "choices": [
+        "0.135",
+        "0.323",
+        "0.594",
+        "0.677"
+      ],
+      "answer": 1,
+      "explanation": "イ。m ＝ np ＝ 80 × 0.025 ＝ 2。\n> L(p) ≒ 0.1353 × (1 ＋ 2 ＋ 2² / 2) ＝ 0.1353 × 5 ＝ 0.677\n> 不合格の確率 ＝ 1 − 0.677 ＝ 0.323\n- エは合格する確率のまま（問いは不合格）。\n- ウは c ＝ 1 として 1 − 0.1353 × 3 を計算した。c ＝ 2 なので x ＝ 0, 1, 2 の3項。\n- アは x ＝ 0 の項だけ。\n- 記号：m：サンプル中の不適合品数の平均（np）、e：自然対数の底",
+      "explanation_vi": "Đề bài: Trong kiểm tra lấy mẫu một lần kiểu đếm với n = 80, c = 2, khi tỉ lệ không phù hợp của lô là p = 2.5%, hãy tính xác suất lô này bị loại bằng xấp xỉ Poisson. Cho e^(−2) = 0.1353. Giải thích: Phương án 2. m = np = 80 × 0.025 = 2.\n> L(p) ≒ 0.1353 × (1 + 2 + 2² / 2) = 0.1353 × 5 = 0.677\n> Xác suất bị loại = 1 − 0.677 = 0.323\n- Phương án 4 để nguyên xác suất chấp nhận (đề hỏi bị loại).\n- Phương án 3 tính 1 − 0.1353 × 3 như thể c = 1. Vì c = 2 nên phải có 3 số hạng x = 0, 1, 2.\n- Phương án 1 chỉ có số hạng x = 0.\n- Ký hiệu: m: trung bình số sản phẩm không phù hợp trong mẫu (np), e: cơ số logarit tự nhiên",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-756"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "アンテナ試作品のロットは N ＝ 40 台しかない。ここから n ＝ 10 台を取り出し（取り出した台は戻さない）、不適合品が 0 台なら合格とする。ロットの不適合品率が p のときの合格する確率を正確に求めるのに使う分布はどれか。",
+      "choices": [
+        "正規分布",
+        "ポアソン分布",
+        "超幾何分布",
+        "二項分布 (1 − p)^n で十分正確"
+      ],
+      "answer": 2,
+      "explanation": "ウ。N が小さく n/N ＝ 10/40 ＝ 0.25 と大きいので、1台取るたびにロットの中の不適合品の割合が変わる。戻さずに取る（非復元）ときの正確な分布は超幾何分布。\n- エ：二項分布は「N がサンプルより十分大きい（目安 N ≧ 10n）」ときの近似。ここでは条件を満たさない。\n- イ：ポアソン分布は p が小さく n が大きいときの二項分布の近似。\n- ア：正規分布は計数の L(p) の計算には使わない。\n- 合図の言葉：「ロットが小さい」「戻さない」「n/N が大きい」→ 超幾何。",
+      "explanation_vi": "Đề bài: Lô sản phẩm thử ăng-ten chỉ có N = 40 cái. Lấy ra n = 10 cái (cái đã lấy ra không trả lại), nếu có 0 sản phẩm không phù hợp thì chấp nhận. Để tính chính xác xác suất chấp nhận khi tỉ lệ không phù hợp của lô là p, dùng phân phối nào? Giải thích: Phương án 3. N nhỏ và n/N = 10/40 = 0.25 là lớn, nên mỗi lần lấy 1 cái thì tỉ lệ sản phẩm không phù hợp trong lô lại thay đổi. Khi lấy không hoàn lại, phân phối chính xác là phân phối siêu bội.\n- Phương án 4: phân phối nhị thức là xấp xỉ khi \"N đủ lớn so với mẫu (mức tham khảo N ≧ 10n)\". Ở đây không thỏa điều kiện.\n- Phương án 2: phân phối Poisson là xấp xỉ của phân phối nhị thức khi p nhỏ và n lớn.\n- Phương án 1: phân phối chuẩn không dùng để tính L(p) của kiểu đếm.\n- Từ khóa nhận biết: \"lô nhỏ\", \"không trả lại\", \"n/N lớn\" → siêu bội.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-757"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "OC 曲線に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "OC 曲線の縦軸は、不適合品率 p のロットが合格する確率 L(p) である",
+        "α も β も 0 になる理想的な OC 曲線は、誤りのない全数検査でないと実現できない",
+        "ロットの大きさ N がサンプルより十分大きいとき、同じ n・c のまま N を 10 倍にすると、OC 曲線は大きく左へ移ってきびしくなる",
+        "OC 曲線は p が大きくなるほど L(p) が小さくなる右下がりの曲線である"
+      ],
+      "answer": 2,
+      "explanation": "ウが誤り。N がサンプルより十分大きければ（目安 N ≧ 10n）、OC 曲線は n と c でほぼ決まり、N にはほとんどよらない。だから「ロットの 10％ を抜き取る」のような決め方は不合理。\n- ア・イ・エは正しい。抜取検査ではサンプルが一部なので α・β は 0 にならない。",
+      "explanation_vi": "Đề bài: Về đường OC, mô tả nào sau đây là sai? Giải thích: Phương án 3 sai (nói rằng giữ n, c mà tăng N lên 10 lần thì đường OC dịch mạnh sang trái). Nếu N đủ lớn so với mẫu (mức tham khảo N ≧ 10n), đường OC gần như do n và c quyết định, hầu như không phụ thuộc N. Vì vậy cách quy định như \"lấy 10% của lô\" là không hợp lý.\n- Phương án 1, 2, 4 đúng. Trong kiểm tra lấy mẫu, mẫu chỉ là một phần nên α, β không bằng 0.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-758"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "n ＝ 30、c ＝ 0 の抜取検査で、p₀ ＝ 0.5％、p₁ ＝ 7％ とする。二項分布で求めた生産者危険 α と消費者危険 β の組合せとして正しいものはどれか。0.995³⁰ ＝ 0.860、0.93³⁰ ＝ 0.113 とする。",
+      "choices": [
+        "α ＝ 0.860、β ＝ 0.113",
+        "α ＝ 0.140、β ＝ 0.887",
+        "α ＝ 0.860、β ＝ 0.887",
+        "α ＝ 0.140、β ＝ 0.113"
+      ],
+      "answer": 3,
+      "explanation": "エ。c ＝ 0 なので L(p) ＝ (1 − p)^n。\n> L(p₀) ＝ 0.995³⁰ ＝ 0.860　α ＝ 1 − 0.860 ＝ 0.140\n> L(p₁) ＝ 0.93³⁰ ＝ 0.113　β ＝ 0.113\n- アは α に L(p₀) をそのまま入れた。イ・ウは β を 1 − L(p₁) にした。\n- c ＝ 0 で n が小さいと α が大きくなりやすい（良いロットが 14％ も不合格）。\n- 記号：L(p)：不適合品率 p のロットが合格する確率、α：生産者危険（p₀ のロットが不合格になる確率）、β：消費者危険（p₁ のロットが合格する確率）",
+      "explanation_vi": "Đề bài: Kiểm tra lấy mẫu với n = 30, c = 0, đặt p₀ = 0.5%, p₁ = 7%. Tổ hợp rủi ro nhà sản xuất α và rủi ro người tiêu dùng β nào đúng khi tính bằng phân phối nhị thức? Cho 0.995³⁰ = 0.860, 0.93³⁰ = 0.113. Giải thích: Phương án 4. Vì c = 0 nên L(p) = (1 − p)^n.\n> L(p₀) = 0.995³⁰ = 0.860    α = 1 − 0.860 = 0.140\n> L(p₁) = 0.93³⁰ = 0.113    β = 0.113\n- Phương án 1 đưa thẳng L(p₀) vào α. Phương án 2 và 3 lấy β = 1 − L(p₁).\n- Với c = 0, α dễ lớn (ở đây 14% lô tốt cũng bị loại).\n- Ký hiệu: L(p): xác suất lô có tỉ lệ không phù hợp p được chấp nhận, α: rủi ro nhà sản xuất (xác suất lô p₀ bị loại), β: rủi ro người tiêu dùng (xác suất lô p₁ được chấp nhận)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-759"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「計数規準型一回抜取検査は、（①）と（②）の両方を保護するように組み立てた抜取検査である。なるべく合格させたいロットの不適合品率 p₀ に対しては不合格になる確率を α ≒（③）、なるべく不合格にしたい p₁ に対しては合格する確率を β ≒（④）として、n と c を定める。」",
+      "choices": [
+        "① 売り手　② 買い手　③ 0.10　④ 0.05",
+        "① 売り手　② 買い手　③ 0.05　④ 0.10",
+        "① 設計部門　② 製造部門　③ 0.05　④ 0.10",
+        "① 売り手　② 検査員　③ 0.01　④ 0.05"
+      ],
+      "answer": 1,
+      "explanation": "イ。規準型は売り手（生産者危険 α）と買い手（消費者危険 β）の両方を保護する。JIS Z 9002 では α ≒ 0.05、β ≒ 0.10。\n- アは α と β の値が逆。検定の有意水準 5％ と同じく α ＝ 0.05 と覚える。\n- ウ・エは保護する相手が違う。",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Kiểm tra lấy mẫu một lần loại tiêu chuẩn kiểu đếm là kiểm tra lấy mẫu được thiết kế để bảo vệ cả (①) và (②). Quyết định n và c sao cho với tỉ lệ không phù hợp p₀ của lô muốn cố gắng chấp nhận thì xác suất bị loại α ≒ (③), với p₁ muốn cố gắng loại thì xác suất được chấp nhận β ≒ (④).\" Giải thích: Phương án 2. Loại tiêu chuẩn bảo vệ cả bên bán (rủi ro nhà sản xuất α) và bên mua (rủi ro người tiêu dùng β). Trong JIS Z 9002, α ≒ 0.05, β ≒ 0.10.\n- Phương án 1 đảo giá trị của α và β. Hãy nhớ α = 0.05 giống mức ý nghĩa 5% của kiểm định.\n- Phương án 3 và 4 sai đối tượng được bảo vệ.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-760"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "ある工場が、海外の新しい供給者からフェライトコアを1回だけ購入する。この供給者との取引実績はない。売り手と買い手が「不適合品率 0.5％ のロットはなるべく合格、5％ のロットはなるべく不合格」と合意した。使う抜取検査の型として最も適切なものはどれか。",
+      "choices": [
+        "計数規準型抜取検査",
+        "計数調整型抜取検査",
+        "選別型抜取検査",
+        "無試験検査"
+      ],
+      "answer": 0,
+      "explanation": "ア。「1回だけ」「実績がない」「p₀ と p₁ を合意」→ 売り手・買い手の両方を保護する規準型。\n- イ：調整型は継続取引で、過去の成績により なみ・きつい・ゆるい を切り替える。\n- ウ：選別型は不合格ロットを全数選別して出ていく品質を保証する型で、p₀・p₁ の合意とは結びつかない。\n- エ：無試験検査は長期間の良い実績が前提。",
+      "explanation_vi": "Đề bài: Một nhà máy mua lõi ferrite chỉ một lần từ một nhà cung cấp mới ở nước ngoài. Chưa từng giao dịch với nhà cung cấp này. Bên bán và bên mua thỏa thuận: \"cố gắng chấp nhận lô có tỉ lệ không phù hợp 0.5%, cố gắng loại lô 5%\". Loại kiểm tra lấy mẫu nào phù hợp nhất? Giải thích: Phương án 1. \"Chỉ một lần\", \"không có thành tích\", \"thỏa thuận p₀ và p₁\" → loại tiêu chuẩn, bảo vệ cả bên bán và bên mua.\n- Phương án 2: loại điều chỉnh dùng cho giao dịch liên tục, chuyển giữa thường, ngặt, giảm theo thành tích quá khứ.\n- Phương án 3: loại sàng lọc kiểm tra chọn lọc toàn bộ lô bị loại để bảo đảm chất lượng xuất ra, không gắn với thỏa thuận p₀, p₁.\n- Phương án 4: kiểm tra không thử nghiệm có tiền đề là thành tích tốt trong thời gian dài.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-761"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "p₀ ＝ 0.5％、p₁ ＝ 5％ とし、候補の方式 n ＝ 80、c ＝ 1 を調べる。ポアソン分布で近似したときの記述として正しいものはどれか。e^(−0.4) ＝ 0.6703、e^(−4) ＝ 0.0183 とする。",
+      "choices": [
+        "α ≒ 0.062、β ≒ 0.092 で、β は目安を満たすが α は 0.05 をやや超える",
+        "α ≒ 0.938、β ≒ 0.092 で、両方とも目安を満たす",
+        "α ≒ 0.062、β ≒ 0.908 で、β が大きすぎる",
+        "α ≒ 0.031、β ≒ 0.018 で、両方とも目安を十分に満たす"
+      ],
+      "answer": 0,
+      "explanation": "ア。\n> p₀：m ＝ 80 × 0.005 ＝ 0.4　L ＝ 0.6703 × (1 ＋ 0.4) ＝ 0.938　α ＝ 1 − 0.938 ＝ 0.062\n> p₁：m ＝ 80 × 0.05 ＝ 4　L ＝ 0.0183 × (1 ＋ 4) ＝ 0.092　β ＝ 0.092\n- イは α に L(p₀) を入れた。ウは β を 1 − L にした。エの β ≒ 0.018 は x ＝ 1 の項を落として e^(−4) だけにした値（c ＝ 1 なので 1 ＋ m をかける）。α も正しくは 0.062 で 0.05 を超えるので「十分に満たす」は誤り。\n- α を小さくするには c を 1 つ増やし、β が保たれるよう n も増やす。\n- 記号：m：サンプル中の不適合品数の平均（np）、L：合格する確率 L(p)、α：生産者危険（p₀ のロットが不合格になる確率）、β：消費者危険（p₁ のロットが合格する確率）",
+      "explanation_vi": "Đề bài: Đặt p₀ = 0.5%, p₁ = 5%, xét phương thức dự kiến n = 80, c = 1. Mô tả nào đúng khi xấp xỉ bằng phân phối Poisson? Cho e^(−0.4) = 0.6703, e^(−4) = 0.0183. Giải thích: Phương án 1.\n> p₀: m = 80 × 0.005 = 0.4    L = 0.6703 × (1 + 0.4) = 0.938    α = 1 − 0.938 = 0.062\n> p₁: m = 80 × 0.05 = 4    L = 0.0183 × (1 + 4) = 0.092    β = 0.092\n- Phương án 2 đưa L(p₀) vào α. Phương án 3 lấy β = 1 − L. Phương án 4: β ≒ 0.018 là giá trị chỉ có e^(−4), bỏ sót số hạng x = 1 (c = 1 nên phải nhân với 1 + m). α đúng cũng là 0.062, vượt 0.05, nên nói \"thỏa hoàn toàn\" là sai.\n- Muốn giảm α thì tăng c thêm 1, đồng thời tăng n để giữ β.\n- Ký hiệu: m: trung bình số sản phẩm không phù hợp trong mẫu (np), L: xác suất chấp nhận L(p), α: rủi ro nhà sản xuất (xác suất lô p₀ bị loại), β: rủi ro người tiêu dùng (xác suất lô p₁ được chấp nhận)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-762"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "計数規準型一回抜取検査（JIS Z 9002）に関する記述として、正しいものはどれか。",
+      "choices": [
+        "不合格になったロットは、必ず全数選別して不適合品を取り除かなければならない",
+        "過去のロットの成績がよければ、次のロットから n を小さくしてよい",
+        "p₁ / p₀ が 1 に近いほど、良いロットと悪いロットを見分けにくくなるので、n は大きくなる",
+        "抜取表では、ロットの大きさ N が大きいほど大きい n を選ぶ"
+      ],
+      "answer": 2,
+      "explanation": "ウが正しい。p₀ と p₁ が近いと2点を通る OC 曲線が急でなければならず、n（と c）が大きくなる。\n- ア：全数選別で品質を保証するのは選別型。規準型の不合格ロットの処置は取り決めによる。\n- イ：成績で切り替えるのは調整型。\n- エ：抜取表は p₀ と p₁ から n・c を求め、N は使わない（N がサンプルより十分大きいとき OC 曲線は N によらない）。",
+      "explanation_vi": "Đề bài: Về kiểm tra lấy mẫu một lần loại tiêu chuẩn kiểu đếm (JIS Z 9002), mô tả nào sau đây là đúng? Giải thích: Phương án 3 đúng. Khi p₀ và p₁ gần nhau, đường OC đi qua hai điểm phải dốc, nên n (và c) lớn.\n- Phương án 1: bảo đảm chất lượng bằng chọn lọc toàn bộ là loại sàng lọc. Cách xử lý lô bị loại trong loại tiêu chuẩn tùy theo thỏa thuận.\n- Phương án 2: chuyển đổi theo thành tích là loại điều chỉnh.\n- Phương án 4: bảng lấy mẫu tìm n, c từ p₀ và p₁, không dùng N (khi N đủ lớn so với mẫu thì đường OC không phụ thuộc N).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-763"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "計数規準型一回抜取検査の手順の一部である。（①）〜（③）に入るものの組合せとして正しいものはどれか。\n\n「品質基準を決める → （①）を指定する → ロットをつくる → 抜取表から（②）を求める → サンプルをランダムに抜き取って試験する → サンプル中の不適合品数が（③）以下なら合格とする → ロットを処置する」",
+      "choices": [
+        "① n と c　② p₀ と p₁　③ p₀",
+        "① α と β　② n と c　③ n",
+        "① p₀ と p₁　② n と c　③ c",
+        "① p₀ と p₁　② α と β　③ c"
+      ],
+      "answer": 2,
+      "explanation": "ウ。売り手と買い手が p₀・p₁ を指定し（α ≒ 0.05、β ≒ 0.10 は JIS で決まっている）、抜取表で n と c を求める。サンプル中の不適合品数 x が c 以下なら合格。\n- イ：α・β は自分で指定するものではない（規格で決まっている）。\n- アは指定するものと求めるものが逆。\n- エ：α・β は表から求めるものではない。",
+      "explanation_vi": "Đề bài: Đây là một phần các bước của kiểm tra lấy mẫu một lần loại tiêu chuẩn kiểu đếm. Tổ hợp nào điền đúng vào (①) đến (③)?\n\n\"Quyết định tiêu chuẩn chất lượng → chỉ định (①) → lập lô → tìm (②) từ bảng lấy mẫu → lấy mẫu ngẫu nhiên và thử → nếu số sản phẩm không phù hợp trong mẫu không quá (③) thì chấp nhận → xử lý lô\" Giải thích: Phương án 3. Bên bán và bên mua chỉ định p₀, p₁ (α ≒ 0.05, β ≒ 0.10 đã được JIS quy định), rồi tìm n và c từ bảng lấy mẫu. Nếu số sản phẩm không phù hợp x trong mẫu không quá c thì chấp nhận.\n- Phương án 2: α, β không phải thứ tự mình chỉ định (tiêu chuẩn đã quy định).\n- Phương án 1 đảo ngược cái cần chỉ định và cái cần tìm.\n- Phương án 4: α, β không phải thứ tìm từ bảng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-764"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "JIS Z 9002 の計数規準型一回抜取表の使い方である。（①）〜（③）に入るものの組合せとして正しいものはどれか。\n\n「p₀ が入る（①）と p₁ が入る（②）が交わるます目を見る。ます目に n と c が書いてあればその方式を使い、矢印があれば矢印の方向にたどる。ます目に「*」があるときは（③）を用いて n と c を求める。」",
+      "choices": [
+        "① 列　② 行　③ 抜取検査設計補助表",
+        "① 行　② 列　③ 抜取検査設計補助表",
+        "① 行　② 列　③ OC 曲線",
+        "① 行　② 列　③ 正規分布表"
+      ],
+      "answer": 1,
+      "explanation": "イ。抜取表は左の欄（行）が p₀、上の欄（列）が p₁ の区間。「*」のます目は抜取検査設計補助表で、p₁ / p₀ から c と n の式を求める。\n- アは行と列が逆。\n- ウの OC 曲線は求めた方式の α・β を確かめるもの、エの正規分布表は計量規準型で使う。\n- 記号：p₀：なるべく合格させたいロットの不適合品率、p₁：なるべく不合格にしたいロットの不適合品率、n：サンプルの大きさ、c：合格判定個数",
+      "explanation_vi": "Đề bài: Cách dùng bảng lấy mẫu một lần loại tiêu chuẩn kiểu đếm của JIS Z 9002. Tổ hợp nào điền đúng vào (①) đến (③)?\n\n\"Nhìn ô giao nhau giữa (①) chứa p₀ và (②) chứa p₁. Nếu ô có ghi n và c thì dùng phương thức đó, nếu có mũi tên thì đi theo hướng mũi tên. Nếu ô có dấu \"*\" thì dùng (③) để tìm n và c.\" Giải thích: Phương án 2. Trong bảng lấy mẫu, cột bên trái (các hàng) là khoảng của p₀, hàng trên cùng (các cột) là khoảng của p₁. Ô có \"*\" thì dùng bảng hỗ trợ thiết kế kiểm tra lấy mẫu, tìm c và công thức của n từ p₁ / p₀.\n- Phương án 1 đảo hàng và cột.\n- Đường OC ở phương án 3 dùng để kiểm tra α, β của phương thức đã tìm được; bảng phân phối chuẩn ở phương án 4 dùng cho loại tiêu chuẩn kiểu đo lường.\n- Ký hiệu: p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, n: cỡ mẫu, c: số chấp nhận",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-765"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "次の (a)〜(c) の問題文で、最初に使うものの組合せとして正しいものはどれか。\n(a) 「p₀ ＝ 0.8％、p₁ ＝ 6％ のときの計数規準型一回抜取方式を求めよ」\n(b) 「n ＝ 85、c ＝ 2 の方式で、p ＝ 1％ のロットが不合格になる確率を求めよ。e^(−0.85) ＝ 0.4274」\n(c) 「抜取表のます目が * であった。p₁ / p₀ を計算して方式を求めよ」",
+      "choices": [
+        "(a) 設計補助表　(b) 抜取表　(c) ポアソン近似",
+        "(a) ポアソン近似　(b) 抜取表　(c) 設計補助表",
+        "(a) 抜取表　(b) 設計補助表　(c) 抜取表",
+        "(a) 抜取表　(b) ポアソン近似の L(p)　(c) 設計補助表"
+      ],
+      "answer": 3,
+      "explanation": "エ。(a) p₀・p₁ から方式 → 抜取表の行と列。(b) n・c が決まっていて e の値がある → ポアソン近似で L(0.01) を出し、不合格の確率 ＝ 1 − L。(c) 「*」・「p₁ / p₀」→ 設計補助表。\n- 「方式を求める」なら表、「決まった方式の確率を求める」なら L(p) の計算、と分けて読む。\n- 記号：L(p)：不適合品率 p のロットが合格する確率、e：自然対数の底、n：サンプルの大きさ、c：合格判定個数、p₀：なるべく合格させたい不適合品率、p₁：なるべく不合格にしたい不適合品率",
+      "explanation_vi": "Đề bài: Tổ hợp nào đúng về công cụ cần dùng đầu tiên cho các câu hỏi (a) đến (c) sau?\n(a) \"Tìm phương thức lấy mẫu một lần loại tiêu chuẩn kiểu đếm khi p₀ = 0.8%, p₁ = 6%\"\n(b) \"Với phương thức n = 85, c = 2, tính xác suất lô có p = 1% bị loại. Cho e^(−0.85) = 0.4274\"\n(c) \"Ô trong bảng lấy mẫu là *. Tính p₁ / p₀ rồi tìm phương thức\" Giải thích: Phương án 4. (a) Từ p₀, p₁ tìm phương thức → hàng và cột của bảng lấy mẫu. (b) Đã có n, c và cho giá trị e → tính L(0.01) bằng xấp xỉ Poisson, xác suất bị loại = 1 − L. (c) \"*\", \"p₁ / p₀\" → bảng hỗ trợ thiết kế.\n- Khi đọc đề hãy phân biệt: \"tìm phương thức\" thì tra bảng, \"tìm xác suất của phương thức đã có\" thì tính L(p).\n- Ký hiệu: L(p): xác suất lô có tỉ lệ không phù hợp p được chấp nhận, e: cơ số logarit tự nhiên, n: cỡ mẫu, c: số chấp nhận, p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-766"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "p₀ ＝ 0.5％、p₁ ＝ 2％ で計数規準型一回抜取方式を決めていたが、買い手と相談して p₁ を 6％ に変えた（p₀ はそのまま）。抜取方式の変化として正しいものはどれか。",
+      "choices": [
+        "c も n も小さくなる",
+        "c も n も大きくなる",
+        "c は変わらず、n だけ大きくなる",
+        "n は変わらず、c だけ小さくなる"
+      ],
+      "answer": 0,
+      "explanation": "ア。p₁ / p₀ が 4 → 12 と大きくなる。良いロット（0.5％）と悪いロット（6％）の差が広がり見分けやすくなるので、少ないサンプル・小さい c ですむ（設計補助表では c ＝ 4 の行 → c ＝ 1 の行、式でも p₁ が分母なので n が小さくなる）。\n- イは逆。「基準を変えると検査が増える」と思いこまない。\n- ウ・エ：c も n も変わるので誤り。\n- 記号：p₀：なるべく合格させたい不適合品率、p₁：なるべく不合格にしたい不適合品率、n：サンプルの大きさ、c：合格判定個数",
+      "explanation_vi": "Đề bài: Đã quyết định phương thức lấy mẫu một lần loại tiêu chuẩn kiểu đếm với p₀ = 0.5%, p₁ = 2%, nhưng sau khi bàn với bên mua thì đổi p₁ thành 6% (p₀ giữ nguyên). Phương thức lấy mẫu thay đổi thế nào? Giải thích: Phương án 1 (cả c và n đều nhỏ đi). p₁ / p₀ tăng từ 4 lên 12. Khoảng cách giữa lô tốt (0.5%) và lô xấu (6%) rộng hơn nên dễ phân biệt, chỉ cần ít mẫu và c nhỏ (trong bảng hỗ trợ thiết kế: hàng c = 4 → hàng c = 1; trong công thức p₁ cũng là mẫu số nên n nhỏ đi).\n- Phương án 2 nói ngược. Đừng mặc định rằng \"đổi tiêu chuẩn thì phải kiểm tra nhiều hơn\".\n- Phương án 3 và 4 sai vì cả c và n đều thay đổi.\n- Ký hiệu: p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, n: cỡ mẫu, c: số chấp nhận",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-767"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "p₀ ＝ 1％、p₁ ＝ 6％ から設計補助表で n ＝ 85、c ＝ 2 の方式を得た。この方式の生産者危険 α と消費者危険 β をポアソン分布で近似して求めたとき、最も近い組合せはどれか。e^(−0.85) ＝ 0.4274、e^(−5.1) ＝ 0.00610 とする。",
+      "choices": [
+        "α ≒ 0.055、β ≒ 0.117",
+        "α ≒ 0.945、β ≒ 0.117",
+        "α ≒ 0.209、β ≒ 0.037",
+        "α ≒ 0.055、β ≒ 0.883"
+      ],
+      "answer": 0,
+      "explanation": "ア。\n> p₀：m ＝ 85 × 0.01 ＝ 0.85　L ＝ 0.4274 × (1 ＋ 0.85 ＋ 0.85² / 2) ＝ 0.945　α ＝ 1 − 0.945 ＝ 0.055\n> p₁：m ＝ 85 × 0.06 ＝ 5.1　L ＝ 0.00610 × (1 ＋ 5.1 ＋ 5.1² / 2) ＝ 0.117　β ＝ 0.117\n- イは α に L(p₀) をそのまま入れた。エは β を 1 − L にした。ウは c ＝ 2 なのに (1 ＋ m) で止めた（m²/2 の項を落とした）値に近い。\n- 表から得た方式の α・β は 0.05・0.10 に近いが、ちょうどではない。\n- 記号：m：サンプル中の不適合品数の平均（np）、L：合格する確率、α：生産者危険、β：消費者危険、e：自然対数の底",
+      "explanation_vi": "Đề bài: Từ p₀ = 1%, p₁ = 6%, dùng bảng hỗ trợ thiết kế được phương thức n = 85, c = 2. Khi xấp xỉ bằng phân phối Poisson, tổ hợp rủi ro nhà sản xuất α và rủi ro người tiêu dùng β nào của phương thức này gần đúng nhất? Cho e^(−0.85) = 0.4274, e^(−5.1) = 0.00610. Giải thích: Phương án 1.\n> p₀: m = 85 × 0.01 = 0.85    L = 0.4274 × (1 + 0.85 + 0.85² / 2) = 0.945    α = 1 − 0.945 = 0.055\n> p₁: m = 85 × 0.06 = 5.1    L = 0.00610 × (1 + 5.1 + 5.1² / 2) = 0.117    β = 0.117\n- Phương án 2 đưa thẳng L(p₀) vào α. Phương án 4 lấy β = 1 − L. Phương án 3 là giá trị khi dừng ở (1 + m), bỏ sót số hạng m²/2 dù c = 2.\n- α, β của phương thức tra từ bảng gần 0.05 và 0.10 nhưng không đúng khít.\n- Ký hiệu: m: trung bình số sản phẩm không phù hợp trong mẫu (np), L: xác suất chấp nhận L(p), α: rủi ro nhà sản xuất (xác suất lô p₀ bị loại), β: rủi ro người tiêu dùng (xác suất lô p₁ được chấp nhận), e: cơ số logarit tự nhiên",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-768"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "計数規準型一回抜取検査（JIS Z 9002）の抜取表・設計補助表に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "抜取表から求めた方式は、生産者危険がちょうど 0.05、消費者危険がちょうど 0.10 になる",
+        "抜取表で n と c を求めるとき、ロットの大きさ N は使わない",
+        "設計補助表では、p₁ / p₀ の値から合格判定個数 c と n を求める式を選ぶ",
+        "p₁ / p₀ が 1 に近いほど、必要なサンプルの大きさ n は大きくなる"
+      ],
+      "answer": 0,
+      "explanation": "アが誤り。表は p を区間でまとめ n を整数に丸めているので、α ≒ 0.05、β ≒ 0.10（近い値）にしかならない（例：n ＝ 85、c ＝ 2 で α ≒ 0.055、β ≒ 0.117）。\n- イは正しい：N がサンプルより十分大きければ OC 曲線は n と c で決まる。\n- ウは正しい。エは正しい：良いロットと悪いロットが近いほど見分けにくい。\n- 記号：p₀・p₁：なるべく合格させたい／不合格にしたい不適合品率、n：サンプルの大きさ、c：合格判定個数",
+      "explanation_vi": "Đề bài: Về bảng lấy mẫu và bảng hỗ trợ thiết kế của kiểm tra lấy mẫu một lần loại tiêu chuẩn kiểu đếm (JIS Z 9002), mô tả nào sau đây là sai? Giải thích: Phương án 1 sai (nói rằng α đúng bằng 0.05 và β đúng bằng 0.10). Vì bảng gom p theo khoảng và làm tròn n thành số nguyên, nên chỉ được α ≒ 0.05, β ≒ 0.10 (giá trị gần đúng) (ví dụ: n = 85, c = 2 thì α ≒ 0.055, β ≒ 0.117).\n- Phương án 2 đúng: nếu N đủ lớn so với mẫu thì đường OC do n và c quyết định.\n- Phương án 3 đúng. Phương án 4 đúng: lô tốt và lô xấu càng gần nhau thì càng khó phân biệt.\n- Ký hiệu: p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, n: cỡ mẫu, c: số chấp nhận",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-769"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "p₀ ＝ 1％、p₁ ＝ 6％ として、4つの方式の合格する確率 L(p) をポアソン近似で計算した。「α ≦ 0.05 かつ β ≦ 0.10」を満たす方式はどれか。\n- 方式 A（n ＝ 40、c ＝ 1）：L(1％) ＝ 0.938、L(6％) ＝ 0.308\n- 方式 B（n ＝ 60、c ＝ 1）：L(1％) ＝ 0.878、L(6％) ＝ 0.126\n- 方式 C（n ＝ 100、c ＝ 2）：L(1％) ＝ 0.920、L(6％) ＝ 0.062\n- 方式 D（n ＝ 130、c ＝ 3）：L(1％) ＝ 0.957、L(6％) ＝ 0.048",
+      "choices": [
+        "方式 A",
+        "方式 B",
+        "方式 C",
+        "方式 D"
+      ],
+      "answer": 3,
+      "explanation": "エ。α ＝ 1 − L(p₀)、β ＝ L(p₁) を読む。\n- A：α ＝ 0.062、β ＝ 0.308（β が大きすぎ）\n- B：α ＝ 0.122、β ＝ 0.126（両方だめ）\n- C：α ＝ 0.080、β ＝ 0.062（β はよいが α が大きい）\n- D：α ＝ 0.043、β ＝ 0.048（両方満たす）\n- C は n を増やして β は下がったが c が小さく α が大きい。α を下げるには c を増やす（D）。\n- 設計補助表の方式（n ＝ 85、c ＝ 2）は α ≒ 0.055、β ≒ 0.117 で「≒」の意味で満たす。\n- 記号：L(p)：合格する確率、α：生産者危険、β：消費者危険",
+      "explanation_vi": "Đề bài: Với p₀ = 1%, p₁ = 6%, tính xác suất chấp nhận L(p) của 4 phương thức bằng xấp xỉ Poisson. Phương thức nào thỏa \"α ≦ 0.05 và β ≦ 0.10\"?\n- Phương thức A (n = 40, c = 1): L(1%) = 0.938, L(6%) = 0.308\n- Phương thức B (n = 60, c = 1): L(1%) = 0.878, L(6%) = 0.126\n- Phương thức C (n = 100, c = 2): L(1%) = 0.920, L(6%) = 0.062\n- Phương thức D (n = 130, c = 3): L(1%) = 0.957, L(6%) = 0.048 Giải thích: Phương án 4 (phương thức D). Đọc α = 1 − L(p₀), β = L(p₁).\n- A: α = 0.062, β = 0.308 (β quá lớn)\n- B: α = 0.122, β = 0.126 (cả hai không đạt)\n- C: α = 0.080, β = 0.062 (β tốt nhưng α lớn)\n- D: α = 0.043, β = 0.048 (thỏa cả hai)\n- C tăng n nên β giảm, nhưng c nhỏ nên α lớn. Muốn giảm α thì tăng c (D).\n- Phương thức theo bảng hỗ trợ thiết kế (n = 85, c = 2) có α ≒ 0.055, β ≒ 0.117, tức là thỏa theo nghĩa \"≒\".\n- Ký hiệu: L(p): xác suất lô có tỉ lệ không phù hợp p được chấp nhận, α: rủi ro nhà sản xuất (xác suất lô p₀ bị loại), β: rủi ro người tiêu dùng (xác suất lô p₁ được chấp nhận)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-770"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "p₀ ＝ 1％、p₁ ＝ 6％ の計数規準型一回抜取方式は設計補助表で c ＝ 2、n ≒ 85 であった。重要部品なので p₀ ＝ 0.5％、p₁ ＝ 3％ にきびしくした。新しい方式として最も近いものはどれか。\n設計補助表の一部：p₁ / p₀ が 17 以上 → c ＝ 0、n ＝ 2.56 / p₀ ＋ 115 / p₁｜16〜7.9 → c ＝ 1、n ＝ 17.8 / p₀ ＋ 194 / p₁｜7.8〜5.6 → c ＝ 2、n ＝ 40.9 / p₀ ＋ 266 / p₁（p₀・p₁ は％）。",
+      "choices": [
+        "c ＝ 2、n ≒ 43",
+        "c ＝ 2、n ≒ 170",
+        "c ＝ 4、n ≒ 170",
+        "c ＝ 1、n ≒ 100"
+      ],
+      "answer": 1,
+      "explanation": "イ。p₁ / p₀ ＝ 3 / 0.5 ＝ 6 で比は同じ → c ＝ 2 のまま。\n> n ＝ 40.9 / 0.5 ＋ 266 / 3 ＝ 81.8 ＋ 88.67 ＝ 170.5 → n ≒ 170\n- p₀・p₁ が両方半分 → 式の各項が2倍 → n も約2倍。アは半分にしてしまった。ウは「きびしくしたら c も増える」と思った（c は比で決まる）。エの c ＝ 1 は比 6 の行に合わない。\n- 記号：p₀・p₁：％で表した不適合品率、n：サンプルの大きさ、c：合格判定個数",
+      "explanation_vi": "Đề bài: Phương thức lấy mẫu một lần loại tiêu chuẩn kiểu đếm với p₀ = 1%, p₁ = 6% theo bảng hỗ trợ thiết kế là c = 2, n ≒ 85. Vì là linh kiện quan trọng nên siết thành p₀ = 0.5%, p₁ = 3%. Phương thức mới nào gần đúng nhất?\nMột phần bảng hỗ trợ thiết kế: p₁ / p₀ từ 17 trở lên → c = 0, n = 2.56 / p₀ + 115 / p₁ | 16 đến 7.9 → c = 1, n = 17.8 / p₀ + 194 / p₁ | 7.8 đến 5.6 → c = 2, n = 40.9 / p₀ + 266 / p₁ (p₀, p₁ tính bằng %). Giải thích: Phương án 2. p₁ / p₀ = 3 / 0.5 = 6, tỉ số không đổi → c vẫn bằng 2.\n> n = 40.9 / 0.5 + 266 / 3 = 81.8 + 88.67 = 170.5 → n ≒ 170\n- Cả p₀ và p₁ giảm một nửa → mỗi số hạng trong công thức gấp 2 → n cũng khoảng 2 lần. Phương án 1 lại giảm n một nửa. Phương án 3 nghĩ rằng \"siết chặt thì c cũng tăng\" (c do tỉ số quyết định). Phương án 4 dùng c = 1, không đúng hàng của tỉ số 6.\n- Ký hiệu: p₀, p₁: tỉ lệ không phù hợp tính bằng %, n: cỡ mẫu, c: số chấp nhận",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-771"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「計量規準型一回抜取検査は、品質特性が（①）に従うことを前提とし、母標準偏差 σ が既知の場合は（②）による。ロットから抜き取ったサンプルの（③）を合格判定値と比べて、ロットの合否を決める。」",
+      "choices": [
+        "① 二項分布　② JIS Z 9002　③ 不適合品数",
+        "① 正規分布　② JIS Z 9003　③ 測定値の平均",
+        "① 正規分布　② JIS Z 9004　③ 測定値の最大値",
+        "① ポアソン分布　② JIS Z 9003　③ 測定値の平均"
+      ],
+      "answer": 1,
+      "explanation": "イ。計量規準型は正規分布が前提で、σ 既知は JIS Z 9003、判定には測定値の平均 x̄ を使う。\n- アは計数規準型（JIS Z 9002、不適合品数で判定）の説明。\n- ウの JIS Z 9004 は σ 未知のとき。最大値では判定しない。\n- エのポアソン分布は計数型の L(p) の近似に使うもの。\n- 記号：σ：母標準偏差、x̄：サンプルの平均",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Kiểm tra lấy mẫu một lần loại tiêu chuẩn kiểu đo lường có tiền đề là đặc tính chất lượng tuân theo (①); khi đã biết độ lệch chuẩn tổng thể σ thì theo (②). So (③) của mẫu lấy từ lô với giá trị phán định chấp nhận để quyết định chấp nhận hay loại lô.\" Giải thích: Phương án 2. Loại tiêu chuẩn kiểu đo lường có tiền đề là phân phối chuẩn, đã biết σ thì theo JIS Z 9003, phán định bằng trung bình các giá trị đo x̄.\n- Phương án 1 là mô tả loại tiêu chuẩn kiểu đếm (JIS Z 9002, phán định bằng số sản phẩm không phù hợp).\n- Phương án 3: JIS Z 9004 dùng khi chưa biết σ. Không phán định bằng giá trị lớn nhất.\n- Phương án 4: phân phối Poisson dùng để xấp xỉ L(p) của kiểu đếm.\n- Ký hiệu: σ: độ lệch chuẩn tổng thể, x̄: trung bình mẫu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-772"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "アンテナの VSWR に上限規格 S_U ＝ 1.50 がある。σ ＝ 0.06 は既知で、不適合品率を保証する計量規準型抜取検査（JIS Z 9003）の表から n ＝ 10、k ＝ 1.85 を得た。10 個の VSWR の平均は x̄ ＝ 1.392 であった。上側合格判定値 X̄_U とロットの判定の組合せとして正しいものはどれか。",
+      "choices": [
+        "X̄_U ＝ 1.389、不合格",
+        "X̄_U ＝ 1.389、合格",
+        "X̄_U ＝ 1.611、合格",
+        "X̄_U ＝ 1.465、合格"
+      ],
+      "answer": 0,
+      "explanation": "ア。\n> X̄_U ＝ S_U − k σ ＝ 1.50 − 1.85 × 0.06 ＝ 1.50 − 0.111 ＝ 1.389\nx̄ ＝ 1.392 ＞ 1.389 なので不合格（x̄ は規格 1.50 より小さいが、比べるのは合格判定値）。\n- イは判定の向きをまちがえた（x̄ ≦ X̄_U のときだけ合格）。\n- ウは S_U ＋ kσ と符号を逆にした。不適合品率保証の合格判定値は規格の内側。\n- エは σ ÷ √n を使った（1.50 − 1.85 × 0.06 ÷ √10 ≒ 1.465）。k はすでに n を考えて作られているので σ をそのまま掛ける。\n- 記号：S_U：上限規格値、k：合格判定係数、σ：既知の母標準偏差、x̄：サンプルの平均、X̄_U：上側合格判定値",
+      "explanation_vi": "Đề bài: VSWR của ăng-ten có giới hạn quy cách trên S_U = 1.50. Đã biết σ = 0.06; từ bảng của kiểm tra lấy mẫu loại tiêu chuẩn kiểu đo lường bảo đảm tỉ lệ không phù hợp (JIS Z 9003) được n = 10, k = 1.85. Trung bình VSWR của 10 cái là x̄ = 1.392. Tổ hợp nào đúng về giá trị phán định chấp nhận phía trên X̄_U và phán định lô? Giải thích: Phương án 1.\n> X̄_U = S_U − k σ = 1.50 − 1.85 × 0.06 = 1.50 − 0.111 = 1.389\nx̄ = 1.392 > 1.389 nên loại (x̄ nhỏ hơn giới hạn 1.50 nhưng phải so với giá trị phán định chấp nhận).\n- Phương án 2 nhầm hướng phán định (chỉ chấp nhận khi x̄ ≦ X̄_U).\n- Phương án 3 đảo dấu thành S_U + kσ. Giá trị phán định chấp nhận khi bảo đảm tỉ lệ không phù hợp nằm phía trong quy cách.\n- Phương án 4 dùng σ ÷ √n (1.50 − 1.85 × 0.06 ÷ √10 ≒ 1.465). k đã được lập có tính đến n nên nhân thẳng với σ.\n- Ký hiệu: S_U: giới hạn quy cách trên, k: hệ số phán định, σ: độ lệch chuẩn tổng thể đã biết, x̄: trung bình mẫu, X̄_U: giá trị phán định chấp nhận phía trên",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-773"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "コネクタの端子引張強さに下限規格 S_L ＝ 40 N がある。σ ＝ 1.5 N（既知）、不適合品率を保証する計量規準型の表から n ＝ 8、k ＝ 2.00 を得た。8 個の平均は x̄ ＝ 42.6 N であった。下側合格判定値 X̄_L と判定の組合せとして正しいものはどれか。",
+      "choices": [
+        "X̄_L ＝ 37.0、合格",
+        "X̄_L ＝ 43.0、合格",
+        "X̄_L ＝ 43.0、不合格",
+        "X̄_L ＝ 41.1、合格"
+      ],
+      "answer": 2,
+      "explanation": "ウ。下限規格なので内側（大きい方）へ kσ 足す。\n> X̄_L ＝ S_L ＋ k σ ＝ 40 ＋ 2.00 × 1.5 ＝ 43.0\nx̄ ＝ 42.6 ＜ 43.0 → 不合格（x̄ ≧ X̄_L のとき合格）。\n- アは S_L − kσ と外側へ引いた。\n- イは計算は正しいが判定の向きが逆。\n- エは σ ÷ √n を使った（40 ＋ 2.00 × 1.5 ÷ √8 ≒ 41.1）。\n- 記号：S_L：下限規格値、k：合格判定係数、σ：既知の母標準偏差、x̄：サンプルの平均、X̄_L：下側合格判定値",
+      "explanation_vi": "Đề bài: Độ bền kéo đầu cực của đầu nối có giới hạn quy cách dưới S_L = 40 N. σ = 1.5 N (đã biết); từ bảng loại tiêu chuẩn kiểu đo lường bảo đảm tỉ lệ không phù hợp được n = 8, k = 2.00. Trung bình 8 cái là x̄ = 42.6 N. Tổ hợp nào đúng về giá trị phán định chấp nhận phía dưới X̄_L và phán định? Giải thích: Phương án 3. Vì là giới hạn dưới nên cộng kσ để đi vào phía trong (phía lớn hơn).\n> X̄_L = S_L + k σ = 40 + 2.00 × 1.5 = 43.0\nx̄ = 42.6 < 43.0 → loại (chấp nhận khi x̄ ≧ X̄_L).\n- Phương án 1 trừ ra phía ngoài: S_L − kσ.\n- Phương án 2 tính đúng nhưng hướng phán định ngược.\n- Phương án 4 dùng σ ÷ √n (40 + 2.00 × 1.5 ÷ √8 ≒ 41.1).\n- Ký hiệu: S_L: giới hạn quy cách dưới, k: hệ số phán định, σ: độ lệch chuẩn tổng thể đã biết, x̄: trung bình mẫu, X̄_L: giá trị phán định chấp nhận phía dưới",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-774"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "顧客から「アンテナケーブルの挿入損失が上限規格 S_U を超える割合を、悪いロットでは確実に見つけてほしい」と求められた。挿入損失は正規分布に従い、過去のデータから σ は分かっている。p₀・p₁ を決めて計量規準型抜取検査を設計するとき、合格判定値の式として適切なものはどれか。",
+      "choices": [
+        "X̄_U ＝ m₀ ＋ G₀ σ",
+        "X̄_U ＝ S_U − k σ",
+        "X̄_U ＝ S_U ＋ k σ",
+        "判定個数 c と比べる（JIS Z 9002）"
+      ],
+      "answer": 1,
+      "explanation": "イ。「規格を超える割合」→ 不適合品率保証、σ 既知、上限規格 → X̄_U ＝ S_U − kσ（x̄ ≦ X̄_U で合格）。\n- アは平均値保証（問題文に m₀・m₁ があるとき）。\n- ウは符号が逆（合格判定値は規格の内側）。\n- エは計数規準型。測定値があり σ も分かっているので、計量型のほうが少ない n ですむ。\n- 記号：S_U：上限規格値、k：合格判定係数、σ：既知の母標準偏差、m₀：なるべく合格させたいロットの平均値、G₀：平均値保証の合格判定係数",
+      "explanation_vi": "Đề bài: Khách hàng yêu cầu: \"muốn phát hiện chắc chắn các lô xấu xét theo tỉ lệ suy hao chèn của cáp ăng-ten vượt giới hạn quy cách trên S_U\". Suy hao chèn tuân theo phân phối chuẩn, σ đã biết từ dữ liệu quá khứ. Khi quyết định p₀, p₁ và thiết kế kiểm tra lấy mẫu loại tiêu chuẩn kiểu đo lường, công thức giá trị phán định chấp nhận nào phù hợp? Giải thích: Phương án 2. \"Tỉ lệ vượt quy cách\" → bảo đảm tỉ lệ không phù hợp, đã biết σ, giới hạn trên → X̄_U = S_U − kσ (chấp nhận khi x̄ ≦ X̄_U).\n- Phương án 1 là bảo đảm giá trị trung bình (khi đề có m₀, m₁).\n- Phương án 3 ngược dấu (giá trị phán định chấp nhận nằm phía trong quy cách).\n- Phương án 4 là loại tiêu chuẩn kiểu đếm. Đã có giá trị đo và biết σ thì kiểu đo lường cần n ít hơn.\n- Ký hiệu: S_U: giới hạn quy cách trên, k: hệ số phán định, σ: độ lệch chuẩn tổng thể đã biết, m₀: trung bình của lô muốn cố gắng chấp nhận, G₀: hệ số phán định khi bảo đảm giá trị trung bình",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-775"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "新しい供給者から PCB の銅めっき厚さ（下限規格あり）のロットを受け入れる。厚さは正規分布に従うと考えられるが、この供給者の工程の σ を示すデータはなく、検査では毎回サンプルから s を計算するしかない。不適合品率を保証する計量規準型を使うとき、よるべき規格はどれか。",
+      "choices": [
+        "JIS Z 9002",
+        "JIS Z 9003",
+        "JIS Z 9004",
+        "JIS Z 9015-1"
+      ],
+      "answer": 2,
+      "explanation": "ウ。σ が未知で、サンプルの s を使う計量規準型は JIS Z 9004。\n- イの JIS Z 9003 は σ 既知が前提。σ が分からないのに s を σ のつもりで入れてはいけない。\n- アは計数規準型、エは計数調整型（AQL、1級の範囲）。\n- 記号：σ：母標準偏差、s：サンプルの標準偏差",
+      "explanation_vi": "Đề bài: Nhận lô PCB từ nhà cung cấp mới, xét độ dày mạ đồng (có giới hạn quy cách dưới). Có thể coi độ dày tuân theo phân phối chuẩn, nhưng không có dữ liệu cho biết σ của quá trình bên nhà cung cấp này, mỗi lần kiểm tra chỉ có cách tính s từ mẫu. Khi dùng loại tiêu chuẩn kiểu đo lường bảo đảm tỉ lệ không phù hợp, cần theo tiêu chuẩn nào? Giải thích: Phương án 3. Loại tiêu chuẩn kiểu đo lường chưa biết σ, dùng s của mẫu là JIS Z 9004.\n- Phương án 2: JIS Z 9003 có tiền đề là đã biết σ. Không được đưa s vào như thể là σ khi không biết σ.\n- Phương án 1 là loại tiêu chuẩn kiểu đếm, phương án 4 là loại điều chỉnh kiểu đếm (AQL, phạm vi cấp 1).\n- Ký hiệu: σ: độ lệch chuẩn tổng thể, s: độ lệch chuẩn mẫu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-776"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "同軸ケーブルの挿入損失（dB、小さいほど良い）について、平均値を保証する計量規準型抜取検査（σ 既知）を行う。ロットの平均 m₀ ＝ 0.30 dB はなるべく合格、m₁ ＝ 0.36 dB はなるべく不合格にしたい。σ ＝ 0.04 dB で、表から n ＝ 4、G₀ ＝ 0.822 を得た。合格判定値として最も近いものはどれか。",
+      "choices": [
+        "X̄_U ＝ 0.333 dB",
+        "X̄_L ＝ 0.267 dB",
+        "X̄_U ＝ 0.393 dB",
+        "X̄_U ＝ 0.316 dB"
+      ],
+      "answer": 0,
+      "explanation": "ア。m₁ ＞ m₀（大きいほど悪い）→ 上側。基準は m₀。\n> X̄_U ＝ m₀ ＋ G₀ σ ＝ 0.30 ＋ 0.822 × 0.04 ＝ 0.30 ＋ 0.0329 ＝ 0.333\nx̄ ≦ 0.333 dB なら合格。\n- イは m₀ − G₀σ と向きを逆にした。\n- ウは基準を m₁ にした（0.36 ＋ 0.0329）。\n- エは G₀σ をさらに √n で割った（0.30 ＋ 0.0329 ÷ 2）。G₀ ＝ 1.645 / √n なので √n はすでに入っている。\n- 記号：m₀：なるべく合格させたいロットの平均値、m₁：なるべく不合格にしたいロットの平均値、G₀：合格判定係数、σ：既知の母標準偏差、X̄_U：上側合格判定値",
+      "explanation_vi": "Đề bài: Với suy hao chèn của cáp đồng trục (dB, càng nhỏ càng tốt), tiến hành kiểm tra lấy mẫu loại tiêu chuẩn kiểu đo lường bảo đảm giá trị trung bình (đã biết σ). Muốn cố gắng chấp nhận lô có trung bình m₀ = 0.30 dB, cố gắng loại lô có m₁ = 0.36 dB. σ = 0.04 dB, từ bảng được n = 4, G₀ = 0.822. Giá trị phán định chấp nhận nào gần đúng nhất? Giải thích: Phương án 1. m₁ > m₀ (càng lớn càng xấu) → phía trên. Mốc là m₀.\n> X̄_U = m₀ + G₀ σ = 0.30 + 0.822 × 0.04 = 0.30 + 0.0329 = 0.333\nx̄ ≦ 0.333 dB thì chấp nhận.\n- Phương án 2 đảo hướng thành m₀ − G₀σ.\n- Phương án 3 lấy mốc là m₁ (0.36 + 0.0329).\n- Phương án 4 chia G₀σ thêm cho √n (0.30 + 0.0329 ÷ 2). G₀ = 1.645 / √n nên √n đã có sẵn trong đó.\n- Ký hiệu: m₀: trung bình của lô muốn cố gắng chấp nhận, m₁: trung bình của lô muốn cố gắng loại, G₀: hệ số phán định khi bảo đảm giá trị trung bình, σ: độ lệch chuẩn tổng thể đã biết, X̄_U: giá trị phán định chấp nhận phía trên",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-777"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "計量規準型抜取検査（σ 既知）に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "品質特性が正規分布に従うことを前提としている。",
+        "不適合品率を保証する方式で上限規格のとき、合格判定値 X̄_U は上限規格値 S_U より小さい。",
+        "同じ p₀・p₁ なら、一般に計数規準型より小さいサンプルの大きさですむ。",
+        "サンプルの中に規格を外れたものが 1 個でもあれば、x̄ が合格判定値の内側にあってもロットは不合格とする。"
+      ],
+      "answer": 3,
+      "explanation": "エが誤り。計量規準型はサンプルの平均 x̄ と合格判定値だけで合否を決める。1 個ずつの規格外れで判定するのは計数型の考え方。\n- アは正しい：正規分布が前提。\n- イは正しい：X̄_U ＝ S_U − kσ なので S_U より小さい（内側）。\n- ウは正しい：測定値の情報を使うので n が小さくてすむ。\n- 記号：x̄：サンプルの平均、X̄_U：上側合格判定値、S_U：上限規格値、k：合格判定係数、σ：既知の母標準偏差、p₀・p₁：なるべく合格させたい／不合格にしたいロットの不適合品率",
+      "explanation_vi": "Đề bài: Về kiểm tra lấy mẫu loại tiêu chuẩn kiểu đo lường (đã biết σ), mô tả nào sau đây là sai? Giải thích: Phương án 4 sai (nói rằng chỉ cần 1 cái trong mẫu ngoài quy cách là loại lô). Loại tiêu chuẩn kiểu đo lường quyết định chỉ bằng trung bình mẫu x̄ và giá trị phán định chấp nhận. Phán định theo từng cái ngoài quy cách là cách nghĩ của kiểu đếm.\n- Phương án 1 đúng: tiền đề là phân phối chuẩn.\n- Phương án 2 đúng: X̄_U = S_U − kσ nên nhỏ hơn S_U (phía trong).\n- Phương án 3 đúng: dùng thông tin của giá trị đo nên n nhỏ cũng đủ.\n- Ký hiệu: x̄: trung bình mẫu, X̄_U: giá trị phán định chấp nhận phía trên, S_U: giới hạn quy cách trên, k: hệ số phán định, σ: độ lệch chuẩn tổng thể đã biết, p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-778"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「σ 既知の計量規準型で不適合品率を保証する場合、上限規格のときの合格判定値は X̄_U ＝ S_U（①）kσ で、x̄（②）X̄_U ならロットを合格とする。平均値を保証する場合で、平均値が小さいほど悪いとき（m₀ ＞ m₁）の合格判定値は X̄_L ＝ m₀（③）G₀σ である。」",
+      "choices": [
+        "① ＋　② ≦　③ ＋",
+        "① −　② ≧　③ −",
+        "① −　② ≦　③ −",
+        "① −　② ≦　③ ＋"
+      ],
+      "answer": 2,
+      "explanation": "ウ。不適合品率保証は規格から内側へ：X̄_U ＝ S_U − kσ、x̄ ≦ X̄_U で合格。平均値保証は m₀ から m₁ の方へ：m₁ が小さいので X̄_L ＝ m₀ − G₀σ。\n- アは合格判定値を規格の外側にした。\n- イは判定の向き（≧）が逆。\n- エは③を m₁ と反対の方向にずらした。\n- 記号：S_U：上限規格値、k・G₀：合格判定係数、σ：既知の母標準偏差、x̄：サンプルの平均、m₀・m₁：なるべく合格させたい／不合格にしたいロットの平均値",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Trong loại tiêu chuẩn kiểu đo lường đã biết σ, khi bảo đảm tỉ lệ không phù hợp với giới hạn quy cách trên, giá trị phán định chấp nhận là X̄_U = S_U (①) kσ, và nếu x̄ (②) X̄_U thì chấp nhận lô. Khi bảo đảm giá trị trung bình mà trung bình càng nhỏ càng xấu (m₀ > m₁), giá trị phán định chấp nhận là X̄_L = m₀ (③) G₀σ.\" Giải thích: Phương án 3. Bảo đảm tỉ lệ không phù hợp thì đi từ quy cách vào phía trong: X̄_U = S_U − kσ, chấp nhận khi x̄ ≦ X̄_U. Bảo đảm giá trị trung bình thì đi từ m₀ về phía m₁: m₁ nhỏ hơn nên X̄_L = m₀ − G₀σ.\n- Phương án 1 đặt giá trị phán định chấp nhận ra ngoài quy cách.\n- Phương án 2 ngược hướng phán định (≧).\n- Phương án 4 dời theo hướng ngược với m₁ ở chỗ trống thứ ba.\n- Ký hiệu: S_U: giới hạn quy cách trên, k, G₀: hệ số phán định, σ: độ lệch chuẩn tổng thể đã biết, x̄: trung bình mẫu, m₀: trung bình của lô muốn cố gắng chấp nhận, m₁: trung bình của lô muốn cố gắng loại",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-779"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "（発展）アンテナエレメントのめっき厚さ（μm）には下限規格 S_L ＝ 5.0 μm がある。過去の安定したデータから σ ＝ 0.4 μm は既知。受入検査は不適合品率を保証する計量規準型（JIS Z 9003）で、表から n ＝ 6、k ＝ 1.60 が決まっている。あるロットから 6 個を抜き取って測ったところ、次の値を得た。\n> 5.9　5.5　5.8　6.1　5.6　5.7\n下側合格判定値 X̄_L、サンプルの平均 x̄、判定の組合せとして正しいものはどれか。",
+      "choices": [
+        "X̄_L ＝ 5.64、x̄ ＝ 5.77、合格",
+        "X̄_L ＝ 5.64、x̄ ＝ 5.77、不合格",
+        "X̄_L ＝ 4.36、x̄ ＝ 5.77、合格",
+        "X̄_L ＝ 5.26、x̄ ＝ 5.77、合格"
+      ],
+      "answer": 0,
+      "explanation": "ア。\n> X̄_L ＝ S_L ＋ k σ ＝ 5.0 ＋ 1.60 × 0.4 ＝ 5.64\n> x̄ ＝ (5.9 ＋ 5.5 ＋ 5.8 ＋ 6.1 ＋ 5.6 ＋ 5.7) / 6 ＝ 34.6 / 6 ＝ 5.767\nx̄ ＝ 5.77 ≧ 5.64 → 合格。最小値 5.5 は X̄_L より小さいが、判定は x̄ で行う。\n- イは 1 個の値（5.5）で判定した。\n- ウは S_L − kσ と外側にした。\n- エは σ ÷ √n を使った（5.0 ＋ 1.60 × 0.4 ÷ √6 ≒ 5.26）。\n- 記号：S_L：下限規格値、k：合格判定係数、σ：既知の母標準偏差、x̄：サンプルの平均、X̄_L：下側合格判定値",
+      "explanation_vi": "Đề bài: (Nâng cao) Độ dày mạ (μm) của phần tử ăng-ten có giới hạn quy cách dưới S_L = 5.0 μm. Từ dữ liệu ổn định trong quá khứ đã biết σ = 0.4 μm. Kiểm tra nhận hàng dùng loại tiêu chuẩn kiểu đo lường bảo đảm tỉ lệ không phù hợp (JIS Z 9003), tra bảng đã có n = 6, k = 1.60. Lấy 6 cái từ một lô và đo được các giá trị sau.\n> 5.9  5.5  5.8  6.1  5.6  5.7\nTổ hợp nào đúng về giá trị phán định chấp nhận phía dưới X̄_L, trung bình mẫu x̄ và phán định? Giải thích: Phương án 1.\n> X̄_L = S_L + k σ = 5.0 + 1.60 × 0.4 = 5.64\n> x̄ = (5.9 + 5.5 + 5.8 + 6.1 + 5.6 + 5.7) / 6 = 34.6 / 6 = 5.767\nx̄ = 5.77 ≧ 5.64 → chấp nhận. Giá trị nhỏ nhất 5.5 nhỏ hơn X̄_L nhưng phán định bằng x̄.\n- Phương án 2 phán định bằng giá trị của 1 cái (5.5).\n- Phương án 3 đi ra phía ngoài: S_L − kσ.\n- Phương án 4 dùng σ ÷ √n (5.0 + 1.60 × 0.4 ÷ √6 ≒ 5.26).\n- Ký hiệu: S_L: giới hạn quy cách dưới, k: hệ số phán định, σ: độ lệch chuẩn tổng thể đã biết, x̄: trung bình mẫu, X̄_L: giá trị phán định chấp nhận phía dưới",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-780"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "n ＝ 50、c ＝ 1 の計数1回抜取検査で、p₀ ＝ 2％、p₁ ＝ 8％ とする。合格する確率をポアソン分布で近似するとき、生産者危険 α と消費者危険 β の組合せとして最も近いものはどれか。e^(−1) ＝ 0.368、e^(−4) ＝ 0.0183 とする。",
+      "choices": [
+        "α ＝ 0.736、β ＝ 0.092",
+        "α ＝ 0.264、β ＝ 0.908",
+        "α ＝ 0.264、β ＝ 0.092",
+        "α ＝ 0.632、β ＝ 0.018"
+      ],
+      "answer": 2,
+      "explanation": "ウ。m ＝ np（サンプル中の不適合品数の平均）、c ＝ 1 なので x ＝ 0 と x ＝ 1 の項を足す。\n> p₀：m ＝ 50 × 0.02 ＝ 1　L(p₀) ＝ e^(−1) × (1 ＋ 1) ＝ 0.368 × 2 ＝ 0.736　α ＝ 1 − 0.736 ＝ 0.264\n> p₁：m ＝ 50 × 0.08 ＝ 4　L(p₁) ＝ e^(−4) × (1 ＋ 4) ＝ 0.0183 × 5 ＝ 0.0915　β ＝ 0.092\n- アは α に L(p₀)（合格する確率）をそのまま書いた。α ＝ 1 − L(p₀)。\n- イは β を 1 − L(p₁) にした。β ＝ L(p₁)（悪いロットが合格する確率）。\n- エは c ＝ 0 として x ＝ 0 の項だけで計算した（α ＝ 1 − 0.368）。\n- 記号：n：サンプルの大きさ、c：合格判定個数、p₀・p₁：なるべく合格させたい／不合格にしたいロットの不適合品率、L(p)：合格する確率、α：生産者危険、β：消費者危険、e：自然対数の底",
+      "explanation_vi": "Đề bài: Trong kiểm tra lấy mẫu một lần kiểu đếm với n = 50, c = 1, đặt p₀ = 2%, p₁ = 8%. Khi xấp xỉ xác suất chấp nhận bằng phân phối Poisson, tổ hợp rủi ro nhà sản xuất α và rủi ro người tiêu dùng β nào gần đúng nhất? Cho e^(−1) = 0.368, e^(−4) = 0.0183. Giải thích: Phương án 3. m = np (trung bình số sản phẩm không phù hợp trong mẫu); c = 1 nên cộng số hạng x = 0 và x = 1.\n> p₀: m = 50 × 0.02 = 1    L(p₀) = e^(−1) × (1 + 1) = 0.368 × 2 = 0.736    α = 1 − 0.736 = 0.264\n> p₁: m = 50 × 0.08 = 4    L(p₁) = e^(−4) × (1 + 4) = 0.0183 × 5 = 0.0915    β = 0.092\n- Phương án 1 ghi thẳng L(p₀) (xác suất chấp nhận) vào α. α = 1 − L(p₀).\n- Phương án 2 lấy β = 1 − L(p₁). β = L(p₁) (xác suất lô xấu được chấp nhận).\n- Phương án 4 tính như c = 0, chỉ lấy số hạng x = 0 (α = 1 − 0.368).\n- Ký hiệu: n: cỡ mẫu, c: số chấp nhận, p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, L(p): xác suất lô có tỉ lệ không phù hợp p được chấp nhận, α: rủi ro nhà sản xuất (xác suất lô p₀ bị loại), β: rủi ro người tiêu dùng (xác suất lô p₁ được chấp nhận), e: cơ số logarit tự nhiên",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-781"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "OC 曲線と抜取検査の危険に関する記述として、正しいものはどれか。",
+      "choices": [
+        "OC 曲線は、横軸にロットが合格する確率、縦軸にロットの不適合品率をとる。",
+        "生産者危険 α は、なるべく不合格にしたい品質 p₁ のロットが合格になる確率である。",
+        "消費者危険 β は、なるべく不合格にしたい品質 p₁ のロットが合格になる確率で、β ＝ L(p₁) である。",
+        "OC 曲線は、ロットの不適合品率 p が大きくなるほど右上がりになる。"
+      ],
+      "answer": 2,
+      "explanation": "ウが正しい。β ＝ L(p₁)：悪いロットが合格してしまう確率（買い手＝消費者が損をする）。\n- アは軸が逆。横軸が不適合品率 p、縦軸が合格する確率 L(p)。\n- イは β の説明。α は良いロット（p₀）が不合格になる確率で α ＝ 1 − L(p₀)（売り手＝生産者が損をする）。\n- エ：OC 曲線は p が大きいほど合格しにくいので右下がり。\n- 記号：p：ロットの不適合品率、L(p)：合格する確率、p₀・p₁：なるべく合格させたい／不合格にしたいロットの不適合品率、α：生産者危険、β：消費者危険",
+      "explanation_vi": "Đề bài: Về đường OC và các rủi ro trong kiểm tra lấy mẫu, mô tả nào sau đây là đúng? Giải thích: Phương án 3 đúng. β = L(p₁): xác suất lô xấu được chấp nhận (bên mua = người tiêu dùng chịu thiệt).\n- Phương án 1 đảo ngược hai trục. Trục hoành là tỉ lệ không phù hợp p, trục tung là xác suất chấp nhận L(p).\n- Phương án 2 là mô tả β. α là xác suất lô tốt (p₀) bị loại, α = 1 − L(p₀) (bên bán = nhà sản xuất chịu thiệt).\n- Phương án 4: p càng lớn càng khó được chấp nhận nên đường OC đi xuống về bên phải.\n- Ký hiệu: p: tỉ lệ không phù hợp của lô, L(p): xác suất lô có tỉ lệ không phù hợp p được chấp nhận, p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, α: rủi ro nhà sản xuất (xác suất lô p₀ bị loại), β: rủi ro người tiêu dùng (xác suất lô p₁ được chấp nhận)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-782"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「母標準偏差 σ が未知の場合の計量規準型一回抜取検査は（①）による。上限規格 S_U だけが決まっているとき、サンプルの平均 x̄ と（②）を計算し、x̄（③）k × ② ≦ S_U ならばロットを合格とする。」",
+      "choices": [
+        "① JIS Z 9003　② 範囲 R　③ −",
+        "① JIS Z 9004　② サンプルの標準偏差 s　③ ＋",
+        "① JIS Z 9004　② 平均の標準偏差 s ÷ √n　③ ＋",
+        "① JIS Z 9002　② サンプルの標準偏差 s　③ −"
+      ],
+      "answer": 1,
+      "explanation": "イ。σ 未知 → JIS Z 9004。σ の代わりにサンプルから計算した s ＝ √(S / (n − 1)) を使い、上限規格では x̄ ＋ k s ≦ S_U で合格。\n- アの JIS Z 9003 は σ 既知。R は管理図で使うもの。\n- ウの s ÷ √n は平均のばらつき。不適合品率は個々の値が規格を外れる割合なので、個々の値のばらつき s を使う。\n- エの JIS Z 9002 は計数規準型。\n- 記号：σ：母標準偏差、x̄：サンプルの平均、s：サンプルの標準偏差、S：平方和、n：サンプルの大きさ、k：合格判定係数、S_U：上限規格値",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Kiểm tra lấy mẫu một lần loại tiêu chuẩn kiểu đo lường khi chưa biết độ lệch chuẩn tổng thể σ thì theo (①). Khi chỉ quy định giới hạn quy cách trên S_U, tính trung bình mẫu x̄ và (②), nếu x̄ (③) k × ② ≦ S_U thì chấp nhận lô.\" Giải thích: Phương án 2. Chưa biết σ → JIS Z 9004. Thay cho σ, dùng s = √(S / (n − 1)) tính từ mẫu; với giới hạn trên, chấp nhận khi x̄ + k s ≦ S_U.\n- JIS Z 9003 ở phương án 1 dùng khi đã biết σ. R là đại lượng dùng trong biểu đồ kiểm soát.\n- s ÷ √n ở phương án 3 là độ phân tán của trung bình. Tỉ lệ không phù hợp là tỉ lệ từng giá trị nằm ngoài quy cách, nên dùng độ phân tán s của từng giá trị.\n- JIS Z 9002 ở phương án 4 là loại tiêu chuẩn kiểu đếm.\n- Ký hiệu: σ: độ lệch chuẩn tổng thể, x̄: trung bình mẫu, s: độ lệch chuẩn mẫu, S: tổng bình phương độ lệch, n: cỡ mẫu, k: hệ số phán định, S_U: giới hạn quy cách trên",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-783"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "コネクタの挿入損失（dB）に上限規格 S_U ＝ 2.00 dB がある。新しい供給者なので σ は未知。σ 未知の計量規準型の表から n ＝ 12、k ＝ 1.80 を得た。12 個を測ると x̄ ＝ 1.85 dB、s ＝ 0.07 dB であった。判定に使う値と判定の組合せとして正しいものはどれか。",
+      "choices": [
+        "x̄ − k s ＝ 1.724 で、S_U 以下なので合格",
+        "x̄ ＋ k s × √12 ＝ 2.29 で、S_U を超えるので不合格",
+        "x̄ ＋ k s ＝ 1.976 で、S_U に近いので不合格",
+        "x̄ ＋ k s ＝ 1.976 で、S_U を超えないので合格"
+      ],
+      "answer": 3,
+      "explanation": "エ。\n> x̄ ＋ k s ＝ 1.85 ＋ 1.80 × 0.07 ＝ 1.85 ＋ 0.126 ＝ 1.976 ≦ 2.00 → 合格\n- アは符号が逆（上限規格では ＋ k s）。\n- イは √n を掛けた。s はそのまま使う。\n- ウ：「近いから不合格」という基準はない。x̄ ＋ ks ≦ S_U なら合格。\n- 記号：x̄：サンプルの平均、s：サンプルの標準偏差、k：合格判定係数、S_U：上限規格値\n> 1.8 × 0.07 + 1.85 = → 1.976",
+      "explanation_vi": "Đề bài: Suy hao chèn của đầu nối (dB) có giới hạn quy cách trên S_U = 2.00 dB. Nhà cung cấp mới nên chưa biết σ. Từ bảng loại tiêu chuẩn kiểu đo lường chưa biết σ được n = 12, k = 1.80. Đo 12 cái được x̄ = 1.85 dB, s = 0.07 dB. Tổ hợp nào đúng về giá trị dùng để phán định và kết quả phán định? Giải thích: Phương án 4.\n> x̄ + k s = 1.85 + 1.80 × 0.07 = 1.85 + 0.126 = 1.976 ≦ 2.00 → chấp nhận\n- Phương án 1 ngược dấu (giới hạn trên thì + k s).\n- Phương án 2 nhân với √n. Dùng nguyên s.\n- Phương án 3: không có tiêu chuẩn \"gần thì loại\". x̄ + ks ≦ S_U là chấp nhận.\n- Ký hiệu: x̄: trung bình mẫu, s: độ lệch chuẩn mẫu, k: hệ số phán định, S_U: giới hạn quy cách trên\n> 1.8 × 0.07 + 1.85 = → 1.976",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-784"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "端子の引張強さに下限規格 S_L ＝ 30.0 N がある。σ は未知で、σ 未知の計量規準型の表から n ＝ 10、k ＝ 1.90 を得た。10 個の破壊試験の結果、x̄ ＝ 31.0 N、s ＝ 0.60 N であった。判定として正しいものはどれか。",
+      "choices": [
+        "x̄ ＝ 31.0 ≧ S_L なので合格",
+        "x̄ − k s ＝ 29.86 ＜ S_L なので不合格",
+        "x̄ ＋ k s ＝ 32.14 ≧ S_L なので合格",
+        "x̄ − k s ÷ √10 ＝ 30.64 ≧ S_L なので合格"
+      ],
+      "answer": 1,
+      "explanation": "イ。下限規格なので x̄ − k s と S_L を比べる。\n> x̄ − k s ＝ 31.0 − 1.90 × 0.60 ＝ 31.0 − 1.14 ＝ 29.86 ＜ 30.0 → 不合格\n平均は規格より 1.0 N 上にあるが、ばらつき s が大きく、規格を下回る個体の割合が大きいと判断される。\n- アは x̄ だけで判定した。ウは符号が逆。エは s ÷ √n を使った。\n- 記号：x̄：サンプルの平均、s：サンプルの標準偏差、k：合格判定係数、S_L：下限規格値\n> 1.9 × 0.6 +/− + 31 = → 29.86",
+      "explanation_vi": "Đề bài: Độ bền kéo của đầu cực có giới hạn quy cách dưới S_L = 30.0 N. Chưa biết σ; từ bảng loại tiêu chuẩn kiểu đo lường chưa biết σ được n = 10, k = 1.90. Kết quả thử phá hủy 10 cái: x̄ = 31.0 N, s = 0.60 N. Phán định nào đúng? Giải thích: Phương án 2. Vì là giới hạn dưới nên so x̄ − k s với S_L.\n> x̄ − k s = 31.0 − 1.90 × 0.60 = 31.0 − 1.14 = 29.86 < 30.0 → loại\nTrung bình cao hơn quy cách 1.0 N, nhưng độ phân tán s lớn nên phán đoán rằng tỉ lệ cá thể thấp hơn quy cách là lớn.\n- Phương án 1 chỉ phán định bằng x̄. Phương án 3 ngược dấu. Phương án 4 dùng s ÷ √n.\n- Ký hiệu: x̄: trung bình mẫu, s: độ lệch chuẩn mẫu, k: hệ số phán định, S_L: giới hạn quy cách dưới\n> 1.9 × 0.6 +/− + 31 = → 29.86",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-785"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "アンテナ用同軸ケーブルの外径（上限規格あり）を、いつもの供給者から受け入れる。供給者の工程は 1 年以上 X̄-R 管理図で安定しており、σ ＝ 0.03 mm と分かっている。不適合品率を保証する計量規準型で判定するとき、使う判定の式として最も適切なものはどれか。",
+      "choices": [
+        "x̄ ≦ S_U − k σ（JIS Z 9003）",
+        "x̄ ＋ k s ≦ S_U（JIS Z 9004）",
+        "x̄ ≦ m₀ ＋ G₀ σ（平均値保証）",
+        "サンプル中の不適合品数 ≦ c（JIS Z 9002）"
+      ],
+      "answer": 0,
+      "explanation": "ア。σ が既知 → JIS Z 9003、不適合品率保証・上限規格 → X̄_U ＝ S_U − kσ（x̄ ≦ X̄_U で合格）。σ が分かっているので、毎回 s を計算する σ 未知の方式（イ）より小さい n ですむ。\n- ウは問題文に m₀・m₁ があるとき（平均値保証）。\n- エは計数型。測定値と σ があるのにわざわざ合否だけにすると n が大きくなる。\n- 記号：x̄：サンプルの平均、S_U：上限規格値、k：合格判定係数、σ：既知の母標準偏差、s：サンプルの標準偏差",
+      "explanation_vi": "Đề bài: Nhận đường kính ngoài (có giới hạn quy cách trên) của cáp đồng trục dùng cho ăng-ten từ nhà cung cấp quen thuộc. Quá trình của nhà cung cấp ổn định hơn 1 năm theo biểu đồ kiểm soát X̄-R, đã biết σ = 0.03 mm. Khi phán định bằng loại tiêu chuẩn kiểu đo lường bảo đảm tỉ lệ không phù hợp, công thức phán định nào phù hợp nhất? Giải thích: Phương án 1. Đã biết σ → JIS Z 9003, bảo đảm tỉ lệ không phù hợp, giới hạn trên → X̄_U = S_U − kσ (chấp nhận khi x̄ ≦ X̄_U). Vì đã biết σ nên cần n nhỏ hơn phương thức chưa biết σ phải tính s mỗi lần (phương án 2).\n- Phương án 3 dùng khi đề có m₀, m₁ (bảo đảm giá trị trung bình).\n- Phương án 4 là kiểu đếm. Đã có giá trị đo và σ mà chỉ xét đạt / không đạt thì n sẽ lớn.\n- Ký hiệu: x̄: trung bình mẫu, S_U: giới hạn quy cách trên, k: hệ số phán định, σ: độ lệch chuẩn tổng thể đã biết, s: độ lệch chuẩn mẫu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-786"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "σ 既知の計量規準型（不適合品率保証）で、p₀ ＝ 0.5％、p₁ ＝ 5％、α ＝ 0.05、β ＝ 0.10 とする。K_p₀ ＝ 2.576、K_p₁ ＝ 1.645、K_α ＝ 1.645、K_β ＝ 1.282 として、n ＝ ((K_α ＋ K_β) / (K_p₀ − K_p₁))²、k ＝ (K_p₀ K_β ＋ K_p₁ K_α) / (K_α ＋ K_β) から求めた n と k の組合せとして正しいものはどれか。",
+      "choices": [
+        "n ＝ 9、k ＝ 2.05",
+        "n ＝ 4、k ＝ 2.05",
+        "n ＝ 10、k ＝ 2.17",
+        "n ＝ 10、k ＝ 2.05"
+      ],
+      "answer": 3,
+      "explanation": "エ。\n> n ＝ ((1.645 ＋ 1.282) / (2.576 − 1.645))² ＝ (2.927 / 0.931)² ＝ 3.144² ＝ 9.88 → 切り上げて n ＝ 10\n> k ＝ (2.576 × 1.282 ＋ 1.645 × 1.645) / 2.927 ＝ (3.302 ＋ 2.706) / 2.927 ＝ 2.053\n- アは切り捨てた（α・β を守るため n は切り上げ）。イは2乗し忘れた（3.14 → 4）。ウは k の分子で K_p₀ K_α ＋ K_p₁ K_β と組合せを逆にした（(4.238 ＋ 2.109) / 2.927 ＝ 2.17）。組合せは「K_p₀ には K_β、K_p₁ には K_α」。\n- 記号：K_p₀・K_p₁：上側確率 p₀・p₁ に対応する標準正規分布の値、K_α・K_β：α・β に対応する値、n：サンプルの大きさ、k：合格判定係数\n> MRC MRC 2.576 − 1.645 M+ 1.645 + 1.282 ÷ MRC = → 3.1439\n> × = → 9.884",
+      "explanation_vi": "Đề bài: Trong loại tiêu chuẩn kiểu đo lường đã biết σ (bảo đảm tỉ lệ không phù hợp), đặt p₀ = 0.5%, p₁ = 5%, α = 0.05, β = 0.10. Với K_p₀ = 2.576, K_p₁ = 1.645, K_α = 1.645, K_β = 1.282, tổ hợp n và k nào đúng khi tính theo n = ((K_α + K_β) / (K_p₀ − K_p₁))², k = (K_p₀ K_β + K_p₁ K_α) / (K_α + K_β)? Giải thích: Phương án 4.\n> n = ((1.645 + 1.282) / (2.576 − 1.645))² = (2.927 / 0.931)² = 3.144² = 9.88 → làm tròn lên n = 10\n> k = (2.576 × 1.282 + 1.645 × 1.645) / 2.927 = (3.302 + 2.706) / 2.927 = 2.053\n- Phương án 1 làm tròn xuống (để giữ α, β thì n phải làm tròn lên). Phương án 2 quên bình phương (3.14 → 4). Phương án 3 ghép ngược ở tử số của k thành K_p₀ K_α + K_p₁ K_β ((4.238 + 2.109) / 2.927 = 2.17). Cách ghép đúng là \"K_p₀ với K_β, K_p₁ với K_α\".\n- Ký hiệu: K_p₀, K_p₁, K_α, K_β: giá trị của phân phối chuẩn chuẩn hóa ứng với xác suất phía trên p₀, p₁, α, β, n: cỡ mẫu, k: hệ số phán định\n> MRC MRC 2.576 − 1.645 M+ 1.645 + 1.282 ÷ MRC = → 3.1439\n> × = → 9.884",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-787"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "端子の接触抵抗（mΩ、大きいほど悪い）の平均値を保証する計量規準型（σ 既知）を設計する。m₀ ＝ 100 mΩ のロットはなるべく合格、m₁ ＝ 103 mΩ のロットはなるべく不合格、σ ＝ 2.0 mΩ。K_α ＝ 1.645、K_β ＝ 1.282 として n ＝ ((K_α ＋ K_β) / (|m₁ − m₀| / σ))²、G₀ ＝ K_α / √n で求めたとき、合格判定値として最も近いものはどれか。",
+      "choices": [
+        "X̄_U ＝ 101.65 mΩ（n ＝ 4）",
+        "X̄_U ＝ 101.90 mΩ（n ＝ 3）",
+        "X̄_L ＝ 98.36 mΩ（n ＝ 4）",
+        "X̄_U ＝ 104.65 mΩ（n ＝ 4）"
+      ],
+      "answer": 0,
+      "explanation": "ア。|m₁ − m₀| / σ ＝ 3 / 2.0 ＝ 1.5\n> n ＝ (2.927 / 1.5)² ＝ 1.951² ＝ 3.81 → 切り上げて n ＝ 4\n> G₀ ＝ 1.645 / √4 ＝ 0.8225　X̄_U ＝ m₀ ＋ G₀ σ ＝ 100 ＋ 0.8225 × 2.0 ＝ 101.645\n- イは n を切り捨てて 3 にした（G₀ ＝ 0.950）。ウは向きが逆（大きいほど悪いので上側）。エは基準を m₁ にした。\n- 記号：m₀・m₁：なるべく合格させたい／不合格にしたいロットの平均値、σ：既知の母標準偏差、G₀：合格判定係数、X̄_U：上側合格判定値、K_α・K_β：α・β に対応する標準正規分布の値",
+      "explanation_vi": "Đề bài: Thiết kế loại tiêu chuẩn kiểu đo lường (đã biết σ) bảo đảm giá trị trung bình của điện trở tiếp xúc đầu cực (mΩ, càng lớn càng xấu). Muốn cố gắng chấp nhận lô m₀ = 100 mΩ, cố gắng loại lô m₁ = 103 mΩ, σ = 2.0 mΩ. Với K_α = 1.645, K_β = 1.282, tính n = ((K_α + K_β) / (|m₁ − m₀| / σ))², G₀ = K_α / √n thì giá trị phán định chấp nhận nào gần đúng nhất? Giải thích: Phương án 1. |m₁ − m₀| / σ = 3 / 2.0 = 1.5\n> n = (2.927 / 1.5)² = 1.951² = 3.81 → làm tròn lên n = 4\n> G₀ = 1.645 / √4 = 0.8225    X̄_U = m₀ + G₀ σ = 100 + 0.8225 × 2.0 = 101.645\n- Phương án 2 làm tròn n xuống thành 3 (G₀ = 0.950). Phương án 3 ngược hướng (càng lớn càng xấu nên dùng phía trên). Phương án 4 lấy mốc là m₁.\n- Ký hiệu: m₀: trung bình của lô muốn cố gắng chấp nhận, m₁: trung bình của lô muốn cố gắng loại, σ: độ lệch chuẩn tổng thể đã biết, G₀: hệ số phán định khi bảo đảm giá trị trung bình, X̄_U: giá trị phán định chấp nhận phía trên, K_α, K_β: giá trị của phân phối chuẩn chuẩn hóa ứng với α, β",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-788"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "σ 未知の計量規準型抜取検査（JIS Z 9004）に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "品質特性が正規分布に従うことを前提とする。",
+        "サンプルから計算した標準偏差 s を判定に使う。",
+        "同じ p₀・p₁ なら、σ 既知の方式より小さいサンプルの大きさですむ。",
+        "x̄ が同じでも、s が大きいロットは不合格になることがある。"
+      ],
+      "answer": 2,
+      "explanation": "ウが誤り。s 自体がサンプルによってばらつくので、同じ p₀・p₁ を守るには σ 既知より大きい n が必要。\n- ア・イ・エは正しい。エ：上限規格なら x̄ ＋ ks が大きくなり S_U を超えやすい。\n- 記号：σ：母標準偏差、s：サンプルの標準偏差、x̄：サンプルの平均、p₀・p₁：なるべく合格させたい／不合格にしたいロットの不適合品率",
+      "explanation_vi": "Đề bài: Về kiểm tra lấy mẫu loại tiêu chuẩn kiểu đo lường chưa biết σ (JIS Z 9004), mô tả nào sau đây là sai? Giải thích: Phương án 3 sai (nói rằng cần cỡ mẫu nhỏ hơn phương thức đã biết σ). Bản thân s dao động theo mẫu nên để giữ cùng p₀, p₁ cần n lớn hơn so với đã biết σ.\n- Phương án 1, 2, 4 đúng. Phương án 4: với giới hạn trên, s lớn thì x̄ + ks lớn và dễ vượt S_U.\n- Ký hiệu: σ: độ lệch chuẩn tổng thể, s: độ lệch chuẩn mẫu, x̄: trung bình mẫu, p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-789"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「σ 既知の計量規準型で、生産者危険 α ＝ 0.05、消費者危険 β ＝ 0.10 とすると、サンプルの大きさは n ＝ ((K_α ＋ K_β) / （③）)² で求められる。ここで K_α ＝（①）、K_β ＝（②）である。p₀ と p₁ の差が大きいほど（③）は大きくなり、n は小さくなる。」",
+      "choices": [
+        "① 1.960　② 1.282　③ K_p₀ − K_p₁",
+        "① 1.645　② 1.282　③ K_p₀ − K_p₁",
+        "① 1.645　② 1.282　③ K_p₀ ＋ K_p₁",
+        "① 1.282　② 1.645　③ K_p₀ − K_p₁"
+      ],
+      "answer": 1,
+      "explanation": "イ。α ＝ 0.05 は片側の上側確率 → K ＝ 1.645、β ＝ 0.10 → K ＝ 1.282。分母は K_p₀ − K_p₁（良いロットと悪いロットの平均が σ の何倍離れているか）。\n- アの 1.960 は両側 5％（上側 2.5％）の値。エは α と β が逆。ウは和にした。\n- 記号：K_α・K_β・K_p₀・K_p₁：それぞれ上側確率 α・β・p₀・p₁ に対応する標準正規分布の値、n：サンプルの大きさ",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Trong loại tiêu chuẩn kiểu đo lường đã biết σ, với rủi ro nhà sản xuất α = 0.05 và rủi ro người tiêu dùng β = 0.10, cỡ mẫu được tính bằng n = ((K_α + K_β) / (③))². Trong đó K_α = (①), K_β = (②). p₀ và p₁ chênh lệch càng lớn thì (③) càng lớn, n càng nhỏ.\" Giải thích: Phương án 2. α = 0.05 là xác suất phía trên một phía → K = 1.645, β = 0.10 → K = 1.282. Mẫu số là K_p₀ − K_p₁ (trung bình của lô tốt và lô xấu cách nhau bao nhiêu lần σ).\n- 1.960 ở phương án 1 là giá trị của hai phía 5% (phía trên 2.5%). Phương án 4 đảo α và β. Phương án 3 lấy tổng thay vì hiệu.\n- Ký hiệu: K_p₀, K_p₁, K_α, K_β: giá trị của phân phối chuẩn chuẩn hóa ứng với xác suất phía trên p₀, p₁, α, β, n: cỡ mẫu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-790"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "（発展）新しい供給者から受け入れたアンテナケーブルの挿入損失（dB）に上限規格 S_U ＝ 1.50 dB がある。σ は未知で、σ 未知の計量規準型として n ＝ 5、k ＝ 1.50 を使うことにした（計算練習用の値）。5 本の測定値は次のとおりであった。\n> 1.42　1.38　1.45　1.40　1.35\nx̄、s と判定の組合せとして正しいものはどれか。",
+      "choices": [
+        "x̄ ＝ 1.40、s ＝ 0.034、x̄ ＋ ks ＝ 1.451 → 合格",
+        "x̄ ＝ 1.40、s ＝ 0.038、x̄ ＋ ks ＝ 1.457 → 合格",
+        "x̄ ＝ 1.40、s ＝ 0.038、x̄ − ks ＝ 1.343 → 合格",
+        "最大値 1.45 ＋ ks ＝ 1.507 → 不合格"
+      ],
+      "answer": 1,
+      "explanation": "イ。\n> x̄ ＝ (1.42 ＋ 1.38 ＋ 1.45 ＋ 1.40 ＋ 1.35) / 5 ＝ 7.00 / 5 ＝ 1.40\n> S ＝ 0.02² ＋ (−0.02)² ＋ 0.05² ＋ 0² ＋ (−0.05)² ＝ 0.0058\n> s ＝ √(S / (n − 1)) ＝ √(0.0058 / 4) ＝ √0.00145 ＝ 0.0381\n> x̄ ＋ k s ＝ 1.40 ＋ 1.50 × 0.0381 ＝ 1.457 ≦ 1.50 → 合格\n- アは n で割った（√(0.0058 / 5) ＝ 0.034）。s は n − 1 で割る。\n- ウは上限規格なのに x̄ − ks を使った。エは 1 個の値で判定した。\n- 記号：x̄：サンプルの平均、S：平方和、s：サンプルの標準偏差、k：合格判定係数、S_U：上限規格値\n> MRC MRC 0.02 × = M+ 0.02 × = M+ 0.05 × = M+ 0.05 × = M+ MRC → 0.0058\n> ÷ 4 = √ → 0.03808\n> × 1.5 + 1.4 = → 1.4571",
+      "explanation_vi": "Đề bài: (Nâng cao) Suy hao chèn (dB) của cáp ăng-ten nhận từ nhà cung cấp mới có giới hạn quy cách trên S_U = 1.50 dB. Chưa biết σ, quyết định dùng loại tiêu chuẩn kiểu đo lường chưa biết σ với n = 5, k = 1.50 (giá trị để luyện tính). Giá trị đo của 5 sợi như sau.\n> 1.42  1.38  1.45  1.40  1.35\nTổ hợp nào đúng về x̄, s và phán định? Giải thích: Phương án 2.\n> x̄ = (1.42 + 1.38 + 1.45 + 1.40 + 1.35) / 5 = 7.00 / 5 = 1.40\n> S = 0.02² + (−0.02)² + 0.05² + 0² + (−0.05)² = 0.0058\n> s = √(S / (n − 1)) = √(0.0058 / 4) = √0.00145 = 0.0381\n> x̄ + k s = 1.40 + 1.50 × 0.0381 = 1.457 ≦ 1.50 → chấp nhận\n- Phương án 1 chia cho n (√(0.0058 / 5) = 0.034). s phải chia cho n − 1.\n- Phương án 3 dùng x̄ − ks dù là giới hạn trên. Phương án 4 phán định bằng giá trị của 1 sợi.\n- Ký hiệu: x̄: trung bình mẫu, S: tổng bình phương độ lệch, s: độ lệch chuẩn mẫu, k: hệ số phán định, S_U: giới hạn quy cách trên\n> MRC MRC 0.02 × = M+ 0.02 × = M+ 0.05 × = M+ 0.05 × = M+ MRC → 0.0058\n> ÷ 4 = √ → 0.03808\n> × 1.5 + 1.4 = → 1.4571",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-791"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "次の (a)〜(c) の受入検査に合う規格の組合せとして、最も適切なものはどれか。\n(a) アンテナ外装の外観（きず・打痕）を、限度見本と比べて適合・不適合で判定する。p₀・p₁ を決めた。\n(b) VSWR の測定値で判定する。供給者の工程は安定しており σ は既知。p₀・p₁ を決めた。\n(c) 新規の PCB 供給者のめっき厚さを測定値で判定する。σ を示すデータはない。p₀・p₁ を決めた。",
+      "choices": [
+        "(a) JIS Z 9002　(b) JIS Z 9003　(c) JIS Z 9004",
+        "(a) JIS Z 9002　(b) JIS Z 9004　(c) JIS Z 9003",
+        "(a) JIS Z 9003　(b) JIS Z 9002　(c) JIS Z 9004",
+        "(a) JIS Z 9004　(b) JIS Z 9003　(c) JIS Z 9002"
+      ],
+      "answer": 0,
+      "explanation": "ア。合否で数える → 計数規準型 JIS Z 9002。測定値・σ 既知 → JIS Z 9003。測定値・σ 未知 → JIS Z 9004。\n- 番号は「2 ＝ 数える、3 ＝ σ が分かっている、4 ＝ σ が分からない」と順に覚える。\n- 記号：σ：母標準偏差、p₀・p₁：なるべく合格させたい／不合格にしたいロットの不適合品率",
+      "explanation_vi": "Đề bài: Tổ hợp tiêu chuẩn nào phù hợp nhất với các kiểm tra nhận hàng (a) đến (c) sau?\n(a) Phán định ngoại quan vỏ ăng-ten (vết xước, vết móp) là phù hợp / không phù hợp bằng cách so với mẫu giới hạn. Đã quyết định p₀, p₁.\n(b) Phán định bằng giá trị đo VSWR. Quá trình của nhà cung cấp ổn định, đã biết σ. Đã quyết định p₀, p₁.\n(c) Phán định bằng giá trị đo độ dày mạ của nhà cung cấp PCB mới. Không có dữ liệu cho biết σ. Đã quyết định p₀, p₁. Giải thích: Phương án 1. Đếm theo đạt / không đạt → loại tiêu chuẩn kiểu đếm JIS Z 9002. Giá trị đo, đã biết σ → JIS Z 9003. Giá trị đo, chưa biết σ → JIS Z 9004.\n- Nhớ số hiệu theo thứ tự: \"2 = đếm, 3 = đã biết σ, 4 = chưa biết σ\".\n- Ký hiệu: σ: độ lệch chuẩn tổng thể, p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-792"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "計数規準型と比べたときの計量規準型抜取検査の特徴として、誤っているものはどれか。",
+      "choices": [
+        "品質特性が正規分布に従うことが前提となる。",
+        "同じ p₀・p₁ なら、一般にサンプルの大きさは小さくてすむ。",
+        "品質特性がいくつあっても、1 つの方式でまとめて合否を判定できる。",
+        "1 個あたりの測定・記録・計算の手間は大きい。"
+      ],
+      "answer": 2,
+      "explanation": "ウが誤り。計量型は品質特性ごとに別々の方式で判定する。いくつもの特性を「どれか 1 つでも不適合なら不適合品」とまとめて数えられるのは計数型。\n- ア・イ・エは正しい。",
+      "explanation_vi": "Đề bài: So với loại tiêu chuẩn kiểu đếm, đặc điểm nào sau đây của kiểm tra lấy mẫu loại tiêu chuẩn kiểu đo lường là sai? Giải thích: Phương án 3 sai (nói rằng dù có bao nhiêu đặc tính cũng phán định gộp bằng một phương thức). Kiểu đo lường phán định bằng phương thức riêng cho từng đặc tính chất lượng. Gộp nhiều đặc tính theo kiểu \"chỉ cần 1 đặc tính không phù hợp thì tính là sản phẩm không phù hợp\" để đếm là kiểu đếm.\n- Phương án 1, 2, 4 đúng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-793"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "同じ p₀ ＝ 1％、p₁ ＝ 10％（α ≒ 0.05、β ≒ 0.10）で抜取検査方式を設計したとき、必要なサンプルの大きさ n の大小関係として正しいものはどれか。",
+      "choices": [
+        "計量型（σ 既知）＞ 計量型（σ 未知）＞ 計数型",
+        "計数型 ＞ 計量型（σ 既知）＞ 計量型（σ 未知）",
+        "計数型 ＞ 計量型（σ 未知）＞ 計量型（σ 既知）",
+        "3 つとも同じ（n は p₀・p₁ だけで決まる）"
+      ],
+      "answer": 2,
+      "explanation": "ウ。情報の多い順に n が小さい：σ 既知の計量型（n ＝ 8）＜ σ 未知の計量型（20 前後）＜ 計数型（設計補助表で n ≒ 37、c ＝ 1）。\n- σ 未知では s もばらつくので σ 既知より n が増える。計数型は合否しか使わないのでさらに大きい。\n- エ：n は p₀・p₁ だけでなく、使うデータの種類（方式）によって変わる。\n- 記号：p₀・p₁：なるべく合格させたい／不合格にしたいロットの不適合品率、α：生産者危険、β：消費者危険、σ：母標準偏差、n：サンプルの大きさ、c：合格判定個数",
+      "explanation_vi": "Đề bài: Khi thiết kế phương thức lấy mẫu với cùng p₀ = 1%, p₁ = 10% (α ≒ 0.05, β ≒ 0.10), quan hệ lớn nhỏ nào của cỡ mẫu n cần thiết là đúng? Giải thích: Phương án 3: kiểu đếm > kiểu đo lường (chưa biết σ) > kiểu đo lường (đã biết σ). Càng nhiều thông tin thì n càng nhỏ: kiểu đo lường đã biết σ (n = 8) < kiểu đo lường chưa biết σ (khoảng 20) < kiểu đếm (theo bảng hỗ trợ thiết kế n ≒ 37, c = 1).\n- Chưa biết σ thì s cũng dao động nên n lớn hơn khi đã biết σ. Kiểu đếm chỉ dùng thông tin đạt / không đạt nên còn lớn hơn nữa.\n- Phương án 4: n không chỉ do p₀, p₁ mà còn thay đổi theo loại dữ liệu sử dụng (phương thức).\n- Ký hiệu: p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, α: rủi ro nhà sản xuất (xác suất lô p₀ bị loại), β: rủi ro người tiêu dùng (xác suất lô p₁ được chấp nhận), σ: độ lệch chuẩn tổng thể, n: cỡ mẫu, c: số chấp nhận",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-794"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "アンテナ取付けブラケットの溶接部の強度を受入検査で確かめたい。強度は引張試験で測る（試験した品物は壊れる）。1 個の試験費用が高く、強度の分布は正規分布とみなせる。抜取検査の種類として最も適切なものはどれか。",
+      "choices": [
+        "全数検査",
+        "計数規準型（強度が規格を満たすかどうかの合否だけを数える）",
+        "無試験検査",
+        "計量規準型"
+      ],
+      "answer": 3,
+      "explanation": "エ。破壊検査で費用が高い → n を小さくしたい → 測定値をそのまま使う計量規準型（正規分布の前提も満たす）。\n- ア：破壊検査では全数検査はできない。\n- イ：計数型でも可能だが、合否だけにすると n が数倍になり、壊す数が増える。\n- ウ：無試験検査は工程が安定し実績が十分なときの方法で、この問題文の条件ではない。",
+      "explanation_vi": "Đề bài: Muốn xác nhận độ bền mối hàn của giá lắp ăng-ten bằng kiểm tra nhận hàng. Độ bền được đo bằng thử kéo (sản phẩm đã thử bị hỏng). Chi phí thử 1 cái cao, và có thể coi phân phối của độ bền là phân phối chuẩn. Loại kiểm tra lấy mẫu nào phù hợp nhất? Giải thích: Phương án 4. Kiểm tra phá hủy, chi phí cao → muốn n nhỏ → dùng trực tiếp giá trị đo bằng loại tiêu chuẩn kiểu đo lường (cũng thỏa tiền đề phân phối chuẩn).\n- Phương án 1: kiểm tra phá hủy thì không thể kiểm tra toàn bộ.\n- Phương án 2: kiểu đếm cũng làm được, nhưng chỉ xét đạt / không đạt thì n gấp vài lần, số sản phẩm bị phá hủy tăng.\n- Phương án 3: kiểm tra không thử nghiệm dùng khi quá trình ổn định và có đủ thành tích, không phải điều kiện trong đề này.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-795"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "完成したアンテナユニットの外観を検査する。チェック項目は「ケースのきず」「ラベルの位置ずれ」「ねじの締め忘れ」「ケーブルの被覆傷」など 12 項目あり、どれも限度見本と比べて適合・不適合を判定する。抜取検査の種類として最も適切なものはどれか。",
+      "choices": [
+        "計数規準型（どれか 1 項目でも不適合なら不適合品として数える）",
+        "計量規準型（σ 既知）を 12 項目それぞれに使う",
+        "計量規準型（σ 未知）を 12 項目それぞれに使う",
+        "計量規準型で、12 項目の平均点を 1 つの測定値とする"
+      ],
+      "answer": 0,
+      "explanation": "ア。測定値がなく合否でしか判定できない項目が多い → 計数型でまとめて 1 つの方式にできる。\n- イ・ウ：計量型は測定値と正規分布が前提で、項目ごとに別々の方式が必要。\n- エ：点数を平均しても正規分布の前提も規格との関係も成り立たない。",
+      "explanation_vi": "Đề bài: Kiểm tra ngoại quan cụm ăng-ten hoàn chỉnh. Có 12 hạng mục như \"vết xước trên vỏ\", \"lệch vị trí nhãn\", \"quên siết vít\", \"xước lớp bọc cáp\", hạng mục nào cũng so với mẫu giới hạn để phán định phù hợp / không phù hợp. Loại kiểm tra lấy mẫu nào phù hợp nhất? Giải thích: Phương án 1. Không có giá trị đo, nhiều hạng mục chỉ phán định được đạt / không đạt → dùng kiểu đếm để gộp vào một phương thức (chỉ cần 1 hạng mục không phù hợp thì tính là sản phẩm không phù hợp).\n- Phương án 2 và 3: kiểu đo lường có tiền đề là giá trị đo và phân phối chuẩn, cần phương thức riêng cho từng hạng mục.\n- Phương án 4: lấy trung bình điểm số thì không thỏa tiền đề phân phối chuẩn và cũng không liên hệ được với quy cách.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-796"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "計数規準型抜取検査（JIS Z 9002）に関する記述として、正しいものはどれか。",
+      "choices": [
+        "品質特性が正規分布に従わないと使えない。",
+        "品質特性の分布の形について特別な仮定を必要としない。",
+        "同じ p₀・p₁ なら、計量規準型よりサンプルの大きさは小さい。",
+        "サンプルの測定値の平均 x̄ と合格判定値を比べて判定する。"
+      ],
+      "answer": 1,
+      "explanation": "イ。計数型は「不適合品の数」で判定し、合格の確率は二項分布（ポアソン近似）で計算するので、特性値の分布の形（正規分布かどうか）に仮定はいらない。\n- アは計量型の前提。ウは逆（計数型のほうが大きい）。エは計量型の判定方法。\n- 記号：p₀・p₁：なるべく合格させたい／不合格にしたいロットの不適合品率、x̄：サンプルの平均",
+      "explanation_vi": "Đề bài: Về kiểm tra lấy mẫu loại tiêu chuẩn kiểu đếm (JIS Z 9002), mô tả nào sau đây là đúng? Giải thích: Phương án 2 (không cần giả định đặc biệt về dạng phân phối của đặc tính). Kiểu đếm phán định bằng \"số sản phẩm không phù hợp\", xác suất chấp nhận tính bằng phân phối nhị thức (xấp xỉ Poisson), nên không cần giả định dạng phân phối của giá trị đặc tính (có phải phân phối chuẩn hay không).\n- Phương án 1 là tiền đề của kiểu đo lường. Phương án 3 nói ngược (kiểu đếm cần mẫu lớn hơn). Phương án 4 là cách phán định của kiểu đo lường.\n- Ký hiệu: p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, x̄: trung bình mẫu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-797"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "p₀ ＝ 1％、p₁ ＝ 10％ で、計数規準型と計量規準型（σ 既知）のサンプルの大きさを比べる。計数規準型は設計補助表の行「p₁ / p₀ が 16〜7.9 → c ＝ 1、n ＝ 17.8 / p₀ ＋ 194 / p₁（p₀・p₁ は％）」を、計量規準型（σ 既知）は n ＝ 8 を使う。計数規準型の n は計量規準型の約何倍か。",
+      "choices": [
+        "約 1.8 倍",
+        "約 2.4 倍",
+        "約 4.6 倍",
+        "約 465 倍"
+      ],
+      "answer": 2,
+      "explanation": "ウ。\n> 計数型：n ＝ 17.8 / 1 ＋ 194 / 10 ＝ 17.8 ＋ 19.4 ＝ 37.2 → 約 37\n> 37 / 8 ＝ 4.625 → 約 4.6 倍\n- エは p を小数（0.01、0.10）で式に入れた（n が 100 倍）。イは第2項だけ使った（19.4 / 8 ≒ 2.4）。アは c ＝ 0 の行（2.56 / 1 ＋ 115 / 10 ＝ 14.06）を使った（14.06 / 8 ≒ 1.8）。\n- 記号：p₀・p₁：なるべく合格させたい／不合格にしたいロットの不適合品率、c：合格判定個数、n：サンプルの大きさ",
+      "explanation_vi": "Đề bài: Với p₀ = 1%, p₁ = 10%, so sánh cỡ mẫu của loại tiêu chuẩn kiểu đếm và loại tiêu chuẩn kiểu đo lường (đã biết σ). Kiểu đếm dùng hàng \"p₁ / p₀ từ 16 đến 7.9 → c = 1, n = 17.8 / p₀ + 194 / p₁ (p₀, p₁ tính bằng %)\" của bảng hỗ trợ thiết kế, kiểu đo lường (đã biết σ) dùng n = 8. n của kiểu đếm gấp khoảng bao nhiêu lần kiểu đo lường? Giải thích: Phương án 3.\n> Kiểu đếm: n = 17.8 / 1 + 194 / 10 = 17.8 + 19.4 = 37.2 → khoảng 37\n> 37 / 8 = 4.625 → khoảng 4.6 lần\n- Phương án 4 đưa p dạng số thập phân (0.01, 0.10) vào công thức (n thành gấp 100 lần). Phương án 2 chỉ dùng số hạng thứ hai (19.4 / 8 ≒ 2.4). Phương án 1 dùng hàng c = 0 (2.56 / 1 + 115 / 10 = 14.06) (14.06 / 8 ≒ 1.8).\n- Ký hiệu: p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, c: số chấp nhận, n: cỡ mẫu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-798"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "p₀ ＝ 0.4％、p₁ ＝ 4％ の計数規準型一回抜取方式を設計補助表で求める。最も近いものはどれか。\n設計補助表の一部（p₀・p₁ は％）：p₁ / p₀ が 17 以上 → c ＝ 0、n ＝ 2.56 / p₀ ＋ 115 / p₁｜16〜7.9 → c ＝ 1、n ＝ 17.8 / p₀ ＋ 194 / p₁｜7.8〜5.6 → c ＝ 2、n ＝ 40.9 / p₀ ＋ 266 / p₁。",
+      "choices": [
+        "c ＝ 0、n ≒ 35",
+        "c ＝ 2、n ≒ 169",
+        "c ＝ 1、n ≒ 9300",
+        "c ＝ 1、n ≒ 93"
+      ],
+      "answer": 3,
+      "explanation": "エ。p₁ / p₀ ＝ 4 / 0.4 ＝ 10 → 「16〜7.9」の行 → c ＝ 1。\n> n ＝ 17.8 / 0.4 ＋ 194 / 4 ＝ 44.5 ＋ 48.5 ＝ 93\n- アは c ＝ 0 の行、イは c ＝ 2 の行の式を使った。ウは p を小数で入れた（100 倍）。\n- 記号：p₀・p₁：％で表した不適合品率、n：サンプルの大きさ、c：合格判定個数",
+      "explanation_vi": "Đề bài: Dùng bảng hỗ trợ thiết kế tìm phương thức lấy mẫu một lần loại tiêu chuẩn kiểu đếm với p₀ = 0.4%, p₁ = 4%. Phương án nào gần đúng nhất?\nMột phần bảng hỗ trợ thiết kế (p₀, p₁ tính bằng %): p₁ / p₀ từ 17 trở lên → c = 0, n = 2.56 / p₀ + 115 / p₁ | 16 đến 7.9 → c = 1, n = 17.8 / p₀ + 194 / p₁ | 7.8 đến 5.6 → c = 2, n = 40.9 / p₀ + 266 / p₁. Giải thích: Phương án 4. p₁ / p₀ = 4 / 0.4 = 10 → hàng \"16 đến 7.9\" → c = 1.\n> n = 17.8 / 0.4 + 194 / 4 = 44.5 + 48.5 = 93\n- Phương án 1 dùng công thức của hàng c = 0, phương án 2 dùng hàng c = 2. Phương án 3 đưa p dạng số thập phân (gấp 100 lần).\n- Ký hiệu: p₀, p₁: tỉ lệ không phù hợp tính bằng %, n: cỡ mẫu, c: số chấp nhận",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-799"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "計数規準型一回抜取検査（JIS Z 9002）に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "売り手と買い手が p₀ と p₁ を決める。",
+        "α ≒ 0.05、β ≒ 0.10 となるように方式が作られている。",
+        "α と β は、売り手と買い手が取引ごとに自由に決めて表を引く。",
+        "抜取表から n と c を求めるとき、ロットの大きさ N は使わない。"
+      ],
+      "answer": 2,
+      "explanation": "ウが誤り。JIS Z 9002 では α ≒ 0.05、β ≒ 0.10 が決まっている。指定するのは p₀ と p₁ だけ。\n- ア・イ・エは正しい。\n- 記号：p₀・p₁：なるべく合格させたい／不合格にしたいロットの不適合品率、α：生産者危険、β：消費者危険、n：サンプルの大きさ、c：合格判定個数、N：ロットの大きさ",
+      "explanation_vi": "Đề bài: Về kiểm tra lấy mẫu một lần loại tiêu chuẩn kiểu đếm (JIS Z 9002), mô tả nào sau đây là sai? Giải thích: Phương án 3 sai (nói rằng bên bán và bên mua tự do quyết định α, β cho từng giao dịch rồi tra bảng). Trong JIS Z 9002, α ≒ 0.05, β ≒ 0.10 đã được quy định sẵn. Chỉ cần chỉ định p₀ và p₁.\n- Phương án 1, 2, 4 đúng.\n- Ký hiệu: p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, α: rủi ro nhà sản xuất (xác suất lô p₀ bị loại), β: rủi ro người tiêu dùng (xác suất lô p₁ được chấp nhận), n: cỡ mẫu, c: số chấp nhận, N: cỡ lô",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-800"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「抜取検査で、品質のよいロット（不適合品率 p₀）が不合格になる確率を（①）といい α で表す。品質の悪いロット（p₁）が合格になる確率を（②）といい β で表す。不適合品率 p を横軸、ロットの合格確率 L(p) を縦軸にとった曲線を（③）という。」",
+      "choices": [
+        "① 消費者危険　② 生産者危険　③ OC 曲線",
+        "① 生産者危険　② 消費者危険　③ OC 曲線",
+        "① 生産者危険　② 消費者危険　③ 管理図",
+        "① 第2種の誤り　② 第1種の誤り　③ OC 曲線"
+      ],
+      "answer": 1,
+      "explanation": "イ。よいロットが不合格 → 売り手（生産者）が損 → 生産者危険 α。悪いロットが合格 → 買い手（消費者）が損 → 消費者危険 β。L(p) の曲線は OC 曲線（検査特性曲線）。\n- アは①②が逆。\n- ウ：管理図は工程の時間変化を見る図。\n- エ：α は第1種の誤り、β は第2種の誤りに当たり、順が逆。\n- 記号：p₀・p₁：なるべく合格させたい／不合格にしたいロットの不適合品率、L(p)：不適合品率 p のロットが合格する確率",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Trong kiểm tra lấy mẫu, xác suất lô chất lượng tốt (tỉ lệ không phù hợp p₀) bị loại gọi là (①), ký hiệu α. Xác suất lô chất lượng xấu (p₁) được chấp nhận gọi là (②), ký hiệu β. Đường cong có trục hoành là tỉ lệ không phù hợp p, trục tung là xác suất chấp nhận lô L(p) gọi là (③).\" Giải thích: Phương án 2. Lô tốt bị loại → bên bán (nhà sản xuất) thiệt → rủi ro nhà sản xuất α. Lô xấu được chấp nhận → bên mua (người tiêu dùng) thiệt → rủi ro người tiêu dùng β. Đường cong L(p) là đường OC (đường đặc tính kiểm tra).\n- Phương án 1 đảo ngược chỗ trống thứ nhất và thứ hai.\n- Phương án 3: biểu đồ kiểm soát là biểu đồ xem thay đổi của quá trình theo thời gian.\n- Phương án 4: α ứng với sai lầm loại 1, β ứng với sai lầm loại 2, nên thứ tự bị ngược.\n- Ký hiệu: p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, L(p): xác suất lô có tỉ lệ không phù hợp p được chấp nhận",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-801"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "n ＝ 50、c ＝ 1 の計数一回抜取方式で、不適合品率 p ＝ 2％ のロットが合格する確率 L(p) に最も近いものはどれか。ポアソン分布で近似し、e^(−1) ＝ 0.368 とする。",
+      "choices": [
+        "0.368",
+        "0.264",
+        "0.920",
+        "0.736"
+      ],
+      "answer": 3,
+      "explanation": "エ。平均の不適合品数 m ＝ np ＝ 50 × 0.02 ＝ 1。合格は「不適合品が c ＝ 1 個以下」。\n> L(p) ＝ P(0) ＋ P(1) ＝ e^(−1) × (1 ＋ 1) ＝ 0.368 × 2 ＝ 0.736\n- アは P(0) だけ（c ＝ 0 のとき）。\n- イは不合格になる確率（1 − 0.736）。\n- ウは 2 個以下まで入れた値（c ＝ 2 のとき：0.368 × 2.5）。\n- 記号：n：サンプルの大きさ、c：合格判定個数、m：サンプル中の不適合品数の平均、P(x)：不適合品がちょうど x 個の確率",
+      "explanation_vi": "Đề bài: Trong phương thức lấy mẫu một lần kiểu đếm với n = 50, c = 1, giá trị nào gần nhất với xác suất L(p) lô có tỉ lệ không phù hợp p = 2% được chấp nhận? Xấp xỉ bằng phân phối Poisson, cho e^(−1) = 0.368. Giải thích: Phương án 4. Trung bình số sản phẩm không phù hợp m = np = 50 × 0.02 = 1. Chấp nhận khi \"số sản phẩm không phù hợp không quá c = 1 cái\".\n> L(p) = P(0) + P(1) = e^(−1) × (1 + 1) = 0.368 × 2 = 0.736\n- Phương án 1 chỉ có P(0) (khi c = 0).\n- Phương án 2 là xác suất bị loại (1 − 0.736).\n- Phương án 3 là giá trị tính đến 2 cái (khi c = 2: 0.368 × 2.5).\n- Ký hiệu: n: cỡ mẫu, c: số chấp nhận, m: trung bình số sản phẩm không phù hợp trong mẫu (np), P(x): xác suất có đúng x sản phẩm không phù hợp",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-802"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "計数一回抜取方式を n ＝ 100、c ＝ 2 から n ＝ 200、c ＝ 2 に変えた。OC 曲線の変化として正しいものはどれか。",
+      "choices": [
+        "曲線は右に寄り（ゆるくなり）、同じ p のロットが合格しやすくなる。",
+        "曲線は左に寄り（きびしくなり）、不適合品率 p₀ のよいロットでも不合格になる確率 α は大きくなる。",
+        "c が同じなので、OC 曲線は変わらない。",
+        "曲線の傾きがゆるやかになり、よいロットと悪いロットの区別がしにくくなる。"
+      ],
+      "answer": 1,
+      "explanation": "イ。c はそのままで n を大きくすると、どの p でも不適合品が c を超えやすくなり、合格確率が下がる（きびしくなる）。曲線は左に寄って傾きも急になる。よいロットも不合格になりやすいので α は大きくなる。\n- アは c を大きくしたとき（n はそのまま）の変化。\n- ウ・エ：n が増えると曲線は変わり、傾きは急になる。\n- 記号：n：サンプルの大きさ、c：合格判定個数、α：生産者危険",
+      "explanation_vi": "Đề bài: Đổi phương thức lấy mẫu một lần kiểu đếm từ n = 100, c = 2 sang n = 200, c = 2. Mô tả nào đúng về sự thay đổi của đường OC? Giải thích: Phương án 2 (đường cong dịch sang trái, ngặt hơn, α lớn lên). Giữ c mà tăng n thì ở mọi p, số sản phẩm không phù hợp dễ vượt quá c hơn, xác suất chấp nhận giảm (ngặt hơn). Đường cong dịch sang trái và cũng dốc hơn. Lô tốt cũng dễ bị loại hơn nên α lớn lên.\n- Phương án 1 là thay đổi khi tăng c (giữ nguyên n).\n- Phương án 3 và 4: n tăng thì đường cong thay đổi và dốc hơn.\n- Ký hiệu: n: cỡ mẫu, c: số chấp nhận, α: rủi ro nhà sản xuất (xác suất lô p₀ bị loại)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-803"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "抜取検査に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "抜取検査は、ロットから抜き取ったサンプルの結果によって、ロットの合格・不合格を判定する。",
+        "サンプルはロットからランダムに抜き取る。",
+        "合格と判定されたロットには、不適合品がまったく含まれていない。",
+        "破壊検査のように、全数検査ができない場合に向いている。"
+      ],
+      "answer": 2,
+      "explanation": "ウが誤り。抜取検査はサンプルで判定するので、合格したロットにも不適合品が含まれていることがある（その割合を p₀・p₁ と α・β で管理している）。\n- ア・イ・エは正しい。",
+      "explanation_vi": "Đề bài: Về kiểm tra lấy mẫu, mô tả nào sau đây là sai? Giải thích: Phương án 3 sai (nói rằng lô được chấp nhận hoàn toàn không có sản phẩm không phù hợp). Kiểm tra lấy mẫu phán định bằng mẫu nên lô được chấp nhận vẫn có thể có sản phẩm không phù hợp (tỉ lệ đó được kiểm soát bằng p₀, p₁ và α, β).\n- Phương án 1, 2, 4 đúng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-804"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "計数規準型一回抜取検査（JIS Z 9002）に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "p₁ ÷ p₀ が小さい（p₀ と p₁ が近い）ほど、合格判定個数 c は小さくなる。",
+        "p₀ と p₁ を指定し、α ≒ 0.05、β ≒ 0.10 となるように n と c が決められている。",
+        "p₀ と p₁ が近いほど、よいロットと悪いロットを見分けるのに必要な n は大きくなる。",
+        "ロットの大きさ N は、n と c を求めるのに使わない。"
+      ],
+      "answer": 0,
+      "explanation": "アが誤り。p₁ ÷ p₀ が小さい（見分けにくい）ほど、n も c も大きくなる（設計補助表で c ＝ 0 → 1 → 2 と増える）。\n- イ・ウ・エは正しい。\n- 記号：p₀・p₁：なるべく合格させたい／不合格にしたいロットの不適合品率、α：生産者危険、β：消費者危険、n：サンプルの大きさ、c：合格判定個数、N：ロットの大きさ",
+      "explanation_vi": "Đề bài: Về kiểm tra lấy mẫu một lần loại tiêu chuẩn kiểu đếm (JIS Z 9002), mô tả nào sau đây là sai? Giải thích: Phương án 1 sai. p₁ ÷ p₀ càng nhỏ (càng khó phân biệt) thì cả n và c càng lớn (trong bảng hỗ trợ thiết kế, c tăng 0 → 1 → 2...).\n- Phương án 2, 3, 4 đúng.\n- Ký hiệu: p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, α: rủi ro nhà sản xuất (xác suất lô p₀ bị loại), β: rủi ro người tiêu dùng (xác suất lô p₁ được chấp nhận), n: cỡ mẫu, c: số chấp nhận, N: cỡ lô",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-805"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "初めて取引するコネクタの供給者から、1 回限りの大きなロットを受け入れる。供給者（売り手）と自社（買い手）の両方を保護するように、p₀ と α、p₁ と β を決めて抜取方式を作りたい。最も適切な抜取検査の型はどれか。",
+      "choices": [
+        "選別型抜取検査",
+        "規準型抜取検査",
+        "調整型抜取検査",
+        "無試験検査"
+      ],
+      "answer": 1,
+      "explanation": "イ：規準型。売り手の要求（p₀ のロットはなるべく合格：α）と買い手の要求（p₁ のロットはなるべく不合格：β）の両方を満たすように作る。過去の実績がない相手・1 回限りの取引に向く。\n- ア：選別型は不合格ロットを全数選別する前提の方式。\n- ウ：調整型は品質の実績にもとづいてきびしさを切り替える方式で、継続して取引する場合に使う。\n- エ：無試験検査は実績が十分で品質が安定している場合のもの。",
+      "explanation_vi": "Đề bài: Nhận một lô lớn chỉ một lần từ nhà cung cấp đầu nối giao dịch lần đầu. Muốn quyết định p₀ và α, p₁ và β để lập phương thức lấy mẫu bảo vệ cả nhà cung cấp (bên bán) và công ty mình (bên mua). Loại kiểm tra lấy mẫu nào phù hợp nhất? Giải thích: Phương án 2, loại tiêu chuẩn. Được thiết kế để thỏa cả yêu cầu của bên bán (cố gắng chấp nhận lô p₀: α) và yêu cầu của bên mua (cố gắng loại lô p₁: β). Phù hợp với đối tác chưa có thành tích và giao dịch chỉ một lần.\n- Phương án 1: loại sàng lọc là phương thức có tiền đề kiểm tra chọn lọc toàn bộ lô bị loại.\n- Phương án 3: loại điều chỉnh thay đổi mức độ ngặt theo thành tích chất lượng, dùng khi giao dịch liên tục.\n- Phương án 4: kiểm tra không thử nghiệm dùng khi có đủ thành tích và chất lượng ổn định.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-806"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「不合格になったロットを全数選別し、不適合品を良品と取り替えて、出ていく品質の平均（平均出検品質）の最大値を保証するのが（①）抜取検査である。供給者の品質の実績によって、なみ・きつい・ゆるい検査を切り替えるのが（②）抜取検査である。」",
+      "choices": [
+        "① 調整型　② 選別型",
+        "① 規準型　② 調整型",
+        "① 選別型　② 規準型",
+        "① 選別型　② 調整型"
+      ],
+      "answer": 3,
+      "explanation": "エ。全数選別して出検品質を保証 → 選別型（AOQL：平均出検品質限界）。実績でなみ・きつい・ゆるいを切り替える → 調整型（AQL を使う。JIS Z 9015-1）。\n- 規準型は p₀・α と p₁・β で1つの方式を作るもので、切り替えも全数選別もしない。\n- アは①②が逆。イ・ウは空欄の一方を「規準型」としているので誤り。",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào các chỗ trống trong câu sau?\n\n\"Kiểm tra lấy mẫu (①) kiểm tra chọn lọc toàn bộ lô bị loại, thay sản phẩm không phù hợp bằng sản phẩm tốt, bảo đảm giá trị lớn nhất của chất lượng trung bình khi xuất ra (chất lượng trung bình sau kiểm tra). Kiểm tra lấy mẫu (②) chuyển giữa kiểm tra thường, ngặt, giảm theo thành tích chất lượng của nhà cung cấp.\" Giải thích: Phương án 4. Chọn lọc toàn bộ để bảo đảm chất lượng xuất ra → loại sàng lọc (AOQL: giới hạn chất lượng trung bình sau kiểm tra). Chuyển giữa thường, ngặt, giảm theo thành tích → loại điều chỉnh (dùng AQL; JIS Z 9015-1).\n- Loại tiêu chuẩn lập một phương thức từ p₀, α và p₁, β; không chuyển đổi, cũng không chọn lọc toàn bộ.\n- Phương án 1 đảo ngược hai chỗ trống. Phương án 2 và 3 điền \"loại tiêu chuẩn\" vào một chỗ trống nên sai.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-807"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "アンテナケーブルの挿入損失に上限規格 S_U ＝ 3.20 dB がある。供給者の工程は安定しており σ ＝ 0.05 dB（既知）。σ 既知の計量規準型で n ＝ 8、k ＝ 1.74 の方式を使う。8 本の平均が x̄ ＝ 3.10 dB のとき、上側合格判定値と判定の組合せとして正しいものはどれか。",
+      "choices": [
+        "X̄_U ＝ 3.287、合格",
+        "X̄_U ＝ 3.113、不合格",
+        "X̄_U ＝ 3.169、合格",
+        "X̄_U ＝ 3.113、合格"
+      ],
+      "answer": 3,
+      "explanation": "エ。\n> X̄_U ＝ S_U − kσ ＝ 3.20 − 1.74 × 0.05 ＝ 3.20 − 0.087 ＝ 3.113\nx̄ ＝ 3.10 ≦ 3.113 → 合格。\n- アは規格の外側へ足した（3.20 ＋ 0.087）。\n- イ：判定の向きが逆（x̄ が X̄_U 以下なら合格）。\n- ウは σ ÷ √8 を使った（1.74 × 0.0177 ＝ 0.031）。不適合品率は個々の値の話なので σ をそのまま使う。\n- 記号：S_U：上限規格値、k：合格判定係数、σ：既知の母標準偏差、x̄：サンプルの平均、X̄_U：上側合格判定値",
+      "explanation_vi": "Đề bài: Suy hao chèn của cáp ăng-ten có giới hạn quy cách trên S_U = 3.20 dB. Quá trình của nhà cung cấp ổn định, σ = 0.05 dB (đã biết). Dùng phương thức n = 8, k = 1.74 của loại tiêu chuẩn kiểu đo lường đã biết σ. Khi trung bình 8 sợi là x̄ = 3.10 dB, tổ hợp nào đúng về giá trị phán định chấp nhận phía trên và phán định? Giải thích: Phương án 4.\n> X̄_U = S_U − kσ = 3.20 − 1.74 × 0.05 = 3.20 − 0.087 = 3.113\nx̄ = 3.10 ≦ 3.113 → chấp nhận.\n- Phương án 1 cộng ra phía ngoài quy cách (3.20 + 0.087).\n- Phương án 2 ngược hướng phán định (x̄ không quá X̄_U thì chấp nhận).\n- Phương án 3 dùng σ ÷ √8 (1.74 × 0.0177 = 0.031). Tỉ lệ không phù hợp nói về từng giá trị nên dùng nguyên σ.\n- Ký hiệu: S_U: giới hạn quy cách trên, k: hệ số phán định, σ: độ lệch chuẩn tổng thể đã biết, x̄: trung bình mẫu, X̄_U: giá trị phán định chấp nhận phía trên",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-808"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "圧着端子の引抜き強さに下限規格 S_L ＝ 20.0 N がある。σ は未知で、σ 未知の計量規準型の表から n ＝ 10、k ＝ 1.80 を得た。10 個の破壊試験で x̄ ＝ 21.2 N、s ＝ 0.70 N であった。判定として正しいものはどれか。",
+      "choices": [
+        "x̄ ＋ ks ＝ 22.46 ≧ S_L なので合格",
+        "x̄ − ks ＝ 19.94 ＜ S_L なので不合格",
+        "x̄ ＝ 21.2 ≧ S_L なので合格",
+        "x̄ − ks ÷ √10 ＝ 20.80 ≧ S_L なので合格"
+      ],
+      "answer": 1,
+      "explanation": "イ。下限規格なので x̄ − ks と S_L を比べる。\n> x̄ − ks ＝ 21.2 − 1.80 × 0.70 ＝ 21.2 − 1.26 ＝ 19.94 ＜ 20.0 → 不合格\n平均は規格より 1.2 N 上だが、ばらつき s が大きく、規格を下回る割合が大きいと判断される。\n- アは符号が逆（下限規格は − ks）。\n- ウは x̄ だけで判定した。\n- エは s ÷ √n を使った。\n- 記号：x̄：サンプルの平均、s：サンプルの標準偏差、k：合格判定係数、S_L：下限規格値",
+      "explanation_vi": "Đề bài: Lực kéo tuột của đầu cốt bấm có giới hạn quy cách dưới S_L = 20.0 N. Chưa biết σ; từ bảng loại tiêu chuẩn kiểu đo lường chưa biết σ được n = 10, k = 1.80. Thử phá hủy 10 cái được x̄ = 21.2 N, s = 0.70 N. Phán định nào đúng? Giải thích: Phương án 2. Vì là giới hạn dưới nên so x̄ − ks với S_L.\n> x̄ − ks = 21.2 − 1.80 × 0.70 = 21.2 − 1.26 = 19.94 < 20.0 → loại\nTrung bình cao hơn quy cách 1.2 N nhưng độ phân tán s lớn nên phán đoán rằng tỉ lệ thấp hơn quy cách là lớn.\n- Phương án 1 ngược dấu (giới hạn dưới thì − ks).\n- Phương án 3 chỉ phán định bằng x̄.\n- Phương án 4 dùng s ÷ √n.\n- Ký hiệu: x̄: trung bình mẫu, s: độ lệch chuẩn mẫu, k: hệ số phán định, S_L: giới hạn quy cách dưới",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-809"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "σ 既知の計量規準型（不適合品率保証）で、p₀ ＝ 2％、p₁ ＝ 8％、α ＝ 0.05、β ＝ 0.10 とする。K_p₀ ＝ 2.054、K_p₁ ＝ 1.405、K_α ＝ 1.645、K_β ＝ 1.282 として、n ＝ ((K_α ＋ K_β) ÷ (K_p₀ − K_p₁))²、k ＝ (K_p₀ K_β ＋ K_p₁ K_α) ÷ (K_α ＋ K_β) から求めた n と k の組合せとして正しいものはどれか。",
+      "choices": [
+        "n ＝ 20、k ＝ 1.69",
+        "n ＝ 5、k ＝ 1.69",
+        "n ＝ 21、k ＝ 1.77",
+        "n ＝ 21、k ＝ 1.69"
+      ],
+      "answer": 3,
+      "explanation": "エ。\n> n ＝ ((1.645 ＋ 1.282) ÷ (2.054 − 1.405))² ＝ (2.927 ÷ 0.649)² ＝ 4.510² ＝ 20.34 → 切り上げて 21\n> k ＝ (2.054 × 1.282 ＋ 1.405 × 1.645) ÷ 2.927 ＝ (2.633 ＋ 2.311) ÷ 2.927 ＝ 1.689\n- アは切り捨てた（α・β を守るため n は切り上げ）。\n- イは2乗し忘れた（4.51 → 5）。\n- ウは k の組合せを逆にした（K_p₀ に K_α、K_p₁ に K_β）。正しくは K_p₀ には K_β、K_p₁ には K_α。\n- 記号：K_p₀・K_p₁・K_α・K_β：上側確率 p₀・p₁・α・β に対応する標準正規分布の値、n：サンプルの大きさ、k：合格判定係数\n> MRC MRC 2.054 − 1.405 M+ 1.645 + 1.282 ÷ MRC = → 4.5100\n> × = → 20.34",
+      "explanation_vi": "Đề bài: Trong loại tiêu chuẩn kiểu đo lường đã biết σ (bảo đảm tỉ lệ không phù hợp), đặt p₀ = 2%, p₁ = 8%, α = 0.05, β = 0.10. Với K_p₀ = 2.054, K_p₁ = 1.405, K_α = 1.645, K_β = 1.282, tổ hợp n và k nào đúng khi tính theo n = ((K_α + K_β) ÷ (K_p₀ − K_p₁))², k = (K_p₀ K_β + K_p₁ K_α) ÷ (K_α + K_β)? Giải thích: Phương án 4.\n> n = ((1.645 + 1.282) ÷ (2.054 − 1.405))² = (2.927 ÷ 0.649)² = 4.510² = 20.34 → làm tròn lên 21\n> k = (2.054 × 1.282 + 1.405 × 1.645) ÷ 2.927 = (2.633 + 2.311) ÷ 2.927 = 1.689\n- Phương án 1 làm tròn xuống (để giữ α, β thì n phải làm tròn lên).\n- Phương án 2 quên bình phương (4.51 → 5).\n- Phương án 3 ghép ngược khi tính k (K_p₀ với K_α, K_p₁ với K_β). Đúng là K_p₀ với K_β, K_p₁ với K_α.\n- Ký hiệu: K_p₀, K_p₁, K_α, K_β: giá trị của phân phối chuẩn chuẩn hóa ứng với xác suất phía trên p₀, p₁, α, β, n: cỡ mẫu, k: hệ số phán định\n> MRC MRC 2.054 − 1.405 M+ 1.645 + 1.282 ÷ MRC = → 4.5100\n> × = → 20.34",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-810"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "端子の引抜き強さ（大きいほどよい）の平均値を保証する計量規準型（σ 既知）で、m₀ ＝ 50 N（なるべく合格させたい）、m₁ ＝ 47 N（なるべく不合格にしたい）、σ ＝ 2.0 N、n ＝ 4、G₀ ＝ 0.822 とした。4 個の平均が x̄ ＝ 48.5 N のとき、合格判定値と判定の組合せとして正しいものはどれか。",
+      "choices": [
+        "X̄_L ＝ 48.36、合格",
+        "X̄_U ＝ 51.64、不合格",
+        "X̄_L ＝ 48.36、不合格",
+        "X̄_L ＝ 48.64、不合格"
+      ],
+      "answer": 0,
+      "explanation": "ア。大きいほどよい（悪いロットは平均が小さい）ので下側の判定値。\n> X̄_L ＝ m₀ − G₀σ ＝ 50 − 0.822 × 2.0 ＝ 50 − 1.644 ＝ 48.36\nx̄ ＝ 48.5 ≧ 48.36 → 合格。\n- イは上側にした（小さいほど悪いので下側）。\n- ウ：判定の向きが逆。\n- エは m₁ を基準にした（47 ＋ 1.644）。基準は m₀。\n- 記号：m₀・m₁：なるべく合格させたい／不合格にしたいロットの平均値、σ：既知の母標準偏差、G₀：合格判定係数、X̄_L：下側合格判定値、x̄：サンプルの平均",
+      "explanation_vi": "Đề bài: Dùng loại tiêu chuẩn kiểu đo lường (đã biết σ) bảo đảm giá trị trung bình của lực kéo tuột đầu cực (càng lớn càng tốt), với m₀ = 50 N (muốn cố gắng chấp nhận), m₁ = 47 N (muốn cố gắng loại), σ = 2.0 N, n = 4, G₀ = 0.822. Khi trung bình 4 cái là x̄ = 48.5 N, tổ hợp nào đúng về giá trị phán định chấp nhận và phán định? Giải thích: Phương án 1. Càng lớn càng tốt (lô xấu có trung bình nhỏ) nên dùng giá trị phán định phía dưới.\n> X̄_L = m₀ − G₀σ = 50 − 0.822 × 2.0 = 50 − 1.644 = 48.36\nx̄ = 48.5 ≧ 48.36 → chấp nhận.\n- Phương án 2 dùng phía trên (càng nhỏ càng xấu nên phải dùng phía dưới).\n- Phương án 3 ngược hướng phán định.\n- Phương án 4 lấy mốc là m₁ (47 + 1.644). Mốc là m₀.\n- Ký hiệu: m₀: trung bình của lô muốn cố gắng chấp nhận, m₁: trung bình của lô muốn cố gắng loại, σ: độ lệch chuẩn tổng thể đã biết, G₀: hệ số phán định khi bảo đảm giá trị trung bình, X̄_L: giá trị phán định chấp nhận phía dưới, x̄: trung bình mẫu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-811"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "同軸ケーブルの導体抵抗を受入検査する。抵抗計で数値が測れ、過去のデータから分布は正規分布とみなせる。1 本の測定に時間がかかるので、サンプルはできるだけ少なくしたい。σ は供給者の管理図から分かっている。最も適切な方式はどれか。",
+      "choices": [
+        "計数規準型（JIS Z 9002）",
+        "計量規準型・σ 未知（JIS Z 9004）",
+        "計量規準型・σ 既知（JIS Z 9003）",
+        "全数検査"
+      ],
+      "answer": 2,
+      "explanation": "ウ。測定値がとれて正規分布 → 計量型。σ が分かっている → JIS Z 9003。同じ p₀・p₁ なら n がいちばん小さい。\n- ア：計数型は合否だけを使うので n が大きくなる。\n- イ：σ 未知の方式は s もばらつくぶん n が大きい。σ が分かっているなら既知の方式でよい。\n- エ：測定に時間がかかるので全数は不向き。",
+      "explanation_vi": "Đề bài: Kiểm tra nhận hàng điện trở dây dẫn của cáp đồng trục. Đo được giá trị bằng đồng hồ đo điện trở, từ dữ liệu quá khứ có thể coi phân phối là phân phối chuẩn. Đo 1 sợi mất thời gian nên muốn lấy càng ít mẫu càng tốt. Đã biết σ từ biểu đồ kiểm soát của nhà cung cấp. Phương thức nào phù hợp nhất? Giải thích: Phương án 3. Có giá trị đo và phân phối chuẩn → kiểu đo lường. Đã biết σ → JIS Z 9003. Cùng p₀, p₁ thì n nhỏ nhất.\n- Phương án 1: kiểu đếm chỉ dùng thông tin đạt / không đạt nên n lớn.\n- Phương án 2: phương thức chưa biết σ có n lớn hơn vì s cũng dao động. Đã biết σ thì dùng phương thức đã biết σ là được.\n- Phương án 4: đo mất thời gian nên không hợp với kiểm tra toàn bộ.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-812"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "計数規準型と計量規準型の比較に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "計量規準型は、同じ p₀・p₁ なら計数規準型よりサンプルの大きさが小さい。",
+        "計量規準型は、特性値の分布が正規分布でなくてもそのまま使える。",
+        "計量規準型は、品質特性ごとに別々に判定する必要がある。",
+        "計数規準型は、合否の判定が簡単で、多くの項目をまとめて扱える。"
+      ],
+      "answer": 1,
+      "explanation": "イが誤り。計量規準型は x̄（と s）の分布を正規分布として n と k を決めているので、正規分布が前提。分布が大きくゆがむと α・β が保証されない。\n- ア・ウ・エは正しい。",
+      "explanation_vi": "Đề bài: Về so sánh loại tiêu chuẩn kiểu đếm và loại tiêu chuẩn kiểu đo lường, mô tả nào sau đây là sai? Giải thích: Phương án 2 sai (nói rằng kiểu đo lường dùng được cả khi phân phối không phải phân phối chuẩn). Loại tiêu chuẩn kiểu đo lường xác định n và k với giả định phân phối của x̄ (và s) xuất phát từ phân phối chuẩn, nên tiền đề là phân phối chuẩn. Nếu phân phối lệch nhiều thì α, β không được bảo đảm.\n- Phương án 1, 3, 4 đúng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-813"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "端子の引抜き強さに下限規格 S_L ＝ 20.0 N がある。σ ＝ 0.8 N（既知）の計量規準型で n ＝ 4、k ＝ 1.80 の方式を使う。4 個の平均が x̄ ＝ 21.3 N のとき、下側合格判定値 X̄_L と判定の組合せとして正しいものはどれか。",
+      "choices": [
+        "X̄_L ＝ 21.44、不合格",
+        "X̄_L ＝ 18.56、合格",
+        "X̄_L ＝ 21.44、合格",
+        "X̄_L ＝ 20.72、合格"
+      ],
+      "answer": 0,
+      "explanation": "ア。下限規格なので規格の内側（上）へ kσ を足す。\n> X̄_L ＝ S_L ＋ kσ ＝ 20.0 ＋ 1.80 × 0.8 ＝ 21.44\nx̄ ＝ 21.3 ＜ 21.44 → 不合格。平均は規格より 1.3 N 上でも、規格を下回る割合が大きいと判断される。\n- イは kσ を引いた（規格の外側へ動かした）。\n- ウ：判定の向きが逆（下限では x̄ ≧ X̄_L で合格）。\n- エは σ ÷ √4 を使った。k の方式では σ をそのまま使う。\n- 記号：S_L：下限規格値、k：合格判定係数、σ：母標準偏差（既知）、x̄：サンプルの平均、X̄_L：下側合格判定値",
+      "explanation_vi": "Đề bài: Lực kéo tuột của đầu cực có giới hạn quy cách dưới S_L = 20.0 N. Dùng phương thức n = 4, k = 1.80 của loại tiêu chuẩn kiểu đo lường với σ = 0.8 N (đã biết). Khi trung bình 4 cái là x̄ = 21.3 N, tổ hợp nào đúng về giá trị phán định chấp nhận phía dưới X̄_L và phán định? Giải thích: Phương án 1. Vì là giới hạn dưới nên cộng kσ để vào phía trong quy cách (lên trên).\n> X̄_L = S_L + kσ = 20.0 + 1.80 × 0.8 = 21.44\nx̄ = 21.3 < 21.44 → loại. Dù trung bình cao hơn quy cách 1.3 N, vẫn phán đoán rằng tỉ lệ thấp hơn quy cách là lớn.\n- Phương án 2 trừ kσ (dời ra phía ngoài quy cách).\n- Phương án 3 ngược hướng phán định (với giới hạn dưới, chấp nhận khi x̄ ≧ X̄_L).\n- Phương án 4 dùng σ ÷ √4. Phương thức dùng k thì dùng nguyên σ.\n- Ký hiệu: S_L: giới hạn quy cách dưới, k: hệ số phán định, σ: độ lệch chuẩn tổng thể đã biết, x̄: trung bình mẫu, X̄_L: giá trị phán định chấp nhận phía dưới",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-814"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "計数一回抜取方式を、合格判定個数 c ＝ 1 のまま、サンプルの大きさを n ＝ 100 から n ＝ 50 に減らした。OC 曲線と α・β の変化として正しいものはどれか。",
+      "choices": [
+        "曲線は左に寄り（きびしくなり）、α は大きくなる。",
+        "c が同じなので OC 曲線は変わらない。",
+        "曲線は右に寄り、α も β も小さくなる。",
+        "曲線は右に寄り（ゆるくなり）、傾きがゆるやかになって、α は小さく、β は大きくなる。"
+      ],
+      "answer": 3,
+      "explanation": "エ。n を小さくすると、同じ p でもサンプル中の不適合品が c を超えにくくなり、合格しやすくなる（ゆるくなる）ので、α は小さくなる。曲線の傾きもゆるやかになり、よいロットと悪いロットの見分けが悪くなる → 悪いロットが合格する β が大きくなる。\n- アは n を大きくしたとき。イ：n が変われば曲線も変わる。ウ：α と β を両方小さくするには n を大きくする必要がある。\n- 記号：n：サンプルの大きさ、c：合格判定個数、α：生産者危険、β：消費者危険",
+      "explanation_vi": "Đề bài: Trong phương thức lấy mẫu một lần kiểu đếm, giữ nguyên số chấp nhận c = 1 và giảm cỡ mẫu từ n = 100 xuống n = 50. Mô tả nào đúng về sự thay đổi của đường OC và α, β? Giải thích: Phương án 4. Giảm n thì với cùng p, số sản phẩm không phù hợp trong mẫu khó vượt quá c hơn, nên dễ được chấp nhận hơn (lỏng hơn) và α nhỏ đi. Đường cong cũng thoải hơn, khả năng phân biệt lô tốt và lô xấu kém đi → β, xác suất lô xấu được chấp nhận, lớn lên.\n- Phương án 1 là khi tăng n. Phương án 2: n thay đổi thì đường cong cũng thay đổi. Phương án 3: muốn giảm cả α và β thì phải tăng n.\n- Ký hiệu: n: cỡ mẫu, c: số chấp nhận, α: rủi ro nhà sản xuất (xác suất lô p₀ bị loại), β: rủi ro người tiêu dùng (xác suất lô p₁ được chấp nhận)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-815"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "同軸ケーブルの受入で、導体の引張強さを確かめる。試験は破壊試験で費用が高い。引張強さは測定値として得られ、過去のデータから正規分布に従うことが分かっている。抜取検査の方式として最も適切なものはどれか。",
+      "choices": [
+        "計量規準型（JIS Z 9003 または 9004）",
+        "計数規準型（JIS Z 9002）",
+        "全数検査",
+        "無試験検査"
+      ],
+      "answer": 0,
+      "explanation": "ア。測定値が得られ、正規分布が前提にでき、破壊試験で費用が高い → サンプルが少なくてすむ計量規準型（σ 既知なら 9003、未知なら 9004）。\n- イ：計数型は合否でしか判定できないときに向く。同じ p₀・p₁ なら n が大きくなる。\n- ウ：破壊試験なので全数はできない。エ：工程の安定・実績の情報が書かれていない。\n- 記号：p₀・p₁：なるべく合格させたい／不合格にしたいロットの不適合品率、σ：母標準偏差、n：サンプルの大きさ",
+      "explanation_vi": "Đề bài: Khi nhận cáp đồng trục, cần xác nhận độ bền kéo của dây dẫn. Thử nghiệm là thử phá hủy và chi phí cao. Độ bền kéo có được dưới dạng giá trị đo, và từ dữ liệu quá khứ biết rằng nó tuân theo phân phối chuẩn. Phương thức lấy mẫu nào phù hợp nhất? Giải thích: Phương án 1. Có giá trị đo, có thể lấy phân phối chuẩn làm tiền đề, thử phá hủy với chi phí cao → loại tiêu chuẩn kiểu đo lường vì cần ít mẫu (đã biết σ thì JIS Z 9003, chưa biết thì JIS Z 9004).\n- Phương án 2: kiểu đếm hợp khi chỉ phán định được đạt / không đạt. Cùng p₀, p₁ thì n lớn hơn.\n- Phương án 3: thử phá hủy nên không thể kiểm tra toàn bộ. Phương án 4: đề không có thông tin về quá trình ổn định hay thành tích.\n- Ký hiệu: p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, σ: độ lệch chuẩn tổng thể, n: cỡ mẫu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-816"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "n ＝ 20、c ＝ 0 の抜取検査で、不適合品率 p₁ ＝ 5％ のロットが合格してしまう確率（消費者危険 β）はいくらか。0.95²⁰ ＝ 0.358 とする。",
+      "choices": [
+        "0.642",
+        "0.050",
+        "0.358",
+        "0.950"
+      ],
+      "answer": 2,
+      "explanation": "ウ。c ＝ 0 なので L(p) ＝ (1 − p)^n ＝ 0.95²⁰ ＝ 0.358。β は悪いロットが合格する確率なので L(p₁) そのもの。\n- アは 1 − L(p₁)（不合格になる確率）。イ・エは p や 1 − p をそのまま答えた。\n- 記号：n：サンプルの大きさ、c：合格判定個数、p₁：なるべく不合格にしたいロットの不適合品率、L(p)：合格する確率、β：消費者危険",
+      "explanation_vi": "Đề bài: Trong kiểm tra lấy mẫu với n = 20, c = 0, xác suất lô có tỉ lệ không phù hợp p₁ = 5% vẫn được chấp nhận (rủi ro người tiêu dùng β) là bao nhiêu? Cho 0.95²⁰ = 0.358. Giải thích: Phương án 3. Vì c = 0 nên L(p) = (1 − p)^n = 0.95²⁰ = 0.358. β là xác suất lô xấu được chấp nhận nên chính là L(p₁).\n- Phương án 1 là 1 − L(p₁) (xác suất bị loại). Phương án 2 và 4 trả lời nguyên giá trị p và 1 − p.\n- Ký hiệu: n: cỡ mẫu, c: số chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, L(p): xác suất lô có tỉ lệ không phù hợp p được chấp nhận, β: rủi ro người tiêu dùng (xác suất lô p₁ được chấp nhận)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-817"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "端子の挿入力に上限規格 S_U ＝ 50.0 N がある。σ ＝ 1.2 N（既知）の計量規準型で、合格判定係数 k ＝ 1.70、サンプルの大きさ n ＝ 4 の方式を使う。サンプルの平均が x̄ ＝ 48.3 N のとき、上側合格判定値 X̄_U と判定の組合せとして正しいものはどれか。",
+      "choices": [
+        "X̄_U ＝ 47.96、不合格",
+        "X̄_U ＝ 52.04、合格",
+        "X̄_U ＝ 47.96、合格",
+        "X̄_U ＝ 48.98、合格"
+      ],
+      "answer": 0,
+      "explanation": "ア。上限規格なので規格の内側（下）へ kσ を引く：X̄_U ＝ S_U − kσ ＝ 50.0 − 1.70 × 1.2 ＝ 47.96。x̄ ＝ 48.3 ＞ 47.96 → 不合格。\n- イは kσ を足した（規格の外側へ動かした）。\n- ウ：判定の向きが逆（上限では x̄ ≦ X̄_U で合格）。\n- エは σ のかわりに σ ÷ √4 ＝ 0.6 を使った（50.0 − 1.70 × 0.6）。k の方式では σ をそのまま使う。\n- 記号：S_U：上限規格値、k：合格判定係数、σ：母標準偏差（既知）、x̄：サンプルの平均、X̄_U：上側合格判定値\n> MRC MRC 1.7 × 1.2 M+ 50 − MRC = → 47.96",
+      "explanation_vi": "Đề bài: Lực cắm của đầu cực có giới hạn quy cách trên S_U = 50.0 N. Dùng loại tiêu chuẩn kiểu đo lường với σ = 1.2 N (đã biết), hệ số phán định k = 1.70, cỡ mẫu n = 4. Khi trung bình mẫu là x̄ = 48.3 N, tổ hợp nào đúng về giá trị phán định chấp nhận phía trên X̄_U và phán định? Giải thích: Phương án 1. Vì là giới hạn trên nên trừ kσ để vào phía trong quy cách (xuống dưới): X̄_U = S_U − kσ = 50.0 − 1.70 × 1.2 = 47.96. x̄ = 48.3 > 47.96 → loại.\n- Phương án 2 cộng kσ (dời ra phía ngoài quy cách).\n- Phương án 3 ngược hướng phán định (với giới hạn trên, chấp nhận khi x̄ ≦ X̄_U).\n- Phương án 4 dùng σ ÷ √4 = 0.6 thay cho σ (50.0 − 1.70 × 0.6). Phương thức dùng k thì dùng nguyên σ.\n- Ký hiệu: S_U: giới hạn quy cách trên, k: hệ số phán định, σ: độ lệch chuẩn tổng thể đã biết, x̄: trung bình mẫu, X̄_U: giá trị phán định chấp nhận phía trên\n> MRC MRC 1.7 × 1.2 M+ 50 − MRC = → 47.96",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-818"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "新しい供給者から同軸ケーブルを1ロットだけ購入する。過去の品質の実績はない。売り手は「不適合品率 1％ のロットはなるべく合格にしてほしい」、買い手は「不適合品率 8％ のロットはなるべく不合格にしたい」と考えており、合否はサンプル中の不適合品の数で判定する。抜取検査の方式として最も適切なものはどれか。",
+      "choices": [
+        "計数規準型一回抜取検査（JIS Z 9002）",
+        "計数調整型抜取検査（JIS Z 9015-1）",
+        "計量規準型抜取検査（σ 既知、JIS Z 9003）",
+        "無試験検査"
+      ],
+      "answer": 0,
+      "explanation": "ア。p₀ ＝ 1％（売り手の保護、α ≒ 0.05）と p₁ ＝ 8％（買い手の保護、β ≒ 0.10）を決めて n と c を求めるのが計数規準型。過去の実績がなく、1ロットだけでも使える。\n- イ：調整型は連続するロットで、実績に応じてなみ・きつい・ゆるいを切り替える方式。\n- ウ：不適合品の数で判定する計数値なので、計量型ではない。\n- エ：実績がないので無試験にはできない。\n- 記号：p₀・p₁：なるべく合格させたい／不合格にしたいロットの不適合品率、α：生産者危険、β：消費者危険",
+      "explanation_vi": "Đề bài: Mua chỉ 1 lô cáp đồng trục từ nhà cung cấp mới. Không có thành tích chất lượng quá khứ. Bên bán nghĩ \"muốn lô có tỉ lệ không phù hợp 1% được cố gắng chấp nhận\", bên mua nghĩ \"muốn cố gắng loại lô có tỉ lệ không phù hợp 8%\", và việc chấp nhận hay loại được phán định bằng số sản phẩm không phù hợp trong mẫu. Phương thức kiểm tra lấy mẫu nào phù hợp nhất? Giải thích: Phương án 1. Quyết định p₀ = 1% (bảo vệ bên bán, α ≒ 0.05) và p₁ = 8% (bảo vệ bên mua, β ≒ 0.10) rồi tìm n và c là loại tiêu chuẩn kiểu đếm. Dùng được cả khi không có thành tích quá khứ và chỉ có 1 lô.\n- Phương án 2: loại điều chỉnh dùng cho các lô liên tiếp, chuyển giữa thường, ngặt, giảm theo thành tích.\n- Phương án 3: phán định bằng số sản phẩm không phù hợp là giá trị đếm, nên không phải kiểu đo lường.\n- Phương án 4: không có thành tích nên không thể bỏ thử nghiệm.\n- Ký hiệu: p₀: tỉ lệ không phù hợp của lô muốn cố gắng chấp nhận, p₁: tỉ lệ không phù hợp của lô muốn cố gắng loại, α: rủi ro nhà sản xuất (xác suất lô p₀ bị loại), β: rủi ro người tiêu dùng (xác suất lô p₁ được chấp nhận)",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-819"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "端子の引抜き強さに下限規格 S_L ＝ 30.0 N がある。σ 未知の計量規準型で、合格判定係数 k ＝ 1.9 の方式を使う。サンプルの平均 x̄ ＝ 33.0 N、サンプルの標準偏差 s ＝ 1.4 N であった。判定として正しいものはどれか。",
+      "choices": [
+        "x̄ ＋ ks ＝ 35.66 ≧ 30.0 なので合格",
+        "x̄ − ks ＝ 30.34 なので、規準に近すぎて不合格",
+        "x̄ − ks ＝ 30.34 ≧ 30.0 なので合格",
+        "x̄ ≧ S_L なので k を使わずに合格"
+      ],
+      "answer": 2,
+      "explanation": "ウ。σ 未知・下限規格：x̄ − ks ≧ S_L なら合格。33.0 − 1.9 × 1.4 ＝ 33.0 − 2.66 ＝ 30.34 ≧ 30.0 → 合格。\n- アは上限規格の式（x̄ ＋ ks ≦ S_U）を使った。\n- イ：判定の向きが逆。「近すぎるから不合格」という規準はない。\n- エ：ばらつきを考えていない。\n- 記号：S_L：下限規格値、k：合格判定係数、x̄：サンプルの平均、s：サンプルの標準偏差\n> MRC MRC 1.9 × 1.4 M+ 33 − MRC = → 30.34",
+      "explanation_vi": "Đề bài: Lực kéo tuột của đầu cực có giới hạn quy cách dưới S_L = 30.0 N. Dùng loại tiêu chuẩn kiểu đo lường chưa biết σ với hệ số phán định k = 1.9. Trung bình mẫu x̄ = 33.0 N, độ lệch chuẩn mẫu s = 1.4 N. Phán định nào đúng? Giải thích: Phương án 3. Chưa biết σ, giới hạn dưới: x̄ − ks ≧ S_L thì chấp nhận. 33.0 − 1.9 × 1.4 = 33.0 − 2.66 = 30.34 ≧ 30.0 → chấp nhận.\n- Phương án 1 dùng x̄ + ks, là dạng của giới hạn trên (x̄ + ks ≦ S_U).\n- Phương án 2 ngược hướng phán định; không có tiêu chuẩn \"quá gần thì loại\".\n- Phương án 4 không xét đến độ phân tán.\n- Ký hiệu: S_L: giới hạn quy cách dưới, k: hệ số phán định, x̄: trung bình mẫu, s: độ lệch chuẩn mẫu\n> MRC MRC 1.9 × 1.4 M+ 33 − MRC = → 30.34",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-820"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "コネクタ端子の保持力に下限規格 S_L ＝ 30.0 N がある。σ は未知で、σ 未知の計量規準型抜取検査の表から n ＝ 10、k ＝ 1.75 を得た。10 個を試験して x̄ ＝ 31.5 N、s ＝ 0.80 N（s：サンプルの標準偏差）であった。判定として正しいものはどれか。",
+      "choices": [
+        "x̄ ＋ k s ＝ 32.90 ≧ S_L なので合格",
+        "x̄ − k s ÷ √10 ＝ 31.06 ≧ S_L なので合格",
+        "x̄ − 2 s ＝ 29.90 ＜ S_L なので不合格",
+        "x̄ − k s ＝ 30.10 ≧ S_L なので合格"
+      ],
+      "answer": 3,
+      "explanation": "エ。σ 未知・下限規格：x̄ − k s ＝ 31.5 − 1.75 × 0.80 ＝ 31.5 − 1.40 ＝ 30.10 ≧ 30.0 → 合格。\n- イは s を √n で割った。k は n を考えて決めた係数なので、s はそのまま使う。結論は同じ合格でも式がちがう。\n- アは符号が逆（下限規格では引く）。\n- ウは k の代わりに 2 を使った。\n- 記号：x̄：サンプルの平均、s：サンプルの標準偏差、k：合格判定係数、S_L：下限規格値",
+      "explanation_vi": "Đề bài: Lực giữ của đầu cực đầu nối có giới hạn quy cách dưới S_L = 30.0 N. Chưa biết σ; từ bảng kiểm tra lấy mẫu loại tiêu chuẩn kiểu đo lường chưa biết σ được n = 10, k = 1.75. Thử 10 cái được x̄ = 31.5 N, s = 0.80 N (s: độ lệch chuẩn mẫu). Phán định nào đúng? Giải thích: Phương án 4. Chưa biết σ, giới hạn dưới: x̄ − k s = 31.5 − 1.75 × 0.80 = 31.5 − 1.40 = 30.10 ≧ 30.0 → chấp nhận.\n- Phương án 2 chia s cho √n. k là hệ số đã quyết định có tính đến n nên dùng nguyên s. Kết luận cũng là chấp nhận nhưng công thức sai.\n- Phương án 1 ngược dấu (giới hạn dưới thì trừ).\n- Phương án 3 dùng 2 thay cho k.\n- Ký hiệu: x̄: trung bình mẫu, s: độ lệch chuẩn mẫu, k: hệ số phán định, S_L: giới hạn quy cách dưới",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-821"
+    },
+    {
+      "level": 2,
+      "topic": "b9",
+      "question": "コネクタの保持力（大きいほどよい）の平均値を保証する計量規準型（σ 既知）で、m₀ ＝ 120 N（なるべく合格させたい）、m₁ ＝ 114 N（なるべく不合格にしたい）、σ ＝ 4.0 N、n ＝ 4、G₀ ＝ 0.822 とした。4 個の平均は x̄ ＝ 116.2 N であった。合格判定値と判定の組合せとして正しいものはどれか。",
+      "choices": [
+        "X̄_L ＝ 116.71、合格",
+        "X̄_L ＝ 116.71、不合格",
+        "X̄_U ＝ 123.29、合格",
+        "X̄_L ＝ 118.36、不合格"
+      ],
+      "answer": 1,
+      "explanation": "イ。大きいほどよい特性なので下側の合格判定値 X̄_L を使う。\n> X̄_L ＝ m₀ − G₀ × σ ＝ 120 − 0.822 × 4.0 ＝ 116.71\nx̄ ＝ 116.2 ＜ 116.71 → 不合格。\n- アは値は正しいが判定が逆。ウは小さいほどよい特性の式（m₀ ＋ G₀σ）。\n- エは G₀σ をさらに √4 で割った（120 − 1.644）。G₀ の中に √n がすでに入っている。\n- 記号：X̄_L：下側合格判定値、X̄_U：上側合格判定値、m₀・m₁：合格／不合格にしたいロットの平均、G₀：表の係数、σ：母標準偏差、x̄：サンプルの平均、n：サンプルの大きさ",
+      "explanation_vi": "Đề bài: Dùng loại tiêu chuẩn kiểu đo lường (đã biết σ) bảo đảm giá trị trung bình của lực giữ đầu nối (càng lớn càng tốt), với m₀ = 120 N (muốn cố gắng chấp nhận), m₁ = 114 N (muốn cố gắng loại), σ = 4.0 N, n = 4, G₀ = 0.822. Trung bình 4 cái là x̄ = 116.2 N. Tổ hợp nào đúng về giá trị phán định chấp nhận và phán định? Giải thích: Phương án 2. Đặc tính càng lớn càng tốt nên dùng giá trị phán định chấp nhận phía dưới X̄_L.\n> X̄_L = m₀ − G₀ × σ = 120 − 0.822 × 4.0 = 116.71\nx̄ = 116.2 < 116.71 → loại.\n- Phương án 1 đúng giá trị nhưng ngược phán định. Phương án 3 là công thức cho đặc tính càng nhỏ càng tốt (m₀ + G₀σ).\n- Phương án 4 chia G₀σ thêm cho √4 (120 − 1.644). Trong G₀ đã có sẵn √n.\n- Ký hiệu: X̄_L: giá trị phán định chấp nhận phía dưới, X̄_U: giá trị phán định chấp nhận phía trên, m₀: trung bình của lô muốn cố gắng chấp nhận, m₁: trung bình của lô muốn cố gắng loại, G₀: hệ số phán định khi bảo đảm giá trị trung bình, σ: độ lệch chuẩn tổng thể đã biết, x̄: trung bình mẫu, n: cỡ mẫu",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-822"
     }
   ]
 }
