@@ -343,3 +343,6 @@ p.vi-t { margin: 0; }
 .learn-sec p strong, .learn-list strong { font-weight: 700; }
 
 .nav .lang-switch { font-weight: 700; color: var(--ai); border: 1px solid var(--ai); border-radius: 999px; padding: 0 10px; }
+
+/* giải thích tiếng Việt nhiều dòng */
+.vi p, .qitem details.vi-details p { white-space: pre-line; }
