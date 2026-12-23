@@ -10074,5 +10074,867 @@
         "rủi ro nhà sản xuất / người tiêu dùng"
       ]
     ]
+  },
+  "2:b3": {
+    "intro": {
+      "ja": "親和図・連関図・系統図・マトリックス図・アローダイアグラム・PDPC・マトリックス・データ解析法。",
+      "vi": "Lý thuyết QC Kentei cấp 2 – 7 công cụ QC mới."
+    },
+    "sections": [
+      {
+        "h": {
+          "ja": "親和図法",
+          "vi": "Phương pháp biểu đồ tương đồng"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### ひとことで\n- **親和図法**は、まだ形のはっきりしない問題について集めた**言葉（言語データ）**を、「内容が似ている・近い」（**親和性**）ものどうしでまとめていき、問題がどこにあり、どんな形をしているかを明らかにする方法。\n\n#### なぜ\n- 新しい分野や将来のこと、「なんとなく困っている」状態では、数値データがまだない。あるのは「お客様がこう言っていた」「現場でこう感じる」という言葉だけ。\n- 言葉をカードにして似たものを集め、そのまとまりに「ひとことで言うと何か」という名前（**親和カード**）を付けていくと、ばらばらだった声が数個のテーマにまとまり、「本当の問題はここだ」と見えてくる。\n- 例：新しい車載アンテナの試作品について販売店・ドライバーから「洗車機で曲がりそう」「屋根の形に合わない」「取付けに時間がかかる」「交換部品がすぐ手に入らない」…と 40 件の声が集まった。似たものを集めると「洗車・風で壊れる不安」「取付け作業のしにくさ」「アフターサービス」の 3 つにまとまり、どこから手をつけるかを決められる。\n\n#### 定義（JIS Q 9024 の言い方に近い形）\n- 親和図法：事実、意見、発想を言語データでとらえ、それらの相互の**親和性**によって統合した図を作ることによって、解決すべき問題の所在、形態を明らかにしていく方法。\n- 言語データ：言葉で表したデータ。**事実データ**（起きたこと）、**意見データ**（人の考え）、**発想データ**（アイデア）がある。\n- 文化人類学者の川喜田二郎が考えた **KJ 法**をもとにした手法。\n\n#### 使う場面（条件・範囲）\n- **未知・未経験**の分野、**未来・将来**の問題、**混沌**とした状態で、問題そのものをはっきりさせたいとき。\n- 問題の「原因」を論理的に追う手法ではない（それは連関図法）。目的から手段を展開する手法でもない（それは系統図法）。\n- チームで作ると、メンバーの考えがそろう（**合意の形成**）効果もある。\n\n#### 作り方（手順）\n1. テーマを決める（例：「新アンテナに対するお客様の不安は何か」）。\n2. 言語データを集める（ブレーンストーミング、インタビュー、クレーム記録など）。\n3. 1 枚のカードに 1 つの内容を、具体的な短い文で書く（「品質が悪い」ではなく「洗車機のブラシでアンテナが倒れる」）。\n4. カードを全部広げて読み、内容が似ている（親和性の高い）カードを 2〜3 枚ずつ集める。どこにも入らないカードは**無理に入れない**。\n5. 集めたカードの内容をひとことで表す文を書き、**親和カード**（表札）としてその束の上にのせる。\n6. 親和カードどうしで 4〜5 をくり返し、数個のまとまりになるまで進める。\n7. まとまりを配置して枠で囲み、まとまりどうしの関係を矢印や記号で表す → **親和図**の完成。\n8. 図を見て、わかったこと（問題の所在・形態）を文章にまとめる。\n\n#### よくある誤解\n- 「親和図は原因を見つける図」→ ちがう。似たものを集めて**問題の構造をはっきりさせる**図。原因どうしの因果は連関図法。\n- 「カードは分類項目（品質・コスト・納期…）を先に決めて振り分ける」→ ちがう。先に箱を作らず、**カードの内容から下から上へ**まとめる（先入観を入れない）。\n- 「数値データを整理する手法」→ ちがう。言語データの手法。新QC七つ道具で数値データを扱うのはマトリックス・データ解析法だけ。\n\n#### 試験での出方\n場面の文章（「未知・未経験」「将来」「混沌」「言語データを親和性で統合」）から手法名を選ぶ問題、作り方の空欄補充（言語データ → カード → 親和カード → 親和図）、他の新QC七つ道具との使い分け。",
+            "vi": "#### Nói ngắn gọn\n- **Phương pháp biểu đồ tương đồng** dùng cho vấn đề chưa rõ hình dạng: thu thập **lời nói (dữ liệu ngôn ngữ)**, gom những câu có nội dung giống nhau, gần nhau (**tính tương đồng**) lại, để làm rõ vấn đề nằm ở đâu và có hình dạng thế nào.\n\n#### Vì sao\n- Với lĩnh vực mới, chuyện tương lai, hay trạng thái \"thấy có gì đó khó khăn\", ta chưa có dữ liệu số. Chỉ có những câu như \"khách hàng nói thế này\", \"ở hiện trường cảm thấy thế kia\".\n- Ghi lời nói thành thẻ, gom các thẻ giống nhau, rồi đặt cho mỗi nhóm một cái tên trả lời câu \"nói gọn lại thì là gì\" (**thẻ tiêu đề nhóm**). Khi đó các ý kiến rời rạc được gộp thành vài chủ đề và ta thấy được \"vấn đề thật sự là ở đây\".\n- Ví dụ: với mẫu thử ăng-ten xe hơi mới, đại lý và người lái xe đưa ra 40 ý kiến như \"có vẻ sẽ bị cong trong máy rửa xe\", \"không hợp với hình dạng nóc xe\", \"lắp đặt tốn thời gian\", \"không có ngay linh kiện thay thế\"… Gom các ý giống nhau được 3 nhóm: \"lo bị hỏng do rửa xe và gió\", \"khó lắp đặt\", \"dịch vụ sau bán hàng\", và có thể quyết định bắt tay vào đâu trước.\n\n#### Định nghĩa (gần với cách diễn đạt của JIS Q 9024)\n- Phương pháp biểu đồ tương đồng: nắm bắt sự thật, ý kiến, ý tưởng dưới dạng dữ liệu ngôn ngữ, tạo ra biểu đồ tổng hợp chúng theo **tính tương đồng** giữa chúng, qua đó làm rõ vị trí và hình dạng của vấn đề cần giải quyết.\n- Dữ liệu ngôn ngữ: dữ liệu thể hiện bằng lời. Gồm **dữ liệu sự thật** (việc đã xảy ra), **dữ liệu ý kiến** (suy nghĩ của con người), **dữ liệu ý tưởng** (sáng kiến).\n- Đây là phương pháp dựa trên **phương pháp KJ** do nhà nhân học văn hóa Kawakita Jiro nghĩ ra.\n\n#### Trường hợp sử dụng (điều kiện, phạm vi)\n- Lĩnh vực **chưa biết, chưa có kinh nghiệm**, vấn đề **tương lai**, trạng thái **hỗn độn**, khi muốn làm rõ chính bản thân vấn đề.\n- Đây không phải phương pháp truy tìm \"nguyên nhân\" một cách logic (việc đó là của biểu đồ quan hệ). Cũng không phải phương pháp triển khai biện pháp từ mục đích (việc đó là của biểu đồ cây).\n- Làm theo nhóm còn giúp các thành viên thống nhất suy nghĩ (**hình thành sự đồng thuận**).\n\n#### Cách làm (các bước)\n1. Xác định chủ đề (ví dụ: \"Khách hàng lo ngại điều gì về ăng-ten mới\").\n2. Thu thập dữ liệu ngôn ngữ (động não tập thể, phỏng vấn, hồ sơ khiếu nại…).\n3. Mỗi thẻ ghi một nội dung bằng câu ngắn, cụ thể (không ghi \"chất lượng kém\" mà ghi \"ăng-ten bị đổ do chổi của máy rửa xe\").\n4. Trải tất cả thẻ ra đọc, gom từng 2 đến 3 thẻ có nội dung giống nhau (tính tương đồng cao). Thẻ không thuộc nhóm nào thì **không ép vào**.\n5. Viết một câu nói gọn nội dung của các thẻ đã gom, làm **thẻ tiêu đề nhóm** và đặt lên trên tập thẻ đó.\n6. Lặp lại bước 4 và 5 với các thẻ tiêu đề cho đến khi còn vài nhóm.\n7. Sắp xếp các nhóm, khoanh khung, thể hiện quan hệ giữa các nhóm bằng mũi tên hoặc ký hiệu, ta được **biểu đồ tương đồng** hoàn chỉnh.\n8. Nhìn biểu đồ và viết thành văn điều đã hiểu ra (vị trí, hình dạng của vấn đề).\n\n#### Hiểu lầm thường gặp\n- \"Biểu đồ tương đồng là biểu đồ tìm nguyên nhân\" → Sai. Nó gom những điều giống nhau để **làm rõ cấu trúc của vấn đề**. Quan hệ nhân quả giữa các nguyên nhân là việc của biểu đồ quan hệ.\n- \"Định trước các hạng mục phân loại (chất lượng, chi phí, giao hàng…) rồi chia thẻ vào\" → Sai. Không làm sẵn các ô, mà gom **từ nội dung thẻ, từ dưới lên** (không đưa định kiến vào).\n- \"Là phương pháp sắp xếp dữ liệu số\" → Sai. Đây là phương pháp cho dữ liệu ngôn ngữ. Trong 7 công cụ QC mới, chỉ phương pháp phân tích dữ liệu ma trận dùng dữ liệu số.\n\n#### Cách ra đề thi\nChọn tên phương pháp từ đoạn mô tả tình huống (\"chưa biết, chưa có kinh nghiệm\", \"tương lai\", \"hỗn độn\", \"tổng hợp dữ liệu ngôn ngữ theo tính tương đồng\"), điền ô trống về cách làm (dữ liệu ngôn ngữ → thẻ → thẻ tiêu đề nhóm → biểu đồ tương đồng), phân biệt với các công cụ QC mới khác."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "連関図法",
+          "vi": "Phương pháp biểu đồ quan hệ"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### ひとことで\n- **連関図法**は、原因が複雑にからみ合っている問題について、「なぜ？」をくり返して出した要因を、**原因 → 結果**の向きの矢線で論理的につなぎ、問題の構造を明らかにして**主要因**を絞り込む方法。\n\n#### なぜ\n- 現場の不具合は、1 つの原因が 2 つ以上の結果に効いていたり、要因どうしが影響し合っていたりする。特性要因図（魚の骨）は枝分かれの形（木の形）なので、「この要因はあちらの枝にも効いている」という**要因どうしのつながり**を描けない。\n- 連関図は網の目のように自由に矢線を引けるので、からみ合いをそのまま描ける。描いてみると、矢線が多く出ている要因（多くの結果に効いている要因）が見えてくる。\n- 例：「車載アンテナの受信感度不足」→ なぜ？「接触抵抗が大きい」「ケーブルの損失が大きい」→ なぜ？「芯線の圧着不足」「はんだ量のばらつき」…。すると「作業手順書があいまい」が圧着不足にもはんだ量のばらつきにも検査もれにも矢線を出していて、主要因の候補だとわかる。\n\n#### 定義\n- 連関図法：問題とする事象（結果）に対して、要因（原因）が複雑にからみ合っている場合に、その**因果関係**や要因相互の関係を**矢線**で論理的につないで図に表し、問題の構造を明らかにして、解決の糸口を見つける方法。\n- 一次要因：問題（結果）に直接つながる要因。二次要因：一次要因の原因。…と「なぜなぜ」で掘り下げる。\n- 主要因：問題に大きく影響していると考えられる要因。図から**候補**を選び、**データや事実で確かめて**決める。\n\n#### 使い方の型（条件・範囲）\n- 主な用途は**原因の探索**（原因探索型）。目的と手段の関係を展開する使い方もある（くわしい手段の展開は系統図法）。\n- 図の形として、問題を中央に置く**中央集中型**、問題を片側（右端など）に置く**一方向集中型**などがある。\n- 言語データを使う。1 枚のカード（要因）は「〜が〜する／しない」のように具体的に書く。\n\n#### 作り方（手順）\n1. 問題（結果）を具体的に決める（例：「受信感度が規格を下回る」）。\n2. 「なぜ？」を考えて一次要因を出し、問題へ矢線を引く。\n3. 一次要因について「なぜ？」をくり返し、二次・三次要因へ掘り下げる（**なぜなぜ**）。\n4. 全体を見て、要因どうしの関係（ある要因が別の結果にも効いている）に矢線を追加・修正する。\n5. 矢線が多く出ている要因、末端の要因などから**主要因の候補**を選び、**データ・現場の事実で検証**して主要因を決める。\n- 矢線の向きは**原因 → 結果**（要因から問題へ向かう）。\n\n#### 判断フロー（問題文の言葉 → 手法）\n- 「未知・未経験」「将来」「混沌」「言語データを**親和性**で統合」「問題の所在・形態を明らかに」→ **親和図法**。\n- 「原因が**複雑にからみ合う**」「**因果関係**を矢線で」「要因**相互**の関係」「主要因を絞り込む」→ **連関図法**。\n- 「1 つの特性に対する要因を**枝分かれ**で整理」「大骨・小骨」（要因どうしのからみは描かない）→ **特性要因図**（QC七つ道具）。\n- 「**目的 → 手段**を多段に展開」「方策を具体化」→ **系統図法**。\n- 「2 つの要素の**対応関係**を行と列の交点で」→ **マトリックス図法**。\n\n#### よくある誤解\n- 「矢線は結果から原因へ向けて引く」→ 逆。**原因 → 結果**。\n- 「矢線が一番多く出ている要因が、そのまま主要因」→ それは**候補**。データや現場で事実を確かめてから決める。\n- 「連関図と特性要因図は同じ」→ 特性要因図は木の形で要因どうしのからみを描けない。連関図は網の目で、からみ合いを描ける。\n- 「連関図は親和性でまとめる」→ それは親和図。連関図は**因果（論理）**でつなぐ。\n\n#### 試験での出方\n場面 → 手法名の選択（親和図との取り違えがねらわれる）、作り方の空欄補充（なぜなぜ、一次要因、矢線の向き、主要因、先入観の打破・見落としの防止）、図の読み取り（矢線の多い要因）。",
+            "vi": "#### Nói ngắn gọn\n- **Phương pháp biểu đồ quan hệ** dùng cho vấn đề có nguyên nhân đan xen phức tạp: lặp lại câu hỏi \"vì sao?\" để rút ra các yếu tố, nối chúng một cách logic bằng mũi tên theo hướng **nguyên nhân → kết quả**, làm rõ cấu trúc vấn đề và thu hẹp **yếu tố chính**.\n\n#### Vì sao\n- Lỗi ở hiện trường thường có một nguyên nhân tác động đến từ 2 kết quả trở lên, hoặc các yếu tố ảnh hưởng lẫn nhau. Biểu đồ nhân quả (xương cá) có dạng phân nhánh (dạng cây) nên không vẽ được **mối liên hệ giữa các yếu tố** kiểu \"yếu tố này cũng tác động sang nhánh kia\".\n- Biểu đồ quan hệ cho phép vẽ mũi tên tự do như mạng lưới, nên thể hiện được đúng sự đan xen. Vẽ ra sẽ thấy yếu tố có nhiều mũi tên đi ra (tác động đến nhiều kết quả).\n- Ví dụ: \"ăng-ten xe hơi thiếu độ nhạy thu\" → vì sao? \"điện trở tiếp xúc lớn\", \"tổn hao cáp lớn\" → vì sao? \"ép đầu dây lõi chưa đủ\", \"lượng thiếc hàn phân tán\"… Khi đó \"tài liệu hướng dẫn thao tác mơ hồ\" có mũi tên đi đến cả ép chưa đủ, lượng thiếc phân tán và sót kiểm tra, nên là ứng viên yếu tố chính.\n\n#### Định nghĩa\n- Phương pháp biểu đồ quan hệ: khi các yếu tố (nguyên nhân) đan xen phức tạp đối với sự việc đang xét (kết quả), nối một cách logic **quan hệ nhân quả** và quan hệ giữa các yếu tố bằng **mũi tên** thành biểu đồ, làm rõ cấu trúc vấn đề và tìm ra đầu mối giải quyết.\n- Yếu tố bậc 1: yếu tố nối trực tiếp đến vấn đề (kết quả). Yếu tố bậc 2: nguyên nhân của yếu tố bậc 1. Cứ thế đào sâu bằng cách hỏi \"vì sao, vì sao\".\n- Yếu tố chính: yếu tố được cho là ảnh hưởng lớn đến vấn đề. Chọn **ứng viên** từ biểu đồ rồi **xác nhận bằng dữ liệu và sự thật** mới quyết định.\n\n#### Các kiểu sử dụng (điều kiện, phạm vi)\n- Công dụng chính là **tìm nguyên nhân** (kiểu truy tìm nguyên nhân). Cũng có cách dùng triển khai quan hệ mục đích và biện pháp (triển khai biện pháp chi tiết thì dùng biểu đồ cây).\n- Về hình dạng, có **kiểu tập trung ở giữa** (đặt vấn đề ở trung tâm), **kiểu tập trung một hướng** (đặt vấn đề ở một bên, ví dụ mép phải)…\n- Dùng dữ liệu ngôn ngữ. Mỗi thẻ (yếu tố) viết cụ thể dạng \"cái gì làm gì / không làm gì\".\n\n#### Cách làm (các bước)\n1. Xác định cụ thể vấn đề (kết quả) (ví dụ: \"độ nhạy thu thấp hơn quy cách\").\n2. Nghĩ \"vì sao?\" để đưa ra yếu tố bậc 1, vẽ mũi tên đến vấn đề.\n3. Lặp lại \"vì sao?\" với yếu tố bậc 1, đào sâu đến yếu tố bậc 2, bậc 3 (**hỏi vì sao liên tiếp**).\n4. Nhìn tổng thể, bổ sung, sửa mũi tên cho quan hệ giữa các yếu tố (một yếu tố cũng tác động đến kết quả khác).\n5. Chọn **ứng viên yếu tố chính** từ các yếu tố có nhiều mũi tên đi ra, các yếu tố ở đầu nhánh…, rồi **kiểm chứng bằng dữ liệu và sự thật hiện trường** để quyết định yếu tố chính.\n- Hướng mũi tên là **nguyên nhân → kết quả** (từ yếu tố hướng về vấn đề).\n\n#### Sơ đồ quyết định (từ khóa trong đề → phương pháp)\n- \"Chưa biết, chưa có kinh nghiệm\", \"tương lai\", \"hỗn độn\", \"tổng hợp dữ liệu ngôn ngữ theo **tính tương đồng**\", \"làm rõ vị trí, hình dạng vấn đề\" → **biểu đồ tương đồng**.\n- \"Nguyên nhân **đan xen phức tạp**\", \"nối **quan hệ nhân quả** bằng mũi tên\", \"quan hệ **lẫn nhau** giữa các yếu tố\", \"thu hẹp yếu tố chính\" → **biểu đồ quan hệ**.\n- \"Sắp xếp yếu tố của một đặc tính theo dạng **phân nhánh**\", \"xương lớn, xương nhỏ\" (không vẽ sự đan xen giữa các yếu tố) → **biểu đồ nhân quả** (7 công cụ QC).\n- \"Triển khai nhiều tầng từ **mục đích → biện pháp**\", \"cụ thể hóa biện pháp\" → **biểu đồ cây**.\n- \"**Quan hệ tương ứng** giữa 2 nhóm yếu tố tại giao điểm hàng và cột\" → **biểu đồ ma trận**.\n\n#### Hiểu lầm thường gặp\n- \"Vẽ mũi tên từ kết quả về nguyên nhân\" → Ngược lại. Là **nguyên nhân → kết quả**.\n- \"Yếu tố có nhiều mũi tên đi ra nhất chính là yếu tố chính\" → Đó chỉ là **ứng viên**. Phải xác nhận sự thật bằng dữ liệu, tại hiện trường rồi mới quyết định.\n- \"Biểu đồ quan hệ giống biểu đồ nhân quả\" → Biểu đồ nhân quả dạng cây, không vẽ được sự đan xen giữa các yếu tố. Biểu đồ quan hệ dạng mạng lưới, vẽ được.\n- \"Biểu đồ quan hệ gom theo tính tương đồng\" → Đó là biểu đồ tương đồng. Biểu đồ quan hệ nối theo **nhân quả (logic)**.\n\n#### Cách ra đề thi\nChọn tên phương pháp theo tình huống (hay gài nhầm với biểu đồ tương đồng), điền ô trống về cách làm (hỏi vì sao liên tiếp, yếu tố bậc 1, hướng mũi tên, yếu tố chính, phá định kiến, tránh bỏ sót), đọc biểu đồ (yếu tố có nhiều mũi tên)."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "復習：品質管理の考え方、親和図法と連関図法、最遅結合点日程",
+          "vi": "Ôn tập: cách nghĩ trong quản lý chất lượng, biểu đồ tương đồng và biểu đồ quan hệ, thời điểm muộn nhất tại nút"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### 考え方の向きで整理する\n- **後工程はお客様**：目は**下流**（次の工程の要求を知り、不適合品を流さない）。\n- **源流管理**：目は**上流**（企画・設計にさかのぼって手を打つ）。\n- **プロセス重視**：目は**仕事のやり方**（結果を生む条件・標準）。\n- **見える化**：状態や問題を目で見てわかるようにし、気づき・考え・行動につなげる。**潜在トラブルの顕在化**：かくれている問題を表に出す。どちらも、要因を見つけるための入口になる。\n\n#### 親和図法と連関図法\n- **親和図法**：言語データを**親和性（近さ）**でまとめ、問題の所在・形態を明らかにする。原因は追わない。合言葉は「未知・未経験」「混沌」。\n- **連関図法**：からみ合った要因の**因果関係**を矢線（**原因 → 結果**）で結び、主要因を絞り込む。\n- **特性要因図**：1つの特性に対する要因を、大骨・中骨・小骨と系統的に出す。要因どうしのからみは描きにくい。\n- 連関図で矢線が多く**出ている**要因は、多くの結果に効いている → 主要因の候補。矢線が多く**入っている**ものは、多くの要因の結果。どちらも、データで確かめてから主要因と決める（要因は候補で、確かめたものが原因）。\n\n#### 最遅結合点日程（まちがえやすい点）\n- **最早**は左 → 右に**足して**、矢線が2本以上**入る**結合点は**大きい方**。\n- **最遅**は右 → 左に**引いて**、矢線が2本以上**出る**結合点は**小さい方**（どの後続作業も遅らせないため）。\n- 最終の結合点では、最遅 ＝ 最早 ＝ 全体の所要日数。ここから引き始める。\n- 例：全体 20日、結合点4 から最終へ 6日の作業が1本だけ出ている → 結合点4 の最遅は 20 − 6 ＝ 14日。最早が 12日でも、最遅は 14日（答えに最早を選ばない）。",
+            "vi": "#### Sắp xếp theo hướng suy nghĩ\n- **Công đoạn sau là khách hàng**: mắt nhìn về **hạ nguồn** (biết yêu cầu của công đoạn tiếp theo, không để sản phẩm không phù hợp trôi đi).\n- **Quản lý từ đầu nguồn**: mắt nhìn về **thượng nguồn** (ngược lên hoạch định, thiết kế để ra tay).\n- **Coi trọng quá trình**: mắt nhìn vào **cách làm việc** (điều kiện, tiêu chuẩn tạo ra kết quả).\n- **Trực quan hóa**: làm cho trạng thái và vấn đề nhìn là hiểu, dẫn đến nhận ra, suy nghĩ, hành động. **Làm lộ trục trặc tiềm ẩn**: đưa vấn đề đang ẩn ra ngoài. Cả hai đều là lối vào để tìm ra yếu tố.\n\n#### Biểu đồ tương đồng và biểu đồ quan hệ\n- **Biểu đồ tương đồng**: gom dữ liệu ngôn ngữ theo **tính tương đồng (độ gần)**, làm rõ vị trí, hình dạng của vấn đề. Không truy nguyên nhân. Từ khóa là \"chưa biết, chưa có kinh nghiệm\", \"hỗn độn\".\n- **Biểu đồ quan hệ**: nối **quan hệ nhân quả** của các yếu tố đan xen bằng mũi tên (**nguyên nhân → kết quả**), thu hẹp yếu tố chính.\n- **Biểu đồ nhân quả**: đưa ra có hệ thống các yếu tố của một đặc tính theo xương lớn, xương vừa, xương nhỏ. Khó vẽ sự đan xen giữa các yếu tố.\n- Trong biểu đồ quan hệ, yếu tố có nhiều mũi tên **đi ra** là đang tác động đến nhiều kết quả → ứng viên yếu tố chính. Yếu tố có nhiều mũi tên **đi vào** là kết quả của nhiều yếu tố. Cả hai trường hợp đều phải xác nhận bằng dữ liệu rồi mới kết luận là yếu tố chính (yếu tố chỉ là ứng viên, điều đã xác nhận mới là nguyên nhân).\n\n#### Thời điểm muộn nhất tại nút (điểm dễ nhầm)\n- **Sớm nhất**: **cộng** từ trái → phải, tại nút có từ 2 mũi tên **đi vào** trở lên thì lấy **số lớn hơn**.\n- **Muộn nhất**: **trừ** từ phải → trái, tại nút có từ 2 mũi tên **đi ra** trở lên thì lấy **số nhỏ hơn** (để không làm trễ công việc nào phía sau).\n- Tại nút cuối cùng, muộn nhất = sớm nhất = tổng số ngày cần thiết. Bắt đầu trừ từ đây.\n- Ví dụ: tổng 20 ngày, từ nút 4 chỉ có một công việc 6 ngày đi đến nút cuối → muộn nhất của nút 4 là 20 − 6 = 14 ngày. Dù sớm nhất là 12 ngày, muộn nhất vẫn là 14 ngày (đừng chọn số sớm nhất làm đáp án)."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "系統図法",
+          "vi": "Phương pháp biểu đồ cây (biểu đồ hệ thống)"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### ひとことで\n- **系統図法**は、「**目的 → 手段**」を枝分かれの形で何段も展開し、「やりたいこと」を「すぐに実行できること」まで具体的にする方法。\n\n#### なぜ\n- 「クレームを減らす」「ミスをなくす」という目的だけでは、だれも動けない。「そのためには何をする？」をくり返すと、最後に「だれが・何をするか」が決められる大きさの手段になる。\n- 1 つの思いつきに飛びつかず、枝を並べて見るので、**手段のもれ**に気づきやすく、複数の案を比べて選べる。\n- 例：目的「コネクタの挿入不良を減らす」→ 一次手段「正しい向きでしか入らないようにする」「挿入の完了がわかるようにする」→ 二次手段「治具に向き決めのガイドを付ける」「カチッという音と押込み深さを確認する」…\n\n#### 定義（JIS Q 9024 の言い方に近い形）\n- 系統図法：目的・目標を達成するために必要な**手段・方策を系統的に展開**した図（系統図）を作ることによって、問題の全体を見わたし、重点をはっきりさせ、**最適な手段・方策を追求**していく方法。\n- 参考：JIS Q 9024 の「系統図」はこれより広く、「目的と手段」のほか「項目と構成要素」「結果と要因」などの関係を系統的に展開する図としている。手法名を選ぶ問題での目印は「目的 → 手段・方策」。\n- 言語データを使う手法。\n\n#### 2つの型（条件・範囲）\n- **方策展開型**：目的 → 手段 → さらに下の手段、と展開する。「何をすればよいか」を決めるとき。\n- **構成要素展開型**：対象の中身（機能・部品・要求品質など）を、大きなものから細かいものへ分ける。「何からできているか」を整理するとき。例：アンテナ → 受信部・増幅部・ケーブル部 → 各部品。\n- 問題文が「達成する」「方策」なら方策展開型、「構成」「機能・部品に分解」なら構成要素展開型。\n\n#### 作り方（手順：方策展開型）\n1. **基本目的**（目標）を「〜を〜する」の形で決め、**制約条件**（費用・期限など）を書いておく。\n2. 目的を達成するための**一次手段**を出す。\n3. 一次手段を**目的とみなして**「そのためには何をするか」を考え、二次手段を出す。これをくり返し、**実行できる具体的な手段**まで展開する。\n4. 逆に**手段から目的へさかのぼり**、「この手段を行えば、上の目的が本当に達成できるか」を確かめ、もれを足す。\n5. 最後の段の手段を、**効果・実現性・コスト**などで評価する（マトリックス図と組み合わせる）。\n6. 採用する手段に担当・期限を付け、実施計画にする。\n\n#### よくある誤解\n- 「系統図と連関図は同じ」→ 系統図は**目的 → 手段**（これから何をするか）。連関図は**原因 → 結果**（なぜ起きたか）。\n- 「上の段の手段は手段のまま」→ ちがう。上の段の手段は、下の段から見ると**目的**になる。\n- 「展開した手段は全部実行する」→ ちがう。**評価して**選ぶ。\n\n#### 試験での出方\n場面 → 手法名、2つの型の区別、作り方の空欄補充（制約条件・目的とみなす・さかのぼる・評価）。",
+            "vi": "#### Nói ngắn gọn\n- **Phương pháp biểu đồ cây** triển khai \"**mục đích → biện pháp**\" thành nhiều tầng phân nhánh, cụ thể hóa \"điều muốn làm\" đến mức \"việc có thể thực hiện ngay\".\n\n#### Vì sao\n- Chỉ có mục đích như \"giảm khiếu nại\", \"xóa bỏ sai sót\" thì không ai hành động được. Lặp lại câu hỏi \"để làm được thế thì phải làm gì?\", cuối cùng sẽ được biện pháp đủ nhỏ để quyết định \"ai làm gì\".\n- Không vội lao vào một ý nghĩ chợt đến mà bày các nhánh ra xem, nên dễ nhận ra **biện pháp bị sót** và có thể so sánh, lựa chọn giữa nhiều phương án.\n- Ví dụ: mục đích \"giảm lỗi cắm đầu nối\" → biện pháp bậc 1 \"chỉ cắm được khi đúng chiều\", \"biết được đã cắm xong\" → biện pháp bậc 2 \"gắn dẫn hướng định chiều vào đồ gá\", \"xác nhận tiếng cạch và độ sâu cắm\"…\n\n#### Định nghĩa (gần với cách diễn đạt của JIS Q 9024)\n- Phương pháp biểu đồ cây: tạo biểu đồ **triển khai có hệ thống các phương tiện, biện pháp** cần thiết để đạt mục đích, mục tiêu, qua đó nhìn được toàn bộ vấn đề, làm rõ trọng điểm và **theo đuổi biện pháp tối ưu**.\n- Tham khảo: \"biểu đồ cây\" của JIS Q 9024 rộng hơn, là biểu đồ triển khai có hệ thống các quan hệ như \"mục đích và biện pháp\", \"hạng mục và thành phần cấu tạo\", \"kết quả và yếu tố\". Trong câu hỏi chọn tên phương pháp, dấu hiệu là \"mục đích → biện pháp\".\n- Là phương pháp dùng dữ liệu ngôn ngữ.\n\n#### Hai kiểu (điều kiện, phạm vi)\n- **Kiểu triển khai biện pháp**: triển khai mục đích → biện pháp → biện pháp thấp hơn. Dùng khi quyết định \"nên làm gì\".\n- **Kiểu triển khai thành phần cấu tạo**: chia nội dung của đối tượng (chức năng, linh kiện, chất lượng yêu cầu…) từ lớn đến nhỏ. Dùng khi sắp xếp \"được tạo thành từ gì\". Ví dụ: ăng-ten → khối thu, khối khuếch đại, khối cáp → từng linh kiện.\n- Đề viết \"đạt được\", \"biện pháp\" thì là kiểu triển khai biện pháp; \"cấu tạo\", \"phân rã thành chức năng, linh kiện\" thì là kiểu triển khai thành phần cấu tạo.\n\n#### Cách làm (các bước: kiểu triển khai biện pháp)\n1. Xác định **mục đích cơ bản** (mục tiêu) dưới dạng \"làm gì đó\", ghi kèm **điều kiện ràng buộc** (chi phí, thời hạn…).\n2. Đưa ra **biện pháp bậc 1** để đạt mục đích.\n3. **Coi biện pháp bậc 1 là mục đích**, nghĩ \"để đạt được thì làm gì\" để ra biện pháp bậc 2. Lặp lại, triển khai đến **biện pháp cụ thể có thể thực hiện**.\n4. **Đi ngược từ biện pháp về mục đích**, kiểm tra \"làm biện pháp này thì mục đích phía trên có thật sự đạt không\", bổ sung chỗ sót.\n5. Đánh giá biện pháp ở tầng cuối theo **hiệu quả, tính khả thi, chi phí**… (kết hợp với biểu đồ ma trận).\n6. Gán người phụ trách, thời hạn cho biện pháp được chọn và lập kế hoạch thực hiện.\n\n#### Hiểu lầm thường gặp\n- \"Biểu đồ cây giống biểu đồ quan hệ\" → Biểu đồ cây là **mục đích → biện pháp** (từ nay làm gì). Biểu đồ quan hệ là **nguyên nhân → kết quả** (vì sao xảy ra).\n- \"Biện pháp tầng trên vẫn chỉ là biện pháp\" → Sai. Nhìn từ tầng dưới, biện pháp tầng trên là **mục đích**.\n- \"Phải thực hiện tất cả biện pháp đã triển khai\" → Sai. **Đánh giá** rồi chọn.\n\n#### Cách ra đề thi\nChọn tên phương pháp theo tình huống, phân biệt 2 kiểu, điền ô trống về cách làm (điều kiện ràng buộc, coi là mục đích, đi ngược lại, đánh giá)."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "マトリックス図法",
+          "vi": "Phương pháp biểu đồ ma trận"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### ひとことで\n- **マトリックス図法**は、2 つ以上の要素のグループを**行と列**に並べ、**交点**に関連の有無や強さを記号で書いて、「どことどこが関係しているか」を一目で見えるようにする方法。\n\n#### なぜ\n- 「どの不適合が、どの工程と関係が深いか」を文章で書くと、組合せが多すぎて読めない。表にすれば、◎ が集まる行や列がすぐ見つかり、そこから手をつけられる。\n- ◎ も ○ もない空白の行を見つければ、「対応する手段がない」という**もれ**にも気づける。\n- 例：行に「断線・接触不良・外観キズ」、列に「圧着・はんだ付け・組付け」を置き、交点に ◎（強い関連）○（関連あり）△（関連がありそう）を書く。\n\n#### 定義（JIS Q 9024 の言い方に近い形）\n- マトリックス図法：問題としている事象の中から**対になる要素**を見つけ、行と列に配置し、その**交点**に各要素の関連の有無や程度を表示することによって、問題の所在や形を探り、解決の**着想**を得る方法。\n- ◎○△ の**記号**で表す言語データの手法。交点の数値データを計算で解析するのは**マトリックス・データ解析法**。\n\n#### 型の種類（何組の要素を、どう組み合わせるか）\n- **L 型**：2 組（A×B）。いちばん基本の二元表。\n- **T 型**：3 組。A を共通にして A×B と A×C の 2 つの表をつなぐ。B と C の関係は直接は見えない。\n- **Y 型**：3 組。A×B・B×C・C×A の 3 つの表をつなぐ。3 組のどの 2 つの関係も見える。\n- **X 型**：4 組。A×B・B×C・C×D・D×A の 4 つの表をつなぐ。\n- **C 型**：3 組を立方体（立体）に並べ、A・B・C の 3 つが交わる点で考える。\n- 覚え方：文字の形に表を並べる。L は 1 面、T は 2 面、Y は 3 面、X は 4 面。\n\n#### 使う場面\n- 不適合の現象と原因、原因と工程の対応。要求品質と品質特性の対応（**品質表**）。系統図で出した手段の**評価**。担当の分担表。\n\n#### 系統図 × マトリックス図（手段の評価）\n- 系統図の最後の段の手段を行に、効果・実現性・コストを列に置き、◎○△ を点数にして合計する。重みがあるときは**重みを掛けてから**足す。\n- 例：◎ ＝ 3 点、○ ＝ 2 点、△ ＝ 1 点、重みは効果 2・実現性 1・コスト 1。効果 ◎、実現性 ○、コスト △ の手段は\n> 3 × 2 + 2 × 1 + 1 × 1 = 9\n- 一般的な電卓は左から順に計算するので、式のとおりに続けて押すと誤り。メモリー機能（M+）を使う（キーの名前は機種によって異なる）：\n> MRC MRC → 3 × 2 M+ 2 M+ 1 M+ MRC → 9\n\n#### 判断フロー（問題文の言葉 → 手法）\n- 「言葉を親和性でまとめる」「未知・未経験」→ **親和図法**。\n- 「原因が複雑にからみ合う」「因果関係」→ **連関図法**。\n- 「目的を達成する手段・方策を**展開**」「実行できる手段まで具体化」→ **系統図法**。\n- 「2 つ以上の要素の**対応・関連**」「行と列」「交点」→ **マトリックス図法**。要素が 2 組 → L 型、3 組 → T 型・Y 型・C 型、4 組 → X 型。\n- 「**数値**の表を計算して見通しよくする」→ **マトリックス・データ解析法**。\n\n#### よくある誤解\n- 「マトリックス図法は数値データの手法」→ ちがう。記号で関連を表す。数値データはマトリックス・データ**解析**法。\n- 「3 組なら必ず T 型」→ ちがう。1 組を共通にして 2 面なら T 型、3 組のどの 2 つの関係も見たいなら Y 型。\n- 「X 型は 3 組」→ ちがう。**4 組**。\n\n#### 試験での出方\n場面 → 手法名、型と要素の組の数、表の読み取り（◎ の集まる行・列）、系統図と組み合わせた評価点。",
+            "vi": "#### Nói ngắn gọn\n- **Phương pháp biểu đồ ma trận** xếp từ 2 nhóm yếu tố trở lên theo **hàng và cột**, ghi ký hiệu cho biết có liên quan hay không và mạnh yếu thế nào tại **giao điểm**, để nhìn một lần là thấy \"cái nào liên quan với cái nào\".\n\n#### Vì sao\n- Nếu viết thành văn \"lỗi nào liên quan mạnh với công đoạn nào\" thì quá nhiều tổ hợp, không đọc nổi. Lập thành bảng sẽ thấy ngay hàng hoặc cột tập trung nhiều ◎ và bắt tay từ đó.\n- Nếu thấy một hàng trống, không có ◎ cũng không có ○, ta còn phát hiện được chỗ **bỏ sót** kiểu \"không có biện pháp tương ứng\".\n- Ví dụ: hàng là \"đứt dây, tiếp xúc kém, xước ngoại quan\", cột là \"ép đầu cốt, hàn, lắp ráp\", tại giao điểm ghi ◎ (liên quan mạnh), ○ (có liên quan), △ (có thể liên quan).\n\n#### Định nghĩa (gần với cách diễn đạt của JIS Q 9024)\n- Phương pháp biểu đồ ma trận: tìm ra các **yếu tố đi thành cặp** trong sự việc đang xét, xếp vào hàng và cột, thể hiện tại **giao điểm** việc có liên quan hay không và mức độ, qua đó thăm dò vị trí, hình dạng vấn đề và có được **ý tưởng** giải quyết.\n- Là phương pháp dùng dữ liệu ngôn ngữ, thể hiện bằng **ký hiệu** ◎○△. Phân tích bằng tính toán dữ liệu số tại giao điểm là **phương pháp phân tích dữ liệu ma trận**.\n\n#### Các dạng (kết hợp mấy nhóm yếu tố, kết hợp thế nào)\n- **Dạng L**: 2 nhóm (A×B). Bảng hai chiều cơ bản nhất.\n- **Dạng T**: 3 nhóm. Lấy A làm chung, nối 2 bảng A×B và A×C. Quan hệ giữa B và C không nhìn thấy trực tiếp.\n- **Dạng Y**: 3 nhóm. Nối 3 bảng A×B, B×C, C×A. Nhìn được quan hệ của bất kỳ 2 nhóm nào trong 3 nhóm.\n- **Dạng X**: 4 nhóm. Nối 4 bảng A×B, B×C, C×D, D×A.\n- **Dạng C**: xếp 3 nhóm thành khối lập phương (không gian), xét tại điểm mà A, B, C giao nhau.\n- Cách nhớ: xếp bảng theo hình chữ cái. L là 1 mặt, T là 2 mặt, Y là 3 mặt, X là 4 mặt.\n\n#### Trường hợp sử dụng\n- Tương ứng giữa hiện tượng lỗi và nguyên nhân, nguyên nhân và công đoạn. Tương ứng giữa chất lượng yêu cầu và đặc tính chất lượng (**bảng chất lượng**). **Đánh giá** biện pháp đưa ra từ biểu đồ cây. Bảng phân công.\n\n#### Biểu đồ cây × biểu đồ ma trận (đánh giá biện pháp)\n- Đặt các biện pháp tầng cuối của biểu đồ cây vào hàng, hiệu quả, tính khả thi, chi phí vào cột, đổi ◎○△ thành điểm rồi cộng. Nếu có trọng số thì **nhân trọng số trước** rồi cộng.\n- Ví dụ: ◎ = 3 điểm, ○ = 2 điểm, △ = 1 điểm, trọng số hiệu quả 2, khả thi 1, chi phí 1. Biện pháp có hiệu quả ◎, khả thi ○, chi phí △ được\n> 3 × 2 + 2 × 1 + 1 × 1 = 9\n- Máy tính bỏ túi thông thường tính lần lượt từ trái sang, nên bấm liền theo biểu thức sẽ sai. Hãy dùng chức năng nhớ (M+) (tên phím khác nhau tùy máy):\n> MRC MRC → 3 × 2 M+ 2 M+ 1 M+ MRC → 9\n\n#### Sơ đồ quyết định (từ khóa trong đề → phương pháp)\n- \"Gom lời nói theo tính tương đồng\", \"chưa biết, chưa có kinh nghiệm\" → **biểu đồ tương đồng**.\n- \"Nguyên nhân đan xen phức tạp\", \"quan hệ nhân quả\" → **biểu đồ quan hệ**.\n- \"**Triển khai** phương tiện, biện pháp để đạt mục đích\", \"cụ thể hóa đến biện pháp thực hiện được\" → **biểu đồ cây**.\n- \"**Tương ứng, liên quan** giữa từ 2 nhóm yếu tố\", \"hàng và cột\", \"giao điểm\" → **biểu đồ ma trận**. 2 nhóm → dạng L; 3 nhóm → dạng T, Y, C; 4 nhóm → dạng X.\n- \"Tính toán bảng **số liệu** để dễ nhìn tổng thể\" → **phương pháp phân tích dữ liệu ma trận**.\n\n#### Hiểu lầm thường gặp\n- \"Biểu đồ ma trận là phương pháp dùng dữ liệu số\" → Sai. Nó thể hiện liên quan bằng ký hiệu. Dữ liệu số là của phương pháp **phân tích** dữ liệu ma trận.\n- \"Có 3 nhóm thì chắc chắn là dạng T\" → Sai. Lấy 1 nhóm làm chung, 2 mặt thì là dạng T; muốn nhìn quan hệ của mọi cặp trong 3 nhóm thì là dạng Y.\n- \"Dạng X có 3 nhóm\" → Sai. **4 nhóm**.\n\n#### Cách ra đề thi\nChọn tên phương pháp theo tình huống, dạng và số nhóm yếu tố, đọc bảng (hàng, cột tập trung ◎), điểm đánh giá khi kết hợp với biểu đồ cây."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "復習：品質管理の考え方、系統図法、マトリックス図の型",
+          "vi": "Ôn tập: cách nghĩ trong quản lý chất lượng, biểu đồ cây, các dạng biểu đồ ma trận"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### 考え方の見分け\n- **特性と要因**：要因は候補、確かめたものが原因。相関があっても原因とは限らない。\n- **源流管理**：工程の流れの**上流**（企画・設計）にさかのぼって手を打つ。\n- **目的志向**：「**何のためか**」にさかのぼって手段を選ぶ。さかのぼる向きが「上流」ではなく「上位の目的」。\n- **マーケットイン**：出発点は**顧客の要求**。プロダクトアウトは作り手の都合・技術が出発点。\n- **品質第一**：QCD の中で Q を最優先。納期のために検査を省くのは品質第一に反する。\n\n#### 系統図法とマトリックス図法\n- **系統図法（方策展開型）**：目的 → 手段 → さらに細かい手段と展開する。目的志向を図にしたもの。**構成要素展開型**は、対象をその構成要素に分けていく型。\n- 系統図の最終手段（いちばん右）は、**マトリックス図**（L 型）で効果・実現性・費用を評価して選ぶことが多い。\n- **L 型**：2組（二元表1つ）。**T 型**：3組。1つの要素を共通軸にして、2つの L 型をつなぐ（2面）。共通軸でない2組どうしの対応は表さない。**Y 型**：3組で、**3つの組合せすべて**の対応を表す（3面）。**X 型**：4組を輪のようにつなぐ（4面）。\n- 見分け方：「どの2組の対応も見たい」→ Y 型、「共通の1組をはさんで2つの対応を見たい」→ T 型。",
+            "vi": "#### Phân biệt các cách nghĩ\n- **Đặc tính và yếu tố**: yếu tố là ứng viên, điều đã được xác nhận mới là nguyên nhân. Có tương quan cũng chưa chắc là nguyên nhân.\n- **Quản lý từ đầu nguồn**: ngược lên **thượng nguồn** của dòng công đoạn (hoạch định, thiết kế) để ra tay.\n- **Định hướng mục đích**: ngược lên câu hỏi \"**để làm gì**\" rồi mới chọn biện pháp. Hướng đi ngược không phải \"thượng nguồn\" mà là \"mục đích cấp trên\".\n- **Định hướng thị trường**: điểm xuất phát là **yêu cầu của khách hàng**. Định hướng sản phẩm thì xuất phát từ sự tiện lợi, kỹ thuật của bên làm ra.\n- **Chất lượng là trên hết**: trong QCD ưu tiên chất lượng cao nhất. Bỏ kiểm tra để kịp giao hàng là trái với chất lượng là trên hết.\n\n#### Biểu đồ cây và biểu đồ ma trận\n- **Biểu đồ cây (kiểu triển khai biện pháp)**: triển khai mục đích → biện pháp → biện pháp chi tiết hơn. Đây là định hướng mục đích được vẽ thành hình. **Kiểu triển khai thành phần cấu tạo** là kiểu chia đối tượng thành các thành phần của nó.\n- Biện pháp cuối cùng của biểu đồ cây (ngoài cùng bên phải) thường được đánh giá hiệu quả, tính khả thi, chi phí bằng **biểu đồ ma trận** (dạng L) để chọn.\n- **Dạng L**: 2 nhóm (một bảng hai chiều). **Dạng T**: 3 nhóm, lấy 1 nhóm làm trục chung để nối 2 bảng dạng L (2 mặt). Không thể hiện tương ứng giữa 2 nhóm không phải trục chung. **Dạng Y**: 3 nhóm, thể hiện tương ứng của **cả 3 cặp** (3 mặt). **Dạng X**: nối 4 nhóm thành vòng (4 mặt).\n- Cách phân biệt: \"muốn xem tương ứng của mọi cặp 2 nhóm\" → dạng Y, \"muốn xem 2 tương ứng qua 1 nhóm chung\" → dạng T."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "アローダイアグラム法：日程計算・余裕・クリティカルパス",
+          "vi": "Phương pháp sơ đồ mũi tên: tính tiến độ, thời gian dư, đường găng"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### ひとことで\n- **アローダイアグラム法**は、仕事の**順番**を矢線でつないだ図を作り、「全体で何日かかるか」「どの作業が遅れると全体が遅れるか」を見つけて、日程を管理する方法。\n\n#### なぜ\n- 新しいアンテナの立上げでは、部品手配・治具製作・試作が並行して進む。作業日数を全部足しても全体の日数にはならない。**同時に進められる作業があるから**。\n- 合流する所では、**いちばん遅い作業を待つ**。だから全体の日数は「いちばん長い経路」で決まる。\n- 余裕のある作業を急がせても、全体は1日も早くならない。どこに力を入れるかを決めるために使う。\n\n#### 定義\n- アローダイアグラム法：計画を進めるうえで必要な**作業の順序**を**矢線と結合点**で表したネットワーク図（アローダイアグラム）を作り、**最適な日程計画**を立て、**効率よく進度を管理**する方法。日程計画の手法 PERT で使う図と同じ考え方。\n\n#### 図の部品とルール\n- **作業**：実線の矢線。上に作業名、下に所要日数を書く。**矢線の長さは日数と関係ない**。\n- **結合点**：○に番号。作業の区切り。番号は**左から右へ大きく**する。\n- **ダミー作業**：破線の矢線。所要日数 **0**。**順序関係だけ**を表す。\n- **先行作業**が全部終わらないと、**後続作業**は始められない。\n- 同じ2つの結合点の間に引ける作業は**1本だけ**（2本になるならダミーを使う）。\n- **ループ**（ぐるっと戻る経路）は作らない。\n\n#### 日程計算の公式\n> 最早結合点日程：TE_j ＝ TE_i ＋ D_ij\n> 最遅結合点日程：TL_i ＝ TL_j − D_ij\n> 結合点の余裕：TL_i − TE_i\n> 作業の全余裕：TL_j − TE_i − D_ij\n記号：i：作業の始まりの結合点、j：作業の終わりの結合点、D_ij：作業 i → j の所要日数、TE：最早結合点日程（その結合点から出る作業を最も早く始められる日）、TL：最遅結合点日程（全体を遅らせないために、その結合点に入る作業を終えなければならない日）\n- **TE は左から右へ足す**。矢線が2本以上**入ってくる**所は**いちばん大きい値**をとる（全部そろうのを待つから）。\n- **TL は右から左へ引く**。矢線が2本以上**出ていく**所は**いちばん小さい値**をとる（いちばん急ぐ相手に合わせるから）。最後の結合点は TL ＝ TE。\n- **クリティカルパス**：全余裕が **0 の作業をつないだ経路**。＝ 所要日数が**最も長い**経路。この上の作業が1日遅れると、全体も1日遅れる。2本以上あることもある。\n\n#### 例題：新アンテナの立上げ（紙に図をかいて解く）\n- A 図面確定（1→2）4日\n- B 部品手配（2→3）8日\n- C 治具製作（2→4）5日\n- D 部品の検査成績書の確認（3→5）2日\n- ダミー（3→4）0日：試作には**部品と治具の両方**が必要、という順序を表す\n- E 試作（4→5）4日\n- F 評価（5→6）3日\n\n手順1：TE を左から右へ。\n> TE₁ ＝ 0、TE₂ ＝ 0 ＋ 4 ＝ 4、TE₃ ＝ 4 ＋ 8 ＝ 12\n- 結合点4：C から 4 ＋ 5 ＝ 9、ダミーから 12 ＋ 0 ＝ 12 → 大きい方で **12**\n- 結合点5：D から 12 ＋ 2 ＝ 14、E から 12 ＋ 4 ＝ 16 → 大きい方で **16**\n- 結合点6：16 ＋ 3 ＝ **19** → 全体は **19日**\n\n手順2：TL を右から左へ。\n> TL₆ ＝ 19、TL₅ ＝ 19 − 3 ＝ 16、TL₄ ＝ 16 − 4 ＝ 12\n- 結合点3：D から 16 − 2 ＝ 14、ダミーから 12 − 0 ＝ 12 → 小さい方で **12**\n- 結合点2：B から 12 − 8 ＝ 4、C から 12 − 5 ＝ 7 → 小さい方で **4**。結合点1は 0\n\n手順3：余裕とクリティカルパス。\n> C の全余裕：12 − 4 − 5 ＝ 3\n> D の全余裕：16 − 12 − 2 ＝ 2\n- 余裕 0 をつなぐと **A → B → ダミー → E → F**（4 ＋ 8 ＋ 0 ＋ 4 ＋ 3 ＝ 19日）。ダミーもクリティカルパスに入ることがある。\n\n#### 日程を短くするには\n- 短縮するのは**クリティカルパス上の作業**。余裕のある作業から人や設備を回す、順番に行う作業を並行にする、など。\n- **短縮しすぎに注意**。B を 8日 → 4日 に4日縮めても、全体は 19日 → **16日** で3日しか縮まない。A → C → E → F（4 ＋ 5 ＋ 4 ＋ 3 ＝ 16日）が新しいクリティカルパスになるから。**短縮のたびに経路を全部数え直す**。\n\n#### 電卓の手順\n- 足し算だけなので電卓はほとんど不要。確かめは「全経路の合計をくらべる」のが速い。\n> AC → 4 + 8 + 4 + 3 = → 19\n- 先に図の横へ TE と TL を 2 段で書き、合流する所にだけ印をつける。\n\n#### 判断フロー（何を聞かれているか）\n- 「全体の最短日数」「工期」→ **いちばん長い**経路の合計。\n- 「最も早く始められる日」→ **TE**（入ってくる矢線の大きい方）。\n- 「遅くともいつまでに」→ **TL**（出ていく矢線の小さい方）。\n- 「何日遅れてもよいか」→ **全余裕**。\n- 「重点的に管理する作業」→ **クリティカルパス**上の作業。\n\n#### よくある誤解\n- 「最短の日程だから、いちばん短い経路」→ ちがう。全部の作業が終わる必要があるので**いちばん長い**経路。\n- 「ダミーは何もしないので無視してよい」→ ちがう。日数は 0 でも**順序**を決める。\n- 「どの作業を縮めても全体が早くなる」→ ちがう。余裕のある作業を縮めても変わらない。\n\n#### 試験での出方\n用語の空欄補充（結合点・ダミー・最早／最遅・クリティカルパス）、図や表からの日程計算、短縮したあとの全体日数。式は確実に覚えておく。",
+            "vi": "#### Nói ngắn gọn\n- **Phương pháp sơ đồ mũi tên** vẽ sơ đồ nối **thứ tự** công việc bằng mũi tên, tìm ra \"toàn bộ mất mấy ngày\", \"công việc nào trễ thì toàn bộ trễ\", để quản lý tiến độ.\n\n#### Vì sao\n- Khi đưa ăng-ten mới vào sản xuất, việc đặt linh kiện, làm đồ gá, chế thử diễn ra song song. Cộng hết số ngày của các công việc không ra số ngày tổng, **vì có những việc làm đồng thời được**.\n- Tại chỗ hợp lưu, phải **chờ công việc chậm nhất**. Vì vậy số ngày tổng do \"đường đi dài nhất\" quyết định.\n- Thúc công việc còn thời gian dư thì tổng tiến độ không sớm hơn một ngày nào. Sơ đồ dùng để quyết định nên dồn lực vào đâu.\n\n#### Định nghĩa\n- Phương pháp sơ đồ mũi tên: tạo sơ đồ mạng (sơ đồ mũi tên) thể hiện **thứ tự công việc** cần thiết để tiến hành kế hoạch bằng **mũi tên và nút**, lập **kế hoạch tiến độ tối ưu** và **quản lý tiến độ hiệu quả**. Cùng tư duy với sơ đồ dùng trong phương pháp lập tiến độ PERT.\n\n#### Các thành phần và quy tắc\n- **Công việc**: mũi tên nét liền. Ghi tên công việc ở trên, số ngày cần ở dưới. **Độ dài mũi tên không liên quan đến số ngày**.\n- **Nút**: số trong vòng tròn. Là mốc ngắt công việc. Số **tăng dần từ trái sang phải**.\n- **Công việc giả**: mũi tên nét đứt. Số ngày **0**. Chỉ thể hiện **quan hệ thứ tự**.\n- Chưa xong hết **công việc trước** thì không bắt đầu được **công việc sau**.\n- Giữa cùng 2 nút chỉ được vẽ **một** công việc (nếu thành hai thì dùng công việc giả).\n- Không tạo **vòng lặp** (đường quay vòng trở lại).\n\n#### Công thức tính tiến độ\n> Thời điểm sớm nhất tại nút: TE_j = TE_i + D_ij\n> Thời điểm muộn nhất tại nút: TL_i = TL_j − D_ij\n> Thời gian dư của nút: TL_i − TE_i\n> Thời gian dư toàn phần của công việc: TL_j − TE_i − D_ij\nKý hiệu: i: nút bắt đầu công việc, j: nút kết thúc công việc, D_ij: số ngày của công việc i → j, TE: thời điểm sớm nhất tại nút (ngày sớm nhất có thể bắt đầu công việc đi ra từ nút đó), TL: thời điểm muộn nhất tại nút (ngày phải xong công việc đi vào nút đó để không làm trễ toàn bộ)\n- **TE cộng từ trái sang phải**. Chỗ có từ 2 mũi tên **đi vào** trở lên lấy **giá trị lớn nhất** (vì phải chờ đủ tất cả).\n- **TL trừ từ phải sang trái**. Chỗ có từ 2 mũi tên **đi ra** trở lên lấy **giá trị nhỏ nhất** (theo công việc gấp nhất). Nút cuối cùng có TL = TE.\n- **Đường găng**: **đường nối các công việc có thời gian dư toàn phần bằng 0**. Cũng là đường có tổng số ngày **dài nhất**. Công việc trên đường này trễ 1 ngày thì toàn bộ trễ 1 ngày. Có thể có từ 2 đường trở lên.\n\n#### Bài mẫu: đưa ăng-ten mới vào sản xuất (vẽ sơ đồ ra giấy để giải)\n- A chốt bản vẽ (1→2) 4 ngày\n- B đặt linh kiện (2→3) 8 ngày\n- C làm đồ gá (2→4) 5 ngày\n- D kiểm tra phiếu kết quả kiểm tra linh kiện (3→5) 2 ngày\n- Công việc giả (3→4) 0 ngày: thể hiện thứ tự là chế thử cần **cả linh kiện lẫn đồ gá**\n- E chế thử (4→5) 4 ngày\n- F đánh giá (5→6) 3 ngày\n\nBước 1: tính TE từ trái sang phải.\n> TE₁ = 0, TE₂ = 0 + 4 = 4, TE₃ = 4 + 8 = 12\n- Nút 4: từ C được 4 + 5 = 9, từ công việc giả được 12 + 0 = 12 → lấy số lớn là **12**\n- Nút 5: từ D được 12 + 2 = 14, từ E được 12 + 4 = 16 → lấy số lớn là **16**\n- Nút 6: 16 + 3 = **19** → toàn bộ là **19 ngày**\n\nBước 2: tính TL từ phải sang trái.\n> TL₆ = 19, TL₅ = 19 − 3 = 16, TL₄ = 16 − 4 = 12\n- Nút 3: từ D được 16 − 2 = 14, từ công việc giả được 12 − 0 = 12 → lấy số nhỏ là **12**\n- Nút 2: từ B được 12 − 8 = 4, từ C được 12 − 5 = 7 → lấy số nhỏ là **4**. Nút 1 là 0\n\nBước 3: thời gian dư và đường găng.\n> Thời gian dư toàn phần của C: 12 − 4 − 5 = 3\n> Thời gian dư toàn phần của D: 16 − 12 − 2 = 2\n- Nối các công việc dư 0 được **A → B → công việc giả → E → F** (4 + 8 + 0 + 4 + 3 = 19 ngày). Công việc giả cũng có thể nằm trên đường găng.\n\n#### Để rút ngắn tiến độ\n- Rút ngắn **công việc trên đường găng**: chuyển người, thiết bị từ công việc còn dư sang, cho các việc đang làm tuần tự chạy song song…\n- **Chú ý rút quá tay**. Dù rút B 4 ngày, từ 8 ngày → 4 ngày, tổng chỉ giảm 3 ngày, từ 19 ngày → **16 ngày**. Vì A → C → E → F (4 + 5 + 4 + 3 = 16 ngày) trở thành đường găng mới. **Mỗi lần rút ngắn phải tính lại tất cả các đường**.\n\n#### Thao tác máy tính\n- Chỉ có phép cộng nên hầu như không cần máy tính. Cách kiểm tra nhanh là \"so tổng của tất cả các đường\".\n> AC → 4 + 8 + 4 + 3 = → 19\n- Trước hết ghi TE và TL thành 2 dòng bên cạnh sơ đồ, chỉ đánh dấu ở chỗ hợp lưu.\n\n#### Sơ đồ quyết định (đề đang hỏi gì)\n- \"Số ngày ngắn nhất của toàn bộ\", \"thời gian thi công\" → tổng của đường **dài nhất**.\n- \"Ngày sớm nhất có thể bắt đầu\" → **TE** (lấy số lớn của các mũi tên đi vào).\n- \"Muộn nhất đến khi nào\" → **TL** (lấy số nhỏ của các mũi tên đi ra).\n- \"Được trễ mấy ngày\" → **thời gian dư toàn phần**.\n- \"Công việc cần quản lý trọng điểm\" → công việc trên **đường găng**.\n\n#### Hiểu lầm thường gặp\n- \"Vì là tiến độ ngắn nhất nên chọn đường ngắn nhất\" → Sai. Phải xong hết mọi công việc nên là đường **dài nhất**.\n- \"Công việc giả không làm gì nên bỏ qua được\" → Sai. Số ngày là 0 nhưng nó quyết định **thứ tự**.\n- \"Rút công việc nào thì toàn bộ cũng sớm lên\" → Sai. Rút công việc còn dư thì không thay đổi.\n\n#### Cách ra đề thi\nĐiền thuật ngữ (nút, công việc giả, sớm nhất, muộn nhất, đường găng), tính tiến độ từ hình hoặc bảng, số ngày tổng sau khi rút ngắn. Cần nhớ chắc các công thức."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "復習：アローダイアグラム（合流点は大きい方）・PDPC法・マトリックス・データ解析法、打切りデータのMTTF",
+          "vi": "Ôn tập: sơ đồ mũi tên (chỗ hợp lưu lấy số lớn), PDPC, phân tích dữ liệu ma trận, MTTF của dữ liệu kết thúc thử sớm"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### アローダイアグラム（まちがえやすい点）\n- **最早結合点日程**：左から右へ、前の結合点の最早結合点日程に作業日数を足す。矢線が**2本以上入る**結合点では、**大きい方**をとる（全部の先行作業が終わらないと次を始められないから）。\n- **最遅結合点日程**：右から左へ、後の結合点の最遅結合点日程から作業日数を引く。矢線が**2本以上出る**結合点では、**小さい方**をとる。\n- **全余裕** ＝（作業の終点の最遅結合点日程）−（作業の始点の最早結合点日程）−（作業日数）。全余裕 0 の作業をつないだ道が**クリティカルパス**（最も長い経路）。\n- 合計日数が「最も長い経路」なのは、並行して進む作業のうち、いちばん遅い経路が終わるまで全体が終わらないから。短い経路を選ぶまちがいに注意。\n\n#### PDPC法とマトリックス・データ解析法\n- 「先が読めない・何が起こるかわからない」→ **PDPC法**。「作業と日数が決まっている」→ アローダイアグラム法。\n- 「**数値データ**の表（多くの項目 × 多くの対象）を、少数の総合的な指標にまとめる」→ **マトリックス・データ解析法**（主成分分析）。新QC七つ道具で**ただ1つ数値データを扱う**手法。\n- 「行と列の**対応関係**を ◎○△ の記号で表す（言語データ）」→ **マトリックス図法**。計算はしない。\n\n#### 見える化\n- 品質第一との関係：工程の不適合や手直しを**見える化**しておくと、「品質を優先して止める」判断がすぐできる。\n\n#### 打切りデータの MTTF と故障率の単位\n> 定数打切り：T ＝ Σtᵢ ＋ (n − r) × t_r　定時打切り：T ＝ Σtᵢ ＋ (n − r) × t₀　MTTF ＝ T / r\n記号：T：総試験時間　tᵢ：故障した i 番目の故障時間　n：試験した個数　r：故障した個数　t_r：r 個目の故障時間（そこで試験終了）　t₀：決めておいた打切り時間　MTTF：平均故障寿命（修理しないアイテム）\n- 生き残った (n − r) 個も、打切りの時点まで動いていたので T に入れる。**故障した個数 r で割る**（n で割らない）。\n- 例：10 個を試験し、4 個目の故障（80、150、230、300 時間）で終了（定数打切り）→ T ＝ 760 ＋ 6 × 300 ＝ 2560、MTTF ＝ 2560 ÷ 4 ＝ 640 時間。\n\n#### 電卓の手順\n> MRC MRC → 80 + 150 + 230 + 300 M+ 6 × 300 M+ MRC → 2560\n> ÷ 4 = → 640\n- 故障率の単位：「0.4％/1000 時間」は 0.004 ÷ 1000 ＝ 4 × 10⁻⁶ /時間。故障率一定なら MTTF ＝ 1/λ ＝ 250,000 時間。％ と 1000 時間の**両方**を直してから逆数をとる。",
+            "vi": "#### Sơ đồ mũi tên (điểm dễ nhầm)\n- **Thời điểm sớm nhất tại nút**: từ trái sang phải, lấy thời điểm sớm nhất của nút trước cộng số ngày công việc. Tại nút có **từ 2 mũi tên đi vào**, lấy **số lớn hơn** (vì chưa xong hết công việc trước thì chưa bắt đầu được việc sau).\n- **Thời điểm muộn nhất tại nút**: từ phải sang trái, lấy thời điểm muộn nhất của nút sau trừ số ngày công việc. Tại nút có **từ 2 mũi tên đi ra**, lấy **số nhỏ hơn**.\n- **Thời gian dư toàn phần** = (thời điểm muộn nhất của nút cuối công việc) − (thời điểm sớm nhất của nút đầu công việc) − (số ngày công việc). Đường nối các công việc dư 0 là **đường găng** (đường dài nhất).\n- Tổng số ngày là \"đường dài nhất\" vì trong các công việc chạy song song, đường chậm nhất chưa xong thì toàn bộ chưa xong. Chú ý lỗi chọn đường ngắn.\n\n#### PDPC và phương pháp phân tích dữ liệu ma trận\n- \"Không đoán trước được, không biết điều gì sẽ xảy ra\" → **PDPC**. \"Đã định công việc và số ngày\" → sơ đồ mũi tên.\n- \"Gộp bảng **dữ liệu số** (nhiều hạng mục × nhiều đối tượng) thành số ít chỉ số tổng hợp\" → **phương pháp phân tích dữ liệu ma trận** (phân tích thành phần chính). Đây là phương pháp **duy nhất dùng dữ liệu số** trong 7 công cụ QC mới.\n- \"Thể hiện **quan hệ tương ứng** giữa hàng và cột bằng ký hiệu ◎○△ (dữ liệu ngôn ngữ)\" → **biểu đồ ma trận**. Không tính toán.\n\n#### Trực quan hóa\n- Liên hệ với chất lượng là trên hết: nếu đã **trực quan hóa** sản phẩm không phù hợp và việc sửa lại ở công đoạn thì quyết định \"ưu tiên chất lượng, dừng lại\" sẽ làm được ngay.\n\n#### MTTF của dữ liệu kết thúc thử sớm và đơn vị tỉ lệ hỏng\n> Kết thúc theo số hỏng định trước: T = Σtᵢ + (n − r) × t_r   Kết thúc theo thời gian định trước: T = Σtᵢ + (n − r) × t₀   MTTF = T / r\nKý hiệu: T: tổng thời gian thử   tᵢ: thời gian đến hỏng của mẫu hỏng thứ i   n: số mẫu thử   r: số mẫu hỏng   t_r: thời điểm mẫu thứ r hỏng (kết thúc thử tại đó)   t₀: thời gian kết thúc đã định   MTTF: tuổi thọ trung bình đến khi hỏng (đối tượng không sửa chữa)\n- (n − r) mẫu còn sống đã hoạt động đến lúc kết thúc nên cũng tính vào T. **Chia cho số mẫu hỏng r** (không chia cho n).\n- Ví dụ: thử 10 mẫu, kết thúc khi mẫu thứ 4 hỏng (80, 150, 230, 300 giờ) (kết thúc theo số hỏng) → T = 760 + 6 × 300 = 2560, MTTF = 2560 ÷ 4 = 640 giờ.\n\n#### Thao tác máy tính\n> MRC MRC → 80 + 150 + 230 + 300 M+ 6 × 300 M+ MRC → 2560\n> ÷ 4 = → 640\n- Đơn vị tỉ lệ hỏng: \"0,4%/1000 giờ\" là 0,004 ÷ 1000 = 4 × 10⁻⁶ /giờ. Nếu tỉ lệ hỏng không đổi thì MTTF = 1/λ = 250.000 giờ. Phải đổi **cả** % và 1000 giờ rồi mới lấy nghịch đảo."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "PDPC法：不測の事態を先に考えておく計画図",
+          "vi": "PDPC: sơ đồ kế hoạch tính trước các tình huống bất ngờ"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### ひとことで\n- **PDPC法**は、計画の途中で「うまくいかないかもしれない所」を**先に予想**し、そのときの**別の道（対策）**まで図にかいて、望ましい結果にたどり着けるようにする方法。PDPC は Process Decision Program Chart の略（過程決定計画図）。\n\n#### なぜ\n- 初めての仕事では、計画どおりに進まないことが多い。起きてから考えると手おくれになる。\n- 例：新しい供給者の基板に切り替える。「試作の評価が不合格だったら？」「納入が遅れたら？」を先に考え、「条件を変えて再評価」「現行品の在庫を1か月分もつ」と決めておけば、あわてない。\n\n#### 定義\n- 事態の進展とともに**いろいろな結果が想定される**問題について、**望ましい結果に至るプロセス（過程）を定める**方法。\n\n#### 使う場面と2つの型\n- 使う場面：新製品開発・技術課題・クレーム交渉などの実行計画、**重大事故**の予測と防止策の検討。\n- **逐次展開型**：進めながら、新しくわかった情報や予想をその都度加えて図を広げていく。\n- **強制連結型**：始めの状態と終わりの状態（重大事故など）を先に決め、その間をつなぐ過程を考えて対策を打つ。\n- 図は上から下（または左から右）へ**時間の順**に進む。状況が変われば**かき直す**。\n\n#### 判断フロー（PDPC 法かアローダイアグラム法か）\n- 「必要な作業と順序が**決まっている**」「所要日数」「日程の短縮」→ **アローダイアグラム法**。\n- 「先が**読めない**」「不測の事態」「途中で計画を修正」→ **PDPC法**。\n- 「方策を段階的に**展開**するだけで、時間の流れや不測の事態は出てこない」→ **系統図法**。\n\n#### よくある誤解\n- 「PDPC は一度かいたら変えない」→ ちがう。情報が増えるたびに**見直す**。\n- 「PDPC は日数を計算する図」→ ちがう。日数の計算はアローダイアグラム。\n- 「PDPC は PDCA の図」→ ちがう。名前が似ているだけ。\n\n#### 試験での出方\n場面 → 手法名。「不測の事態」「予測」「望ましい結果」が目印。",
+            "vi": "#### Nói ngắn gọn\n- **PDPC** là phương pháp **dự đoán trước** những chỗ \"có thể không suôn sẻ\" trong kế hoạch, vẽ cả **đường đi khác (đối sách)** lúc đó vào sơ đồ, để có thể đạt được kết quả mong muốn. PDPC là viết tắt của Process Decision Program Chart (biểu đồ chương trình quyết định quá trình).\n\n#### Vì sao\n- Công việc làm lần đầu thường không tiến triển đúng kế hoạch. Đợi xảy ra rồi mới nghĩ thì đã muộn.\n- Ví dụ: chuyển sang bo mạch của nhà cung cấp mới. Nghĩ trước \"nếu đánh giá mẫu thử không đạt thì sao?\", \"nếu giao hàng trễ thì sao?\", và quyết sẵn \"đổi điều kiện rồi đánh giá lại\", \"giữ tồn kho hàng hiện hành đủ 1 tháng\" thì sẽ không luống cuống.\n\n#### Định nghĩa\n- Với vấn đề mà theo diễn biến sự việc **có thể dự kiến nhiều kết quả khác nhau**, đây là phương pháp **định ra quá trình đi đến kết quả mong muốn**.\n\n#### Trường hợp sử dụng và 2 kiểu\n- Sử dụng: kế hoạch thực hiện cho phát triển sản phẩm mới, đề tài kỹ thuật, đàm phán khiếu nại…, dự đoán **tai nạn nghiêm trọng** và xem xét biện pháp phòng ngừa.\n- **Kiểu triển khai tuần tự**: vừa tiến hành vừa bổ sung thông tin, dự đoán mới để mở rộng sơ đồ.\n- **Kiểu liên kết cưỡng bức**: định trước trạng thái đầu và trạng thái cuối (ví dụ tai nạn nghiêm trọng), nghĩ quá trình nối giữa chúng rồi ra đối sách.\n- Sơ đồ đi theo **thứ tự thời gian** từ trên xuống (hoặc trái sang phải). Tình hình thay đổi thì **vẽ lại**.\n\n#### Sơ đồ quyết định (PDPC hay sơ đồ mũi tên)\n- \"Công việc cần thiết và thứ tự **đã định**\", \"số ngày\", \"rút ngắn tiến độ\" → **sơ đồ mũi tên**.\n- \"**Không đoán trước được**\", \"tình huống bất ngờ\", \"sửa kế hoạch giữa chừng\" → **PDPC**.\n- \"Chỉ **triển khai** biện pháp theo từng bậc, không có dòng thời gian hay tình huống bất ngờ\" → **biểu đồ cây**.\n\n#### Hiểu lầm thường gặp\n- \"PDPC vẽ một lần rồi không đổi\" → Sai. Mỗi khi có thêm thông tin phải **xem lại**.\n- \"PDPC là sơ đồ tính số ngày\" → Sai. Tính số ngày là sơ đồ mũi tên.\n- \"PDPC là sơ đồ của PDCA\" → Sai. Chỉ là tên giống nhau.\n\n#### Cách ra đề thi\nTình huống → tên phương pháp. \"Tình huống bất ngờ\", \"dự đoán\", \"kết quả mong muốn\" là dấu hiệu."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "マトリックス・データ解析法：新QC七つ道具でただ1つの数値データの手法",
+          "vi": "Phân tích dữ liệu ma trận: phương pháp dữ liệu số duy nhất trong 7 công cụ QC mới"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### ひとことで\n- **マトリックス・データ解析法**は、行と列に並んだ**たくさんの数値データ**を、少ない数の「まとめの軸」にまとめ直して、全体を見やすくする方法。中身は多変量解析の**主成分分析**。\n\n#### なぜ\n- アンテナ 10 機種を「利得・雑音・重さ・大きさ・価格」の 5 項目で比べると、50 個の数字が並び、どれとどれが似ているか見えない。\n- 利得が高い機種は雑音も小さい、のように項目どうしは関係していることが多い。関係する項目をまとめて「総合性能」と「小型・軽さ」の2つの軸にすれば、10 機種を**1枚の散布図**に置いて比べられる。\n\n#### 定義\n- 行列（マトリックス）に配列された**数値データ**を解析し、**見通しよく整理**する方法。手法として**主成分分析**を使う。\n- 新QC七つ道具の中で、**数値データ**を扱うのはこの手法だけ。ほかは主に**言語データ**を扱う。\n\n#### 結果の読み方\n- **主成分**：もとの項目を組み合わせて作った新しい軸。情報（ばらつき）を多く含む順に、第1主成分、第2主成分…とよぶ。\n- **寄与率**：その主成分が、全体の情報の何％を表しているか。\n> 累積寄与率 ＝ 第1主成分の寄与率 ＋ 第2主成分の寄与率 ＋ …\n記号：寄与率：その主成分が表す情報の割合（％）、累積寄与率：第1主成分から順に足した割合（％）\n- **主成分得点**：1つ1つの機種（サンプル）が、その軸の上で何点か。散布図に打って似たものを探す。\n\n#### 例題\n- アンテナ 10 機種 × 5 項目を解析し、寄与率は 第1主成分 55％、第2主成分 30％、第3主成分 8％ だった。\n> 第2主成分までの累積寄与率 ＝ 55 ＋ 30 ＝ 85\n- 2つの軸だけで、5 項目の情報の 85％ を説明できる → 2次元の散布図で比べてよい。\n- 第1主成分は利得・雑音と関係が強い → 「総合性能」、第2主成分は重さ・大きさと関係が強い → 「小型・軽さ」と**意味を考えて名前をつける**。名前は計算では出てこない。\n\n#### 判断フロー（似た名前の手法）\n- 交点に **◎○△**（関連の強さ）→ **マトリックス図法**。\n- 交点に**測定値などの数値**があり、計算して少ない軸にまとめる → **マトリックス・データ解析法**。\n- 数値データが **2つ**だけで、関係を見る → **散布図・相関分析**。\n\n#### よくある誤解\n- 「マトリックス図を数値にして合計すればマトリックス・データ解析法」→ ちがう。◎ ＝ 3 点の評価点はマトリックス図法の使い方。\n- 「主成分は、もとの項目から1つを選んだもの」→ ちがう。**組み合わせて作った**新しい軸。\n- 「新QC七つ道具は全部言語データ」→ ちがう。この手法だけ**数値データ**。\n\n#### 試験での出方\n「数値データ」「主成分分析」「見通しよく整理」→ この手法。正誤問題では「すべて言語データ」が誤りの定番。",
+            "vi": "#### Nói ngắn gọn\n- **Phương pháp phân tích dữ liệu ma trận** gộp **rất nhiều dữ liệu số** xếp theo hàng và cột thành một số ít \"trục tổng hợp\" để dễ nhìn toàn thể. Bên trong là **phân tích thành phần chính** của phân tích đa biến.\n\n#### Vì sao\n- So sánh 10 mẫu ăng-ten theo 5 hạng mục \"độ lợi, nhiễu, khối lượng, kích thước, giá\" sẽ có 50 con số, không thấy mẫu nào giống mẫu nào.\n- Các hạng mục thường liên quan nhau, ví dụ mẫu có độ lợi cao thì nhiễu cũng nhỏ. Gộp các hạng mục liên quan thành 2 trục \"tính năng tổng hợp\" và \"nhỏ gọn, nhẹ\" thì đặt được 10 mẫu lên **một biểu đồ phân tán** để so sánh.\n\n#### Định nghĩa\n- Phương pháp phân tích **dữ liệu số** xếp trong ma trận và **sắp xếp cho dễ nhìn tổng thể**. Kỹ thuật sử dụng là **phân tích thành phần chính**.\n- Trong 7 công cụ QC mới, chỉ phương pháp này dùng **dữ liệu số**. Các phương pháp khác chủ yếu dùng **dữ liệu ngôn ngữ**.\n\n#### Cách đọc kết quả\n- **Thành phần chính**: trục mới tạo ra bằng cách kết hợp các hạng mục ban đầu. Gọi là thành phần chính thứ 1, thứ 2… theo thứ tự chứa nhiều thông tin (độ phân tán).\n- **Tỉ lệ đóng góp**: thành phần chính đó thể hiện bao nhiêu % thông tin toàn thể.\n> Tỉ lệ đóng góp cộng dồn = tỉ lệ đóng góp thành phần 1 + tỉ lệ đóng góp thành phần 2 + …\nKý hiệu: tỉ lệ đóng góp: phần thông tin mà thành phần chính đó thể hiện (%), tỉ lệ đóng góp cộng dồn: tổng cộng lần lượt từ thành phần chính thứ 1 (%)\n- **Điểm thành phần chính**: mỗi mẫu được bao nhiêu điểm trên trục đó. Chấm lên biểu đồ phân tán để tìm mẫu giống nhau.\n\n#### Bài mẫu\n- Phân tích 10 mẫu ăng-ten × 5 hạng mục, tỉ lệ đóng góp là: thành phần 1 55%, thành phần 2 30%, thành phần 3 8%.\n> Tỉ lệ đóng góp cộng dồn đến thành phần 2 = 55 + 30 = 85\n- Chỉ 2 trục đã giải thích được 85% thông tin của 5 hạng mục → có thể so sánh bằng biểu đồ phân tán 2 chiều.\n- Thành phần 1 liên quan mạnh với độ lợi, nhiễu → \"tính năng tổng hợp\", thành phần 2 liên quan mạnh với khối lượng, kích thước → \"nhỏ gọn, nhẹ\": **suy nghĩ về ý nghĩa rồi đặt tên**. Tên không tự ra từ phép tính.\n\n#### Sơ đồ quyết định (các phương pháp tên giống nhau)\n- Giao điểm ghi **◎○△** (độ mạnh liên quan) → **biểu đồ ma trận**.\n- Giao điểm có **số** như giá trị đo, tính toán để gộp thành ít trục → **phân tích dữ liệu ma trận**.\n- Chỉ có **2** loại dữ liệu số, xem quan hệ → **biểu đồ phân tán, phân tích tương quan**.\n\n#### Hiểu lầm thường gặp\n- \"Đổi biểu đồ ma trận thành số rồi cộng là phân tích dữ liệu ma trận\" → Sai. Điểm đánh giá kiểu ◎ = 3 điểm là cách dùng biểu đồ ma trận.\n- \"Thành phần chính là một hạng mục được chọn từ các hạng mục ban đầu\" → Sai. Là trục mới **tạo ra bằng cách kết hợp**.\n- \"7 công cụ QC mới đều dùng dữ liệu ngôn ngữ\" → Sai. Riêng phương pháp này dùng **dữ liệu số**.\n\n#### Cách ra đề thi\n\"Dữ liệu số\", \"phân tích thành phần chính\", \"sắp xếp cho dễ nhìn tổng thể\" → phương pháp này. Trong câu đúng sai, \"tất cả là dữ liệu ngôn ngữ\" là câu sai kinh điển."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "復習：新QC七つ道具の使い分け、信頼性モデル、乱塊法、アベイラビリティ",
+          "vi": "Ôn tập: phân biệt 7 công cụ QC mới, mô hình độ tin cậy, khối ngẫu nhiên, độ sẵn sàng"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### 新QC七つ道具の使い分け\n- 次の3つの質問の順で考える：① 数値の表？ → マトリックス・データ解析法 ② 時間の流れ？ → アローダイアグラム法（日数が決まっている）／PDPC法（何が起こるか読めない）③ 関係は？ → 似ている＝親和図、原因と結果＝連関図、目的と手段＝**系統図**、行と列の対応＝**マトリックス図**。\n- 系統図で手段を出し、マトリックス図で評価して優先順位を付ける、という組合せがよく出る。\n- 問題解決との関係：再発防止の「原因の追究」では連関図・特性要因図、「対策の立案」では系統図、未然防止の計画には PDPC が使われる。\n\n#### 信頼性モデル\n> 直列系：R ＝ R₁ × R₂ × … × R_n\n> 並列系：R ＝ 1 − (1 − R₁) × (1 − R₂) × … × (1 − R_n)\n記号：R：系全体の信頼度　R_i：i 番目の要素の信頼度　1 − R_i：i 番目の要素の不信頼度 F_i\n- 直列は「1つでも壊れたら系が止まる」、並列は「全部壊れたときだけ系が止まる」。直並列は**並列の部分を先に1つの要素にまとめて**から直列で掛ける。\n- 並列系の不信頼度は、各要素の不信頼度の積になる。\n> F ＝ F₁ × F₂ × … × F_n\n\n#### ブロック因子と乱塊法\n- 「日によって」「ロットごとに」全体の値が変わる → その日・ロットを**ブロック**にし、ブロックの中で処理の順序をランダムにする（**乱塊法**）。フィッシャーの3原則の**局所管理**。\n- ブロック因子は制御因子との交互作用を考えない。精度を上げるためだけに入れる。\n\n#### アベイラビリティ\n> A ＝ MTBF / (MTBF ＋ MTTR)\n記号：A：アベイラビリティ（使いたいときに使える確率）　MTBF：平均故障間動作時間　MTTR：平均修復時間\n- MTTF は修理しないアイテムの平均寿命。修理系の式に MTTF を入れないこと。",
+            "vi": "#### Phân biệt 7 công cụ QC mới\n- Suy nghĩ theo thứ tự 3 câu hỏi: ① Có phải bảng số liệu? → phân tích dữ liệu ma trận ② Có dòng thời gian? → sơ đồ mũi tên (số ngày đã định) / PDPC (không đoán trước được điều gì xảy ra) ③ Quan hệ gì? → giống nhau = biểu đồ tương đồng, nguyên nhân và kết quả = biểu đồ quan hệ, mục đích và biện pháp = **biểu đồ cây**, tương ứng hàng và cột = **biểu đồ ma trận**.\n- Hay gặp tổ hợp: đưa ra biện pháp bằng biểu đồ cây, đánh giá và xếp thứ tự ưu tiên bằng biểu đồ ma trận.\n- Liên hệ với giải quyết vấn đề: khi \"truy tìm nguyên nhân\" để ngăn tái phát dùng biểu đồ quan hệ, biểu đồ nhân quả; khi \"lập đối sách\" dùng biểu đồ cây; kế hoạch phòng ngừa từ trước dùng PDPC.\n\n#### Mô hình độ tin cậy\n> Hệ nối tiếp: R = R₁ × R₂ × … × R_n\n> Hệ song song: R = 1 − (1 − R₁) × (1 − R₂) × … × (1 − R_n)\nKý hiệu: R: độ tin cậy của cả hệ   R_i: độ tin cậy của phần tử thứ i   1 − R_i: độ không tin cậy F_i của phần tử thứ i\n- Nối tiếp là \"chỉ cần 1 cái hỏng thì hệ dừng\", song song là \"chỉ khi tất cả hỏng thì hệ mới dừng\". Hệ hỗn hợp thì **gộp phần song song thành một phần tử trước** rồi nhân theo kiểu nối tiếp.\n- Độ không tin cậy của hệ song song bằng tích độ không tin cậy của các phần tử.\n> F = F₁ × F₂ × … × F_n\n\n#### Nhân tố khối và thiết kế khối ngẫu nhiên\n- Khi giá trị chung thay đổi \"theo ngày\", \"theo lô\" → lấy ngày, lô làm **khối**, ngẫu nhiên hóa thứ tự xử lý trong khối (**thiết kế khối ngẫu nhiên**). Đây là **kiểm soát cục bộ** trong 3 nguyên tắc của Fisher.\n- Với nhân tố khối, không xét tương tác với nhân tố điều khiển được. Đưa vào chỉ để tăng độ chính xác.\n\n#### Độ sẵn sàng\n> A = MTBF / (MTBF + MTTR)\nKý hiệu: A: độ sẵn sàng (xác suất dùng được khi muốn dùng)   MTBF: thời gian hoạt động trung bình giữa các lần hỏng   MTTR: thời gian sửa chữa trung bình\n- MTTF là tuổi thọ trung bình của đối tượng không sửa chữa. Không đưa MTTF vào công thức của hệ có sửa chữa."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "復習：マーケットイン・品質第一、新QC七つ道具の使い分け、アローダイアグラムの最長経路",
+          "vi": "Ôn tập: định hướng thị trường, chất lượng là trên hết, phân biệt 7 công cụ QC mới, đường dài nhất trong sơ đồ mũi tên"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### マーケットイン・品質第一と後工程はお客様・プロセス重視\n- **マーケットイン**：出発点が社外の**市場・顧客**のニーズ。**後工程はお客様**：同じ考え方を**社内の次工程**に当てはめたもの。**プロセス重視**：顧客に良い品質を届けるための**やり方**の管理。\n- **品質第一**：目先の利益・量より品質の確保を優先 → 不適合・手直しが減り、原価・納期・売上も良くなる。過剰品質（顧客に必要ない仕様向上）は品質第一ではない。\n\n#### 新QC七つ道具の使い分け\n- 言語データを**近さでまとめる** → 親和図法。**原因のからみ**を矢線で → 連関図法。**目的 → 手段**を段階的に展開 → 系統図法。\n- 2つ以上の要素の**対応関係**を ◎○△ で → マトリックス図法。**日程**（作業と日数がわかっている）→ アローダイアグラム法。**先が読めない**事態への備え → PDPC法。**数値データ**の表を少数の指標に → マトリックス・データ解析法。\n- 取り違えやすい点：「目標を達成するために何をするか」は系統図、「なぜ起きるか」は連関図。\n\n#### アローダイアグラム（まちがえやすい点）\n- **最早結合点日程**：左から右へ足す。矢線が2本以上**入る**結合点は**大きい方**。\n- 全体の所要日数 ＝ **いちばん長い経路**（クリティカルパス）の日数。矢線の本数が多い経路が長いとは限らない。全部の経路の合計日数を出して比べる。\n- 全体を短くするには、クリティカルパス上の作業を短くする。ほかの経路が同じ長さになったら、そちらも短くしないと全体は縮まない。\n\n#### 応急対策と再発防止\n- **応急対策**：起きた問題の**現象**を取り除き、被害の拡大を止める（原因は残る）。**再発防止**：**原因**を取り除き、同じ原因で再び起きないようにする。**未然防止**：まだ起きていない問題を、計画・設計の段階で洗い出して防ぐ。\n- プロセス重視との関係：全数検査の追加は応急対策。プロセス（条件・標準）を直すことが再発防止につながる。",
+            "vi": "#### Định hướng thị trường, chất lượng là trên hết và công đoạn sau là khách hàng, coi trọng quá trình\n- **Định hướng thị trường**: điểm xuất phát là nhu cầu của **thị trường, khách hàng** bên ngoài công ty. **Công đoạn sau là khách hàng**: áp dụng cùng tư duy đó cho **công đoạn kế tiếp trong công ty**. **Coi trọng quá trình**: quản lý **cách làm** để đưa chất lượng tốt đến khách hàng.\n- **Chất lượng là trên hết**: ưu tiên đảm bảo chất lượng hơn lợi ích và số lượng trước mắt → sản phẩm không phù hợp và sửa lại giảm, giá thành, giao hàng, doanh thu cũng tốt lên. Chất lượng thừa (nâng thông số mà khách không cần) không phải là chất lượng là trên hết.\n\n#### Phân biệt 7 công cụ QC mới\n- **Gom theo độ gần** dữ liệu ngôn ngữ → biểu đồ tương đồng. **Sự đan xen của nguyên nhân** nối bằng mũi tên → biểu đồ quan hệ. Triển khai **mục đích → biện pháp** theo bậc → biểu đồ cây.\n- **Quan hệ tương ứng** của từ 2 nhóm yếu tố bằng ◎○△ → biểu đồ ma trận. **Tiến độ** (đã biết công việc và số ngày) → sơ đồ mũi tên. Chuẩn bị cho tình huống **không đoán trước được** → PDPC. Bảng **dữ liệu số** thành ít chỉ số → phân tích dữ liệu ma trận.\n- Điểm dễ nhầm: \"làm gì để đạt mục tiêu\" là biểu đồ cây, \"vì sao xảy ra\" là biểu đồ quan hệ.\n\n#### Sơ đồ mũi tên (điểm dễ nhầm)\n- **Thời điểm sớm nhất tại nút**: cộng từ trái sang phải. Nút có từ 2 mũi tên **đi vào** lấy **số lớn hơn**.\n- Tổng số ngày = số ngày của **đường dài nhất** (đường găng). Đường có nhiều mũi tên chưa chắc đã dài. Tính tổng số ngày của tất cả các đường rồi so sánh.\n- Muốn rút ngắn toàn bộ thì rút công việc trên đường găng. Khi đường khác trở nên dài bằng thì không rút cả đường đó sẽ không giảm được tổng.\n\n#### Xử lý khẩn cấp và ngăn tái phát\n- **Xử lý khẩn cấp**: loại bỏ **hiện tượng** của vấn đề đã xảy ra, chặn thiệt hại lan rộng (nguyên nhân vẫn còn). **Ngăn tái phát**: loại bỏ **nguyên nhân** để không xảy ra lại do cùng nguyên nhân. **Phòng ngừa từ trước**: tìm ra ở giai đoạn hoạch định, thiết kế những vấn đề chưa xảy ra và ngăn chặn.\n- Liên hệ với coi trọng quá trình: thêm kiểm tra toàn bộ là xử lý khẩn cấp. Sửa quá trình (điều kiện, tiêu chuẩn) mới dẫn đến ngăn tái phát."
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "親和図法",
+        "しんわずほう",
+        "biểu đồ quan hệ gần gũi (affinity diagram)"
+      ],
+      [
+        "言語データ",
+        "げんごデータ",
+        "dữ liệu ngôn ngữ (lời nói, ý kiến)"
+      ],
+      [
+        "親和性",
+        "しんわせい",
+        "mức độ gần gũi về nội dung"
+      ],
+      [
+        "親和カード",
+        "しんわカード",
+        "thẻ tiêu đề tóm tắt một nhóm thẻ"
+      ],
+      [
+        "ブレーンストーミング",
+        "ブレーンストーミング",
+        "động não tập thể"
+      ],
+      [
+        "連関図法",
+        "れんかんずほう",
+        "biểu đồ liên quan (relations diagram)"
+      ],
+      [
+        "一次要因",
+        "いちじよういん",
+        "nguyên nhân bậc 1 (nối trực tiếp với vấn đề)"
+      ],
+      [
+        "主要因",
+        "しゅよういん",
+        "yếu tố chính"
+      ],
+      [
+        "矢線",
+        "やせん",
+        "mũi tên"
+      ],
+      [
+        "中央集中型",
+        "ちゅうおうしゅうちゅうがた",
+        "kiểu tập trung ở giữa"
+      ],
+      [
+        "特性要因図",
+        "とくせいよういんず",
+        "biểu đồ xương cá"
+      ],
+      [
+        "新QC七つ道具",
+        "しんQCななつどうぐ",
+        "7 công cụ QC mới"
+      ],
+      [
+        "系統図法",
+        "けいとうずほう",
+        "sơ đồ cây mục đích → biện pháp"
+      ],
+      [
+        "方策展開型",
+        "ほうさくてんかいがた",
+        "kiểu triển khai biện pháp"
+      ],
+      [
+        "構成要素展開型",
+        "こうせいようそてんかいがた",
+        "kiểu phân rã thành phần"
+      ],
+      [
+        "一次手段",
+        "いちじしゅだん",
+        "biện pháp bậc 1"
+      ],
+      [
+        "制約条件",
+        "せいやくじょうけん",
+        "điều kiện ràng buộc"
+      ],
+      [
+        "マトリックス図法",
+        "マトリックスずほう",
+        "sơ đồ ma trận"
+      ],
+      [
+        "交点",
+        "こうてん",
+        "giao điểm"
+      ],
+      [
+        "L型マトリックス",
+        "エルがたマトリックス",
+        "ma trận kiểu L (2 nhóm)"
+      ],
+      [
+        "T型マトリックス",
+        "ティーがたマトリックス",
+        "ma trận kiểu T (3 nhóm, 2 bảng)"
+      ],
+      [
+        "X型マトリックス",
+        "エックスがたマトリックス",
+        "ma trận kiểu X (4 nhóm)"
+      ],
+      [
+        "品質表",
+        "ひんしつひょう",
+        "bảng chất lượng"
+      ],
+      [
+        "マトリックス・データ解析法",
+        "マトリックス・データかいせきほう",
+        "phân tích dữ liệu ma trận"
+      ],
+      [
+        "アローダイアグラム法",
+        "あろーだいあぐらむほう",
+        "sơ đồ mũi tên (lập tiến độ)"
+      ],
+      [
+        "結合点",
+        "けつごうてん",
+        "nút (điểm nối giữa các việc)"
+      ],
+      [
+        "ダミー作業",
+        "だみーさぎょう",
+        "việc giả: 0 ngày, chỉ thể hiện thứ tự"
+      ],
+      [
+        "最早結合点日程",
+        "さいそうけつごうてんにってい",
+        "thời điểm sớm nhất của nút"
+      ],
+      [
+        "最遅結合点日程",
+        "さいちけつごうてんにってい",
+        "thời điểm muộn nhất của nút"
+      ],
+      [
+        "余裕",
+        "よゆう",
+        "thời gian dư"
+      ],
+      [
+        "クリティカルパス",
+        "くりてぃかるぱす",
+        "đường găng"
+      ],
+      [
+        "PDPC法",
+        "ぴーでぃーぴーしーほう",
+        "sơ đồ dự kiến quá trình ra quyết định"
+      ],
+      [
+        "主成分分析",
+        "しゅせいぶんぶんせき",
+        "phân tích thành phần chính"
+      ],
+      [
+        "累積寄与率",
+        "るいせききよりつ",
+        "tỉ lệ đóng góp cộng dồn"
+      ],
+      [
+        "QC七つ道具",
+        "キューシーななつどうぐ",
+        "7 công cụ QC (cũ)"
+      ],
+      [
+        "応急対策",
+        "おうきゅうたいさく",
+        "biện pháp tạm thời"
+      ],
+      [
+        "再発防止",
+        "さいはつぼうし",
+        "phòng tái phát"
+      ],
+      [
+        "未然防止",
+        "みぜんぼうし",
+        "phòng ngừa từ trước"
+      ],
+      [
+        "予測予防",
+        "よそくよぼう",
+        "dự đoán để phòng"
+      ],
+      [
+        "修正",
+        "しゅうせい",
+        "sửa sản phẩm lỗi"
+      ],
+      [
+        "是正処置",
+        "ぜせいしょち",
+        "hành động khắc phục"
+      ],
+      [
+        "予防処置",
+        "よぼうしょち",
+        "hành động phòng ngừa"
+      ],
+      [
+        "水平展開",
+        "すいへいてんかい",
+        "triển khai ngang"
+      ],
+      [
+        "現象除去",
+        "げんしょうじょきょ",
+        "xóa hiện tượng"
+      ]
+    ]
+  },
+  "2:b11": {
+    "intro": {
+      "ja": "相関係数、系列相関（大波・小波の相関）。",
+      "vi": "Lý thuyết QC Kentei cấp 2 – Phân tích tương quan."
+    },
+    "sections": [
+      {
+        "h": {
+          "ja": "相関係数（散布図・r の意味と計算）",
+          "vi": "Hệ số tương quan (biểu đồ phân tán, ý nghĩa và cách tính r)"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "散布図の読み方、S_xy と r の意味・式・計算、r の性質と注意点を扱う。無相関の検定と寄与率 r² は（続き）で扱う。\n\n#### ひとことで\n**相関係数 r** は、2つの計量値 x と y が「**一直線にそってどれだけそろって動くか**」を −1 から +1 の1つの数で表したもの。＋なら「x が大きいと y も大きい」、−なら「x が大きいと y は小さい」、0 に近いと「直線的な関係がない」。\n\n#### なぜ\n- コネクタのはんだ付け温度 x を上げると、接合部の引張強さ y が上がるように見える。散布図（B2.5）を描けば目で分かるが、「どのくらい強い関係か」を人によらず比べるには数が必要。\n- 散布図の真ん中（x̄, ȳ）に十字を引く。右上（x も y も平均より大きい）と左下（両方小さい）の点は (x − x̄)(y − ȳ) が **＋**、左上と右下の点は **−**。全部足した **S_xy（偏差積和）** が大きな＋なら右上がり、大きな−なら右下がり、打ち消し合って 0 近くなら関係が見えない。\n- ただし S_xy は**単位とデータ数で大きさが変わる**（mm を μm にすると 1000 倍）。そこで x 自身のばらつき √S_xx と y 自身のばらつき √S_yy で割って、単位のない −1〜+1 の数にしたのが r。\n\n#### 定義\n- **散布図**：対になった2つの特性 (x, y) を、横軸 x・縦軸 y の点として打ったもの。原因側（要因）を横軸、結果側（特性）を縦軸にするのがふつう。\n- **相関**：一方が変わるともう一方も変わる関係。右上がり ＝ **正の相関**、右下がり ＝ **負の相関**、どちらでもない ＝ **無相関**（相関がない）。\n- **相関係数**：2つの変数の**直線的な**関係の強さを表す量（JIS Z 8101-1 の考え方）。\n\n#### 公式\n> S_xx ＝ Σ(x − x̄)² ＝ Σx² − (Σx)² / n\n> S_yy ＝ Σ(y − ȳ)² ＝ Σy² − (Σy)² / n\n> S_xy ＝ Σ(x − x̄)(y − ȳ) ＝ Σxy − (Σx)(Σy) / n\n> r ＝ S_xy / √(S_xx × S_yy)　（−1 ≦ r ≦ 1）\n記号：n：データの組の数、x̄・ȳ：x・y の平均、S_xx：x の偏差平方和、S_yy：y の偏差平方和、S_xy：x と y の偏差積和（＋にも−にもなる）、r：相関係数（単位なし）\n- 共分散で書くと：V_xy ＝ S_xy / (n − 1)、r ＝ V_xy / (s_x × s_y)（s_x・s_y：x・y のサンプルの標準偏差 ＝ √V）。分子・分母の (n − 1) が消えるので上の式と同じ値。\n- **なぜ平方和と同じ形の「− (Σx)(Σy) / n」**：S_xx は x × x の場合、S_xy は x × y の場合。S_xx の式の「x を1つ y に変えた」だけと覚える。\n- S_xx・S_yy は必ず ＋（0 以上）、S_xy だけ−になれる → **r の符号は S_xy の符号**。\n- 計算した |r| が 1 を超えたら**計算ミス**（Σxy をそのまま使った、n で割り忘れた など）。\n\n#### r の大きさの目安と性質\n- r ＝ ＋1：全部の点が右上がりの**一直線**上。r ＝ −1：右下がりの一直線上。\n- |r| が 1 に近いほど直線の周りに細く集まる。|r| が小さいほど丸く広がる（強さの目安は本によって違うので、試験は散布図との対応で問われる）。\n- **データの変換で変わらない**（B1.2）：u ＝ (x − a) / h、v ＝ (y − b) / k（h・k ＞ 0）にしても r は同じ。h か k の一方が負（例 v ＝ (60 − y) / 2）なら**符号だけ逆**になる。だから計算は変換したデータで行ってよい。\n- **r は直線関係だけ**を見る：U 字形（山形）の関係では r ≒ 0 でも強い関係がある。r ＝ 0 は「直線的な関係がない」であって「関係がない」ではない。\n\n#### 例題（コネクタのはんだ付け温度 x（℃）と引張強さ y（N）、n ＝ 8）\n- x：330、335、340、345、350、355、360、365\n- y：42、44、43、47、48、47、51、52\n- 変換：u ＝ (x − 330) / 5 → 0〜7、v ＝ y − 40 → 2、4、3、7、8、7、11、12\n> Σu ＝ 28　Σv ＝ 54　Σu² ＝ 140　Σv² ＝ 456　Σuv ＝ 248\n> S_uu ＝ 140 − 28² / 8 ＝ 140 − 98 ＝ 42\n> S_vv ＝ 456 − 54² / 8 ＝ 456 − 364.5 ＝ 91.5\n> S_uv ＝ 248 − 28 × 54 / 8 ＝ 248 − 189 ＝ 59\n> r ＝ 59 / √(42 × 91.5) ＝ 59 / 61.99 ＝ 0.952\n- 元の単位では S_xx ＝ 5² × 42 ＝ 1050、S_xy ＝ 5 × 59 ＝ 295、S_yy ＝ 91.5 で、r ＝ 295 / √(1050 × 91.5) ＝ 0.952（同じ）。強い正の相関。\n- ただしこれは「温度を上げると強くなる」という**因果の証明ではない**。温度の高い日に別の条件（フラックス・作業者）も変わっていないか確認する。\n\n#### 電卓の手順（CASIO MW-12A）\n- 平方和・積和は1つずつメモリーで作り、紙に書く。\n> MRC MRC → 140 M+ 28 × 28 ÷ 8 = M− MRC → 42（S_uu）\n> MRC MRC → 456 M+ 54 × 54 ÷ 8 = M− MRC → 91.5（S_vv）\n> MRC MRC → 248 M+ 28 × 54 ÷ 8 = M− MRC → 59（S_uv）\n- r は「√ は直前に打った数だけにかかる」ことを使い、メモリーなしで：\n> 59 ÷ 42 √ ÷ 91.5 √ = → 0.9517\n- 「28 × 28 ÷ 8 =」のように、2乗のあとに別の演算が続くときは全部打って = を押してから M−。MRC と √ のあとに = は押さない。\n\n#### 判断フロー\n- 「2つの**計量値**の対のデータ」「関係の**強さ**・**向き**」「相関があるか」→ **相関係数 r**（まず散布図）。\n- 「x から y を**予測**」「x を 1 変えると y はいくつ変わるか」→ **単回帰**（B12.1）。\n- 「良品・不適合品 × 作業者 A・B」のように**数えたデータ（分類）どうし**の関係 → **分割表の χ² 検定**（B6.5）。r は使わない。\n- 「時間順に並んだデータを1つずらして」「大波・小波」→ 系列相関（B11.2）。\n- 「r を求めよ」で Σ の値が並んでいる → S_xx・S_yy・S_xy を作ってから r。「共分散と標準偏差」が与えられたら r ＝ V_xy / (s_x s_y)。\n\n#### よくある誤解\n- 「r ＝ 0 なら x と y は無関係」→ 誤り。曲線（U 字形）の関係があっても r ≒ 0 になる。**必ず散布図を見る**。\n- 「相関が強い ＝ x が y の原因」→ 誤り。第3の要因（気温・ロットなど）が両方を動かしていることがある。\n- 「全データの r が小さいので関係なし」→ 誤り。サプライヤー A・B で**層別**すると、それぞれに強い相関があることがある（逆に、層の違いだけで見かけの相関が出ることもある）。**外れ値**1点でも r は大きく変わる。\n\n#### 試験での出方\n- 散布図（4〜5枚）と r の値を対応させる、正・負の相関の空欄補充。\n- S_xx・S_xy・r の式を選ぶ、Σ の値から r を計算する選択式。\n- r ＝ 0 の意味、層別、因果、データの変換の正誤。",
+            "vi": "Phần này nói về cách đọc biểu đồ phân tán; ý nghĩa, công thức và cách tính S_xy và r; các tính chất của r và những điểm cần chú ý. Kiểm định không tương quan và hệ số đóng góp r² được trình bày ở phần tiếp theo.\n\n#### Nói ngắn gọn\n**Hệ số tương quan r** dùng một con số từ −1 đến +1 để biểu thị hai đại lượng đo x và y \"**cùng biến động dọc theo một đường thẳng đến mức nào**\". Dấu + nghĩa là \"x lớn thì y cũng lớn\", dấu − nghĩa là \"x lớn thì y nhỏ\", gần 0 nghĩa là \"không có quan hệ tuyến tính\".\n\n#### Vì sao\n- Khi tăng nhiệt độ hàn x của đầu nối, độ bền kéo y của mối ghép có vẻ tăng lên. Vẽ biểu đồ phân tán (B2.5) thì nhìn là thấy, nhưng muốn so sánh \"quan hệ mạnh đến đâu\" mà không phụ thuộc người đánh giá thì cần một con số.\n- Kẻ chữ thập tại tâm biểu đồ phân tán (x̄, ȳ). Điểm ở góc trên bên phải (x và y đều lớn hơn trung bình) và góc dưới bên trái (cả hai đều nhỏ) có (x − x̄)(y − ȳ) **dương**, điểm ở góc trên bên trái và dưới bên phải có giá trị **âm**. Cộng tất cả lại được **S_xy (tổng tích độ lệch)**: dương lớn thì xu hướng đi lên, âm lớn thì đi xuống, triệt tiêu nhau gần bằng 0 thì không thấy quan hệ.\n- Tuy nhiên độ lớn của S_xy **thay đổi theo đơn vị và số dữ liệu** (đổi mm thành μm là gấp 1000 lần). Vì vậy chia cho độ phân tán của riêng x là √S_xx và của riêng y là √S_yy để được một số không đơn vị từ −1 đến +1, đó chính là r.\n\n#### Định nghĩa\n- **Biểu đồ phân tán**: biểu đồ chấm các cặp đặc tính (x, y) thành điểm với trục ngang x, trục dọc y. Thường đặt phía nguyên nhân (yếu tố) ở trục ngang, phía kết quả (đặc tính) ở trục dọc.\n- **Tương quan**: quan hệ trong đó đại lượng này thay đổi thì đại lượng kia cũng thay đổi. Đi lên về bên phải = **tương quan dương**, đi xuống về bên phải = **tương quan âm**, không theo hướng nào = **không tương quan**.\n- **Hệ số tương quan**: đại lượng biểu thị độ mạnh của quan hệ **tuyến tính** giữa hai biến (theo cách hiểu của JIS Z 8101-1).\n\n#### Công thức\n> S_xx = Σ(x − x̄)² = Σx² − (Σx)² / n\n> S_yy = Σ(y − ȳ)² = Σy² − (Σy)² / n\n> S_xy = Σ(x − x̄)(y − ȳ) = Σxy − (Σx)(Σy) / n\n> r = S_xy / √(S_xx × S_yy)   (−1 ≤ r ≤ 1)\nKý hiệu: n: số cặp dữ liệu; x̄, ȳ: trung bình của x, y; S_xx: tổng bình phương độ lệch của x; S_yy: tổng bình phương độ lệch của y; S_xy: tổng tích độ lệch của x và y (có thể dương hoặc âm); r: hệ số tương quan (không có đơn vị)\n- Viết theo hiệp phương sai: V_xy = S_xy / (n − 1), r = V_xy / (s_x × s_y) (s_x, s_y: độ lệch chuẩn mẫu của x, y = √V). Vì (n − 1) ở tử và mẫu triệt tiêu nên cho cùng giá trị với công thức trên.\n- **Vì sao có phần \"− (Σx)(Σy) / n\" cùng dạng với tổng bình phương**: S_xx là trường hợp x × x, còn S_xy là trường hợp x × y. Chỉ cần nhớ là \"đổi một chữ x trong công thức S_xx thành y\".\n- S_xx và S_yy luôn không âm (từ 0 trở lên), chỉ có S_xy mới có thể âm, nên **dấu của r là dấu của S_xy**.\n- Nếu |r| tính ra lớn hơn 1 thì **đã tính sai** (dùng thẳng Σxy, quên chia cho n, v.v.).\n\n#### Cách đọc độ lớn và tính chất của r\n- r = +1: mọi điểm nằm trên **một đường thẳng** đi lên. r = −1: nằm trên một đường thẳng đi xuống.\n- |r| càng gần 1 thì các điểm càng tụ hẹp quanh đường thẳng. |r| càng nhỏ thì các điểm càng tỏa rộng theo hình tròn (mốc đánh giá mạnh yếu khác nhau tùy tài liệu, nên đề thi thường hỏi qua việc ghép với biểu đồ phân tán).\n- **Không đổi khi biến đổi dữ liệu** (B1.2): đặt u = (x − a) / h, v = (y − b) / k (h, k > 0) thì r vẫn như cũ. Nếu một trong h, k âm (ví dụ v = (60 − y) / 2) thì **chỉ đổi dấu**. Vì vậy có thể tính bằng dữ liệu đã biến đổi.\n- **r chỉ xét quan hệ tuyến tính**: với quan hệ hình chữ U (hoặc hình núi), r ≒ 0 nhưng vẫn có quan hệ mạnh. r = 0 là \"không có quan hệ tuyến tính\", không phải \"không có quan hệ\".\n\n#### Ví dụ (nhiệt độ hàn đầu nối x (°C) và độ bền kéo y (N), n = 8)\n- x: 330; 335; 340; 345; 350; 355; 360; 365\n- y: 42; 44; 43; 47; 48; 47; 51; 52\n- Biến đổi: u = (x − 330) / 5, được 0 đến 7; v = y − 40, được 2; 4; 3; 7; 8; 7; 11; 12\n> Σu = 28; Σv = 54; Σu² = 140; Σv² = 456; Σuv = 248\n> S_uu = 140 − 28² / 8 = 140 − 98 = 42\n> S_vv = 456 − 54² / 8 = 456 − 364,5 = 91,5\n> S_uv = 248 − 28 × 54 / 8 = 248 − 189 = 59\n> r = 59 / √(42 × 91,5) = 59 / 61,99 = 0,952\n- Theo đơn vị gốc: S_xx = 5² × 42 = 1050, S_xy = 5 × 59 = 295, S_yy = 91,5, được r = 295 / √(1050 × 91,5) = 0,952 (như nhau). Tương quan dương mạnh.\n- Tuy nhiên đây **không phải là chứng minh quan hệ nhân quả** rằng \"tăng nhiệt độ thì mối hàn bền hơn\". Cần kiểm tra xem những ngày nhiệt độ cao có điều kiện nào khác (chất trợ hàn, người thao tác) cũng thay đổi không.\n\n#### Thao tác máy tính (CASIO MW-12A)\n- Lập từng tổng bình phương và tổng tích trong bộ nhớ, rồi ghi ra giấy.\n> MRC MRC → 140 M+ 28 × 28 ÷ 8 = M− MRC → 42 (S_uu)\n> MRC MRC → 456 M+ 54 × 54 ÷ 8 = M− MRC → 91.5 (S_vv)\n> MRC MRC → 248 M+ 28 × 54 ÷ 8 = M− MRC → 59 (S_uv)\n- Tính r không cần bộ nhớ, dựa vào việc \"phím √ chỉ tác động lên số vừa bấm\":\n> 59 ÷ 42 √ ÷ 91.5 √ = → 0.9517\n- Khi sau phép bình phương còn phép tính khác như \"28 × 28 ÷ 8 =\", hãy bấm hết rồi bấm = xong mới bấm M−. Sau MRC và √ thì không bấm =.\n\n#### Sơ đồ phán đoán\n- \"Dữ liệu theo cặp của hai **đại lượng đo**\", \"**độ mạnh** và **chiều** của quan hệ\", \"có tương quan không\": dùng **hệ số tương quan r** (vẽ biểu đồ phân tán trước).\n- \"**Dự đoán** y từ x\", \"x đổi 1 đơn vị thì y đổi bao nhiêu\": **hồi quy đơn** (B12.1).\n- Quan hệ giữa **các dữ liệu đếm (phân loại) với nhau**, như \"sản phẩm đạt, không đạt × người thao tác A, B\": **kiểm định χ² bảng chéo** (B6.5). Không dùng r.\n- \"Dịch dữ liệu theo thời gian đi một bước\", \"sóng lớn, sóng nhỏ\": tương quan chuỗi (B11.2).\n- Đề yêu cầu \"tính r\" và cho sẵn các giá trị Σ: lập S_xx, S_yy, S_xy rồi tính r. Nếu cho \"hiệp phương sai và độ lệch chuẩn\" thì r = V_xy / (s_x s_y).\n\n#### Hiểu lầm hay gặp\n- \"r = 0 thì x và y không liên quan\": sai. Có quan hệ đường cong (hình chữ U) thì vẫn có thể r ≒ 0. **Luôn phải xem biểu đồ phân tán**.\n- \"Tương quan mạnh = x là nguyên nhân của y\": sai. Có thể một yếu tố thứ ba (nhiệt độ không khí, lô hàng, v.v.) làm cả hai thay đổi.\n- \"r của toàn bộ dữ liệu nhỏ nên không liên quan\": sai. Khi **phân tầng** theo nhà cung cấp A, B có thể thấy mỗi bên tương quan mạnh (ngược lại, cũng có khi chỉ do khác tầng mà xuất hiện tương quan giả). Chỉ một **điểm ngoại lai** cũng làm r thay đổi nhiều.\n\n#### Cách ra đề trong kỳ thi\n- Ghép biểu đồ phân tán (4 đến 5 hình) với giá trị r; điền chỗ trống về tương quan dương, âm.\n- Chọn công thức S_xx, S_xy, r; trắc nghiệm tính r từ các giá trị Σ.\n- Đúng sai về ý nghĩa của r = 0, phân tầng, nhân quả, biến đổi dữ liệu."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "相関係数（続き）：無相関の検定と寄与率 r²",
+          "vi": "Hệ số tương quan (tiếp): kiểm định không tương quan và hệ số đóng góp r²"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "求めた r で**相関があるといえるか**を判定する**無相関の検定**と、**r²（寄与率）**の意味を扱う。\n\n#### ひとことで\n**無相関の検定**は、「サンプルで出た r は、本当は相関がない（母相関係数 ρ ＝ 0）のに偶然出ただけの値か」を調べる検定。n が小さいと r ＝ 0.6 でも偶然出るし、n が大きいと r ＝ 0.25 でも偶然とはいえない。\n\n#### なぜ\n- ケーブル圧着の高さ x と引張強さ y を **5 本だけ**測ると、関係がなくても点がたまたま斜めに並び r ＝ 0.7 くらいになることがある。**100 本**測れば、関係がないのに r ＝ 0.7 になることはまずない。だから r の大きさだけでなく **n とセットで**判断する。\n- 検定の考え方は B5.1 と同じ：帰無仮説 H₀：ρ ＝ 0（無相関）、対立仮説 H₁：ρ ≠ 0。統計量が棄却域に入れば「相関がある」。\n- 記号：ρ（ロー）：**母相関係数**（母集団の値、ふつう未知）、r：**サンプルの相関係数**（データから計算）。μ と x̄ の関係と同じ。\n\n#### 公式\n> t₀ ＝ r × √(n − 2) / √(1 − r²)　（φ ＝ n − 2）\n> 判定：|t₀| ≧ t(n − 2, α) なら H₀ を棄却 → 相関がある\n> r 表を使う：|r| ≧ r(n − 2, α) なら H₀ を棄却 → 相関がある\n記号：r：サンプルの相関係数、n：データの組の数、φ：自由度、t₀：検定統計量（t 分布（φ ＝ n − 2）に従う）、t(φ, α)：t 表の値（両側確率 α）、r(φ, α)：r 表の値（両側確率 α）、α：有意水準\n- **なぜ φ ＝ n − 2**：相関の検定は「直線 y ＝ a ＋ bx を当てはめたあとに残るばらつき」をもとにしている。直線を決めるのに a と b の **2つ**をデータから推定するので、自由に動ける数が 2 減る（平均1つなら n − 1、直線なら n − 2）。\n- **なぜ √(1 − r²) で割る**：1 − r² は「直線で説明できずに残った割合」。残りが小さい（r が ±1 に近い）ほど t₀ が大きくなる。√(n − 2) は「データが多いほど偶然では説明しにくい」ことを表す。\n- **両側検定**がふつう（「相関があるか」→ 符号は問わない）。t 表は両側確率なので t(φ, 0.05) をそのまま使う。\n- r 表と t の方法は**同じ判定**になる（r 表は t の式を r について解いたもの）。r 表が与えられたら r をそのまま比べるだけでよい。\n\n#### 例題1（前の項目のはんだ付け温度と引張強さ、n ＝ 8、r ＝ 0.952）\n> t₀ ＝ 0.952 × √6 / √(1 − 0.952²) ＝ 2.332 / 0.3061 ＝ 7.62　（φ ＝ 6）\n- t(6, 0.05) ＝ 2.447。7.62 ≧ 2.447 → H₀ を棄却。**相関がある**といえる。\n#### 例題2（コネクタの挿入力 x と保持力 y、n ＝ 22、r ＝ 0.40）\n> t₀ ＝ 0.40 × √20 / √(1 − 0.40²) ＝ 1.789 / 0.9165 ＝ 1.95　（φ ＝ 20）\n- t(20, 0.05) ＝ 2.086。1.95 ＜ 2.086 → H₀ は棄却できない。**相関があるとはいえない**。\n- r 表なら：r(20, 0.05) ＝ 0.4227。|r| ＝ 0.40 ＜ 0.4227 → 同じ結論。\n- 「相関があるとはいえない」は「相関がない」と証明したのではない（B5.1：H₀ を採択しても H₀ が正しいとは言い切れない）。\n\n#### 寄与率 r²\n- **r²** は「y のばらつき（S_yy）のうち、x との直線関係で説明できる割合」。単回帰では寄与率 R² ＝ r²（B12.2 では S_R / S_yy として計算する）。\n> r² ＝ S_xy² / (S_xx × S_yy)　残差平方和 S_e ＝ (1 − r²) × S_yy\n記号：r²：寄与率（0〜1）、S_xx・S_yy：x・y の偏差平方和、S_xy：偏差積和、S_e：直線で説明できずに残った平方和\n- 例題1：r² ＝ 0.952² ≒ 0.906 → 引張強さのばらつきの約 91％ が温度との直線関係で説明できる。\n- r ＝ 0.5 のとき r² ＝ 0.25：説明できるのは 25％ だけ。「r ＝ 0.5 は半分説明できる」は誤り。\n\n#### 電卓の手順（CASIO MW-12A）\n- 分母 1 − r² を先にメモリーに作り、分子を打ってから ÷ MRC √ で割る。\n> MRC MRC → 1 M+ 0.952 × 0.952 = M−\n> 0.952 × 6 √ ÷ MRC √ = → 7.62（t₀）\n- 「0.952 × 6 √」は √ が直前の 6 だけにかかる（0.952 × √6）ことを利用。0.952 × 0.952 のあとは = を押してから M−。\n\n#### 判断フロー\n- 「相関が**あるといえるか**」「**有意な**相関か」「無相関の検定」→ 無相関の検定。φ ＝ **n − 2**、両側。\n- 問題に **r 表**が付いている → |r| と r(n − 2, α) を比べる。**t 表**だけ → t₀ を計算して t(n − 2, α) と比べる。\n- 「y のばらつきの何％を説明できるか」「寄与率」→ r²（または S_R / S_yy）。\n- 「x から y を予測」「x が 1 増えると y はいくつ」→ 単回帰（B12.1）。\n\n#### よくある誤解\n- 「自由度は n − 1」→ 誤り。相関・単回帰の残差は **n − 2**。\n- 「有意な相関 ＝ 強い相関」→ 誤り。n ＝ 102 なら r ＝ 0.25（r² ＝ 6％）でも有意になる。有意かどうかと強さ（r²）は別。\n- 「S_e ＝ (1 − r) × S_yy」→ 誤り。**(1 − r²)**。\n\n#### 試験での出方\n- n と r が与えられ、r 表の値と比べて判定。t₀ の式の空欄補充。\n- 「r ＝ 0.9 のとき寄与率は 0.81」の計算・正誤。単回帰の大問の最初の小問として r → r² がよく出る。",
+            "vi": "Phần này nói về **kiểm định không tương quan**, dùng để phán đoán với giá trị r tính được thì **có thể nói là có tương quan hay không**, và ý nghĩa của **r² (hệ số đóng góp)**.\n\n#### Nói ngắn gọn\n**Kiểm định không tương quan** là kiểm định xem \"giá trị r của mẫu có phải chỉ do ngẫu nhiên mà có, trong khi thực ra không có tương quan (hệ số tương quan tổng thể ρ = 0) hay không\". n nhỏ thì r = 0,6 vẫn có thể xuất hiện ngẫu nhiên, còn n lớn thì ngay cả r = 0,25 cũng không thể coi là ngẫu nhiên.\n\n#### Vì sao\n- Nếu **chỉ đo 5 sợi** chiều cao ép đầu cốt x và độ bền kéo y của cáp, thì dù không có quan hệ, các điểm vẫn có thể tình cờ xếp xiên và cho r khoảng 0,7. Nếu đo **100 sợi** thì gần như không thể có r = 0,7 khi không có quan hệ. Vì vậy phải phán đoán không chỉ theo độ lớn của r mà **kèm theo n**.\n- Cách nghĩ của kiểm định giống B5.1: giả thuyết không H₀: ρ = 0 (không tương quan), đối thuyết H₁: ρ ≠ 0. Thống kê rơi vào miền bác bỏ thì \"có tương quan\".\n- Ký hiệu: ρ (rho): **hệ số tương quan tổng thể** (giá trị của tổng thể, thường chưa biết); r: **hệ số tương quan mẫu** (tính từ dữ liệu). Quan hệ giống như giữa μ và x̄.\n\n#### Công thức\n> t₀ = r × √(n − 2) / √(1 − r²)   (φ = n − 2)\n> Phán đoán: |t₀| ≥ t(n − 2, α) thì bác bỏ H₀, tức là có tương quan\n> Dùng bảng r: |r| ≥ r(n − 2, α) thì bác bỏ H₀, tức là có tương quan\nKý hiệu: r: hệ số tương quan mẫu; n: số cặp dữ liệu; φ: bậc tự do; t₀: thống kê kiểm định (theo phân phối t với φ = n − 2); t(φ, α): giá trị bảng t (xác suất hai phía α); r(φ, α): giá trị bảng r (xác suất hai phía α); α: mức ý nghĩa\n- **Vì sao φ = n − 2**: kiểm định tương quan dựa trên \"phần phân tán còn lại sau khi khớp đường thẳng y = a + bx\". Để xác định đường thẳng phải ước lượng **hai** số a và b từ dữ liệu, nên số giá trị được tự do thay đổi giảm đi 2 (một số trung bình thì n − 1, đường thẳng thì n − 2).\n- **Vì sao chia cho √(1 − r²)**: 1 − r² là \"tỷ lệ còn lại mà đường thẳng không giải thích được\". Phần còn lại càng nhỏ (r càng gần ±1) thì t₀ càng lớn. √(n − 2) thể hiện \"càng nhiều dữ liệu thì càng khó giải thích bằng ngẫu nhiên\".\n- Thường dùng **kiểm định hai phía** (hỏi \"có tương quan không\" thì không xét dấu). Bảng t cho theo xác suất hai phía nên dùng thẳng t(φ, 0,05).\n- Phương pháp bảng r và phương pháp t cho **cùng kết luận** (bảng r là công thức t giải ngược theo r). Nếu đề cho bảng r thì chỉ cần so sánh trực tiếp r.\n\n#### Ví dụ 1 (nhiệt độ hàn và độ bền kéo ở phần trước, n = 8, r = 0,952)\n> t₀ = 0,952 × √6 / √(1 − 0,952²) = 2,332 / 0,3061 = 7,62   (φ = 6)\n- t(6, 0,05) = 2,447. Vì 7,62 ≥ 2,447 nên bác bỏ H₀. Có thể nói **có tương quan**.\n#### Ví dụ 2 (lực cắm x và lực giữ y của đầu nối, n = 22, r = 0,40)\n> t₀ = 0,40 × √20 / √(1 − 0,40²) = 1,789 / 0,9165 = 1,95   (φ = 20)\n- t(20, 0,05) = 2,086. Vì 1,95 < 2,086 nên không thể bác bỏ H₀. **Không thể nói là có tương quan**.\n- Nếu dùng bảng r: r(20, 0,05) = 0,4227. |r| = 0,40 < 0,4227, cùng kết luận.\n- \"Không thể nói là có tương quan\" không phải là đã chứng minh \"không có tương quan\" (B5.1: chấp nhận H₀ cũng không khẳng định được H₀ đúng).\n\n#### Hệ số đóng góp r²\n- **r²** là \"tỷ lệ độ phân tán của y (S_yy) được giải thích bằng quan hệ tuyến tính với x\". Trong hồi quy đơn, hệ số đóng góp R² = r² (ở B12.2 tính bằng S_R / S_yy).\n> r² = S_xy² / (S_xx × S_yy); tổng bình phương phần dư S_e = (1 − r²) × S_yy\nKý hiệu: r²: hệ số đóng góp (0 đến 1); S_xx, S_yy: tổng bình phương độ lệch của x, y; S_xy: tổng tích độ lệch; S_e: tổng bình phương còn lại mà đường thẳng không giải thích được\n- Ví dụ 1: r² = 0,952² ≒ 0,906, tức khoảng 91% độ phân tán của độ bền kéo được giải thích bằng quan hệ tuyến tính với nhiệt độ.\n- Khi r = 0,5 thì r² = 0,25: chỉ giải thích được 25%. Nói \"r = 0,5 là giải thích được một nửa\" là sai.\n\n#### Thao tác máy tính (CASIO MW-12A)\n- Tạo mẫu số 1 − r² trong bộ nhớ trước, bấm tử số rồi chia bằng ÷ MRC √.\n> MRC MRC → 1 M+ 0.952 × 0.952 = M−\n> 0.952 × 6 √ ÷ MRC √ = → 7.62 (t₀)\n- \"0.952 × 6 √\" lợi dụng việc √ chỉ tác động lên số 6 vừa bấm (0.952 × √6). Sau 0.952 × 0.952 phải bấm = rồi mới bấm M−.\n\n#### Sơ đồ phán đoán\n- \"**Có thể nói** là có tương quan không\", \"tương quan **có ý nghĩa** không\", \"kiểm định không tương quan\": dùng kiểm định không tương quan. φ = **n − 2**, hai phía.\n- Đề kèm **bảng r**: so |r| với r(n − 2, α). Chỉ có **bảng t**: tính t₀ rồi so với t(n − 2, α).\n- \"Giải thích được bao nhiêu phần trăm độ phân tán của y\", \"hệ số đóng góp\": r² (hoặc S_R / S_yy).\n- \"Dự đoán y từ x\", \"x tăng 1 thì y là bao nhiêu\": hồi quy đơn (B12.1).\n\n#### Hiểu lầm hay gặp\n- \"Bậc tự do là n − 1\": sai. Phần dư của tương quan và hồi quy đơn có bậc tự do **n − 2**.\n- \"Tương quan có ý nghĩa = tương quan mạnh\": sai. Với n = 102 thì r = 0,25 (r² = 6%) cũng có ý nghĩa. Có ý nghĩa hay không và mạnh hay yếu (r²) là hai chuyện khác nhau.\n- \"S_e = (1 − r) × S_yy\": sai. Phải là **(1 − r²)**.\n\n#### Cách ra đề trong kỳ thi\n- Cho n và r, so với giá trị bảng r để phán đoán. Điền chỗ trống công thức t₀.\n- Tính toán, đúng sai kiểu \"r = 0,9 thì hệ số đóng góp là 0,81\". Câu nhỏ đầu tiên của bài lớn về hồi quy đơn hay hỏi từ r ra r²."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "系列相関（大波・小波）：大波の相関と小波の相関の意味、符号の数え方と符号検定表",
+          "vi": "Tương quan chuỗi (sóng lớn, sóng nhỏ): ý nghĩa, cách đếm dấu và bảng kiểm định dấu"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "「系列相関」とは何か、**大波の相関**と**小波の相関**の意味と数え方（符号検定）を扱う。隣り合う時点の差から相関係数を計算する方法は（続き）で扱う。\n\n#### ひとことで\n時間の順に並んだ2つのデータ x と y の関係を、**ゆっくりした大きな変化（大波）**と**となりの時点との小さな上下（小波）**に分けて、それぞれ「一緒に動いているか」を符号の数で調べる方法。\n\n#### なぜ\n- 例：圧着工程で、毎日の**作業場の湿度 x（％）**と**圧着部の接触抵抗 y（mΩ）**を16日間記録した。11月後半に向けてどちらも少しずつ上がっていれば、ふつうの散布図では右上がりに見え、r も大きくなる。\n- でもそれは「季節（気温・湿度）が両方をゆっくり動かした」だけかもしれない。**湿度が上がった日に抵抗も上がる**（日々の動きがそろう）なら、湿度の影響をもっと強く疑える。\n- そこで、ゆっくりした変化（大波）と、日ごとの上下（小波）を**分けて**見る。大波だけ相関があり小波に相関がなければ「ゆっくり変わる共通の要因があるかもしれない」、小波にも相関があれば「日々の変化も連動している」と読める。\n- 符号（＋/−）を数えるだけなので計算が楽で、外れ値にも強い。\n\n#### 定義\n- **時系列データ**：時間の順（日、ロット、測定順）に並んだデータ。\n- **系列相関**：時系列データで、時点をずらしたデータどうしの相関（例：ある日の値と前日の値の相関）。「1時点ずらしたデータの相関」はこれにあたる。2級ではこの項目で、時系列の x と y の関係を見る**大波の相関・小波の相関**を学ぶ。\n- **大波の相関**：x と y の**ゆっくりした変動**（長い周期の波）どうしの相関。各時点の値が**メディアンより大きいか小さいか**の符号で調べる。\n- **小波の相関**：x と y の**短い変動**（となりの時点との上下）どうしの相関。各時点の値と**前の時点の値との差**の符号で調べる。\n- **符号検定**：「＋の数と−の数がどれだけ片寄ったら偶然とはいえないか」を、**符号検定表**で判定する検定。\n\n#### 公式（数え方）\n> 大波：x_t − x̃、y_t − ỹ の符号を比べる\n> 小波：Δx_t ＝ x_t − x_{t−1}、Δy_t ＝ y_t − y_{t−1} の符号を比べる\n> N ＝ n₊ ＋ n₋\n記号：t：時点（1日目、2日目…）、x_t・y_t：時点 t の値、x̃・ỹ：x・y のメディアン（中央値）、Δx_t・Δy_t：前の時点との差、n₊：x と y の符号が**同じ**（＋と＋、−と−）時点の数、n₋：符号が**ちがう**時点の数、N：符号のついた時点の数（0 の時点を除く）\n- **手順**（大波・小波で共通）：\n- ① 大波なら各値とメディアンの差、小波なら前の時点との差を求め、x と y それぞれに＋/−をつける。\n- ② x と y の符号が同じなら（＋）、ちがえば（−）。差がちょうど **0**（メディアンと等しい、前日と同じ）の時点は**数えない**。\n- ③ N ＝ n₊ ＋ n₋ を求め、n₊ と n₋ の**少ない方の数**を、符号検定表の N の行の値（判定個数）と比べる。\n- ④ 少ない方の数が判定個数**以下** → 有意（相関がある）。n₊ が多ければ**正の相関**、n₋ が多ければ**負の相関**。\n- 大波の数え方は、散布図に x̃ と ỹ の**メディアン線**を引いて4つに分け、**第Ⅰ・第Ⅲ象限**（右上・左下）の点の数 ＝ n₊、**第Ⅱ・第Ⅳ象限**（左上・右下）の点の数 ＝ n₋ と数えるのと同じ。線上の点は除く。\n- **なぜ少ない方を比べるのか**：x と y に関係がなければ、各時点の符号は「コインの表・裏」のように＋と−が半々で出る。16回投げて表が 0〜2 回しか出ないのは偶然では起こりにくい。符号検定表は「少ない方がこの数以下になる確率が有意水準以下」になる境目の数を並べたもの（両側）。\n- **なぜ 0 を除くのか**：メディアンと等しい・前日と同じ値は＋でも−でもなく、関係の向きについて何も教えてくれないから。N もその分だけ減る。\n- 本によっては、大波を見る前に**移動平均**で小さな波をならしてからメディアンと比べる方法もある。\n\n#### 例題（湿度 x と接触抵抗 y、16日間）\n> x：52　55　53　56　58　57　60　59　63　62　65　61　66　64　68　67\n> y：21　20　22　23　22　24　22　23　24　26　25　26　28　27　28　27\n- **大波**：x̃ ＝ (60 ＋ 61) ÷ 2 ＝ 60.5、ỹ ＝ (24 ＋ 24) ÷ 2 ＝ 24.0（16個なので8番目と9番目の平均）。\n- y ＝ 24 の 6日目と 9日目は y − ỹ ＝ 0 → 除く。残り 14 時点はすべて x と y の符号が同じ → n₊ ＝ 14、n₋ ＝ 0、N ＝ 14。\n- 符号検定表 N ＝ 14、5％ の判定個数 ＝ 2。少ない方 0 ≦ 2 → **大波の相関あり（正）**。\n- **小波**：差は 15 個。\n> Δx：＋3　−2　＋3　＋2　−1　＋3　−1　＋4　−1　＋3　−4　＋5　−2　＋4　−1\n> Δy：−1　＋2　＋1　−1　＋2　−2　＋1　＋1　＋2　−1　＋1　＋2　−1　＋1　−1\n- 符号が同じ時点：3、8、12、13、14、15 番目の差 → n₊ ＝ 6。ちがう時点 → n₋ ＝ 9。0 はないので N ＝ 15。\n- 符号検定表 N ＝ 15、5％ の判定個数 ＝ 3。少ない方 6 ＞ 3 → **小波の相関があるとはいえない**。\n- 読み方：湿度と抵抗は**ゆっくりした変化としては一緒に上がっている**が、**湿度が上がった日に抵抗も上がる**という日々の連動は確認できない。季節など共通にゆっくり変わる要因の可能性も考えて、原因を調べる。\n\n#### 数える手順（電卓は使わない）\n- 紙に x の符号の行、y の符号の行を書き、その下に「同じ → ○、ちがう → ×、0 → －」を書く。○ と × を数えるだけ。\n- メディアンは「並べかえて真ん中」。個数が偶数なら真ん中2つの平均。データを時間順のまま見て決めない。\n\n#### 判断フロー\n- 「時間の順に」「毎日」「ロットごとに」記録した x と y で、「**長い期間の傾向・ゆっくりした変化**が連動しているか」「季節的な変動」→ **大波の相関**（メディアンとの大小の符号）。\n- 「**前日からの増減**」「日々の変動」「短期的な変化」が連動しているか → **小波の相関**（隣り合う差の符号）。\n- 「メディアン線を引いて4つの領域」「第Ⅰ・第Ⅲ象限の点の数」→ 大波（散布図の符号検定）。\n- 「符号検定表」が与えられた → n₊・n₋ を数え、**少ない方**と判定個数を比べる。\n- 対になった数値データで r が与えられ「相関があるといえるか」→ 無相関の検定（B11.1、φ ＝ n − 2）。\n- 「良品・不適合品」のように**分類した数**の関係 → 分割表の χ² 検定（B6.5）。\n\n#### よくある誤解\n- 「メディアン線上の点や差が 0 の時点も N に入れる」→ 誤り。**除いてから** N を数える。\n- 「多い方の数を表と比べ、判定個数以上なら有意」→ 誤り。比べるのは**少ない方**で、判定個数**以下**なら有意。\n- 「大波の相関があれば、x が y の原因だと言える」→ 誤り。相関は因果を示さない。ゆっくり変わる共通の要因でも大波の相関は出る。\n\n#### 試験での出方\n- 手順の空欄補充（メディアン・差・符号・少ない方・以下）。\n- 10〜30 時点の表やメディアン線を引いた散布図から n₊・n₋・N を数え、与えられた判定個数で判定する計算問題。\n- 「1時点ずらしたデータの相関」の名前（系列相関）を問う用語問題。",
+            "vi": "Phần này nói về \"tương quan chuỗi\" là gì, ý nghĩa và cách đếm của **tương quan sóng lớn** và **tương quan sóng nhỏ** (kiểm định dấu). Cách tính hệ số tương quan từ hiệu giữa các thời điểm liền kề được trình bày ở phần tiếp theo.\n\n#### Nói ngắn gọn\nĐây là phương pháp chia quan hệ giữa hai dãy dữ liệu x, y xếp theo thời gian thành **biến động lớn, chậm (sóng lớn)** và **lên xuống nhỏ so với thời điểm kề bên (sóng nhỏ)**, rồi dùng số lượng dấu để kiểm tra xem chúng có \"biến động cùng nhau\" hay không.\n\n#### Vì sao\n- Ví dụ: ở công đoạn ép đầu cốt, ghi lại trong 16 ngày **độ ẩm xưởng x (%)** và **điện trở tiếp xúc của mối ép y (mΩ)** hằng ngày. Nếu về nửa cuối tháng 11 cả hai đều tăng dần, thì biểu đồ phân tán thông thường trông đi lên và r cũng lớn.\n- Nhưng có thể đó chỉ là \"mùa (nhiệt độ, độ ẩm không khí) làm cả hai thay đổi chậm\". Nếu **ngày độ ẩm tăng thì điện trở cũng tăng** (biến động hằng ngày ăn khớp nhau) thì mới có thể nghi ngờ mạnh hơn về ảnh hưởng của độ ẩm.\n- Vì vậy ta xem **tách riêng** biến động chậm (sóng lớn) và lên xuống từng ngày (sóng nhỏ). Nếu chỉ sóng lớn tương quan còn sóng nhỏ không, có thể đọc là \"có lẽ có một yếu tố chung thay đổi chậm\"; nếu sóng nhỏ cũng tương quan thì \"biến động hằng ngày cũng liên động\".\n- Chỉ đếm dấu (+ và −) nên tính toán nhẹ, lại ít bị ảnh hưởng bởi giá trị ngoại lai.\n\n#### Định nghĩa\n- **Dữ liệu chuỗi thời gian**: dữ liệu xếp theo thứ tự thời gian (ngày, lô, thứ tự đo).\n- **Tương quan chuỗi**: tương quan giữa các dữ liệu bị dịch thời điểm trong chuỗi thời gian (ví dụ tương quan giữa giá trị hôm nay và giá trị hôm trước). \"Tương quan của dữ liệu dịch đi một thời điểm\" chính là loại này. Ở cấp 2, mục này học **tương quan sóng lớn và sóng nhỏ** để xem quan hệ giữa hai chuỗi x và y.\n- **Tương quan sóng lớn**: tương quan giữa **biến động chậm** (sóng chu kỳ dài) của x và y. Kiểm tra bằng dấu cho biết giá trị ở mỗi thời điểm **lớn hơn hay nhỏ hơn trung vị**.\n- **Tương quan sóng nhỏ**: tương quan giữa **biến động ngắn** (lên xuống so với thời điểm kề) của x và y. Kiểm tra bằng dấu của **hiệu giữa giá trị ở mỗi thời điểm và giá trị ở thời điểm trước**.\n- **Kiểm định dấu**: kiểm định dùng **bảng kiểm định dấu** để phán đoán \"số dấu + và số dấu − lệch nhau đến mức nào thì không thể coi là ngẫu nhiên\".\n\n#### Công thức (cách đếm)\n> Sóng lớn: so dấu của x_t − x̃ và y_t − ỹ\n> Sóng nhỏ: so dấu của Δx_t = x_t − x_{t−1} và Δy_t = y_t − y_{t−1}\n> N = n₊ + n₋\nKý hiệu: t: thời điểm (ngày 1, ngày 2, ...); x_t, y_t: giá trị tại thời điểm t; x̃, ỹ: trung vị của x, y; Δx_t, Δy_t: hiệu so với thời điểm trước; n₊: số thời điểm mà dấu của x và y **giống nhau** (+ với +, − với −); n₋: số thời điểm dấu **khác nhau**; N: số thời điểm có dấu (đã loại các thời điểm bằng 0)\n- **Trình tự** (chung cho sóng lớn và sóng nhỏ):\n- Bước 1: với sóng lớn lấy hiệu giữa mỗi giá trị và trung vị, với sóng nhỏ lấy hiệu so với thời điểm trước, rồi gắn dấu + hoặc − cho x và y.\n- Bước 2: dấu của x và y giống nhau thì ghi (+), khác nhau thì ghi (−). Thời điểm có hiệu đúng bằng **0** (bằng trung vị, hoặc bằng ngày trước) thì **không đếm**.\n- Bước 3: tính N = n₊ + n₋, rồi so **số nhỏ hơn** trong n₊ và n₋ với giá trị (số phán định) ở hàng N của bảng kiểm định dấu.\n- Bước 4: số nhỏ hơn **bằng hoặc dưới** số phán định thì có ý nghĩa (có tương quan). n₊ nhiều hơn là **tương quan dương**, n₋ nhiều hơn là **tương quan âm**.\n- Cách đếm sóng lớn giống như kẻ **đường trung vị** x̃ và ỹ trên biểu đồ phân tán để chia làm 4 phần, rồi lấy số điểm ở **góc phần tư I và III** (trên phải, dưới trái) làm n₊, số điểm ở **góc phần tư II và IV** (trên trái, dưới phải) làm n₋. Loại các điểm nằm trên đường.\n- **Vì sao so số nhỏ hơn**: nếu x và y không liên quan thì dấu ở mỗi thời điểm giống như \"tung đồng xu\", + và − xuất hiện mỗi loại một nửa. Tung 16 lần mà mặt ngửa chỉ ra 0 đến 2 lần thì khó xảy ra do ngẫu nhiên. Bảng kiểm định dấu liệt kê các số ranh giới sao cho \"xác suất số nhỏ hơn không vượt quá số này là không quá mức ý nghĩa\" (hai phía).\n- **Vì sao loại giá trị 0**: giá trị bằng trung vị hoặc bằng ngày trước không phải + cũng không phải −, không cho biết gì về chiều của quan hệ. N cũng giảm tương ứng.\n- Cũng có phương pháp dùng **trung bình trượt** để làm mượt các sóng nhỏ trước khi so với trung vị khi xem sóng lớn.\n\n#### Ví dụ (độ ẩm x và điện trở tiếp xúc y, 16 ngày)\n> x: 52; 55; 53; 56; 58; 57; 60; 59; 63; 62; 65; 61; 66; 64; 68; 67\n> y: 21; 20; 22; 23; 22; 24; 22; 23; 24; 26; 25; 26; 28; 27; 28; 27\n- **Sóng lớn**: x̃ = (60 + 61) ÷ 2 = 60,5; ỹ = (24 + 24) ÷ 2 = 24,0 (có 16 giá trị nên lấy trung bình của giá trị thứ 8 và thứ 9 sau khi sắp xếp).\n- Ngày 6 và ngày 9 có y = 24 nên y − ỹ = 0, loại bỏ. 14 thời điểm còn lại đều có dấu của x và y giống nhau: n₊ = 14, n₋ = 0, N = 14.\n- Bảng kiểm định dấu tại N = 14, số phán định mức 5% là 2. Số nhỏ hơn 0 ≤ 2 nên **có tương quan sóng lớn (dương)**.\n- **Sóng nhỏ**: có 15 hiệu.\n> Δx: +3; −2; +3; +2; −1; +3; −1; +4; −1; +3; −4; +5; −2; +4; −1\n> Δy: −1; +2; +1; −1; +2; −2; +1; +1; +2; −1; +1; +2; −1; +1; −1\n- Thời điểm cùng dấu: hiệu thứ 3, 8, 12, 13, 14, 15, nên n₊ = 6. Thời điểm khác dấu: n₋ = 9. Không có giá trị 0 nên N = 15.\n- Bảng kiểm định dấu tại N = 15, số phán định mức 5% là 3. Số nhỏ hơn 6 > 3 nên **không thể nói là có tương quan sóng nhỏ**.\n- Cách đọc: độ ẩm và điện trở **cùng tăng xét theo biến động chậm**, nhưng không xác nhận được sự liên động hằng ngày kiểu **ngày độ ẩm tăng thì điện trở cũng tăng**. Cần tìm nguyên nhân và xét cả khả năng có một yếu tố chung thay đổi chậm như mùa.\n\n#### Cách đếm (không dùng máy tính)\n- Viết trên giấy một hàng dấu của x, một hàng dấu của y, bên dưới ghi \"giống: ○, khác: ×, bằng 0: −\". Chỉ cần đếm ○ và ×.\n- Trung vị là giá trị \"ở giữa sau khi sắp xếp\". Số lượng chẵn thì lấy trung bình hai giá trị giữa. Không được xác định khi dữ liệu còn theo thứ tự thời gian.\n\n#### Sơ đồ phán đoán\n- x và y ghi \"theo thời gian\", \"hằng ngày\", \"theo từng lô\", hỏi \"**xu hướng dài hạn, thay đổi chậm** có liên động không\", \"biến động theo mùa\": **tương quan sóng lớn** (dấu so với trung vị).\n- Hỏi \"**tăng giảm so với hôm trước**\", \"biến động hằng ngày\", \"thay đổi ngắn hạn\" có liên động không: **tương quan sóng nhỏ** (dấu của hiệu liền kề).\n- \"Kẻ đường trung vị chia 4 vùng\", \"số điểm ở góc phần tư I và III\": sóng lớn (kiểm định dấu trên biểu đồ phân tán).\n- Đề cho \"bảng kiểm định dấu\": đếm n₊ và n₋, so **số nhỏ hơn** với số phán định.\n- Dữ liệu số theo cặp, cho r và hỏi \"có thể nói là có tương quan không\": kiểm định không tương quan (B11.1, φ = n − 2).\n- Quan hệ giữa **số đếm đã phân loại** như \"đạt, không đạt\": kiểm định χ² bảng chéo (B6.5).\n\n#### Hiểu lầm hay gặp\n- \"Điểm trên đường trung vị và thời điểm có hiệu bằng 0 cũng tính vào N\": sai. Phải **loại ra rồi mới** đếm N.\n- \"So số lớn hơn với bảng, lớn hơn hoặc bằng số phán định thì có ý nghĩa\": sai. Phải so **số nhỏ hơn**, **bằng hoặc dưới** số phán định thì có ý nghĩa.\n- \"Có tương quan sóng lớn thì nói được x là nguyên nhân của y\": sai. Tương quan không chỉ ra nhân quả. Một yếu tố chung thay đổi chậm cũng tạo ra tương quan sóng lớn.\n\n#### Cách ra đề trong kỳ thi\n- Điền chỗ trống về trình tự (trung vị, hiệu, dấu, số nhỏ hơn, bằng hoặc dưới).\n- Bài tính: đếm n₊, n₋, N từ bảng 10 đến 30 thời điểm hoặc từ biểu đồ phân tán có đường trung vị, rồi phán đoán bằng số phán định đã cho.\n- Câu hỏi thuật ngữ hỏi tên của \"tương quan của dữ liệu dịch đi một thời điểm\" (tương quan chuỗi)."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "系列相関（大波・小波）（続き）：隣り合う時点の差の相関係数と、途中までの和に1組を加える計算",
+          "vi": "Tương quan chuỗi (sóng lớn, sóng nhỏ) (tiếp): hệ số tương quan của hiệu giữa các thời điểm liền kề và cách cộng thêm một cặp vào tổng cho sẵn"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "**隣り合う時点の差をとってから相関係数を計算する方法**と、大波・小波の符号検定との見分け方を扱う。\n\n#### ひとことで\n時間の順に並んだ x と y の「日々の上下」の関係を、**前の時点との差 u・v に直してから、ふつうの相関係数 r を計算する**方法。符号を数えるかわりに、数値で強さを出す。\n\n#### なぜ\n- 例：押出し工程で、毎日の**押出し温度 x**（℃、200 を引いた値）と**ケーブル外径 y**（0.01 mm 単位、5.00 mm を引いた値）を 11 日間記録した。温度は季節で少しずつ上がり、外径は作業者が引取り速度を少しずつ上げたため少しずつ小さくなった。\n- そのまま散布図を描くと、**ゆっくりした2つの別々の傾向**（x は上がる、y は下がる）が重なって、右下がり（負の相関）に見える。\n- でも「温度が上がった日は外径も大きくなる」という**日々の連動**は本当にある。ゆっくりした傾向がそれを隠している。\n- 前日との差をとると、ゆっくりした傾向はほぼ一定の小さな値になって目立たなくなり、**日々の上下どうしの関係**が見えてくる。だから差の相関係数を見る。\n\n#### 定義と式\n- 隣り合う時点の差：時点 t の値から1つ前の時点の値を引いたもの。\n> u_t ＝ x_t − x_{t−1}　v_t ＝ y_t − y_{t−1}\n> S_uu ＝ Σu² − (Σu)² / m　S_vv ＝ Σv² − (Σv)² / m　S_uv ＝ Σuv − (Σu)(Σv) / m\n> r_uv ＝ S_uv / √(S_uu × S_vv)\n記号：t：時点（1日目、2日目…）、x_t・y_t：時点 t の値、u_t・v_t：前の時点との差、m：差の組の数（n 時点なら m ＝ n − 1）、S_uu・S_vv：u・v の偏差平方和、S_uv：u と v の偏差積和、r_uv：差どうしの相関係数\n- 式の形は B11.1 の r ＝ S_xy / √(S_xx × S_yy) と同じ。**x・y を u・v に置きかえただけ**。\n- **なぜ m ＝ n − 1**：11 日分の値からは、2日目−1日目 … 11日目−10日目 の **10 個**の差しかできない。1日目には「前の日」がない。\n- **なぜ (Σu)(Σv) / m を引くか**：偏差積和は「平均からのずれどうしの積の和」。Σuv から平均の分をまとめて引くのがこの形。Σu がプラスで Σv がマイナスのとき、引く量がマイナスになり、**S_uv は Σuv より大きくなる**（符号のわなに注意）。\n\n#### 例題（11 日間の押出し温度 x と外径 y）\n> x：10　13　11　14　13　16　14　17　16　19　18\n> y：30　32　29　30　28　30　27　29　26　28　25\n- そのままの相関係数：r ＝ −0.49（右下がりに見える）。\n- 差をとる（10 組）：\n> u：＋3　−2　＋3　−1　＋3　−2　＋3　−1　＋3　−1\n> v：＋2　−3　＋1　−2　＋2　−3　＋2　−3　＋2　−3\n- 和：Σu ＝ 8、Σv ＝ −5、Σu² ＝ 56、Σv² ＝ 57、Σuv ＝ 47、m ＝ 10。\n> S_uu ＝ 56 − 8² / 10 ＝ 56 − 6.4 ＝ 49.6\n> S_vv ＝ 57 − (−5)² / 10 ＝ 57 − 2.5 ＝ 54.5\n> S_uv ＝ 47 − 8 × (−5) / 10 ＝ 47 − (−4) ＝ 51.0\n> r_uv ＝ 51.0 / √(49.6 × 54.5) ＝ 51.0 / 51.99 ＝ 0.98\n- 読み方：そのままでは負に見えたが、**日々の変化は強い正の相関**（温度が上がった日は外径も大きくなる）。そのままの r の負は、x と y に**別々のゆっくりした傾向**があったため。\n\n#### 電卓の手順\n> MRC MRC → 47 M+ 8 × 5 +/− ÷ 10 = M− MRC → 51（S_uv）\n> MRC MRC → 49.6 × 54.5 = √ M+ 51 ÷ MRC = → 0.981（r_uv）\n- 1行目：8 × (−5) ÷ 10 ＝ −4 を **M−** で引くと、メモリは 47 − (−4) ＝ 51。符号を頭で考えずに済む。\n- 2行目：分母 √(S_uu × S_vv) を先に作って M+、分子 ÷ MRC。「49.6 × 54.5 √」と = を押さずに √ を押すと 54.5 だけの √ になるので、必ず **= を押してから √**。\n- S_uu を和から作るとき：MRC MRC → 56 M+ 8 × 8 ÷ 10 = M− MRC → 49.6\n\n#### 途中までの和に1組を加える型\n- 試験では「時点 2〜19 の差の和はこれ」と途中まで与え、**最後の1組（時点 20）の差を自分で計算して和に加える**ことが多い。\n- 手順：① x₂₀ − x₁₉、y₂₀ − y₁₉ を求める → ② Σu、Σv、Σu²、Σv²、Σuv に**5つとも**加える（u² と v² と uv を忘れやすい）→ ③ m を1増やす → ④ S と r を計算する。\n\n#### 判断フロー\n- 「時間の順」「毎日・ロットごと」の x と y で、「**前日からの増減**」「日々の変動」が連動しているか、を**符号の数**で判定 → **小波の相関**（符号検定）。\n- 同じことを「**相関係数**を求めよ」「差をとって散布図・相関係数」と言われた → **隣り合う差 u・v の r_uv**。\n- 「ゆっくりした変化」「長期の傾向」「季節的」→ **大波の相関**（メディアンとの符号）。\n- 時間の順が関係ない対のデータ（試料ごとに x と y を測る）→ ふつうの相関係数 r（B11.1）。\n- 「そのままの散布図では相関が見えない（または逆向き）のに、時間とともに一緒に上下している」→ 差をとる、が答えの方向。\n\n#### よくある誤解\n- 「n 時点なら差も n 組」→ 誤り。差は **n − 1 組**。S の計算で割る数も n − 1 組の m。\n- 「差の相関と元のデータの相関は同じ符号になる」→ 誤り。例題のように逆になることがある。\n- 「差の相関が強い ＝ x が y の原因と言える」→ 誤り。日々の連動が分かるだけ。原因は技術的に調べる。\n\n#### 試験での出方\n- 差の表の空欄（u・v の値）と、途中までの和に1組を加えた r の計算。\n- 「そのままでは相関が見えない時系列データをどう解析するか」の空欄補充・判断問題。",
+            "vi": "Phần này nói về **phương pháp lấy hiệu giữa các thời điểm liền kề rồi tính hệ số tương quan**, và cách phân biệt với kiểm định dấu của sóng lớn, sóng nhỏ.\n\n#### Nói ngắn gọn\nĐây là phương pháp xét quan hệ \"lên xuống hằng ngày\" của x và y xếp theo thời gian bằng cách **đổi thành hiệu u, v so với thời điểm trước rồi tính hệ số tương quan r thông thường**. Thay vì đếm dấu, cách này cho ra độ mạnh bằng một con số.\n\n#### Vì sao\n- Ví dụ: ở công đoạn đùn ép, ghi lại trong 11 ngày **nhiệt độ đùn x** (°C, đã trừ 200) và **đường kính ngoài của cáp y** (đơn vị 0,01 mm, đã trừ 5,00 mm) hằng ngày. Nhiệt độ tăng dần theo mùa, còn đường kính giảm dần vì người thao tác tăng dần tốc độ kéo.\n- Nếu vẽ thẳng biểu đồ phân tán thì **hai xu hướng chậm riêng biệt** (x tăng, y giảm) chồng lên nhau, trông như đi xuống (tương quan âm).\n- Nhưng thực ra có sự **liên động hằng ngày** là \"ngày nhiệt độ tăng thì đường kính cũng lớn lên\". Xu hướng chậm đã che mất nó.\n- Lấy hiệu so với ngày trước thì xu hướng chậm trở thành một giá trị nhỏ gần như không đổi, ít nổi bật, và **quan hệ giữa các lên xuống hằng ngày** hiện ra. Vì thế ta xem hệ số tương quan của hiệu.\n\n#### Định nghĩa và công thức\n- Hiệu giữa các thời điểm liền kề: giá trị tại thời điểm t trừ giá trị ở thời điểm ngay trước.\n> u_t = x_t − x_{t−1}; v_t = y_t − y_{t−1}\n> S_uu = Σu² − (Σu)² / m; S_vv = Σv² − (Σv)² / m; S_uv = Σuv − (Σu)(Σv) / m\n> r_uv = S_uv / √(S_uu × S_vv)\nKý hiệu: t: thời điểm (ngày 1, ngày 2, ...); x_t, y_t: giá trị tại thời điểm t; u_t, v_t: hiệu so với thời điểm trước; m: số cặp hiệu (n thời điểm thì m = n − 1); S_uu, S_vv: tổng bình phương độ lệch của u, v; S_uv: tổng tích độ lệch của u và v; r_uv: hệ số tương quan giữa các hiệu\n- Dạng công thức giống r = S_xy / √(S_xx × S_yy) ở B11.1. **Chỉ thay x, y bằng u, v**.\n- **Vì sao m = n − 1**: từ giá trị của 11 ngày chỉ lập được **10** hiệu: ngày 2 trừ ngày 1, ..., ngày 11 trừ ngày 10. Ngày 1 không có \"ngày trước\".\n- **Vì sao trừ (Σu)(Σv) / m**: tổng tích độ lệch là \"tổng các tích của độ lệch so với trung bình\". Dạng này trừ gộp phần của trung bình ra khỏi Σuv. Khi Σu dương và Σv âm, lượng bị trừ là số âm nên **S_uv lớn hơn Σuv** (chú ý bẫy về dấu).\n\n#### Ví dụ (nhiệt độ đùn x và đường kính ngoài y trong 11 ngày)\n> x: 10; 13; 11; 14; 13; 16; 14; 17; 16; 19; 18\n> y: 30; 32; 29; 30; 28; 30; 27; 29; 26; 28; 25\n- Hệ số tương quan của dữ liệu gốc: r = −0,49 (trông như đi xuống).\n- Lấy hiệu (10 cặp):\n> u: +3; −2; +3; −1; +3; −2; +3; −1; +3; −1\n> v: +2; −3; +1; −2; +2; −3; +2; −3; +2; −3\n- Các tổng: Σu = 8, Σv = −5, Σu² = 56, Σv² = 57, Σuv = 47, m = 10.\n> S_uu = 56 − 8² / 10 = 56 − 6,4 = 49,6\n> S_vv = 57 − (−5)² / 10 = 57 − 2,5 = 54,5\n> S_uv = 47 − 8 × (−5) / 10 = 47 − (−4) = 51,0\n> r_uv = 51,0 / √(49,6 × 54,5) = 51,0 / 51,99 = 0,98\n- Cách đọc: dữ liệu gốc trông như tương quan âm, nhưng **biến động hằng ngày tương quan dương mạnh** (ngày nhiệt độ tăng thì đường kính cũng lớn lên). r âm của dữ liệu gốc là do x và y có **hai xu hướng chậm riêng biệt**.\n\n#### Thao tác máy tính\n> MRC MRC → 47 M+ 8 × 5 +/− ÷ 10 = M− MRC → 51 (S_uv)\n> MRC MRC → 49.6 × 54.5 = √ M+ 51 ÷ MRC = → 0.981 (r_uv)\n- Dòng 1: lấy 8 × (−5) ÷ 10 = −4 trừ bằng **M−**, bộ nhớ thành 47 − (−4) = 51. Không phải nhẩm dấu trong đầu.\n- Dòng 2: tạo mẫu số √(S_uu × S_vv) trước rồi M+, sau đó lấy tử ÷ MRC. Nếu bấm \"49.6 × 54.5 √\" mà chưa bấm = thì chỉ lấy căn của 54.5, nên nhất định phải **bấm = rồi mới bấm √**.\n- Khi lập S_uu từ các tổng: MRC MRC → 56 M+ 8 × 8 ÷ 10 = M− MRC → 49.6\n\n#### Dạng cộng thêm một cặp vào tổng cho sẵn\n- Trong đề thi thường cho sẵn \"tổng các hiệu của thời điểm 2 đến 19\", rồi **yêu cầu tự tính hiệu của cặp cuối cùng (thời điểm 20) và cộng vào tổng**.\n- Trình tự: bước 1: tính x₂₀ − x₁₉ và y₂₀ − y₁₉; bước 2: cộng vào **cả 5 tổng** Σu, Σv, Σu², Σv², Σuv (hay quên u², v² và uv); bước 3: tăng m thêm 1; bước 4: tính S và r.\n\n#### Sơ đồ phán đoán\n- Với x, y \"theo thời gian\", \"hằng ngày, từng lô\", phán đoán \"**tăng giảm so với hôm trước**\", \"biến động hằng ngày\" có liên động không bằng **số lượng dấu**: **tương quan sóng nhỏ** (kiểm định dấu).\n- Cùng nội dung đó nhưng đề yêu cầu \"tính **hệ số tương quan**\", \"lấy hiệu rồi vẽ biểu đồ phân tán, tính hệ số tương quan\": **r_uv của hiệu liền kề u, v**.\n- \"Thay đổi chậm\", \"xu hướng dài hạn\", \"theo mùa\": **tương quan sóng lớn** (dấu so với trung vị).\n- Dữ liệu cặp không liên quan đến thứ tự thời gian (đo x và y trên từng mẫu): hệ số tương quan r thông thường (B11.1).\n- \"Biểu đồ phân tán gốc không thấy tương quan (hoặc thấy chiều ngược lại) nhưng hai đại lượng vẫn cùng lên xuống theo thời gian\": hướng trả lời là lấy hiệu.\n\n#### Hiểu lầm hay gặp\n- \"n thời điểm thì cũng có n cặp hiệu\": sai. Hiệu chỉ có **n − 1 cặp**. Số chia khi tính S cũng là m = n − 1.\n- \"Tương quan của hiệu luôn cùng dấu với tương quan của dữ liệu gốc\": sai. Như ví dụ trên, có thể ngược dấu.\n- \"Tương quan của hiệu mạnh thì nói được x là nguyên nhân của y\": sai. Chỉ biết là có liên động hằng ngày. Nguyên nhân phải điều tra về mặt kỹ thuật.\n\n#### Cách ra đề trong kỳ thi\n- Điền ô trống trong bảng hiệu (giá trị u, v), và tính r sau khi cộng thêm một cặp vào tổng cho sẵn.\n- Câu điền chỗ trống, câu phán đoán về \"phân tích thế nào đối với dữ liệu chuỗi thời gian mà để nguyên thì không thấy tương quan\"."
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "散布図",
+        "さんぷず",
+        "Biểu đồ phân tán"
+      ],
+      [
+        "相関係数",
+        "そうかんけいすう",
+        "Hệ số tương quan"
+      ],
+      [
+        "正の相関",
+        "せいのそうかん",
+        "Tương quan dương"
+      ],
+      [
+        "負の相関",
+        "ふのそうかん",
+        "Tương quan âm"
+      ],
+      [
+        "無相関",
+        "むそうかん",
+        "Không tương quan"
+      ],
+      [
+        "偏差積和",
+        "へんさせきわ",
+        "Tổng tích độ lệch"
+      ],
+      [
+        "偏差平方和",
+        "へんさへいほうわ",
+        "Tổng bình phương độ lệch"
+      ],
+      [
+        "共分散",
+        "きょうぶんさん",
+        "Hiệp phương sai"
+      ],
+      [
+        "外れ値",
+        "はずれち",
+        "Giá trị ngoại lai"
+      ],
+      [
+        "層別",
+        "そうべつ",
+        "Phân tầng"
+      ],
+      [
+        "因果関係",
+        "いんがかんけい",
+        "Quan hệ nhân quả"
+      ],
+      [
+        "無相関の検定",
+        "むそうかんのけんてい",
+        "Kiểm định không tương quan"
+      ],
+      [
+        "母相関係数",
+        "ぼそうかんけいすう",
+        "Hệ số tương quan của tổng thể ρ"
+      ],
+      [
+        "r 表",
+        "あーるひょう",
+        "Bảng r"
+      ],
+      [
+        "寄与率",
+        "きよりつ",
+        "Hệ số đóng góp (hệ số xác định)"
+      ],
+      [
+        "単回帰式",
+        "たんかいきしき",
+        "Phương trình hồi quy đơn"
+      ],
+      [
+        "回帰係数",
+        "かいきけいすう",
+        "Hệ số hồi quy (độ dốc)"
+      ],
+      [
+        "切片",
+        "せっぺん",
+        "Hệ số chặn"
+      ],
+      [
+        "目的変数",
+        "もくてきへんすう",
+        "Biến mục tiêu (biến phụ thuộc)"
+      ],
+      [
+        "説明変数",
+        "せつめいへんすう",
+        "Biến giải thích (biến độc lập)"
+      ],
+      [
+        "残差",
+        "ざんさ",
+        "Phần dư"
+      ],
+      [
+        "最小二乗法",
+        "さいしょうにじょうほう",
+        "Phương pháp bình phương nhỏ nhất"
+      ],
+      [
+        "外挿",
+        "がいそう",
+        "Ngoại suy"
+      ],
+      [
+        "系列相関",
+        "けいれつそうかん",
+        "Tương quan chuỗi (giữa dữ liệu dịch thời điểm)"
+      ],
+      [
+        "時系列データ",
+        "じけいれつデータ",
+        "Dữ liệu chuỗi thời gian"
+      ],
+      [
+        "大波の相関",
+        "おおなみのそうかん",
+        "Tương quan sóng lớn"
+      ],
+      [
+        "小波の相関",
+        "こなみ（さざなみ）のそうかん",
+        "Tương quan sóng nhỏ"
+      ],
+      [
+        "メディアン",
+        "メディアン",
+        "Trung vị"
+      ],
+      [
+        "メディアン線",
+        "メディアンせん",
+        "Đường trung vị trên biểu đồ phân tán"
+      ],
+      [
+        "符号検定",
+        "ふごうけんてい",
+        "Kiểm định dấu"
+      ],
+      [
+        "判定個数",
+        "はんていこすう",
+        "Giá trị tới hạn trong bảng kiểm định dấu"
+      ],
+      [
+        "移動平均",
+        "いどうへいきん",
+        "Trung bình trượt"
+      ],
+      [
+        "偏相関係数",
+        "へんそうかんけいすう",
+        "Hệ số tương quan riêng phần"
+      ],
+      [
+        "隣り合う時点の差",
+        "となりあうじてんのさ",
+        "Hiệu với thời điểm trước (u_t = x_t − x_{t−1})"
+      ],
+      [
+        "実験計画法",
+        "じっけんけいかくほう",
+        "Thiết kế thí nghiệm"
+      ],
+      [
+        "特性値",
+        "とくせいち",
+        "Giá trị đặc tính (kết quả đo)"
+      ],
+      [
+        "因子",
+        "いんし",
+        "Nhân tố (yếu tố được chọn để thay đổi trong thí nghiệm)"
+      ],
+      [
+        "水準",
+        "すいじゅん",
+        "Mức (của nhân tố)"
+      ],
+      [
+        "フィッシャーの3原則",
+        "ふぃっしゃーのさんげんそく",
+        "3 nguyên tắc Fisher"
+      ],
+      [
+        "反復",
+        "はんぷく",
+        "Lặp lại"
+      ],
+      [
+        "無作為化",
+        "むさくいか",
+        "Ngẫu nhiên hóa"
+      ],
+      [
+        "局所管理",
+        "きょくしょかんり",
+        "Kiểm soát cục bộ (chia khối)"
+      ],
+      [
+        "系統誤差",
+        "けいとうごさ",
+        "Sai số hệ thống"
+      ],
+      [
+        "偶然誤差",
+        "ぐうぜんごさ",
+        "Sai số ngẫu nhiên"
+      ]
+    ]
+  },
+  "2:b12": {
+    "intro": {
+      "ja": "回帰式の推定、回帰の分散分析と寄与率、残差の検討。",
+      "vi": "Lý thuyết QC Kentei cấp 2 – Phân tích hồi quy đơn."
+    },
+    "sections": [
+      {
+        "h": {
+          "ja": "B12.1 単回帰式の推定（最小二乗法・b と a・予測）",
+          "vi": "B12.1 Ước lượng phương trình hồi quy đơn (bình phương nhỏ nhất, b và a, dự đoán)"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### ひとことで\n**単回帰式** ŷ ＝ a ＋ bx は、散布図の点の真ん中を通る**1本の直線**で、「x を決めたら y はだいたいいくつになるか」を予測する式。b は「x が 1 増えると y が平均してどれだけ変わるか」。\n\n#### なぜ\n- 相関係数 r は「どのくらい直線的か」は言えるが、「はんだ付け温度を 5 ℃ 上げたら強さは何 N 上がるか」は言えない。工程条件を決めるには、この**変化の量**が必要。\n- 直線の引き方は人によって違ってはいけない。そこで「各点の、直線からの**縦のずれ**（残差）を2乗して足した値が**最小**になる直線」と決める。これが**最小二乗法**。縦（y 方向）のずれを使うのは、x は設定した値・y は結果で、y を当てたいから。\n- その答えが b ＝ S_xy / S_xx。**なぜこの形**：S_xy は「x と y がいっしょに動く量」、S_xx は「x 自身の動く量」。x が動いた分あたり y がどれだけついてくるか ＝ 傾き。\n\n#### 定義\n- **目的変数** y：予測したい・結果となる変数（特性）。**説明変数** x：原因側・予測に使う変数（要因）。散布図と同じく x が横軸。\n- **単回帰式**（回帰直線）：ŷ ＝ a ＋ bx。ŷ（ワイハット）：x のときの y の予測値（推定値）。\n- **回帰係数** b：直線の傾き。**切片**（定数項）a：x ＝ 0 のときの ŷ。書籍によっては β̂（傾き）・α̂（切片）と書くこともある。\n- **残差** e ＝ y − ŷ：実測値と予測値の差（縦のずれ）。\n- **最小二乗法**：残差の2乗和 Σe² を最小にするように a と b を決める方法。\n\n#### 公式\n> b ＝ S_xy / S_xx\n> a ＝ ȳ − b × x̄\n> ŷ ＝ a ＋ b × x\n記号：b：回帰係数（傾き、単位は y の単位 / x の単位）、a：切片、S_xy：x と y の偏差積和、S_xx：x の偏差平方和、x̄・ȳ：x・y の平均、ŷ：予測値\n- **分母は S_xx**（S_yy ではない）：「x が 1 動くと」を知りたいので x の動きで割る。\n- a の式は「回帰直線は必ず**平均の点 (x̄, ȳ)** を通る」ことから出る：ȳ ＝ a ＋ b x̄ を a について解いただけ。\n- b の符号は S_xy の符号 ＝ r の符号（S_xx は必ず ＋）。r ＞ 0 なら右上がりの直線。\n- b と r の関係：b ＝ r × √(S_yy / S_xx) ＝ r × s_y / s_x（s_x・s_y：x・y のサンプルの標準偏差）。r が同じでも、y の方がばらつけば b は大きい。\n\n#### 例題（はんだ付け温度 x（℃）と引張強さ y（N）、n ＝ 8）\n- データから求めた値：S_xx ＝ 1050、S_xy ＝ 295、x̄ ＝ 347.5 ℃、ȳ ＝ 46.75 N\n> b ＝ 295 / 1050 ＝ 0.2810（N/℃）\n> a ＝ 46.75 − (295 / 1050) × 347.5 ＝ 46.75 − 97.63 ＝ −50.88（N）（b は丸めずに計算）\n> ŷ ＝ −50.88 ＋ 0.2810 x\n- 意味：温度を 1 ℃ 上げると強さは平均 0.28 N 上がる（5 ℃ なら約 1.4 N）。\n- 予測：x ＝ 352 ℃ なら ŷ ＝ −50.88 ＋ 0.2810 × 352 ＝ 48.0 N。\n- a ＝ −50.88 N は「0 ℃ のとき強さがマイナス」という意味ではない。データは 330〜365 ℃ しかないので、x ＝ 0 は範囲のはるか外。**データの範囲の外へ伸ばす予測（外挿）は信用できない**。x ＝ 400 ℃ も同じ（はんだや部品が傷む）。\n- 変換データで計算した場合：u ＝ (x − 330) / 5、v ＝ y − 40 なら b_vu ＝ 59 / 42 ＝ 1.405。元に戻すと b ＝ 1.405 × (1 / 5) ＝ 0.281（x の単位を 5 でまとめたので 5 で割る）。**r は変換で変わらないが、b は変わる**ので戻し忘れに注意。\n\n#### 電卓の手順（例：CASIO MW-12A）\n> 295 ÷ 1050 = → 0.28095（b、紙に書く）\n> MRC MRC → 46.75 M+ 295 ÷ 1050 × 347.5 M− MRC → −50.88（a）\n- 「295 ÷ 1050 × 347.5」は左から順に計算されるので b × x̄ になる。b を丸めずに使えるので誤差が出ない。M− は途中の計算を完了してから引く。\n\n#### 判断フロー\n- 「x から y を**予測・推定**」「x を 1 増やすと y は」「回帰式・回帰直線を求めよ」→ 単回帰（b ＝ S_xy / S_xx、a ＝ ȳ − b x̄）。\n- 「関係の強さ」「相関があるといえるか」→ r・無相関の検定。\n- 問題文で**どちらが x か**を決める：「〜から…を予測」の「〜」が説明変数 x、「…」が目的変数 y。「y の x への回帰」も同じ意味。\n- 平均と S が与えられている → そのまま b・a。Σ が与えられている → 先に S_xx・S_xy（偏差平方和・偏差積和の式）。変換データ → 最後に単位を戻す。\n\n#### よくある誤解\n- 「b ＝ S_xy / S_yy」→ 誤り（それは x を y から予測する別の直線）。y を予測するなら S_xx で割る。\n- 「a は x ＝ 0 のときの実際の y」→ 範囲外なら意味をもたない。外挿しない。\n- 「相関が強いので x を変えれば y が変わる（因果）」→ 回帰式も因果を証明しない。実験で x を変えて確かめる。\n\n#### 試験での出方\n- 平均・平方和・積和から b・a を選ぶ計算。\n- 目的変数・説明変数・最小二乗法の空欄補充、b と a の式の選択。\n- 回帰式から ŷ を求める、b の意味（x が 1 増えると）を問う正誤。",
+            "vi": "#### Nói ngắn gọn\n**Phương trình hồi quy đơn** ŷ = a + bx là **một đường thẳng** đi qua giữa đám điểm trên biểu đồ phân tán, dùng để dự đoán \"khi đã chọn x thì y khoảng bao nhiêu\". b cho biết \"khi x tăng 1 thì y thay đổi trung bình bao nhiêu\".\n\n#### Vì sao\n- Hệ số tương quan r cho biết \"quan hệ thẳng hàng đến mức nào\", nhưng không cho biết \"tăng nhiệt độ hàn 5 °C thì độ bền tăng bao nhiêu N\". Muốn quyết định điều kiện công đoạn thì cần **lượng thay đổi** này.\n- Cách vẽ đường thẳng không được khác nhau tùy người. Vì vậy quy định: chọn đường thẳng làm cho tổng bình phương **độ lệch theo chiều dọc** của các điểm so với đường (phần dư) là **nhỏ nhất**. Đó là **phương pháp bình phương nhỏ nhất**. Dùng độ lệch theo chiều dọc (phương y) vì x là giá trị ta cài đặt, y là kết quả và ta muốn đoán đúng y.\n- Lời giải là b = S_xy / S_xx. **Vì sao có dạng này**: S_xy là \"lượng x và y cùng biến động\", S_xx là \"lượng biến động của riêng x\". Mỗi phần x thay đổi thì y đi theo bao nhiêu = độ dốc.\n\n#### Định nghĩa\n- **Biến mục tiêu** y: biến kết quả, muốn dự đoán (đặc tính). **Biến giải thích** x: biến phía nguyên nhân, dùng để dự đoán (yếu tố). Giống biểu đồ phân tán, x nằm trên trục ngang.\n- **Phương trình hồi quy đơn** (đường hồi quy): ŷ = a + bx. ŷ (đọc là y mũ): giá trị dự đoán (ước lượng) của y khi biết x.\n- **Hệ số hồi quy** b: độ dốc của đường thẳng. **Hệ số chặn** (số hạng tự do) a: giá trị ŷ khi x = 0. Một số sách viết là β̂ (độ dốc) và α̂ (hệ số chặn).\n- **Phần dư** e = y − ŷ: chênh lệch giữa giá trị thực đo và giá trị dự đoán (độ lệch theo chiều dọc).\n- **Phương pháp bình phương nhỏ nhất**: cách chọn a và b sao cho tổng bình phương phần dư Σe² nhỏ nhất.\n\n#### Công thức\n> b = S_xy / S_xx\n> a = ȳ − b × x̄\n> ŷ = a + b × x\nKý hiệu: b: hệ số hồi quy (độ dốc, đơn vị là đơn vị của y / đơn vị của x), a: hệ số chặn, S_xy: tổng tích độ lệch của x và y, S_xx: tổng bình phương độ lệch của x, x̄ và ȳ: trung bình của x và y, ŷ: giá trị dự đoán\n- **Mẫu số là S_xx** (không phải S_yy): vì muốn biết \"khi x thay đổi 1\" nên chia cho biến động của x.\n- Công thức của a xuất phát từ việc \"đường hồi quy luôn đi qua **điểm trung bình** (x̄, ȳ)\": chỉ là giải ȳ = a + b x̄ theo a.\n- Dấu của b = dấu của S_xy = dấu của r (S_xx luôn dương). Nếu r > 0 thì đường thẳng đi lên về bên phải.\n- Quan hệ giữa b và r: b = r × √(S_yy / S_xx) = r × s_y / s_x (s_x, s_y: độ lệch chuẩn mẫu của x và y). Cùng một r, nếu y phân tán nhiều hơn thì b lớn hơn.\n\n#### Ví dụ (nhiệt độ hàn x (°C) và độ bền kéo y (N), n = 8)\n- Các giá trị tính từ dữ liệu: S_xx = 1050, S_xy = 295, x̄ = 347,5 °C, ȳ = 46,75 N\n> b = 295 / 1050 = 0,2810 (N/°C)\n> a = 46,75 − (295 / 1050) × 347,5 = 46,75 − 97,63 = −50,88 (N) (tính với b chưa làm tròn)\n> ŷ = −50,88 + 0,2810 x\n- Ý nghĩa: tăng nhiệt độ 1 °C thì độ bền tăng trung bình 0,28 N (tăng 5 °C thì khoảng 1,4 N).\n- Dự đoán: nếu x = 352 °C thì ŷ = −50,88 + 0,2810 × 352 = 48,0 N.\n- a = −50,88 N không có nghĩa là \"ở 0 °C độ bền bị âm\". Dữ liệu chỉ có từ 330 đến 365 °C nên x = 0 nằm rất xa ngoài phạm vi. **Dự đoán kéo ra ngoài phạm vi dữ liệu (ngoại suy) là không đáng tin**. x = 400 °C cũng vậy (mối hàn và linh kiện bị hỏng).\n- Nếu tính bằng dữ liệu đã đổi biến: với u = (x − 330) / 5, v = y − 40 thì b_vu = 59 / 42 = 1,405. Đổi về đơn vị gốc: b = 1,405 × (1 / 5) = 0,281 (vì đã gộp đơn vị của x theo 5 nên phải chia cho 5). **r không đổi khi đổi biến, nhưng b thì đổi**, nên chú ý đừng quên đổi ngược.\n\n#### Thao tác máy tính (ví dụ: CASIO MW-12A)\n> 295 ÷ 1050 = → 0.28095 (b, ghi ra giấy)\n> MRC MRC → 46.75 M+ 295 ÷ 1050 × 347.5 M− MRC → −50.88 (a)\n- \"295 ÷ 1050 × 347.5\" được tính lần lượt từ trái sang nên ra đúng b × x̄. Dùng được b chưa làm tròn nên không phát sinh sai số. Phím M− hoàn tất phép tính đang dở rồi mới trừ vào bộ nhớ.\n\n#### Sơ đồ phán đoán\n- \"**Dự đoán, ước lượng** y từ x\", \"x tăng 1 thì y thế nào\", \"hãy lập phương trình hồi quy, đường hồi quy\" → hồi quy đơn (b = S_xy / S_xx, a = ȳ − b x̄).\n- \"Độ mạnh của quan hệ\", \"có thể nói là có tương quan không\" → r và kiểm định không tương quan.\n- Xác định từ đề bài **biến nào là x**: trong câu \"dự đoán B từ A\" thì A là biến giải thích x, B là biến mục tiêu y. \"Hồi quy của y theo x\" cũng cùng nghĩa.\n- Đề cho trung bình và các S → tính thẳng b, a. Đề cho các tổng Σ → tính S_xx, S_xy trước (theo công thức tổng bình phương độ lệch và tổng tích độ lệch). Dữ liệu đã đổi biến → cuối cùng đổi về đơn vị gốc.\n\n#### Hiểu nhầm thường gặp\n- \"b = S_xy / S_yy\" → sai (đó là một đường thẳng khác, dùng để dự đoán x từ y). Dự đoán y thì chia cho S_xx.\n- \"a là giá trị y thực tế khi x = 0\" → nếu x = 0 nằm ngoài phạm vi thì không có ý nghĩa. Không ngoại suy.\n- \"Tương quan mạnh nên thay đổi x thì y sẽ thay đổi (nhân quả)\" → phương trình hồi quy cũng không chứng minh nhân quả. Phải thay đổi x bằng thực nghiệm để xác nhận.\n\n#### Cách ra đề trong kỳ thi\n- Tính toán chọn b, a từ trung bình, tổng bình phương độ lệch, tổng tích độ lệch.\n- Điền chỗ trống về biến mục tiêu, biến giải thích, phương pháp bình phương nhỏ nhất; chọn công thức của b và a.\n- Câu đúng sai về việc tính ŷ từ phương trình hồi quy, ý nghĩa của b (khi x tăng 1)."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "B12.1 単回帰式の推定（続き）：和からの総合計算・残差・x と y の入れかえ",
+          "vi": "B12.1 Ước lượng phương trình hồi quy đơn (tiếp theo): tính trọn bài từ các tổng, phần dư, đảo vai trò x và y"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### ひとことで\n試験の単回帰の大問は、ほぼ毎回 **Σ → S_xx・S_yy・S_xy → b・a → ŷ・残差 → S_R・S_e・R²・F₀** の一本道。どこか1か所でまちがえると後の小問が全部ずれるので、**手順と電卓の打ち方を固定**しておく。\n\n#### なぜ\n- 相関・単回帰は2級の定番分野で、大問としてよく出題される。小問がいくつもつながっているので、最初の S_xx をまちがえると後の小問をまとめて失う。逆に手順が決まっていれば、大問を丸ごと取れる「得点源」になる。\n- 例：同軸ケーブルの長さ x（m）と、2 GHz での**挿入損失** y（dB）。長いほど損失は増えるはずだが、コネクタの取付けや測定でばらつく。「15 m のケーブルなら損失は何 dB の見込みか」に答えるのが回帰式。\n\n#### 総合計算の手順（この順で紙に書く）\n> S_xx ＝ Σx² − (Σx)² / n　S_yy ＝ Σy² − (Σy)² / n　S_xy ＝ Σxy − (Σx)(Σy) / n\n> b ＝ S_xy / S_xx　a ＝ ȳ − b × x̄\n> ŷ ＝ a ＋ b × x　e ＝ y − ŷ\n記号：n：データの組の数、Σx・Σy：x・y の合計、Σx²・Σy²：2乗の合計、Σxy：x × y の合計、S_xx・S_yy：x・y の偏差平方和、S_xy：偏差積和、x̄・ȳ：x・y の平均（Σx / n・Σy / n）、b：回帰係数（傾き）、a：切片、ŷ：予測値、e：残差（実測値 − 予測値）、r：相関係数（S_xy / √(S_xx S_yy)）\n- **なぜ (Σx)² / n を引く**：Σx² は「0 からのずれ」の2乗和。平均からのずれにしたいので、平均の分 (Σx)² / n を引く（B1.5 の S ＝ Σx² − (Σx)² / n と同じ）。\n- S_yy は b・a には使わないが、回帰の分散分析（B12.2）の S_T・R²・F₀ で必ず使うので**最初に3つ全部**作っておく。\n- 残差 e の合計は必ず 0（直線が (x̄, ȳ) を通るから）。e の符号：実測が直線より上なら ＋。\n\n#### 例題（ケーブル長 x（m）と挿入損失 y（dB）、n ＝ 8）\n- x：2、4、6、8、10、12、14、16　y：1.0、1.1、1.6、1.5、2.0、2.3、2.2、2.7\n> Σx ＝ 72　Σy ＝ 14.4　Σx² ＝ 816　Σy² ＝ 28.44　Σxy ＝ 149.6\n> S_xx ＝ 816 − 72² / 8 ＝ 816 − 648 ＝ 168\n> S_yy ＝ 28.44 − 14.4² / 8 ＝ 28.44 − 25.92 ＝ 2.52\n> S_xy ＝ 149.6 − 72 × 14.4 / 8 ＝ 149.6 − 129.6 ＝ 20.0\n> x̄ ＝ 72 / 8 ＝ 9.0　ȳ ＝ 14.4 / 8 ＝ 1.80\n> b ＝ 20.0 / 168 ＝ 0.1190（dB/m）\n> a ＝ 1.80 − 0.1190 × 9.0 ＝ 0.729（dB）\n> ŷ ＝ 0.729 ＋ 0.1190 x\n- 予測：x ＝ 10 m → ŷ ＝ 0.729 ＋ 1.190 ＝ 1.919 dB。実測は 2.0 dB なので残差 e ＝ 2.0 − 1.919 ＝ ＋0.081（直線より少し上）。\n- 意味：ケーブルが 1 m 長くなると損失は平均 0.119 dB 増える。a ＝ 0.73 dB は「長さ 0 のときの損失」で、コネクタ2個分の損失と考えたくなるが、データは 2〜16 m だけなので x ＝ 0 は範囲の外（外挿）。技術的な意味づけは別に確かめる。\n- 検算：b と r の符号は同じ（S_xy ＞ 0 → どちらも ＋）。ŷ を x̄ ＝ 9 で計算すると ȳ ＝ 1.80 にもどる。\n\n#### x と y を入れかえた回帰\n- 「損失 y の測定値から、長さ x を推定したい」ときは **x の y への回帰**：b_xy ＝ S_xy / S_yy ＝ 20.0 / 2.52 ＝ 7.94（m/dB）。\n- これは 1 / b ＝ 1 / 0.1190 ＝ 8.40 とは**ちがう**。2本の直線はどちらも (x̄, ȳ) を通るが、|r| ＜ 1 なら別の直線。かけ算すると b_yx（y の x への回帰係数 ＝ b）× b_xy ＝ S_xy² / (S_xx S_yy) ＝ r² ＝ 0.945。\n- 問題文の「**〜から…を予測**」「**…の〜への回帰**」の「…」が目的変数（縦軸）。\n\n#### 変換データからの戻し方（例題を変換で解く）\n- u ＝ (x − 10) / 2、v ＝ (y − 1.8) × 10 と変換すると S_uu ＝ 168 / 2² ＝ 42、S_uv ＝ 20.0 × 10 / 2 ＝ 100 → b_vu ＝ 100 / 42 ＝ 2.381。\n> x ＝ 10 ＋ 2u　y ＝ 1.8 ＋ v / 10\n> b ＝ b_vu × (1 / 10) / 2 ＝ 2.381 / 20 ＝ 0.1190\n記号：u・v：変換したデータ、S_uu：u の偏差平方和、S_uv：u と v の偏差積和、b_vu：v の u への回帰係数\n- なぜ：u が 1 増えると x は 2 増え、v が 1 増えると y は 1 / 10 だけ増える。だから「x が 1 増えたときの y の増え方」は b_vu × (1 / 10) ÷ 2。\n- 覚え方：「**x を h で割ったら b にも h で割る、y に k を掛けたら b を k で割る**」。迷ったら、x と y を u・v で表した式（x ＝ 10 ＋ 2u、y ＝ 1.8 ＋ v / 10）に戻して代入する。**r は変換で変わらないが、b と a は変わる**。\n\n#### 電卓の手順（例：CASIO MW-12A）\n> MRC MRC → 816 M+ 72 × 72 ÷ 8 = M− MRC → 168（S_xx、紙に書く）\n> MRC MRC → 28.44 M+ 14.4 × 14.4 ÷ 8 = M− MRC → 2.52（S_yy、紙に書く）\n> MRC MRC → 149.6 M+ 72 × 14.4 ÷ 8 = M− MRC → 20（S_xy、紙に書く）\n> 20 ÷ 168 = → 0.11904（b）\n> MRC MRC → 1.8 M+ 20 ÷ 168 × 9 M− MRC → 0.72857（a）\n- 2乗のあとに ÷ 8 が続くので「72 × 72 ÷ 8 =」と全部打って = を押してから M−。毎回 MRC MRC でメモリーを空にしてから始める（AC ではメモリーは消えない）。\n- a は「b × x̄」を丸めずにメモリーから引くので誤差が出ない。\n\n#### 判断フロー\n- 問題に **Σx・Σy・Σx²・Σy²・Σxy** → 先に S_xx・S_yy・S_xy の3つ。**x̄・ȳ と S** が与えられている → そのまま b・a。\n- 「**x から y を**予測」「y の x への回帰」→ b ＝ S_xy / **S_xx**。「**y から x を**推定」「x の y への回帰」→ b ＝ S_xy / **S_yy**。\n- 「x ＝ ○ のときの y の推定値」→ ŷ ＝ a ＋ b○。「残差」→ 実測値 − 予測値（符号に注意）。\n- データが**変換**（u ＝ (x − x₀) / h など）→ 最後に b を元の単位に戻す。r だけを聞かれたら戻さなくてよい。\n- 「x の範囲の外」の予測を聞かれたら → 外挿は信用できない、が正解の方向。\n\n#### よくある誤解\n- 「x の y への回帰係数は 1 / b」→ 誤り。S_xy / S_yy で、1 / b と一致するのは |r| ＝ 1 のときだけ。\n- 「残差 ＝ 予測値 − 実測値」→ 誤り。**実測値 − 予測値**（e ＝ y − ŷ）。\n- 「S_xx ＝ Σx² − (Σx)²」→ 誤り。(Σx)² を **n で割って**から引く。\n\n#### 試験での出方\n- Σ（または生データ）が表で与えられ、S_xx・S_xy・b・a・ŷ を順に選ぶ。\n- 「x を 1 増やすと y は」「x ＝ ○ のときの推定値」「x と y を入れかえた回帰係数」の選択。\n- 変換データで計算させ、b を戻させる。",
+            "vi": "#### Nói ngắn gọn\nCâu lớn về hồi quy đơn trong đề thi hầu như lần nào cũng đi theo một đường: **Σ → S_xx, S_yy, S_xy → b, a → ŷ, phần dư → S_R, S_e, R², F₀**. Sai một chỗ là tất cả câu nhỏ phía sau lệch theo, vì vậy hãy **cố định thứ tự làm và cách bấm máy**.\n\n#### Vì sao\n- Tương quan và hồi quy đơn là mảng quen thuộc của cấp 2, thường được ra thành một câu lớn. Các câu nhỏ nối tiếp nhau nên nếu sai S_xx ngay từ đầu thì mất cả loạt câu sau. Ngược lại, nếu đã cố định được thứ tự làm thì đây là phần \"ăn điểm\" có thể lấy trọn.\n- Ví dụ: chiều dài x (m) của cáp đồng trục và **suy hao chèn** y (dB) ở 2 GHz. Cáp càng dài thì suy hao càng tăng, nhưng có phân tán do việc lắp đầu nối và do phép đo. Phương trình hồi quy trả lời câu \"cáp 15 m thì suy hao dự kiến bao nhiêu dB\".\n\n#### Trình tự tính trọn bài (viết ra giấy theo thứ tự này)\n> S_xx = Σx² − (Σx)² / n    S_yy = Σy² − (Σy)² / n    S_xy = Σxy − (Σx)(Σy) / n\n> b = S_xy / S_xx    a = ȳ − b × x̄\n> ŷ = a + b × x    e = y − ŷ\nKý hiệu: n: số cặp dữ liệu, Σx và Σy: tổng của x và y, Σx² và Σy²: tổng các bình phương, Σxy: tổng của x × y, S_xx và S_yy: tổng bình phương độ lệch của x và y, S_xy: tổng tích độ lệch, x̄ và ȳ: trung bình của x và y (Σx / n, Σy / n), b: hệ số hồi quy (độ dốc), a: hệ số chặn, ŷ: giá trị dự đoán, e: phần dư (giá trị thực đo − giá trị dự đoán), r: hệ số tương quan (S_xy / √(S_xx S_yy))\n- **Vì sao trừ (Σx)² / n**: Σx² là tổng bình phương \"độ lệch so với 0\". Muốn chuyển thành độ lệch so với trung bình thì trừ đi phần của trung bình là (Σx)² / n (giống công thức S = Σx² − (Σx)² / n).\n- S_yy không dùng để tính b, a nhưng chắc chắn dùng cho S_T, R², F₀ trong phân tích phương sai hồi quy (B12.2), nên **ngay từ đầu hãy tính đủ cả ba**.\n- Tổng các phần dư e luôn bằng 0 (vì đường thẳng đi qua (x̄, ȳ)). Dấu của e: giá trị thực đo nằm trên đường thẳng thì dương.\n\n#### Ví dụ (chiều dài cáp x (m) và suy hao chèn y (dB), n = 8)\n- x: 2; 4; 6; 8; 10; 12; 14; 16    y: 1,0; 1,1; 1,6; 1,5; 2,0; 2,3; 2,2; 2,7\n> Σx = 72    Σy = 14,4    Σx² = 816    Σy² = 28,44    Σxy = 149,6\n> S_xx = 816 − 72² / 8 = 816 − 648 = 168\n> S_yy = 28,44 − 14,4² / 8 = 28,44 − 25,92 = 2,52\n> S_xy = 149,6 − 72 × 14,4 / 8 = 149,6 − 129,6 = 20,0\n> x̄ = 72 / 8 = 9,0    ȳ = 14,4 / 8 = 1,80\n> b = 20,0 / 168 = 0,1190 (dB/m)\n> a = 1,80 − 0,1190 × 9,0 = 0,729 (dB)\n> ŷ = 0,729 + 0,1190 x\n- Dự đoán: x = 10 m → ŷ = 0,729 + 1,190 = 1,919 dB. Giá trị thực đo là 2,0 dB nên phần dư e = 2,0 − 1,919 = +0,081 (hơi cao hơn đường thẳng).\n- Ý nghĩa: cáp dài thêm 1 m thì suy hao tăng trung bình 0,119 dB. a = 0,73 dB là \"suy hao khi chiều dài bằng 0\", dễ muốn coi là suy hao của hai đầu nối, nhưng dữ liệu chỉ từ 2 đến 16 m nên x = 0 nằm ngoài phạm vi (ngoại suy). Ý nghĩa kỹ thuật phải xác nhận riêng.\n- Kiểm tra lại: b và r cùng dấu (S_xy > 0 → cả hai dương). Tính ŷ tại x̄ = 9 sẽ quay về ȳ = 1,80.\n\n#### Hồi quy khi đảo vai trò x và y\n- Khi \"muốn ước lượng chiều dài x từ giá trị suy hao y đo được\" thì dùng **hồi quy của x theo y**: b_xy = S_xy / S_yy = 20,0 / 2,52 = 7,94 (m/dB).\n- Giá trị này **khác** với 1 / b = 1 / 0,1190 = 8,40. Cả hai đường thẳng đều đi qua (x̄, ȳ), nhưng khi |r| < 1 thì là hai đường khác nhau. Nhân lại: b_yx (hệ số hồi quy của y theo x, tức là b) × b_xy = S_xy² / (S_xx S_yy) = r² = 0,945.\n- Trong đề, ở câu \"**dự đoán B từ A**\" hay \"**hồi quy của B theo A**\", B là biến mục tiêu (trục đứng).\n\n#### Cách đổi ngược từ dữ liệu đã biến đổi (giải ví dụ bằng cách đổi biến)\n- Đổi u = (x − 10) / 2, v = (y − 1,8) × 10 thì S_uu = 168 / 2² = 42, S_uv = 20,0 × 10 / 2 = 100 → b_vu = 100 / 42 = 2,381.\n> x = 10 + 2u    y = 1,8 + v / 10\n> b = b_vu × (1 / 10) / 2 = 2,381 / 20 = 0,1190\nKý hiệu: u và v: dữ liệu đã đổi biến, S_uu: tổng bình phương độ lệch của u, S_uv: tổng tích độ lệch của u và v, b_vu: hệ số hồi quy của v theo u\n- Vì sao: u tăng 1 thì x tăng 2, v tăng 1 thì y chỉ tăng 1 / 10. Vì vậy \"mức tăng của y khi x tăng 1\" là b_vu × (1 / 10) ÷ 2.\n- Mẹo nhớ: \"**đã chia x cho h thì b cũng chia cho h, đã nhân y với k thì b chia cho k**\". Nếu phân vân, hãy quay về các công thức biểu diễn x, y theo u, v (x = 10 + 2u, y = 1,8 + v / 10) rồi thế vào. **r không đổi khi đổi biến, nhưng b và a thì đổi**.\n\n#### Thao tác máy tính (ví dụ: CASIO MW-12A)\n> MRC MRC → 816 M+ 72 × 72 ÷ 8 = M− MRC → 168 (S_xx, ghi ra giấy)\n> MRC MRC → 28.44 M+ 14.4 × 14.4 ÷ 8 = M− MRC → 2.52 (S_yy, ghi ra giấy)\n> MRC MRC → 149.6 M+ 72 × 14.4 ÷ 8 = M− MRC → 20 (S_xy, ghi ra giấy)\n> 20 ÷ 168 = → 0.11904 (b)\n> MRC MRC → 1.8 M+ 20 ÷ 168 × 9 M− MRC → 0.72857 (a)\n- Sau phép bình phương còn có ÷ 8, nên gõ đủ \"72 × 72 ÷ 8 =\", bấm = rồi mới bấm M−. Mỗi lần đều bấm MRC MRC để xóa bộ nhớ trước khi bắt đầu (phím AC không xóa bộ nhớ).\n- Khi tính a, \"b × x̄\" được trừ vào bộ nhớ mà không làm tròn nên không phát sinh sai số.\n\n#### Sơ đồ phán đoán\n- Đề cho **Σx, Σy, Σx², Σy², Σxy** → tính trước ba giá trị S_xx, S_yy, S_xy. Đề cho **x̄, ȳ và các S** → tính thẳng b, a.\n- \"Dự đoán **y từ x**\", \"hồi quy của y theo x\" → b = S_xy / **S_xx**. \"Ước lượng **x từ y**\", \"hồi quy của x theo y\" → b = S_xy / **S_yy**.\n- \"Giá trị ước lượng của y khi x đã cho\" → thế x vào ŷ = a + bx. \"Phần dư\" → thực đo − dự đoán (chú ý dấu).\n- Dữ liệu **đã đổi biến** (u = (x − x₀) / h, ...) → cuối cùng đổi b về đơn vị gốc. Nếu chỉ hỏi r thì không cần đổi.\n- Hỏi về dự đoán \"ngoài phạm vi của x\" → đáp án đi theo hướng: ngoại suy không đáng tin.\n\n#### Hiểu nhầm thường gặp\n- \"Hệ số hồi quy của x theo y là 1 / b\" → sai. Nó là S_xy / S_yy, chỉ bằng 1 / b khi |r| = 1.\n- \"Phần dư = giá trị dự đoán − giá trị thực đo\" → sai. Đúng là **thực đo − dự đoán** (e = y − ŷ).\n- \"S_xx = Σx² − (Σx)²\" → sai. Phải **chia (Σx)² cho n** rồi mới trừ.\n\n#### Cách ra đề trong kỳ thi\n- Cho các tổng Σ (hoặc dữ liệu thô) dạng bảng, yêu cầu chọn lần lượt S_xx, S_xy, b, a, ŷ.\n- Chọn đáp án về \"x tăng 1 thì y thế nào\", \"giá trị ước lượng khi x đã cho\", \"hệ số hồi quy khi đảo x và y\".\n- Cho tính bằng dữ liệu đã đổi biến rồi yêu cầu đổi b về đơn vị gốc."
+          }
+        ]
+      },
+      {
+        "h": {
+          "ja": "B12.2 回帰の分散分析・寄与率（S_T ＝ S_R ＋ S_e、F₀、R²、残差の標準偏差）",
+          "vi": "B12.2 Phân tích phương sai hồi quy và hệ số xác định (S_T = S_R + S_e, F₀, R², độ lệch chuẩn phần dư)"
+        },
+        "blocks": [
+          {
+            "type": "md",
+            "ja": "#### ひとことで\n**回帰の分散分析**は、y の全体のばらつき **S_T（＝ S_yy）** を、「直線で説明できる部分 **S_R**」と「説明できずに残った部分 **S_e**」に分け、①直線に意味があるか（**F₀** による検定）、②どれだけ説明できるか（**寄与率 R²**）、③予測の誤差はどのくらいか（**残差の標準偏差 √V_e**）を出す方法。\n\n#### なぜ\n- 1本ずつ見ると、y のずれは2つに分かれる：(y − ȳ) ＝ (ŷ − ȳ) ＋ (y − ŷ)。「直線に沿って動いた分」＋「直線からはみ出た分（残差）」。全部を2乗して足すと、まん中のかけ算の項は最小二乗法のおかげで 0 になり、**S_T ＝ S_R ＋ S_e** ときれいに分かれる。\n- アンテナの例：ケーブルの挿入損失のばらつきのうち、「長さの違いで説明できる分」が S_R、「コネクタの取付けや測定のばらつき」が S_e。S_R が S_e に比べて十分大きければ「長さで損失が決まっている」といえる。\n- 「十分大きいか」の判断は一元配置分散分析と同じ形の **F 検定**。分散（平方和 ÷ 自由度）どうしの比を F 表と比べる。\n\n#### 定義\n- **総平方和** S_T：y の偏差平方和 S_yy。y 全体のばらつき。\n- **回帰による平方和** S_R：予測値 ŷ の平均からのずれの2乗和。直線で説明できるばらつき。\n- **残差平方和** S_e：残差 e ＝ y − ŷ の2乗和。最小二乗法で最小にした量。\n- **寄与率** R²：S_R / S_T。y のばらつきのうち回帰で説明できる割合（0〜1）。単回帰では r² に等しい。\n- **残差の標準偏差** s_e ＝ √V_e：直線のまわりの y のばらつき（y の単位）。\n\n#### 公式\n> S_T ＝ S_yy　S_R ＝ S_xy² / S_xx　S_e ＝ S_T − S_R\n> φ_T ＝ n − 1　φ_R ＝ 1　φ_e ＝ n − 2\n> V_R ＝ S_R / φ_R　V_e ＝ S_e / φ_e　F₀ ＝ V_R / V_e　（φ₁ ＝ 1、φ₂ ＝ n − 2）\n> R² ＝ S_R / S_T　s_e ＝ √V_e\n記号：S_T：総平方和（＝ S_yy）、S_R：回帰による平方和、S_e：残差平方和、S_xx：x の偏差平方和、S_xy：偏差積和、φ_T・φ_R・φ_e：それぞれの自由度、n：データの組の数、V_R・V_e：回帰・残差の分散（平均平方）、F₀：検定統計量（F 分布（φ₁ ＝ 1、φ₂ ＝ n − 2）に従う）、R²：寄与率、s_e：残差の標準偏差、r：相関係数、t₀：無相関の検定の検定統計量、R*²：自由度調整済み寄与率、F(φ₁, φ₂; α)：F 表の値（上側確率 α）、t(φ, α)：t 表の値（両側確率 α）\n- **なぜ φ_R ＝ 1**：S_R は傾き b **1つ**だけで決まる（S_R ＝ b × S_xy）。**なぜ φ_e ＝ n − 2**：残差は a と b の**2つ**を決めたあとに残る自由度（無相関の検定と同じ）。足すと 1 ＋ (n − 2) ＝ n − 1 ＝ φ_T。\n- **なぜ S_e でなく V_e で割る**：S_e はデータ数が多いほど大きくなる。自由度で割った「1つあたりのばらつき」どうしで比べる。\n- S_R の別の求め方：S_R ＝ b × S_xy ＝ b² × S_xx ＝ r² × S_yy。S_e ＝ (1 − r²) × S_yy。\n- 判定：F₀ ≧ F(1, n − 2; 0.05) なら「回帰は有意」（直線に意味がある）。F(1, n − 2; 0.01) 以上なら「高度に有意」。**片側（上側）**だけを見る。\n\n#### 例題（ケーブル長 x（m）と挿入損失 y（dB）、n ＝ 8、S_xx ＝ 168、S_yy ＝ 2.52、S_xy ＝ 20.0）\n> S_T ＝ 2.52　S_R ＝ 20.0² / 168 ＝ 2.381　S_e ＝ 2.52 − 2.381 ＝ 0.139\n> V_R ＝ 2.381 / 1 ＝ 2.381　V_e ＝ 0.139 / 6 ＝ 0.0232\n> F₀ ＝ 2.381 / 0.0232 ＝ 102.7　（φ₁ ＝ 1、φ₂ ＝ 6）\n- 分散分析表：回帰 S ＝ 2.381、φ ＝ 1、V ＝ 2.381、F₀ ＝ 102.7／残差 S ＝ 0.139、φ ＝ 6、V ＝ 0.0232／計 S ＝ 2.52、φ ＝ 7。\n- F(1, 6; 0.05) ＝ 5.99、F(1, 6; 0.01) ＝ 13.7。102.7 ≧ 13.7 → **高度に有意**。長さで損失を予測する直線には意味がある。\n- 寄与率 R² ＝ 2.381 / 2.52 ＝ 0.945 → 損失のばらつきの約 94％ が長さで説明できる。r ＝ √0.945 ＝ 0.972（S_xy ＞ 0 なので ＋）。\n- 残差の標準偏差 s_e ＝ √0.0232 ＝ 0.152 dB → 回帰式で予測した損失は、だいたい ±0.15 dB 程度ずれうる。\n- 無相関の検定とのつながり：t₀ ＝ r × √6 / √(1 − r²) ＝ 10.14、t₀² ＝ 102.7 ＝ F₀。単回帰では「**回帰の F 検定**」と「**無相関の検定**」は同じ判定になる（t(6, 0.05)² ＝ 2.447² ＝ 5.99 ＝ F(1, 6; 0.05)）。\n- （発展）**自由度調整済み寄与率** R*² ＝ 1 − V_e / (S_T / φ_T) ＝ 1 − 0.0232 / (2.52 / 7) ＝ 0.936。説明変数の数の影響を除いた寄与率で、R² より少し小さい。名前と式の形を知っておく程度。\n\n#### 電卓の手順（例：CASIO MW-12A）\n> MRC MRC → 2.52 M+ 20 × 20 ÷ 168 = M− MRC → 0.13905（S_e、紙に書く）\n> 20 × 20 ÷ 168 × 6 ÷ MRC = → 102.74（F₀ ＝ S_R × φ_e ÷ S_e）\n> 20 × 20 ÷ 168 ÷ 2.52 = → 0.94482（R²）\n> 0.13905 ÷ 6 = √ → 0.15223（s_e）\n- F₀ ＝ V_R / V_e ＝ S_R ÷ (S_e ÷ 6) ＝ S_R × 6 ÷ S_e。左から順に計算されるので、S_e をメモリーに入れておけば1行で出る。\n- 答えが出たあとに = をもう一度押さない（直前の「÷ S_e」をくり返してしまう）。\n\n#### 判断フロー\n- 「回帰は**有意か**」「回帰式に意味があるか」「分散分析表の F₀」→ F₀ ＝ V_R / V_e と **F(1, n − 2; α)**（上側）。r と n しかない → 無相関の検定でも同じ結論。\n- 「y のばらつきの**何％を説明**」「寄与率」→ R² ＝ S_R / S_T（＝ r²）。\n- 「予測の**誤差の大きさ**」「残差の標準偏差」「直線のまわりのばらつき」→ √V_e ＝ √(S_e / (n − 2))。\n- 「R² と S_T が与えられている」→ S_R ＝ R² × S_T、S_e ＝ (1 − R²) × S_T から表を作る（逆算）。\n- 「自由度調整済み」と書いてある → R*² ＝ 1 − V_e / (S_T / (n − 1))。\n\n#### よくある誤解\n- 「V_e ＝ S_e / (n − 1)」→ 誤り。残差は **n − 2**。\n- 「F₀ ＝ S_R / S_e」→ 誤り。**分散（V）どうし**の比。S_e のままだと φ_e 倍小さくなる。\n- 「寄与率が高ければ必ず有意」→ 誤り。n ＝ 3 なら R² ＝ 0.9 でも F₀ ＝ 9 ＜ F(1, 1; 0.05) ＝ 161 で有意にならない。有意かどうかと説明できる割合は別。\n\n#### 試験での出方\n- 分散分析表の空欄（S_R・S_e・φ・V・F₀）を埋める。φ_R ＝ 1・φ_e ＝ n − 2 の空欄補充。\n- S_xx・S_yy・S_xy から S_R・S_e・R²・残差の標準偏差を選ぶ計算。\n- F₀ と F 表を比べて「有意」「高度に有意」を判定。R² と r の関係（r ＝ ±√R²、符号は b と同じ）の正誤。",
+            "vi": "#### Nói ngắn gọn\n**Phân tích phương sai hồi quy** là cách tách độ phân tán toàn phần của y, **S_T (= S_yy)**, thành \"phần đường thẳng giải thích được **S_R**\" và \"phần còn lại chưa giải thích được **S_e**\", từ đó trả lời: (1) đường thẳng có ý nghĩa không (kiểm định bằng **F₀**), (2) giải thích được bao nhiêu (**hệ số xác định R²**), (3) sai số dự đoán cỡ nào (**độ lệch chuẩn phần dư √V_e**).\n\n#### Vì sao\n- Xét từng điểm một, độ lệch của y tách làm hai: (y − ȳ) = (ŷ − ȳ) + (y − ŷ), tức là \"phần đi theo đường thẳng\" + \"phần lệch ra khỏi đường thẳng (phần dư)\". Bình phương rồi cộng tất cả, số hạng tích chéo ở giữa bằng 0 nhờ phương pháp bình phương nhỏ nhất, nên tách được gọn thành **S_T = S_R + S_e**.\n- Ví dụ về ăng-ten: trong độ phân tán suy hao chèn của cáp, \"phần giải thích được bằng chiều dài khác nhau\" là S_R, \"phân tán do lắp đầu nối và do phép đo\" là S_e. Nếu S_R đủ lớn so với S_e thì có thể nói \"suy hao được quyết định bởi chiều dài\".\n- Việc phán đoán \"đủ lớn hay không\" dùng **kiểm định F**, cùng dạng với phân tích phương sai một nhân tố. Lấy tỷ số giữa hai phương sai (tổng bình phương ÷ bậc tự do) rồi so với bảng F.\n\n#### Định nghĩa\n- **Tổng bình phương toàn phần** S_T: tổng bình phương độ lệch S_yy của y. Độ phân tán toàn bộ của y.\n- **Tổng bình phương do hồi quy** S_R: tổng bình phương độ lệch của giá trị dự đoán ŷ so với trung bình. Phần phân tán đường thẳng giải thích được.\n- **Tổng bình phương phần dư** S_e: tổng bình phương của phần dư e = y − ŷ. Chính là lượng được làm nhỏ nhất trong phương pháp bình phương nhỏ nhất.\n- **Hệ số xác định** R²: S_R / S_T. Tỷ lệ độ phân tán của y giải thích được bằng hồi quy (0 đến 1). Trong hồi quy đơn bằng r².\n- **Độ lệch chuẩn phần dư** s_e = √V_e: độ phân tán của y quanh đường thẳng (cùng đơn vị với y).\n\n#### Công thức\n> S_T = S_yy    S_R = S_xy² / S_xx    S_e = S_T − S_R\n> φ_T = n − 1    φ_R = 1    φ_e = n − 2\n> V_R = S_R / φ_R    V_e = S_e / φ_e    F₀ = V_R / V_e    (φ₁ = 1, φ₂ = n − 2)\n> R² = S_R / S_T    s_e = √V_e\nKý hiệu: S_T: tổng bình phương toàn phần (= S_yy), S_R: tổng bình phương do hồi quy, S_e: tổng bình phương phần dư, S_xx: tổng bình phương độ lệch của x, S_xy: tổng tích độ lệch, φ_T, φ_R, φ_e: các bậc tự do tương ứng, n: số cặp dữ liệu, V_R và V_e: phương sai (trung bình bình phương) của hồi quy và phần dư, F₀: thống kê kiểm định (theo phân phối F với φ₁ = 1, φ₂ = n − 2), R²: hệ số xác định, s_e: độ lệch chuẩn phần dư, r: hệ số tương quan, t₀: thống kê của kiểm định không tương quan, R*²: hệ số xác định hiệu chỉnh theo bậc tự do, F(φ₁, φ₂; α): giá trị tra bảng F (xác suất phía trên α), t(φ, α): giá trị tra bảng t (xác suất hai phía α)\n- **Vì sao φ_R = 1**: S_R được quyết định chỉ bởi **một** hệ số là độ dốc b (S_R = b × S_xy). **Vì sao φ_e = n − 2**: phần dư là bậc tự do còn lại sau khi đã xác định **hai** giá trị a và b (giống kiểm định không tương quan). Cộng lại 1 + (n − 2) = n − 1 = φ_T.\n- **Vì sao chia cho V_e chứ không phải S_e**: số dữ liệu càng nhiều thì S_e càng lớn. Phải so sánh \"độ phân tán trên mỗi bậc tự do\" với nhau.\n- Cách khác để tính S_R: S_R = b × S_xy = b² × S_xx = r² × S_yy. S_e = (1 − r²) × S_yy.\n- Kết luận: nếu F₀ ≥ F(1, n − 2; 0,05) thì \"hồi quy có ý nghĩa\" (đường thẳng có ý nghĩa). Nếu từ F(1, n − 2; 0,01) trở lên thì \"rất có ý nghĩa\". Chỉ xét **một phía (phía trên)**.\n\n#### Ví dụ (chiều dài cáp x (m) và suy hao chèn y (dB), n = 8, S_xx = 168, S_yy = 2,52, S_xy = 20,0)\n> S_T = 2,52    S_R = 20,0² / 168 = 2,381    S_e = 2,52 − 2,381 = 0,139\n> V_R = 2,381 / 1 = 2,381    V_e = 0,139 / 6 = 0,0232\n> F₀ = 2,381 / 0,0232 = 102,7    (φ₁ = 1, φ₂ = 6)\n- Bảng phân tích phương sai: hồi quy S = 2,381, φ = 1, V = 2,381, F₀ = 102,7 / phần dư S = 0,139, φ = 6, V = 0,0232 / tổng S = 2,52, φ = 7.\n- F(1, 6; 0,05) = 5,99, F(1, 6; 0,01) = 13,7. Vì 102,7 ≥ 13,7 → **rất có ý nghĩa**. Đường thẳng dự đoán suy hao từ chiều dài là có ý nghĩa.\n- Hệ số xác định R² = 2,381 / 2,52 = 0,945 → khoảng 94% độ phân tán của suy hao giải thích được bằng chiều dài. r = √0,945 = 0,972 (dương vì S_xy > 0).\n- Độ lệch chuẩn phần dư s_e = √0,0232 = 0,152 dB → suy hao dự đoán bằng phương trình hồi quy có thể lệch khoảng ±0,15 dB.\n- Liên hệ với kiểm định không tương quan: t₀ = r × √6 / √(1 − r²) = 10,14, t₀² = 102,7 = F₀. Trong hồi quy đơn, \"**kiểm định F của hồi quy**\" và \"**kiểm định không tương quan**\" cho cùng kết luận (t(6, 0,05)² = 2,447² = 5,99 = F(1, 6; 0,05)).\n- (Nâng cao) **Hệ số xác định hiệu chỉnh theo bậc tự do** R*² = 1 − V_e / (S_T / φ_T) = 1 − 0,0232 / (2,52 / 7) = 0,936. Đây là hệ số xác định đã loại ảnh hưởng của số biến giải thích, hơi nhỏ hơn R². Chỉ cần biết tên gọi và dạng công thức.\n\n#### Thao tác máy tính (ví dụ: CASIO MW-12A)\n> MRC MRC → 2.52 M+ 20 × 20 ÷ 168 = M− MRC → 0.13905 (S_e, ghi ra giấy)\n> 20 × 20 ÷ 168 × 6 ÷ MRC = → 102.74 (F₀ = S_R × φ_e ÷ S_e)\n> 20 × 20 ÷ 168 ÷ 2.52 = → 0.94482 (R²)\n> 0.13905 ÷ 6 = √ → 0.15223 (s_e)\n- F₀ = V_R / V_e = S_R ÷ (S_e ÷ 6) = S_R × 6 ÷ S_e. Máy tính lần lượt từ trái sang, nên nếu đã lưu S_e vào bộ nhớ thì tính được trong một dòng.\n- Sau khi ra kết quả đừng bấm = thêm lần nữa (máy sẽ lặp lại phép \"÷ S_e\" vừa rồi).\n\n#### Sơ đồ phán đoán\n- \"Hồi quy **có ý nghĩa** không\", \"phương trình hồi quy có ý nghĩa không\", \"F₀ trong bảng phân tích phương sai\" → F₀ = V_R / V_e và **F(1, n − 2; α)** (phía trên). Nếu chỉ có r và n → kiểm định không tương quan cho cùng kết luận.\n- \"Giải thích được **bao nhiêu phần trăm** độ phân tán của y\", \"hệ số xác định\" → R² = S_R / S_T (= r²).\n- \"**Độ lớn sai số** dự đoán\", \"độ lệch chuẩn phần dư\", \"độ phân tán quanh đường thẳng\" → √V_e = √(S_e / (n − 2)).\n- \"Cho R² và S_T\" → lập bảng từ S_R = R² × S_T, S_e = (1 − R²) × S_T (tính ngược).\n- Đề ghi \"hiệu chỉnh theo bậc tự do\" → R*² = 1 − V_e / (S_T / (n − 1)).\n\n#### Hiểu nhầm thường gặp\n- \"V_e = S_e / (n − 1)\" → sai. Phần dư dùng **n − 2**.\n- \"F₀ = S_R / S_e\" → sai. Phải là tỷ số **giữa các phương sai (V)**. Nếu để nguyên S_e thì kết quả nhỏ đi φ_e lần.\n- \"Hệ số xác định cao thì chắc chắn có ý nghĩa\" → sai. Với n = 3, dù R² = 0,9 thì F₀ = 9 < F(1, 1; 0,05) = 161 nên không có ý nghĩa. Có ý nghĩa hay không và tỷ lệ giải thích được là hai chuyện khác nhau.\n\n#### Cách ra đề trong kỳ thi\n- Điền chỗ trống trong bảng phân tích phương sai (S_R, S_e, φ, V, F₀). Điền φ_R = 1, φ_e = n − 2.\n- Tính và chọn S_R, S_e, R², độ lệch chuẩn phần dư từ S_xx, S_yy, S_xy.\n- So F₀ với bảng F để kết luận \"có ý nghĩa\", \"rất có ý nghĩa\". Câu đúng sai về quan hệ giữa R² và r (r = ±√R², dấu giống b)."
+          }
+        ]
+      }
+    ],
+    "terms": [
+      [
+        "無相関の検定",
+        "むそうかんのけんてい",
+        "Kiểm định không tương quan"
+      ],
+      [
+        "母相関係数",
+        "ぼそうかんけいすう",
+        "Hệ số tương quan của tổng thể ρ"
+      ],
+      [
+        "r 表",
+        "あーるひょう",
+        "Bảng r"
+      ],
+      [
+        "寄与率",
+        "きよりつ",
+        "Hệ số đóng góp (hệ số xác định)"
+      ],
+      [
+        "単回帰式",
+        "たんかいきしき",
+        "Phương trình hồi quy đơn"
+      ],
+      [
+        "回帰係数",
+        "かいきけいすう",
+        "Hệ số hồi quy (độ dốc)"
+      ],
+      [
+        "切片",
+        "せっぺん",
+        "Hệ số chặn"
+      ],
+      [
+        "目的変数",
+        "もくてきへんすう",
+        "Biến mục tiêu (biến phụ thuộc)"
+      ],
+      [
+        "説明変数",
+        "せつめいへんすう",
+        "Biến giải thích (biến độc lập)"
+      ],
+      [
+        "残差",
+        "ざんさ",
+        "Phần dư"
+      ],
+      [
+        "最小二乗法",
+        "さいしょうにじょうほう",
+        "Phương pháp bình phương nhỏ nhất"
+      ],
+      [
+        "外挿",
+        "がいそう",
+        "Ngoại suy"
+      ],
+      [
+        "総平方和",
+        "そうへいほうわ",
+        "tổng bình phương toàn phần (biến động của y)"
+      ],
+      [
+        "回帰による平方和",
+        "かいきによるへいほうわ",
+        "tổng bình phương do hồi quy"
+      ],
+      [
+        "残差平方和",
+        "ざんさへいほうわ",
+        "tổng bình phương phần dư"
+      ],
+      [
+        "自由度調整済み寄与率",
+        "じゆうどちょうせいずみきよりつ",
+        "hệ số xác định đã hiệu chỉnh bậc tự do"
+      ],
+      [
+        "残差の標準偏差",
+        "ざんさのひょうじゅんへんさ",
+        "độ lệch chuẩn phần dư"
+      ],
+      [
+        "分散分析表",
+        "ぶんさんぶんせきひょう",
+        "bảng phân tích phương sai"
+      ],
+      [
+        "推定値（予測値）",
+        "すいていち（よそくち）",
+        "giá trị dự đoán"
+      ],
+      [
+        "x の y への回帰",
+        "x の y へのかいき",
+        "hồi quy x theo y"
+      ],
+      [
+        "回帰診断",
+        "かいきしんだん",
+        "chẩn đoán hồi quy (kiểm tra phần dư)"
+      ],
+      [
+        "誤差（誤差項）",
+        "ごさ",
+        "sai số (so với đường thẳng thật, không quan sát được)"
+      ],
+      [
+        "不偏性",
+        "ふへんせい",
+        "tính không chệch (kỳ vọng sai số = 0)"
+      ],
+      [
+        "等分散性",
+        "とうぶんさんせい",
+        "phương sai đều"
+      ],
+      [
+        "独立性",
+        "どくりつせい",
+        "tính độc lập của các sai số"
+      ],
+      [
+        "正規性",
+        "せいきせい",
+        "tính chuẩn (sai số theo phân phối chuẩn)"
+      ],
+      [
+        "基準化残差",
+        "きじゅんかざんさ",
+        "phần dư chuẩn hóa"
+      ],
+      [
+        "外れ値",
+        "はずれち",
+        "giá trị ngoại lai"
+      ],
+      [
+        "てこ比",
+        "てこひ",
+        "đòn bẩy (ảnh hưởng của điểm có x rất xa)"
+      ]
+    ]
   }
 }
