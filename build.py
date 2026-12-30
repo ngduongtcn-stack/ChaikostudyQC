@@ -68,7 +68,7 @@ def validate_theory(data):
             continue
         for si, sec in enumerate(th.get("sections", [])):
             for b in sec.get("blocks", []):
-                if b.get("type") not in ("p", "list", "formula", "table", "point", "mistake", "memo", "md"):
+                if b.get("type") not in ("p", "list", "formula", "table", "point", "mistake", "memo", "md", "figure"):
                     errors.append(f"theory.json: {key} セクション{si + 1} に不明なブロック '{b.get('type')}'")
     return errors
 
@@ -265,6 +265,20 @@ def build_exam_section(data, lv):
 </section>"""
 
 
+def level_meta(data, lv):
+    """Search-result title and description of a level page."""
+    L = data["levels"][lv]
+    n = sum(1 for q in data["questions"] if str(q["level"]) == lv)
+    topics = "・".join(t["name"] for t in L["topics"][:4])
+    if lv == "2":
+        return (f"{L['name']} 無料練習問題{n // 100 * 100}問｜分野別・解説付き",
+                f"{L['name']}の練習問題約{n // 10 * 10}問を無料公開。全問解説付き、登録不要。{topics}などを分野別に学べます。")
+    if lv == "4":
+        topics = "品質・改善・5S・検査"
+    return (f"{L['name']} 無料練習問題・模擬試験｜解説付き・登録不要",
+            f"{L['name']}の練習問題約{n // 10 * 10}問と模擬試験を無料公開。全問解説付き、登録不要。{topics}などを分野別に学べます。")
+
+
 def build_level(site, data, lv):
     L = data["levels"][lv]
     rows = []
@@ -311,9 +325,9 @@ def build_level(site, data, lv):
   {grouped}
 </section>
 </div></main>"""
-    return page(site, title=f"{L['name']} 練習問題", depth=1, path=f"{L['slug']}/", nav=lv, body=body,
-                crumbs=[(L["name"], f"{L['slug']}/")],
-                desc=f"{L['name']}の無料練習問題。{'・'.join(t['name'] for t in L['topics'][:4])}など分野別に、解説つきで練習できます。")
+    title, desc = level_meta(data, lv)
+    return page(site, title=title, depth=1, path=f"{L['slug']}/", nav=lv, body=body,
+                crumbs=[(L["name"], f"{L['slug']}/")], desc=desc)
 
 
 def build_topic(site, data, lv, idx):
@@ -406,10 +420,51 @@ def md_html(src):
     return "".join(out)
 
 
+def control_chart(values, mark, label, cl="CL", ucl="UCL", lcl="LCL"):
+    """Inline SVG control chart. values are in sigma units (limits at +3 / -3)."""
+    w, h, left, right = 360, 150, 8, 92
+    x = lambda i: left + 12 + i * (w - left - right - 24) / (len(values) - 1)
+    y = lambda v: 75 - v * 16
+    out = [f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="{e(label)}" style="display:block;width:100%;max-width:560px;height:auto">']
+    for v, name, color, dash in ((3, ucl, "var(--ng)", "6 4"), (0, cl, "var(--ink-soft)", ""), (-3, lcl, "var(--ng)", "6 4")):
+        out.append(f'<line x1="{left}" y1="{y(v)}" x2="{w - right}" y2="{y(v)}" style="stroke:{color};stroke-width:1.5;stroke-dasharray:{dash}"/>')
+        out.append(f'<text x="{w - right + 6}" y="{y(v) + 4}" style="fill:{color};font-size:12px">{e(name)}</text>')
+    pts = " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in enumerate(values))
+    out.append(f'<polyline points="{pts}" style="fill:none;stroke:var(--ai);stroke-width:1.5"/>')
+    for i, v in enumerate(values):
+        color, r = ("var(--shu)", 5) if i in mark else ("var(--ai)", 3.5)
+        out.append(f'<circle cx="{x(i):.1f}" cy="{y(v):.1f}" r="{r}" style="fill:{color}"/>')
+    out.append("</svg>")
+    return "".join(out)
+
+
+# (caption, values, highlighted indexes)
+FIGURES = {
+    "kanrizu-basic": [("", [0.4, -0.8, 1.2, -0.3, 0.9, -1.4, 0.2, 1.6, -0.6, 0.5, -1.1, 0.7], ())],
+    "kanrizu-signals": [
+        ("① 点が管理限界線の外に出る", [0.5, -0.7, 1.0, -0.4, 0.8, -1.2, 3.8, 0.3, -0.9, 0.6, -0.5, 0.9], (6,)),
+        ("② 中心線の片側に9点が連続する", [0.6, -0.9, 0.8, 1.4, 0.5, 1.1, 0.7, 1.6, 0.4, 1.2, 0.9, -0.7], tuple(range(2, 11))),
+        ("③ 6点が連続して増加する", [0.7, -0.5, 0.4, -1.8, -1.0, -0.2, 0.5, 1.3, 2.1, -0.6, 0.8, -0.9], tuple(range(3, 9))),
+    ],
+}
+
+
+def figure_block(b):
+    parts = []
+    for caption, values, mark in FIGURES[b["name"]]:
+        names = {"cl": "CL 50.0", "ucl": "UCL 51.15", "lcl": "LCL 48.85"} if b["name"] == "kanrizu-basic" else {}
+        head = f'<p style="margin:12px 0 4px;font-weight:700">{e(caption)}</p>' if caption else ""
+        parts.append(head + control_chart(values, mark, caption or b["ja"], **names))
+    return (f'<figure style="margin:16px 0;padding:12px;background:var(--sheet);border:1px solid var(--grid);border-radius:8px">'
+            + "".join(parts) + f'<figcaption style="margin-top:8px;font-size:.9rem;color:var(--ink-soft)">{e(b["ja"])}</figcaption></figure>')
+
+
 def render_block(b, lang="ja"):
     """Render one theory block in a single language (ja pages and vi pages are separate)."""
     t = b["type"]
     txt = b.get(lang) or (b.get("ja") if lang == "vi" else "")
+    if t == "figure":
+        return figure_block(b) if lang == "ja" else ""
     if t == "p":
         return f"<p>{e(txt)}</p>" if txt else ""
     if t == "list":
@@ -525,6 +580,9 @@ def build_theory(site, data, lv, idx, lang="ja"):
         crumbs = [(L["name"], f"{L['slug']}/"), (f"{t['name']}のまとめ", ja_path)]
         title = f"{L['name']}「{t['name']}」のまとめ"
         desc = f"{L['name']}「{t['name']}」を基礎から解説。はじめての人向けの説明と例題、要点まとめ、重要用語の読みつき。"
+        if (lv, t["id"]) == ("3", "kanrizu"):
+            title = f"{L['name']} 管理図をわかりやすく解説｜見方・例題・練習問題{n}問"
+            desc = f"{L['name']}の管理図を図と例題でやさしく解説。UCL・CL・LCLの見方、異常の判定ルール、練習問題{n}問つき。"
     extra = f'<div class="btn-row" style="margin-top:20px">{switch}</div>'
     body = hero(eyebrow, h1, lead, extra) + f"""
 <main><div class="wrap">
