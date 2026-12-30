@@ -271,6 +271,13 @@
           "desc": "回帰式の推定、回帰の分散分析と寄与率、残差の検討。",
           "domain": "shuho",
           "name_vi": "Phân tích hồi quy đơn"
+        },
+        {
+          "id": "b13",
+          "name": "信頼性工学",
+          "desc": "信頼性モデル、故障率・MTBF、保全性と設計信頼性。",
+          "domain": "shuho",
+          "name_vi": "Kỹ thuật độ tin cậy"
         }
       ]
     }
@@ -52856,6 +52863,1111 @@
       "keep_order": true,
       "status": "checked",
       "id": "2-1095"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "「アイテムが、与えられた条件の下で、与えられた期間、故障せずに、要求どおりに遂行できる能力」を何というか。",
+      "choices": [
+        "保全性",
+        "耐久性",
+        "アベイラビリティ",
+        "信頼性"
+      ],
+      "answer": 3,
+      "explanation": "④信頼性（JIS Z 8115:2019 の定義）。「条件」「期間」「故障せずに」が信頼性のキーワード。\n- ①保全性は、保全が行われたときに要求どおりの状態に保持・修復される能力（直しやすさ）。\n- ②耐久性は「限界状態に達するまで」使える能力（寿命）。\n- ③アベイラビリティは、要求されたときに使える状態にある能力（信頼性と保全性を合わせたもの）。",
+      "explanation_vi": "Đề bài: \"Khả năng một đối tượng thực hiện được chức năng như yêu cầu, không hỏng, trong điều kiện đã cho và trong khoảng thời gian đã cho\" được gọi là gì? Giải thích: Phương án 4: tính tin cậy (định nghĩa trong JIS Z 8115:2019). \"Điều kiện\", \"khoảng thời gian\", \"không hỏng\" là các từ khóa của tính tin cậy.\n- Phương án 1: tính bảo trì được là khả năng được duy trì hoặc phục hồi về trạng thái như yêu cầu khi được bảo trì (dễ sửa chữa).\n- Phương án 2: độ bền là khả năng sử dụng được \"cho đến khi đạt trạng thái giới hạn\" (tuổi thọ).\n- Phương án 3: độ sẵn sàng là khả năng ở trạng thái dùng được khi được yêu cầu (kết hợp tính tin cậy và tính bảo trì được).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1096"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "新しい車載電子機器の設計段階で、構成部品（コネクタ・インダクタ・ケーブル）ごとに起こりうる故障モード（断線・短絡・接触不良など）を洗い出し、それぞれが製品全体にどんな影響を与えるかを評価して、重要なものから設計で対策したい。使う手法として最も適切なものはどれか。",
+      "choices": [
+        "FTA",
+        "デザインレビュー",
+        "特性要因図",
+        "FMEA"
+      ],
+      "answer": 3,
+      "explanation": "④FMEA。部品の故障モードから出発して上位への影響を評価する（ボトムアップ）。\n- ①FTA は、望ましくないトップ事象から原因を下へ展開する（トップダウン）。出発点が逆。\n- ②デザインレビューは設計を審査する場（会議）で、その中で FMEA の結果を使うことはあるが、故障モードを洗い出す手法そのものではない。\n- ③特性要因図は、ある結果（特性）に対する要因を整理する QC 七つ道具。",
+      "explanation_vi": "Đề bài: Ở giai đoạn thiết kế một thiết bị điện tử mới dùng trên ô tô, muốn liệt kê các dạng hỏng có thể xảy ra (đứt, chập, tiếp xúc kém…) cho từng linh kiện cấu thành (đầu nối, cuộn cảm, cáp), đánh giá ảnh hưởng của từng dạng hỏng đến toàn bộ sản phẩm, và xử lý trong thiết kế bắt đầu từ cái quan trọng. Phương pháp phù hợp nhất là gì? Giải thích: Phương án 4: FMEA. Xuất phát từ dạng hỏng của linh kiện rồi đánh giá ảnh hưởng lên cấp trên (bottom-up).\n- Phương án 1: FTA triển khai nguyên nhân từ sự kiện đỉnh không mong muốn xuống dưới (top-down). Điểm xuất phát ngược lại.\n- Phương án 2: xem xét thiết kế (design review) là buổi (cuộc họp) thẩm tra thiết kế; trong đó có thể dùng kết quả FMEA, nhưng bản thân nó không phải là phương pháp liệt kê dạng hỏng.\n- Phương án 3: biểu đồ nhân quả là một trong 7 công cụ QC, dùng để sắp xếp các yếu tố đối với một kết quả (đặc tính).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1097"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "市場で「受信装置の出力なし」という不具合が発生した。この望ましくない事象を頂点に置き、それを起こしうる原因の事象を AND・OR の論理記号で下へ展開して、発生の経路と確率を調べたい。使う手法として最も適切なものはどれか。",
+      "choices": [
+        "FMEA",
+        "パレート図",
+        "FTA",
+        "系統図"
+      ],
+      "answer": 2,
+      "explanation": "③FTA（故障の木解析）。トップ事象を頂点に、AND・OR で原因へ下る（トップダウン）。発生確率も計算できる。\n- ①FMEA は部品の故障モードから上へ（ボトムアップ）。\n- ②パレート図は項目別の件数を大きい順に並べる図。\n- ④系統図は目的と手段を展開する新 QC 七つ道具で、AND・OR の論理や確率は扱わない。",
+      "explanation_vi": "Đề bài: Trên thị trường xảy ra sự cố \"thiết bị thu không có tín hiệu ra\". Muốn đặt sự kiện không mong muốn này ở đỉnh, triển khai xuống dưới các sự kiện nguyên nhân có thể gây ra nó bằng ký hiệu logic AND, OR, để tìm đường phát sinh và xác suất. Phương pháp phù hợp nhất là gì? Giải thích: Phương án 3: FTA (phân tích cây sự cố). Đặt sự kiện đỉnh ở trên cùng, đi xuống nguyên nhân bằng AND, OR (top-down). Cũng tính được xác suất xảy ra.\n- Phương án 1: FMEA đi từ dạng hỏng của linh kiện lên trên (bottom-up).\n- Phương án 2: biểu đồ Pareto là biểu đồ xếp số lượng theo từng hạng mục từ lớn đến nhỏ.\n- Phương án 4: biểu đồ cây (hệ thống) là một trong 7 công cụ QC mới, triển khai mục đích và phương tiện; không xử lý logic AND, OR hay xác suất.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1098"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "再発防止と未然防止に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "再発防止は、発生した故障の原因を調べて取り除き、同じ原因で再び起こらないようにすることである。",
+        "未然防止は、まだ起きていない故障を、設計や計画の段階で予測して手を打っておくことである。",
+        "再発防止では、同じ原因が潜んでいる他の製品や工程にも対策を広げる水平展開が大切である。",
+        "未然防止は、市場で起きた故障を解析して、同じ故障を二度と起こさないようにすることである。"
+      ],
+      "answer": 3,
+      "explanation": "④が誤り。市場で起きた故障を解析して二度と起こさないようにするのは再発防止。未然防止はまだ起きていない故障を予測して防ぐこと（FMEA・FTA・DR など）。\n- ①②③は正しい。",
+      "explanation_vi": "Đề bài: Phát biểu nào về phòng ngừa tái phát và phòng ngừa từ trước là sai? Giải thích: Phương án 4 sai. Phân tích sự cố đã xảy ra trên thị trường để không bao giờ lặp lại là phòng ngừa tái phát. Phòng ngừa từ trước là dự đoán và ngăn chặn các sự cố chưa xảy ra (FMEA, FTA, DR…).\n- Phương án 1, 2, 3 đúng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1099"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「部品にかかるストレスの分布と、部品の強度の分布が（①）部分で故障が起きる。故障を減らすには、強度の平均とストレスの平均の差（安全余裕）を（②）するか、強度のばらつきを（③）する。」",
+      "choices": [
+        "① 離れている　② 大きく　③ 小さく",
+        "① 重なる　② 小さく　③ 大きく",
+        "① 重なる　② 大きく　③ 小さく",
+        "① 重なる　② 大きく　③ 大きく"
+      ],
+      "answer": 2,
+      "explanation": "③。ストレスが強度を上回るのは、2つの分布が重なるところ。重なりを減らすには、平均どうしを離す（安全余裕を大きく）か、強度の分布を細くする（ばらつきを小さく）。\n- ②④：余裕を小さくする・ばらつきを大きくすると、重なりは増えて故障が増える。\n- ①：離れている部分では故障は起きない。",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào chỗ trống trong câu sau?\n\n\"Sự hỏng xảy ra ở phần mà phân bố ứng suất tác động lên linh kiện và phân bố độ bền của linh kiện (1). Để giảm hỏng, cần (2) chênh lệch giữa trung bình độ bền và trung bình ứng suất (dư lượng an toàn), hoặc (3) độ phân tán của độ bền.\" Giải thích: Phương án 3. Ứng suất vượt quá độ bền ở chỗ hai phân bố chồng lên nhau. Để giảm phần chồng lên đó, tách hai trung bình ra xa nhau (dư lượng an toàn lớn hơn) hoặc làm phân bố độ bền hẹp lại (độ phân tán nhỏ hơn).\n- Phương án 2, 4: làm dư lượng nhỏ đi hoặc độ phân tán lớn lên thì phần chồng tăng, hỏng tăng.\n- Phương án 1: ở phần hai phân bố tách xa nhau thì không xảy ra hỏng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1100"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "車載電子機器で、市場から「受信感度の低下」による返品が続いた。返品を解析すると、基板上のチョークコイルのはんだ接合部にき裂があった。再発防止の進め方として最も適切なものはどれか。",
+      "choices": [
+        "返品された製品を良品と交換し、出荷検査の抜取り数を増やして完了とする。",
+        "故障モードと故障メカニズム（温度変化による熱疲労など）を解析して根本原因を特定し、設計または工程を変え、同じはんだ構造をもつ他製品にも水平展開して、設計基準・標準に反映する。",
+        "原因がはっきりしないので、次に同じ故障が出るまで様子を見る。",
+        "はんだ付けの作業者に注意を促す教育だけを行う。"
+      ],
+      "answer": 1,
+      "explanation": "②。再発防止は、故障解析で故障モード → 故障メカニズム → 根本原因を明らかにし、原因を取り除き、水平展開して標準に反映（歯止め）するところまで。\n- ①は応急対策と検査強化だけで、原因が残る。\n- ③は対策をしていない。\n- ④き裂の原因が設計（熱疲労）かもしれないのに、人への注意だけでは原因を除けない。",
+      "explanation_vi": "Đề bài: Với một thiết bị điện tử dùng trên ô tô, hàng bị trả về từ thị trường do \"độ nhạy thu giảm\" liên tục xảy ra. Khi phân tích hàng trả về, phát hiện vết nứt ở mối hàn của cuộn chặn (choke coil) trên bo mạch. Cách tiến hành phòng ngừa tái phát phù hợp nhất là gì? Giải thích: Phương án 2. Phòng ngừa tái phát là làm rõ dạng hỏng → cơ chế hỏng → nguyên nhân gốc bằng phân tích hỏng hóc, loại bỏ nguyên nhân, triển khai ngang và phản ánh vào tiêu chuẩn (chốt chặn).\n- Phương án 1 chỉ là biện pháp tạm thời và tăng cường kiểm tra, nguyên nhân vẫn còn.\n- Phương án 3 không có biện pháp gì.\n- Phương án 4: nguyên nhân vết nứt có thể nằm ở thiết kế (mỏi nhiệt), chỉ nhắc nhở con người thì không loại bỏ được nguyên nhân.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1101"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "「与えられた条件で保全が行われるとき、アイテムが要求どおりに遂行できる状態に保持され、または修復される能力」を何というか。",
+      "choices": [
+        "信頼性",
+        "耐久性",
+        "保全性",
+        "予防保全"
+      ],
+      "answer": 2,
+      "explanation": "③保全性（直しやすさ・保ちやすさ）。キーワードは「保持」「修復」。\n- ①信頼性は「故障せずに」働く能力。\n- ②耐久性は「限界状態に達するまで」働く能力。\n- ④予防保全は保全の種類（故障の前に行う保全）で、能力の名前ではない。",
+      "explanation_vi": "Đề bài: \"Khả năng một đối tượng được duy trì hoặc được phục hồi về trạng thái thực hiện được chức năng như yêu cầu, khi việc bảo trì được thực hiện trong điều kiện đã cho\" được gọi là gì? Giải thích: Phương án 3: tính bảo trì được (dễ sửa, dễ giữ). Từ khóa là \"duy trì\", \"phục hồi\".\n- Phương án 1: tính tin cậy là khả năng hoạt động \"không hỏng\".\n- Phương án 2: độ bền là khả năng hoạt động \"cho đến khi đạt trạng thái giới hạn\".\n- Phương án 4: bảo trì phòng ngừa là một loại bảo trì (thực hiện trước khi hỏng), không phải tên của một khả năng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1102"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「故障が起きる前に、決めた時間間隔や累積動作時間で行う保全を（①）、設備の状態を監視して劣化の兆候が出たときに行う保全を（②）という。どちらも（③）に含まれる。故障が起きてから行う保全は事後保全という。」",
+      "choices": [
+        "① 状態監視保全　② 時間計画保全　③ 予防保全",
+        "① 時間計画保全　② 状態監視保全　③ 予防保全",
+        "① 時間計画保全　② 状態監視保全　③ 事後保全",
+        "① 改良保全　② 状態監視保全　③ 予防保全"
+      ],
+      "answer": 1,
+      "explanation": "②。時間で決める → 時間計画保全、状態を見て決める → 状態監視保全。どちらも故障の前に行うので予防保全。\n- ①は①②が逆。\n- ③：故障の前に行うので事後保全ではない。\n- ④改良保全は、故障しにくいように設備を改良すること。",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào chỗ trống trong câu sau?\n\n\"Bảo trì thực hiện trước khi hỏng theo khoảng thời gian đã định hoặc theo thời gian hoạt động tích lũy gọi là (1); bảo trì thực hiện khi giám sát tình trạng thiết bị và thấy dấu hiệu suy giảm gọi là (2). Cả hai đều thuộc (3). Bảo trì thực hiện sau khi hỏng gọi là bảo trì sau hỏng.\" Giải thích: Phương án 2. Quyết định theo thời gian → bảo trì theo kế hoạch thời gian, quyết định theo tình trạng → bảo trì theo giám sát tình trạng. Cả hai đều thực hiện trước khi hỏng nên thuộc bảo trì phòng ngừa.\n- Phương án 1: (1) và (2) bị đảo ngược.\n- Phương án 3: thực hiện trước khi hỏng nên không phải bảo trì sau hỏng.\n- Phương án 4: bảo trì cải tiến là cải tiến thiết bị để khó hỏng hơn.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1103"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "ケーブルのコネクタを、向きが逆だと物理的に差し込めない形にした。作業者がうっかりまちがえても、誤った接続ができない。この設計の考え方として最も適切なものはどれか。",
+      "choices": [
+        "フェールセーフ",
+        "冗長設計",
+        "フールプルーフ",
+        "ディレーティング"
+      ],
+      "answer": 2,
+      "explanation": "③フールプルーフ（ポカヨケ）。人の誤りがあっても、できない・危険にならないようにする。\n- ①フェールセーフは、故障が起きても安全側に動くようにすること。人の誤りの話ではない。\n- ②冗長設計は予備の要素を複数もつこと。\n- ④ディレーティングは定格より低いストレスで使うこと。",
+      "explanation_vi": "Đề bài: Đầu nối của cáp được làm có hình dạng sao cho nếu cắm ngược chiều thì về mặt vật lý không thể cắm vào được. Dù người thao tác lỡ nhầm cũng không thể đấu sai. Cách nghĩ thiết kế này phù hợp nhất là gì? Giải thích: Phương án 3: fool-proof (chống sai sót, poka-yoke). Dù con người sai sót cũng không thể làm sai hoặc không trở nên nguy hiểm.\n- Phương án 1: fail-safe là làm cho hệ hoạt động về phía an toàn ngay cả khi xảy ra hỏng hóc. Không phải chuyện sai sót của con người.\n- Phương án 2: thiết kế dự phòng là có nhiều phần tử dự bị.\n- Phương án 4: derating là dùng ở ứng suất thấp hơn định mức.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1104"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "車載用ブースター電源で、回路の部品が故障して過電流が流れたとき、ヒューズが溶断して回路を遮断し、発煙・発火という危険な状態にならないようにした。この設計の考え方として最も適切なものはどれか。",
+      "choices": [
+        "フェールセーフ",
+        "フールプルーフ",
+        "ディレーティング",
+        "冗長設計"
+      ],
+      "answer": 0,
+      "explanation": "①フェールセーフ。故障が起きても安全側（回路を止める側）に動くようにしている。\n- ②フールプルーフは人の誤操作・誤組付けを防ぐこと。\n- ③ディレーティングは部品を定格より低いストレスで使って故障率を下げること（故障そのものを減らす工夫）。\n- ④冗長設計は、一部が故障しても機能を続けるための予備。ここでは機能を止めて安全を守っている。",
+      "explanation_vi": "Đề bài: Ở bộ nguồn tăng áp dùng trên ô tô, khi một linh kiện trong mạch hỏng và có dòng quá tải chạy qua thì cầu chì đứt để ngắt mạch, không để xảy ra tình trạng nguy hiểm như bốc khói, cháy. Cách nghĩ thiết kế này phù hợp nhất là gì? Giải thích: Phương án 1: fail-safe. Làm cho hệ hoạt động về phía an toàn ngay cả khi có hỏng (về phía dừng mạch).\n- Phương án 2: fool-proof là ngăn thao tác sai, lắp sai của con người.\n- Phương án 3: derating là dùng linh kiện ở ứng suất thấp hơn định mức để giảm tỷ lệ hỏng (cách làm giảm bản thân sự hỏng).\n- Phương án 4: thiết kế dự phòng là phần dự bị để tiếp tục chức năng dù một phần bị hỏng. Ở đây chức năng bị dừng để bảo đảm an toàn.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1105"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "耐久性・保全性・設計信頼性に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "冗長設計は、同じ機能をもつ要素を複数もたせ、一部が故障してもシステムの機能を保つ設計である。",
+        "ディレーティングは、部品を定格より高いストレスで使い、短い時間で寿命を調べる方法である。",
+        "耐久性は、限界状態に達するまで要求どおりに働き続けられる能力で、寿命の長さに関係する。",
+        "保全性を高めるには、点検や部品交換をしやすい構造にして、修復の時間を短くする。"
+      ],
+      "answer": 1,
+      "explanation": "②が誤り。定格より高いストレスで短時間に寿命を調べるのは加速試験。ディレーティングは定格より低いストレスで使い、故障率を下げる設計の工夫。\n- ①③④は正しい。",
+      "explanation_vi": "Đề bài: Phát biểu nào về độ bền, tính bảo trì được và thiết kế độ tin cậy là sai? Giải thích: Phương án 2 sai. Dùng ứng suất cao hơn định mức để tìm tuổi thọ trong thời gian ngắn là thử nghiệm gia tốc. Derating là cách làm trong thiết kế: dùng ở ứng suất thấp hơn định mức để giảm tỷ lệ hỏng.\n- Phương án 1, 3, 4 đúng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1106"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "工場の高周波検査装置の記録から、MTBF（平均故障間動作時間）＝ 480 時間、MTTR（平均修復時間）＝ 20 時間であった。この装置のアベイラビリティ A ＝ MTBF ÷ (MTBF ＋ MTTR) はいくらか。",
+      "choices": [
+        "0.96",
+        "0.958",
+        "0.040",
+        "24"
+      ],
+      "answer": 0,
+      "explanation": "①。A ＝ 480 ÷ (480 ＋ 20) ＝ 480 ÷ 500 ＝ 0.96（96％ の時間は使える）。\n- ②は 1 − 20 ÷ 480 と、分母を MTBF にした誤り。分母は動作時間と修復時間の合計。\n- ③は止まっている時間の割合（20 ÷ 500）。\n- ④は MTBF ÷ MTTR。\n- 記号：A：アベイラビリティ、MTBF：平均故障間動作時間、MTTR：平均修復時間",
+      "explanation_vi": "Đề bài: Theo hồ sơ của thiết bị kiểm tra cao tần trong nhà máy, MTBF (thời gian hoạt động trung bình giữa các lần hỏng) = 480 giờ, MTTR (thời gian phục hồi trung bình) = 20 giờ. Độ sẵn sàng A = MTBF ÷ (MTBF + MTTR) của thiết bị này là bao nhiêu? Giải thích: Phương án 1. A = 480 ÷ (480 + 20) = 480 ÷ 500 = 0.96 (96% thời gian dùng được).\n- Phương án 2 là 1 − 20 ÷ 480, sai vì lấy mẫu số là MTBF. Mẫu số là tổng thời gian hoạt động và thời gian phục hồi.\n- Phương án 3 là tỷ lệ thời gian dừng (20 ÷ 500).\n- Phương án 4 là MTBF ÷ MTTR.\n- Ký hiệu: A: độ sẵn sàng, MTBF: thời gian hoạt động trung bình giữa các lần hỏng, MTTR: thời gian phục hồi trung bình",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1107"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "「アイテムが、与えられた条件の下で、与えられた期間、故障せずに要求どおりに遂行できる確率」を何というか。",
+      "choices": [
+        "信頼性",
+        "不信頼度",
+        "信頼度",
+        "アベイラビリティ"
+      ],
+      "answer": 2,
+      "explanation": "③信頼度。キーワードは「確率」。\n- ①信頼性は同じ内容の「能力（性質）」で、確率ではない。ここが最もまちがえやすい。\n- ②不信頼度はその期間に故障する確率（1 − 信頼度）。\n- ④アベイラビリティは、要求されたときに使える状態にある能力（MTBF ÷ (MTBF ＋ MTTR)）。",
+      "explanation_vi": "Đề bài: \"Xác suất để một đối tượng thực hiện được chức năng như yêu cầu, không hỏng, trong điều kiện đã cho và trong khoảng thời gian đã cho\" được gọi là gì? Giải thích: Phương án 3: độ tin cậy. Từ khóa là \"xác suất\".\n- Phương án 1: tính tin cậy là \"khả năng (tính chất)\" cùng nội dung, không phải xác suất. Đây là chỗ dễ nhầm nhất.\n- Phương án 2: độ bất tin cậy là xác suất hỏng trong khoảng thời gian đó (1 − độ tin cậy).\n- Phương án 4: độ sẵn sàng là khả năng ở trạng thái dùng được khi được yêu cầu (MTBF ÷ (MTBF + MTTR)).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1108"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "車載受信装置は、受信素子（信頼度 0.98）、同軸ケーブル（0.95）、コネクタ（0.99）からなり、どれか1つでも故障すると受信できない。各要素は独立に故障するとして、受信装置の信頼度に最も近いものはどれか。",
+      "choices": [
+        "0.922",
+        "0.950",
+        "0.973",
+        "0.99999"
+      ],
+      "answer": 0,
+      "explanation": "①。1つでも故障すると止まる → 直列系。\n> R ＝ 0.98 × 0.95 × 0.99 ＝ 0.9217\n- ②はいちばん低い要素の値。直列系は最も低い要素よりさらに低くなる。\n- ③は3つの平均。\n- ④は並列系として計算した値（1 − 0.02 × 0.05 × 0.01）。\n- 記号：R：系の信頼度",
+      "explanation_vi": "Đề bài: Một thiết bị thu dùng trên ô tô gồm phần tử thu (độ tin cậy 0.98), cáp đồng trục (0.95) và đầu nối (0.99); chỉ cần 1 cái hỏng là không thu được. Giả sử các phần tử hỏng độc lập, giá trị nào gần nhất với độ tin cậy của thiết bị thu? Giải thích: Phương án 1. Chỉ cần 1 cái hỏng là dừng → hệ nối tiếp.\n> R = 0.98 × 0.95 × 0.99 = 0.9217\n- Phương án 2 là giá trị của phần tử thấp nhất. Hệ nối tiếp còn thấp hơn cả phần tử thấp nhất.\n- Phương án 3 là trung bình của 3 giá trị.\n- Phương án 4 là giá trị tính như hệ song song (1 − 0.02 × 0.05 × 0.01).\n- Ký hiệu: R: độ tin cậy của hệ",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1109"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "通信設備の受信アンプを2台（信頼度 0.85 と 0.90）並べ、どちらか1台が動作していれば受信できるようにした。2台は独立に故障するとして、系の信頼度に最も近いものはどれか。",
+      "choices": [
+        "0.765",
+        "0.985",
+        "0.875",
+        "0.015"
+      ],
+      "answer": 1,
+      "explanation": "②。どちらか1台が動けばよい → 並列系。\n> 両方とも故障する確率 ＝ (1 − 0.85)(1 − 0.90) ＝ 0.15 × 0.10 ＝ 0.015\n> R ＝ 1 − 0.015 ＝ 0.985\n- ①は直列系として掛けた値（0.85 × 0.90）。\n- ③は平均。\n- ④は「両方とも故障する確率」で止めた（不信頼度）。1 から引くのを忘れない。\n- 記号：R：系の信頼度",
+      "explanation_vi": "Đề bài: Đặt 2 bộ khuếch đại thu của thiết bị viễn thông (độ tin cậy 0.85 và 0.90) cạnh nhau sao cho chỉ cần 1 bộ hoạt động là thu được. Giả sử 2 bộ hỏng độc lập, giá trị nào gần nhất với độ tin cậy của hệ? Giải thích: Phương án 2. Chỉ cần 1 bộ chạy → hệ song song.\n> Xác suất cả hai cùng hỏng = (1 − 0.85)(1 − 0.90) = 0.15 × 0.10 = 0.015\n> R = 1 − 0.015 = 0.985\n- Phương án 1 là giá trị nhân như hệ nối tiếp (0.85 × 0.90).\n- Phương án 3 là trung bình.\n- Phương án 4 dừng ở \"xác suất cả hai cùng hỏng\" (độ bất tin cậy). Đừng quên lấy 1 trừ đi.\n- Ký hiệu: R: độ tin cậy của hệ",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1110"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "受信装置の信号は、受信素子 → ケーブル → コネクタ → チューナの順に伝わる。どれか1つでも故障すると受信できず、予備の部品はない。信頼性ブロック図で表すときの系の型として最も適切なものはどれか。",
+      "choices": [
+        "並列冗長系",
+        "待機冗長系",
+        "直並列系",
+        "直列系"
+      ],
+      "answer": 3,
+      "explanation": "④直列系。「どれか1つでも故障すると」は直列のサイン。\n- ①②冗長系は予備（同じ働きの要素）をもつ系。予備はないと書かれている。\n- ③直並列系は直列と並列の組合せ。\n- 信号が順に流れることより、「1つの故障で系が止まるか」で決める。",
+      "explanation_vi": "Đề bài: Tín hiệu của thiết bị thu được truyền lần lượt: phần tử thu → cáp → đầu nối → bộ dò kênh (tuner). Chỉ cần 1 cái hỏng là không thu được, và không có linh kiện dự bị. Khi biểu diễn bằng sơ đồ khối độ tin cậy, kiểu hệ phù hợp nhất là gì? Giải thích: Phương án 4: hệ nối tiếp. \"Chỉ cần 1 cái hỏng\" là dấu hiệu của nối tiếp.\n- Phương án 1, 2: hệ dự phòng là hệ có phần tử dự bị (cùng chức năng). Đề đã nói là không có dự bị.\n- Phương án 3: hệ nối tiếp - song song là tổ hợp của nối tiếp và song song.\n- Quyết định dựa trên việc \"1 cái hỏng có làm hệ dừng không\", chứ không dựa trên việc tín hiệu chạy theo thứ tự.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1111"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "車両に GPS 受信機を2台取り付け、どちらか1台が動作していれば測位できるようにした。系の信頼度 R を求める考え方として正しいものはどれか（R₁・R₂：各受信機の信頼度）。",
+      "choices": [
+        "直列系：R ＝ R₁ × R₂",
+        "並列系：R ＝ R₁ ＋ R₂",
+        "並列系：R ＝ 1 − (1 − R₁)(1 − R₂)",
+        "直列系：R ＝ 1 − R₁ × R₂"
+      ],
+      "answer": 2,
+      "explanation": "③。「どちらか1台が動けばよい」→ 系が止まるのは2台とも故障したとき → 並列系。\n- ②足し算は 1 を超えることがある（0.9 ＋ 0.8 ＝ 1.7）。確率として成り立たない。\n- ①④は直列系の考え方（どちらかが壊れると止まる）。\n- 記号：R：系の信頼度、R₁・R₂：各要素の信頼度",
+      "explanation_vi": "Đề bài: Lắp 2 bộ thu GPS lên xe sao cho chỉ cần 1 bộ hoạt động là định vị được. Cách nghĩ nào đúng để tìm độ tin cậy R của hệ (R₁, R₂: độ tin cậy của từng bộ thu)? Giải thích: Phương án 3. \"Chỉ cần 1 bộ chạy\" → hệ chỉ dừng khi cả 2 bộ cùng hỏng → hệ song song.\n- Phương án 2: phép cộng có thể vượt quá 1 (0.9 + 0.8 = 1.7). Không thể là xác suất.\n- Phương án 1, 4 là cách nghĩ của hệ nối tiếp (hỏng 1 cái là dừng).\n- Ký hiệu: R: độ tin cậy của hệ, R₁, R₂: độ tin cậy của từng phần tử",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1112"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「製品の使い始めの時期は、故障率が時間とともに（①）する。この時期を（②）期という。その後、故障率がほぼ一定になる（③）期を経て、劣化によって故障率が増加する摩耗故障期に入る。」",
+      "choices": [
+        "① 増加　② 初期故障　③ 偶発故障",
+        "① 減少　② 初期故障　③ 偶発故障",
+        "① 減少　② 偶発故障　③ 初期故障",
+        "① 減少　② 初期故障　③ 摩耗故障"
+      ],
+      "answer": 1,
+      "explanation": "②。バスタブ曲線は「減少（初期故障期・DFR）→ 一定（偶発故障期・CFR）→ 増加（摩耗故障期・IFR）」。\n- ①使い始めは欠陥のあるものが先に壊れて減っていくので、故障率は減少。\n- ③は期間名が逆。\n- ④故障率一定は偶発故障期。摩耗故障期は増加。",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào chỗ trống trong câu sau?\n\n\"Ở thời kỳ mới bắt đầu sử dụng sản phẩm, tỷ lệ hỏng (1) theo thời gian. Thời kỳ này gọi là giai đoạn (2). Sau đó, qua giai đoạn (3) khi tỷ lệ hỏng gần như không đổi, sản phẩm bước vào giai đoạn hỏng do hao mòn, trong đó tỷ lệ hỏng tăng do lão hóa.\" Giải thích: Phương án 2. Đường cong bồn tắm là \"giảm (giai đoạn hỏng sớm, DFR) → không đổi (giai đoạn hỏng ngẫu nhiên, CFR) → tăng (giai đoạn hỏng do hao mòn, IFR)\".\n- Phương án 1: lúc mới dùng, những cái có khuyết tật hỏng trước và giảm dần, nên tỷ lệ hỏng giảm.\n- Phương án 3: tên giai đoạn bị đảo ngược.\n- Phương án 4: tỷ lệ hỏng không đổi là giai đoạn hỏng ngẫu nhiên. Giai đoạn hao mòn thì tỷ lệ hỏng tăng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1113"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "バスタブ曲線の各期間と対策に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "初期故障期の故障は、設計・製造の欠陥（はんだ不良、部品の欠陥など）によるものが多い。",
+        "偶発故障期では故障率がほぼ一定で、故障がいつ起こるかを予測しにくい。",
+        "摩耗故障期に入る前に部品を交換する予防保全は、摩耗故障を減らすのに有効である。",
+        "摩耗故障期の故障を減らすには、出荷前にエージング（バーンイン）を行って故障を出し切ればよい。"
+      ],
+      "answer": 3,
+      "explanation": "④が誤り。エージング（バーンイン）は出荷前に動作させて初期故障を出し切る対策。摩耗故障は長く使った後の劣化なので、出荷前に動かしても防げない（むしろ寿命を使う）。摩耗故障には予防保全（事前交換）。\n- ①②③は正しい。",
+      "explanation_vi": "Đề bài: Phát biểu nào về các giai đoạn của đường cong bồn tắm và biện pháp là sai? Giải thích: Phương án 4 sai. Chạy già hóa (burn-in) là biện pháp cho chạy trước khi xuất hàng để làm lộ hết các hỏng sớm. Hỏng do hao mòn là sự lão hóa sau thời gian dài sử dụng, nên cho chạy trước khi xuất hàng cũng không ngăn được (ngược lại còn tiêu hao tuổi thọ). Với hỏng do hao mòn thì dùng bảo trì phòng ngừa (thay trước).\n- Phương án 1, 2, 3 đúng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1114"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "新しく量産を始めたアンプ基板の市場故障を集計し、動作時間 100 時間ごとの故障率（％／100 時間）を求めた。\n\n- 0〜100 時間：0.80\n- 100〜200 時間：0.40\n- 200〜300 時間：0.20\n- 300〜400 時間：0.12\n\nこの期間の判断と対策として最も適切なものはどれか。",
+      "choices": [
+        "摩耗故障期である。予防保全で部品を定期交換する。",
+        "初期故障期である。出荷前のスクリーニングやエージング（バーンイン）で欠陥品を取り除く。",
+        "偶発故障期である。部品の定期交換が最も有効である。",
+        "故障率が下がっているので、対策の必要はない。"
+      ],
+      "answer": 1,
+      "explanation": "②。故障率が時間とともに減少している → 初期故障期（DFR）。原因は製造・設計の欠陥なので、出荷前に弱いものを取り除く。\n- ①摩耗故障期なら故障率は増加する。\n- ③偶発故障期なら故障率はほぼ一定。定期交換は摩耗故障の対策。\n- ④下がっていても、使い始めのお客様の故障（市場クレーム）は起きている。初期故障の対策が必要。",
+      "explanation_vi": "Đề bài: Tổng hợp hỏng hóc trên thị trường của một bo mạch khuếch đại mới bắt đầu sản xuất hàng loạt, tính tỷ lệ hỏng theo mỗi 100 giờ hoạt động (%/100 giờ).\n\n- 0 – 100 giờ: 0.80\n- 100 – 200 giờ: 0.40\n- 200 – 300 giờ: 0.20\n- 300 – 400 giờ: 0.12\n\nNhận định về giai đoạn này và biện pháp nào phù hợp nhất? Giải thích: Phương án 2. Tỷ lệ hỏng giảm theo thời gian → giai đoạn hỏng sớm (DFR). Nguyên nhân là khuyết tật chế tạo, thiết kế, nên loại bỏ những cái yếu trước khi xuất hàng.\n- Phương án 1: nếu là giai đoạn hao mòn thì tỷ lệ hỏng tăng.\n- Phương án 3: nếu là giai đoạn hỏng ngẫu nhiên thì tỷ lệ hỏng gần như không đổi. Thay định kỳ là biện pháp cho hỏng do hao mòn.\n- Phương án 4: dù đang giảm, hỏng hóc ở khách hàng mới bắt đầu dùng (khiếu nại thị trường) vẫn đang xảy ra. Cần biện pháp cho hỏng sớm.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1115"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "直列系・並列系の信頼度に関する記述として、誤っているものはどれか（要素は独立に故障する）。",
+      "choices": [
+        "信頼性ブロック図の直列・並列は、電気回路の配線のつなぎ方と同じである。",
+        "直列系の信頼度は、構成要素のうち最も低い信頼度以下になる。",
+        "並列系の信頼度は、構成要素のうち最も高い信頼度以上になる。",
+        "直列系では、構成要素の数が増えるほど系の信頼度は下がる。"
+      ],
+      "answer": 0,
+      "explanation": "①が誤り。ブロック図は「どれが故障すると系が止まるか」という機能の関係を表す。電気的に並列につないだ部品でも、1つが短絡すると全体が止まるなら、信頼性上は直列。\n- ②1 以下の数を掛けるほど小さくなる。③全部が故障する確率は、どの1つの故障確率よりも小さい。④は②と同じ理由。",
+      "explanation_vi": "Đề bài: Phát biểu nào về độ tin cậy của hệ nối tiếp và hệ song song là sai (các phần tử hỏng độc lập)? Giải thích: Phương án 1 sai. Sơ đồ khối biểu thị quan hệ chức năng \"hỏng cái nào thì hệ dừng\". Dù linh kiện được đấu song song về điện, nếu 1 cái bị chập làm cả mạch dừng thì về độ tin cậy là nối tiếp.\n- Phương án 2: càng nhân nhiều số không lớn hơn 1 thì càng nhỏ. Phương án 3: xác suất tất cả cùng hỏng nhỏ hơn xác suất hỏng của bất kỳ một phần tử nào. Phương án 4: cùng lý do với phương án 2.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1116"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "ケーブル（信頼度 0.98）とコネクタからなる直列系で、系の信頼度を 0.95 以上にしたい。コネクタの信頼度は少なくともいくら必要か。最も近いものを選べ。",
+      "choices": [
+        "0.931 以上",
+        "0.950 以上",
+        "0.970 以上",
+        "0.980 以上"
+      ],
+      "answer": 2,
+      "explanation": "③。0.98 × R_C ≧ 0.95 → R_C ≧ 0.95 ÷ 0.98 ＝ 0.9694 → 約 0.970 以上。\n- ①は 0.95 × 0.98 と掛けてしまった。\n- ②「各要素が目標の 0.95 なら足りる」と考えた誤り（0.98 × 0.95 ＝ 0.931 で目標に届かない）。\n- ④でも条件は満たすが、「少なくとも」の値ではない。\n- 記号：R_C：コネクタの信頼度",
+      "explanation_vi": "Đề bài: Trong hệ nối tiếp gồm cáp (độ tin cậy 0.98) và đầu nối, muốn độ tin cậy của hệ từ 0.95 trở lên. Độ tin cậy của đầu nối tối thiểu phải là bao nhiêu? Chọn giá trị gần nhất. Giải thích: Phương án 3. 0.98 × R_C ≥ 0.95 → R_C ≥ 0.95 ÷ 0.98 = 0.9694 → khoảng 0.970 trở lên.\n- Phương án 1 là nhầm thành phép nhân 0.95 × 0.98.\n- Phương án 2 là cách nghĩ sai \"mỗi phần tử đạt mục tiêu 0.95 là đủ\" (0.98 × 0.95 = 0.931, không đạt mục tiêu).\n- Phương án 4 cũng thỏa mãn điều kiện, nhưng không phải giá trị \"tối thiểu\".\n- Ký hiệu: R_C: độ tin cậy của đầu nối",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1117"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "工場の生産設備のモーターに振動センサーを付け、振動の大きさを毎日記録している。振動が基準値を超えて劣化の兆候が出たときにベアリングを交換する。この保全の方式として最も適切なものはどれか。",
+      "choices": [
+        "時間計画保全",
+        "状態監視保全",
+        "事後保全",
+        "改良保全"
+      ],
+      "answer": 1,
+      "explanation": "②状態監視保全。状態（振動）を監視し、兆候が出たら行う。故障の前に行うので予防保全の一つ。\n- ①時間計画保全は、状態に関係なく決めた時間間隔・累積動作時間で行う。\n- ③事後保全は故障してから行う。\n- ④改良保全は、故障しにくいように設備そのものを改良する。",
+      "explanation_vi": "Đề bài: Gắn cảm biến rung lên động cơ của một thiết bị sản xuất trong nhà máy và ghi lại độ rung mỗi ngày. Khi độ rung vượt giá trị chuẩn và xuất hiện dấu hiệu suy giảm thì thay ổ bi. Phương thức bảo trì này phù hợp nhất là gì? Giải thích: Phương án 2: bảo trì theo giám sát tình trạng. Giám sát tình trạng (độ rung), có dấu hiệu thì thực hiện. Vì thực hiện trước khi hỏng nên là một dạng bảo trì phòng ngừa.\n- Phương án 1: bảo trì theo kế hoạch thời gian thực hiện theo khoảng thời gian hoặc thời gian hoạt động tích lũy đã định, không phụ thuộc tình trạng.\n- Phương án 3: bảo trì sau hỏng thực hiện sau khi hỏng.\n- Phương án 4: bảo trì cải tiến là cải tiến chính thiết bị để khó hỏng hơn.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1118"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "受信装置は、受信素子 A（信頼度 0.95）、同じ働きのアンプ B・C（各 0.80、どちらか1台が動けば受信できる）、コネクタ D（0.99）からなる。A、B と C の組、D のどれかが故障すると受信できない。各要素は独立に故障するとして、系の信頼度に最も近いものはどれか。",
+      "choices": [
+        "0.602",
+        "0.752",
+        "0.903",
+        "0.960"
+      ],
+      "answer": 2,
+      "explanation": "③。まず並列部分：1 − 0.2 × 0.2 ＝ 0.96。次に直列：0.95 × 0.96 × 0.99 ＝ 0.903。\n- ①は B・C も直列として全部掛けた（0.95 × 0.8 × 0.8 × 0.99）。\n- ②はアンプを1台として計算した（0.95 × 0.8 × 0.99）。\n- ④は並列部分の値だけで止めた。\n- 記号：R：系の信頼度\n> MRC MRC 1 − 0.8 M+ 1 − 0.8 × MRC = → 0.04\n> +/− + 1 = → 0.96\n> × 0.95 × 0.99 = → 0.90288",
+      "explanation_vi": "Đề bài: Một thiết bị thu gồm phần tử thu A (độ tin cậy 0.95), hai bộ khuếch đại B, C cùng chức năng (mỗi cái 0.80, chỉ cần 1 cái chạy là thu được) và đầu nối D (0.99). Chỉ cần A, cụm B và C, hoặc D hỏng là không thu được. Giả sử các phần tử hỏng độc lập, giá trị nào gần nhất với độ tin cậy của hệ? Giải thích: Phương án 3. Trước hết là phần song song: 1 − 0.2 × 0.2 = 0.96. Sau đó nối tiếp: 0.95 × 0.96 × 0.99 = 0.903.\n- Phương án 1 là coi cả B, C cũng nối tiếp và nhân tất cả (0.95 × 0.8 × 0.8 × 0.99).\n- Phương án 2 là tính như chỉ có 1 bộ khuếch đại (0.95 × 0.8 × 0.99).\n- Phương án 4 là dừng ở giá trị của phần song song.\n- Ký hiệu: R: độ tin cậy của hệ\n> MRC MRC 1 − 0.8 M+ 1 − 0.8 × MRC = → 0.04\n> +/− + 1 = → 0.96\n> × 0.95 × 0.99 = → 0.90288",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1119"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "信頼度 0.9 の要素と 0.8 の要素を直列にした組を1系統とし、同じ系統を2つ並列に置いた（どちらかの系統が動けばよい）。系全体の信頼度はいくらか。",
+      "choices": [
+        "0.5184",
+        "0.72",
+        "0.9216",
+        "0.9504"
+      ],
+      "answer": 2,
+      "explanation": "③。1系統 ＝ 0.9 × 0.8 ＝ 0.72（直列）。2系統の並列：1 − (1 − 0.72)² ＝ 1 − 0.28² ＝ 1 − 0.0784 ＝ 0.9216。\n- ①は 2系統も直列として 0.72² とした。\n- ②は1系統だけの値。\n- ④は要素ごとに2個ずつ並列にしてから直列にした値（(1 − 0.1²)(1 − 0.2²) ＝ 0.99 × 0.96）。部品の数は同じでも、ブロック図の形がちがえば値がちがう。問題文の形どおり、内側（直列の組）から計算する。\n- 記号：R：系の信頼度",
+      "explanation_vi": "Đề bài: Lấy cụm gồm phần tử có độ tin cậy 0.9 và phần tử 0.8 mắc nối tiếp làm 1 nhánh, rồi đặt song song 2 nhánh như vậy (chỉ cần 1 nhánh chạy). Độ tin cậy của toàn hệ là bao nhiêu? Giải thích: Phương án 3. 1 nhánh = 0.9 × 0.8 = 0.72 (nối tiếp). Song song 2 nhánh: 1 − (1 − 0.72)² = 1 − 0.28² = 1 − 0.0784 = 0.9216.\n- Phương án 1 là coi 2 nhánh cũng nối tiếp, lấy 0.72².\n- Phương án 2 là giá trị của chỉ 1 nhánh.\n- Phương án 4 là giá trị khi đặt song song 2 cái cho từng phần tử rồi nối tiếp ((1 − 0.1²)(1 − 0.2²) = 0.99 × 0.96). Dù số linh kiện như nhau, hình dạng sơ đồ khối khác thì giá trị khác. Tính theo đúng hình trong đề, từ bên trong (cụm nối tiếp) ra.\n- Ký hiệu: R: độ tin cậy của hệ",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1120"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "工場の検査装置の電源について、ふだんは商用電源で動かし、停電を検知したときだけ自動で切り替えて非常用発電機から電力を送るようにした。この冗長の方式として最も適切なものはどれか。",
+      "choices": [
+        "並列冗長",
+        "待機冗長",
+        "直列系",
+        "フールプルーフ"
+      ],
+      "answer": 1,
+      "explanation": "②待機冗長。予備（発電機）はふだん待機し、主（商用電源）が故障したときに切り替えて動作する。\n- ①並列冗長は、全部がふだんから同時に動いている方式。\n- ③直列系は冗長のない構成。\n- ④フールプルーフは、人がまちがえても事故にならない（まちがえられない）ようにする設計で、冗長の方式ではない。\n- 待機冗長では、切替え装置（停電の検知・自動切替え）の信頼性も系の信頼度に入る。",
+      "explanation_vi": "Đề bài: Nguồn điện của thiết bị kiểm tra trong nhà máy bình thường chạy bằng điện lưới, chỉ khi phát hiện mất điện mới tự động chuyển sang cấp điện từ máy phát điện khẩn cấp. Phương thức dự phòng này phù hợp nhất là gì? Giải thích: Phương án 2: dự phòng chờ. Phần dự bị (máy phát) bình thường ở trạng thái chờ, khi phần chính (điện lưới) hỏng thì được chuyển sang để hoạt động.\n- Phương án 1: dự phòng song song là phương thức mà tất cả đều hoạt động đồng thời thường xuyên.\n- Phương án 3: hệ nối tiếp là cấu hình không có dự phòng.\n- Phương án 4: fool-proof là thiết kế để dù con người nhầm cũng không gây sự cố (không thể nhầm), không phải phương thức dự phòng.\n- Với dự phòng chờ, độ tin cậy của thiết bị chuyển mạch (phát hiện mất điện, tự động chuyển) cũng tính vào độ tin cậy của hệ.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1121"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "冗長設計に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "並列冗長では、すべての要素がふだんから同時に動作している。",
+        "待機冗長では、予備の要素はふだん動作していないので、切替え装置の信頼性は系の信頼度に関係しない。",
+        "冗長にすると系の信頼度は上がるが、部品点数・コスト・重量は増える。",
+        "直列系の信頼度を上げるには、各要素の信頼度を上げるほか、要素の数を減らすことも有効である。"
+      ],
+      "answer": 1,
+      "explanation": "②が誤り。待機冗長は、主の要素が故障したときに切り替えて初めて予備が働く。切替えに失敗すれば予備は使えないので、切替え装置の信頼性も系の信頼度に入る。\n- ①③④は正しい。",
+      "explanation_vi": "Đề bài: Phát biểu nào về thiết kế dự phòng là sai? Giải thích: Phương án 2 sai. Ở dự phòng chờ, chỉ khi phần tử chính hỏng và được chuyển mạch thì phần dự bị mới hoạt động. Nếu chuyển mạch thất bại thì không dùng được phần dự bị, nên độ tin cậy của thiết bị chuyển mạch cũng tính vào độ tin cậy của hệ.\n- Phương án 1, 3, 4 đúng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1122"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "（発展）信頼度 0.9 の同じセンサーを並列に並べ、どれか1つが動けばよい系にする。系の信頼度を 0.999 以上にするには、センサーは最少で何個必要か。",
+      "choices": [
+        "2個",
+        "4個",
+        "10個",
+        "3個"
+      ],
+      "answer": 3,
+      "explanation": "④。全部が故障する確率 0.1^n を 0.001 以下にする。\n> n ＝ 2：1 − 0.1² ＝ 0.99（足りない）　n ＝ 3：1 − 0.1³ ＝ 0.999（ちょうど満たす）\n- ①は 0.99 で目標に届かない。②も満たすが最少ではない。③（10 個）も 1 − 0.1¹⁰ で条件は満たすが、最少ではない（多めに並べれば満たすのは当然で、問われているのは最少の個数）。",
+      "explanation_vi": "Đề bài: (Nâng cao) Đặt song song các cảm biến giống nhau có độ tin cậy 0.9, hệ chỉ cần 1 cái hoạt động. Để độ tin cậy của hệ từ 0.999 trở lên thì cần ít nhất bao nhiêu cảm biến? Giải thích: Phương án 4. Làm cho xác suất tất cả cùng hỏng 0.1^n nhỏ hơn hoặc bằng 0.001.\n> n = 2: 1 − 0.1² = 0.99 (chưa đủ)   n = 3: 1 − 0.1³ = 0.999 (vừa đủ)\n- Phương án 1: 0.99, không đạt mục tiêu. Phương án 2 cũng thỏa mãn nhưng không phải ít nhất. Phương án 3 (10 cái) với 1 − 0.1¹⁰ cũng thỏa mãn, nhưng không phải ít nhất (đặt nhiều thì đương nhiên thỏa mãn, điều được hỏi là số lượng ít nhất).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1123"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「修理しながら使う機器で、故障から次の故障までの動作時間の平均を（①）という。修理しない部品で、使い始めてから故障するまでの時間の平均を（②）という。また、故障してから使える状態に戻るまでの時間の平均を（③）という。」",
+      "choices": [
+        "① MTTF　② MTBF　③ MTTR",
+        "① MTBF　② MTTR　③ MTTF",
+        "① MTTR　② MTTF　③ MTBF",
+        "① MTBF　② MTTF　③ MTTR"
+      ],
+      "answer": 3,
+      "explanation": "④。修理系 → MTBF（平均故障間動作時間）、非修理系 → MTTF（平均故障時間）、修復時間の平均 → MTTR（平均修復時間）。\n- ①は MTBF と MTTF が逆（いちばん多いまちがい）。「B（Between）＝ 故障と故障の間」があるのは、直してまた使うから。\n- ②③は MTTR の位置がちがう。",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào chỗ trống trong câu sau?\n\n\"Với thiết bị vừa sửa vừa dùng, trung bình thời gian hoạt động từ lần hỏng này đến lần hỏng tiếp theo gọi là (1). Với linh kiện không sửa chữa, trung bình thời gian từ lúc bắt đầu sử dụng đến khi hỏng gọi là (2). Ngoài ra, trung bình thời gian từ khi hỏng đến khi trở lại trạng thái dùng được gọi là (3).\" Giải thích: Phương án 4. Hệ sửa chữa được → MTBF (thời gian hoạt động trung bình giữa các lần hỏng), hệ không sửa chữa được → MTTF (thời gian trung bình đến khi hỏng), trung bình thời gian phục hồi → MTTR (thời gian phục hồi trung bình).\n- Phương án 1 đảo MTBF và MTTF (lỗi hay gặp nhất). Có chữ \"B (Between) = giữa hai lần hỏng\" là vì sửa xong lại dùng tiếp.\n- Phương án 2, 3 đặt MTTR sai vị trí.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1124"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "同じ型の生産設備 3 台を 1 か月使ったところ、3 台の動作時間の合計は 9000 時間、故障は合計 6 回であった（修理時間は動作時間に含まない）。故障率一定とみなすとき、MTBF と故障率 λ の組合せとして正しいものはどれか。",
+      "choices": [
+        "MTBF ＝ 1500 時間、λ ＝ 0.000667 /時間",
+        "MTBF ＝ 3000 時間、λ ＝ 0.000333 /時間",
+        "MTBF ＝ 1500 時間、λ ＝ 0.00667 /時間",
+        "MTBF ＝ 0.000667 時間、λ ＝ 1500 /時間"
+      ],
+      "answer": 0,
+      "explanation": "①。MTBF ＝ 9000 ÷ 6 ＝ 1500 時間、λ ＝ 6 ÷ 9000 ＝ 0.000667 /時間（1000 時間あたり約 0.67 回）。\n- ②は 9000 を台数 3 で割った（1台あたりの動作時間）。割るのは故障数。\n- ③は λ の桁ちがい。\n- ④は MTBF と λ を逆にした。\n- 記号：MTBF：平均故障間動作時間、λ：故障率\n> 9000 ÷ 6 = → 1500\n> 6 ÷ 9000 = → 0.000666",
+      "explanation_vi": "Đề bài: Sử dụng 3 thiết bị sản xuất cùng loại trong 1 tháng, tổng thời gian hoạt động của 3 thiết bị là 9000 giờ, tổng số lần hỏng là 6 (thời gian sửa không tính vào thời gian hoạt động). Khi coi tỷ lệ hỏng là không đổi, tổ hợp MTBF và tỷ lệ hỏng λ nào đúng? Giải thích: Phương án 1. MTBF = 9000 ÷ 6 = 1500 giờ, λ = 6 ÷ 9000 = 0.000667 /giờ (khoảng 0.67 lần trên 1000 giờ).\n- Phương án 2 là chia 9000 cho số thiết bị 3 (thời gian hoạt động của 1 thiết bị). Phải chia cho số lần hỏng.\n- Phương án 3 sai bậc thập phân của λ.\n- Phương án 4 đảo ngược MTBF và λ.\n- Ký hiệu: MTBF: thời gian hoạt động trung bình giữa các lần hỏng, λ: tỷ lệ hỏng\n> 9000 ÷ 6 = → 1500\n> 6 ÷ 9000 = → 0.000666",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1125"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "非修理系のヒューズ 5 個を、全部が故障するまで寿命試験した。故障までの時間は 800、1300、1000、1600、1300 時間であった。MTTF はいくらか。",
+      "choices": [
+        "1300 時間",
+        "1200 時間",
+        "1500 時間",
+        "6000 時間"
+      ],
+      "answer": 1,
+      "explanation": "②。MTTF ＝ 合計 ÷ 個数 ＝ 6000 ÷ 5 ＝ 1200 時間。\n- ①はメディアン（並べたときの真ん中）。MTTF は平均。\n- ③は最大の 1600 と 1300 の平均のような根拠のない値。\n- ④は合計で止めた。",
+      "explanation_vi": "Đề bài: Thử tuổi thọ 5 cầu chì (hệ không sửa chữa được) cho đến khi tất cả đều hỏng. Thời gian đến khi hỏng là 800, 1300, 1000, 1600, 1300 giờ. MTTF là bao nhiêu? Giải thích: Phương án 2. MTTF = tổng ÷ số cái = 6000 ÷ 5 = 1200 giờ.\n- Phương án 1 là trung vị (giá trị ở giữa khi sắp xếp). MTTF là trung bình.\n- Phương án 3 là giá trị không có cơ sở, kiểu như trung bình của 1600 (lớn nhất) và 1300.\n- Phương án 4 là dừng ở tổng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1126"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "ある検査装置の MTBF は 495 時間、MTTR は 5 時間である。アベイラビリティ A はいくらか。",
+      "choices": [
+        "0.9899",
+        "0.0101",
+        "99",
+        "0.99"
+      ],
+      "answer": 3,
+      "explanation": "④。A ＝ MTBF / (MTBF ＋ MTTR) ＝ 495 / 500 ＝ 0.99。\n- ①は 1 − MTTR / MTBF（分母に MTTR を足していない）。\n- ②は止まっている時間の割合に近い値（1 − A ＝ 0.01）を求めようとして MTTR / MTBF とした。\n- ③は MTBF ÷ MTTR。\n- 記号：A：アベイラビリティ、MTBF：平均故障間動作時間、MTTR：平均修復時間\n> MRC MRC 495 + 5 M+ 495 ÷ MRC → 500 = → 0.99",
+      "explanation_vi": "Đề bài: MTBF của một thiết bị kiểm tra là 495 giờ, MTTR là 5 giờ. Độ sẵn sàng A là bao nhiêu? Giải thích: Phương án 4. A = MTBF / (MTBF + MTTR) = 495 / 500 = 0.99.\n- Phương án 1 là 1 − MTTR / MTBF (không cộng MTTR vào mẫu số).\n- Phương án 2 là lấy MTTR / MTBF khi định tìm giá trị gần với tỷ lệ thời gian dừng (1 − A = 0.01).\n- Phương án 3 là MTBF ÷ MTTR.\n- Ký hiệu: A: độ sẵn sàng, MTBF: thời gian hoạt động trung bình giữa các lần hỏng, MTTR: thời gian phục hồi trung bình\n> MRC MRC 495 + 5 M+ 495 ÷ MRC → 500 = → 0.99",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1127"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "ある生産設備は故障の回数をこれ以上減らすことがむずかしい。しかし、交換部品を機械のそばに置き、修理の手順書を作れば、修理にかかる時間は半分にできる。この対策で直接よくなる指標として最も適切なものはどれか。",
+      "choices": [
+        "MTBF が長くなる",
+        "故障率 λ が小さくなる",
+        "MTTR が短くなり、アベイラビリティが上がる",
+        "MTTF が長くなる"
+      ],
+      "answer": 2,
+      "explanation": "③。修理を早くする ＝ MTTR が短くなる → A ＝ MTBF / (MTBF ＋ MTTR) の分母が小さくなり A が上がる（保全性の改善）。\n- ①②故障の回数・間隔は変わらないので、MTBF と λ は変わらない。\n- ④MTTF は修理しない部品の指標。",
+      "explanation_vi": "Đề bài: Một thiết bị sản xuất khó giảm số lần hỏng hơn nữa. Tuy nhiên, nếu để linh kiện thay thế cạnh máy và soạn hướng dẫn sửa chữa thì có thể giảm thời gian sửa xuống một nửa. Chỉ số được cải thiện trực tiếp nhờ biện pháp này phù hợp nhất là gì? Giải thích: Phương án 3. Sửa nhanh hơn = MTTR ngắn đi → mẫu số của A = MTBF / (MTBF + MTTR) nhỏ đi nên A tăng (cải thiện tính bảo trì được).\n- Phương án 1, 2: số lần và khoảng cách giữa các lần hỏng không đổi, nên MTBF và λ không đổi.\n- Phương án 4: MTTF là chỉ số của linh kiện không sửa chữa.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1128"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "偶発故障期にあるアンプの故障率は λ ＝ 0.002 /時間で一定である。100 時間動作させたとき、故障していない確率 R(100) に最も近いものはどれか。e^(−0.2) ＝ 0.8187 とする。",
+      "choices": [
+        "0.181",
+        "0.819",
+        "0.200",
+        "0.800"
+      ],
+      "answer": 1,
+      "explanation": "②。λt ＝ 0.002 × 100 ＝ 0.2 → R(100) ＝ e^(−0.2) ＝ 0.819。\n- ①は不信頼度 F ＝ 1 − 0.819。\n- ③は λt そのもの。\n- ④は 1 − λt で、指数分布の式を使っていない。\n- 記号：λ：故障率、t：動作時間、R(t)：信頼度、e：自然対数の底",
+      "explanation_vi": "Đề bài: Tỷ lệ hỏng của một bộ khuếch đại đang ở giai đoạn hỏng ngẫu nhiên là λ = 0.002 /giờ, không đổi. Khi cho hoạt động 100 giờ, giá trị nào gần nhất với xác suất không hỏng R(100)? Cho e^(−0.2) = 0.8187. Giải thích: Phương án 2. λt = 0.002 × 100 = 0.2 → R(100) = e^(−0.2) = 0.819.\n- Phương án 1 là độ bất tin cậy F = 1 − 0.819.\n- Phương án 3 là chính λt.\n- Phương án 4 là 1 − λt, không dùng công thức của phân phối mũ.\n- Ký hiệu: λ: tỷ lệ hỏng, t: thời gian hoạt động, R(t): độ tin cậy, e: cơ số logarit tự nhiên",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1129"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "故障率一定の検査装置の MTBF は 5000 時間である。5000 時間動作させた時点で故障していない確率に最も近いものはどれか。e^(−1) ＝ 0.368 とする。",
+      "choices": [
+        "0.500",
+        "0.632",
+        "1.000",
+        "0.368"
+      ],
+      "answer": 3,
+      "explanation": "④。λ ＝ 1/MTBF ＝ 1/5000、λt ＝ 5000 ÷ 5000 ＝ 1 → R ＝ e^(−1) ＝ 0.368。MTBF の時点で約 63％ が故障している。\n- ①「MTBF は半分が故障する時間」と考えた誤り。\n- ②は不信頼度 F ＝ 1 − 0.368。\n- ③「MTBF までは必ずもつ」という誤り。\n- 記号：MTBF：平均故障間動作時間、λ：故障率、R：信頼度",
+      "explanation_vi": "Đề bài: MTBF của một thiết bị kiểm tra có tỷ lệ hỏng không đổi là 5000 giờ. Giá trị nào gần nhất với xác suất chưa hỏng tại thời điểm đã hoạt động 5000 giờ? Cho e^(−1) = 0.368. Giải thích: Phương án 4. λ = 1/MTBF = 1/5000, λt = 5000 ÷ 5000 = 1 → R = e^(−1) = 0.368. Tại thời điểm MTBF đã có khoảng 63% bị hỏng.\n- Phương án 1 là cách nghĩ sai \"MTBF là thời gian một nửa bị hỏng\".\n- Phương án 2 là độ bất tin cậy F = 1 − 0.368.\n- Phương án 3 là cách nghĩ sai \"chắc chắn chịu được đến MTBF\".\n- Ký hiệu: MTBF: thời gian hoạt động trung bình giữa các lần hỏng, λ: tỷ lệ hỏng, R: độ tin cậy",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1130"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "チューナ基板は、故障率がそれぞれ一定の部品 A（1 × 10⁻⁵ /時間）、B（3 × 10⁻⁵ /時間）、C（4 × 10⁻⁵ /時間）からなり、どれか1つが故障すると基板が故障する。基板の故障率 λ_s と MTBF の組合せとして正しいものはどれか。",
+      "choices": [
+        "λ_s ＝ 8 × 10⁻⁵ /時間、MTBF ＝ 12,500 時間",
+        "λ_s ＝ 2.7 × 10⁻⁵ /時間、MTBF ＝ 37,500 時間",
+        "λ_s ＝ 4 × 10⁻⁵ /時間、MTBF ＝ 25,000 時間",
+        "λ_s ＝ 8 × 10⁻⁵ /時間、MTBF ＝ 1,250 時間"
+      ],
+      "answer": 0,
+      "explanation": "①。どれか1つの故障で止まる直列系なので故障率を足す：λ_s ＝ (1 ＋ 3 ＋ 4) × 10⁻⁵ ＝ 8 × 10⁻⁵ /時間。MTBF ＝ 1 ÷ (8 × 10⁻⁵) ＝ 12,500 時間。\n- ②は故障率の平均を使った。\n- ③はいちばん大きい故障率だけを使った。\n- ④は 1/λ の桁ちがい。\n- 記号：λ_s：基板の故障率、MTBF：平均故障間動作時間\n> 1 ÷ 0.00008 = → 12500",
+      "explanation_vi": "Đề bài: Bo mạch bộ dò kênh (tuner) gồm các linh kiện có tỷ lệ hỏng không đổi: A (1 × 10⁻⁵ /giờ), B (3 × 10⁻⁵ /giờ), C (4 × 10⁻⁵ /giờ); chỉ cần 1 cái hỏng là bo mạch hỏng. Tổ hợp tỷ lệ hỏng λ_s của bo mạch và MTBF nào đúng? Giải thích: Phương án 1. Là hệ nối tiếp, hỏng 1 cái là dừng, nên cộng các tỷ lệ hỏng: λ_s = (1 + 3 + 4) × 10⁻⁵ = 8 × 10⁻⁵ /giờ. MTBF = 1 ÷ (8 × 10⁻⁵) = 12,500 giờ.\n- Phương án 2 là dùng trung bình của các tỷ lệ hỏng.\n- Phương án 3 là chỉ dùng tỷ lệ hỏng lớn nhất.\n- Phương án 4 sai bậc thập phân của 1/λ.\n- Ký hiệu: λ_s: tỷ lệ hỏng của bo mạch, MTBF: thời gian hoạt động trung bình giữa các lần hỏng\n> 1 ÷ 0.00008 = → 12500",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1131"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "コネクタ 12 個の寿命試験を 500 時間で打ち切った（定時打切り）。その間に 120 時間、260 時間、380 時間に 1 個ずつ故障し、残りの 9 個は 500 時間まで故障しなかった。故障率一定とみなすとき、MTTF の推定値に最も近いものはどれか。",
+      "choices": [
+        "253 時間",
+        "438 時間",
+        "1753 時間",
+        "500 時間"
+      ],
+      "answer": 2,
+      "explanation": "③。総試験時間 T ＝ (120 ＋ 260 ＋ 380) ＋ 9 × 500 ＝ 760 ＋ 4500 ＝ 5260 時間。MTTF ＝ T ÷ r ＝ 5260 ÷ 3 ＝ 1753 時間。\n- ①は生き残り 9 個の時間を入れなかった（760 ÷ 3）。\n- ②は個数 12 で割った（5260 ÷ 12）。\n- ④は打切り時間そのもの。\n- 記号：T：総試験時間、r：故障数、MTTF：平均故障時間\n> MRC MRC 9 × 500 M+ 120 M+ 260 M+ 380 M+\n> MRC → 5260\n> ÷ 3 = → 1753.33333333",
+      "explanation_vi": "Đề bài: Thử tuổi thọ 12 đầu nối và dừng ở 500 giờ (kết thúc theo thời gian). Trong thời gian đó, mỗi lần hỏng 1 cái ở 120 giờ, 260 giờ, 380 giờ, 9 cái còn lại không hỏng cho đến 500 giờ. Khi coi tỷ lệ hỏng là không đổi, giá trị nào gần nhất với ước lượng MTTF? Giải thích: Phương án 3. Tổng thời gian thử T = (120 + 260 + 380) + 9 × 500 = 760 + 4500 = 5260 giờ. MTTF = T ÷ r = 5260 ÷ 3 = 1753 giờ.\n- Phương án 1 là không đưa thời gian của 9 cái còn sống vào (760 ÷ 3).\n- Phương án 2 là chia cho số cái 12 (5260 ÷ 12).\n- Phương án 4 là chính thời gian dừng thử.\n- Ký hiệu: T: tổng thời gian thử, r: số lần hỏng, MTTF: thời gian trung bình đến khi hỏng\n> MRC MRC 9 × 500 M+ 120 M+ 260 M+ 380 M+\n> MRC → 5260\n> ÷ 3 = → 1753.33333333",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1132"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "ヒューズ 8 個の寿命試験を行い、3 個目が故障した時点で試験を終了した（定数打切り）。故障時間は 150 時間、300 時間、420 時間であった。故障率一定とみなすとき、MTTF の推定値はいくらか。",
+      "choices": [
+        "290 時間",
+        "990 時間",
+        "371 時間",
+        "2970 時間"
+      ],
+      "answer": 1,
+      "explanation": "②。生き残り 5 個は 3 個目の故障時間 420 時間まで動いていた。T ＝ (150 ＋ 300 ＋ 420) ＋ (8 − 3) × 420 ＝ 870 ＋ 2100 ＝ 2970 時間 → MTTF ＝ 2970 ÷ 3 ＝ 990 時間。\n- ①は故障した 3 個だけで平均した（870 ÷ 3）。\n- ③は個数 8 で割った（2970 ÷ 8）。\n- ④は T で止めた。\n- 記号：T：総試験時間、MTTF：平均故障時間",
+      "explanation_vi": "Đề bài: Thử tuổi thọ 8 cầu chì, kết thúc thử tại thời điểm cái thứ 3 bị hỏng (kết thúc theo số hỏng). Thời gian hỏng là 150 giờ, 300 giờ, 420 giờ. Khi coi tỷ lệ hỏng là không đổi, ước lượng MTTF là bao nhiêu? Giải thích: Phương án 2. 5 cái còn sống đã hoạt động đến 420 giờ, là thời điểm cái thứ 3 hỏng. T = (150 + 300 + 420) + (8 − 3) × 420 = 870 + 2100 = 2970 giờ → MTTF = 2970 ÷ 3 = 990 giờ.\n- Phương án 1 là chỉ lấy trung bình 3 cái đã hỏng (870 ÷ 3).\n- Phương án 3 là chia cho số cái 8 (2970 ÷ 8).\n- Phương án 4 là dừng ở T.\n- Ký hiệu: T: tổng thời gian thử, MTTF: thời gian trung bình đến khi hỏng",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1133"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "次の2つの寿命試験について、打切りの種類と総試験時間の求め方の組合せとして正しいものはどれか。\n\n(a) 20 本のケーブルを試験し、1000 時間たったところで終了した。\n(b) 20 個の端子を試験し、5 個目が故障した時点で終了した。",
+      "choices": [
+        "(a) 定数打切り、(b) 定時打切り",
+        "(a) 定時打切り：生き残り × 5 個目の故障時間を足す、(b) 定数打切り：生き残り × 1000 時間を足す",
+        "(a)(b) とも完全データとして、故障した時間の合計 ÷ 個数で求める",
+        "(a) 定時打切り：生き残り × 1000 時間を足す、(b) 定数打切り：生き残り × 5 個目の故障時間を足す"
+      ],
+      "answer": 3,
+      "explanation": "④。時間を決めて止める → 定時打切り（タイプI）、故障の個数を決めて止める → 定数打切り（タイプII）。生き残りは「止めた時点」まで動いていたので、その時間を足す。\n- ①は名前が逆。\n- ②は足す時間が逆。\n- ③全部が故障していないので完全データではない。",
+      "explanation_vi": "Đề bài: Với 2 phép thử tuổi thọ sau, tổ hợp nào đúng về loại kết thúc và cách tính tổng thời gian thử?\n\n(a) Thử 20 sợi cáp, kết thúc khi đã qua 1000 giờ.\n(b) Thử 20 đầu cốt, kết thúc tại thời điểm cái thứ 5 bị hỏng. Giải thích: Phương án 4. Định trước thời gian rồi dừng → kết thúc theo thời gian (kiểu I), định trước số cái hỏng rồi dừng → kết thúc theo số hỏng (kiểu II). Những cái còn sống đã chạy đến \"thời điểm dừng\", nên cộng thời gian đó vào.\n- Phương án 1 đảo ngược tên gọi.\n- Phương án 2 đảo ngược thời gian được cộng.\n- Phương án 3: không phải tất cả đều hỏng nên không phải dữ liệu đầy đủ.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1134"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「ワイブル分布の形状パラメータ m が 1 より小さいときは（①）型、m ＝ 1 のときは（②）型で寿命は指数分布に従い、m が 1 より大きいときは（③）型である。」",
+      "choices": [
+        "① DFR　② CFR　③ IFR",
+        "① IFR　② CFR　③ DFR",
+        "① DFR　② IFR　③ CFR",
+        "① CFR　② DFR　③ IFR"
+      ],
+      "answer": 0,
+      "explanation": "①。m ＜ 1：故障率が減少（初期故障）、m ＝ 1：一定（偶発故障、指数分布）、m ＞ 1：増加（摩耗故障）。\n- ②は逆。D ＝ Decreasing（減少）、I ＝ Increasing（増加）で覚える。\n- ③④は m ＝ 1 が CFR になっていない。\n- 記号：m：形状パラメータ",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào chỗ trống trong câu sau?\n\n\"Khi tham số hình dạng m của phân phối Weibull nhỏ hơn 1 thì là kiểu (1), khi m = 1 thì là kiểu (2) và tuổi thọ tuân theo phân phối mũ, khi m lớn hơn 1 thì là kiểu (3).\" Giải thích: Phương án 1. m < 1: tỷ lệ hỏng giảm (hỏng sớm), m = 1: không đổi (hỏng ngẫu nhiên, phân phối mũ), m > 1: tăng (hỏng do hao mòn).\n- Phương án 2 ngược lại. Nhớ bằng D = Decreasing (giảm), I = Increasing (tăng).\n- Phương án 3, 4: m = 1 không phải CFR.\n- Ký hiệu: m: tham số hình dạng",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1135"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "故障率と寿命データに関する記述として、誤っているものはどれか。",
+      "choices": [
+        "故障率 λ が一定のとき、MTBF ＝ 1/λ である。",
+        "部品の故障率がそれぞれ一定のとき、部品を直列にした機器の故障率は各部品の故障率の和である。",
+        "故障率が一定の部品でも、長く使ったものほど次に故障しやすいので、早めに予防交換すると故障が減る。",
+        "寿命試験を途中で打ち切ったときは、生き残った個数の試験時間も総試験時間に入れる。"
+      ],
+      "answer": 2,
+      "explanation": "③が誤り。故障率一定（偶発故障期）では、使った時間に関係なく、次の単位時間に故障する割合は同じ。予防交換で故障が減るのは、故障率が増加する摩耗故障期（IFR）。\n- ①②④は正しい。",
+      "explanation_vi": "Đề bài: Phát biểu nào về tỷ lệ hỏng và dữ liệu tuổi thọ là sai? Giải thích: Phương án 3 sai. Khi tỷ lệ hỏng không đổi (giai đoạn hỏng ngẫu nhiên), tỷ lệ hỏng trong đơn vị thời gian tiếp theo là như nhau, không phụ thuộc thời gian đã dùng. Thay thế phòng ngừa làm giảm hỏng là ở giai đoạn hỏng do hao mòn (IFR), khi tỷ lệ hỏng tăng.\n- Phương án 1, 2, 4 đúng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1136"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "ある部品の故障率は 0.5％/1000 時間で一定である。この部品の MTTF はいくらか。",
+      "choices": [
+        "200 時間",
+        "2,000 時間",
+        "200,000 時間",
+        "2,000,000 時間"
+      ],
+      "answer": 2,
+      "explanation": "③。λ ＝ 0.005 ÷ 1000 ＝ 5 × 10⁻⁶ /時間 → MTTF ＝ 1/λ ＝ 200,000 時間。\n- ①は 1000 時間で割らずに 1 ÷ 0.005 とした。\n- ②は ％ を小数にしないで 1000 ÷ 0.5 とした。\n- ④は桁ちがい（λ を 5 × 10⁻⁷ とした）。\n- 記号：λ：故障率、MTTF：平均故障時間\n> 0.005 ÷ 1000 = → 0.000005\n> 1 ÷ 0.000005 = → 200000",
+      "explanation_vi": "Đề bài: Tỷ lệ hỏng của một linh kiện là 0.5%/1000 giờ, không đổi. MTTF của linh kiện này là bao nhiêu? Giải thích: Phương án 3. λ = 0.005 ÷ 1000 = 5 × 10⁻⁶ /giờ → MTTF = 1/λ = 200,000 giờ.\n- Phương án 1 là không chia cho 1000 giờ mà lấy 1 ÷ 0.005.\n- Phương án 2 là không đổi % sang số thập phân mà lấy 1000 ÷ 0.5.\n- Phương án 4 sai bậc thập phân (lấy λ = 5 × 10⁻⁷).\n- Ký hiệu: λ: tỷ lệ hỏng, MTTF: thời gian trung bình đến khi hỏng\n> 0.005 ÷ 1000 = → 0.000005\n> 1 ÷ 0.000005 = → 200000",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1137"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "次の文の空欄に入るものの組合せとして正しいものはどれか。\n\n「（①）は、部品や工程の故障モードから出発して、それが上位のシステムにどんな影響を与えるかを調べる（②）の手法である。一方、（③）は、好ましくないトップ事象から出発して、AND・OR ゲートで原因を掘り下げる。」",
+      "choices": [
+        "① FTA　② ボトムアップ　③ FMEA",
+        "① FMEA　② ボトムアップ　③ FTA",
+        "① FMEA　② トップダウン　③ FTA",
+        "① FTA　② トップダウン　③ FMEA"
+      ],
+      "answer": 1,
+      "explanation": "②。FMEA は故障モード（下位）から上位への影響を調べるボトムアップ。FTA はトップ事象から原因へ下りるトップダウン。\n- ①④は FMEA と FTA が逆。\n- ③は FMEA の向きが逆。",
+      "explanation_vi": "Đề bài: Tổ hợp nào điền đúng vào chỗ trống trong câu sau?\n\n\"(1) là phương pháp (2), xuất phát từ dạng hỏng của linh kiện hoặc công đoạn để xem xét nó gây ảnh hưởng gì lên hệ thống cấp trên. Mặt khác, (3) xuất phát từ sự kiện đỉnh không mong muốn rồi đào sâu nguyên nhân bằng cổng AND, OR.\" Giải thích: Phương án 2. FMEA xem xét ảnh hưởng từ dạng hỏng (cấp dưới) lên cấp trên, là bottom-up. FTA đi từ sự kiện đỉnh xuống nguyên nhân, là top-down.\n- Phương án 1, 4 đảo ngược FMEA và FTA.\n- Phương án 3 sai hướng của FMEA.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1138"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "「修理を始めてから 2 時間以内に修理が終わる確率は 0.9 である」のように、規定の時間内に保全作業が終了する確率を表す尺度はどれか。",
+      "choices": [
+        "信頼度",
+        "アベイラビリティ",
+        "保全性",
+        "保全度"
+      ],
+      "answer": 3,
+      "explanation": "④保全度。\n- ③保全性は「直しやすさ」という性質（能力）。それを確率で表したのが保全度。\n- ①信頼度は故障しない確率。\n- ②アベイラビリティは使える状態にある割合（信頼性と保全性をまとめた尺度）。",
+      "explanation_vi": "Đề bài: Thước đo biểu thị xác suất công việc bảo trì kết thúc trong thời gian quy định, ví dụ \"xác suất sửa xong trong vòng 2 giờ kể từ khi bắt đầu sửa là 0.9\", là gì? Giải thích: Phương án 4: độ bảo trì.\n- Phương án 3: tính bảo trì được là tính chất (khả năng) \"dễ sửa\". Biểu thị nó bằng xác suất thì là độ bảo trì.\n- Phương án 1: độ tin cậy là xác suất không hỏng.\n- Phương án 2: độ sẵn sàng là tỷ lệ ở trạng thái dùng được (thước đo gộp tính tin cậy và tính bảo trì được).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1139"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "信号増幅器は、入力コネクタ A（信頼度 0.98）→ 増幅部 → 出力コネクタ D（信頼度 0.95）の直列でできている。増幅部は同じ IC B・C（それぞれ信頼度 0.90）の並列冗長で、どちらか一方が動けば働く。増幅器全体の信頼度に最も近いものはどれか。各要素の故障は独立とする。",
+      "choices": [
+        "0.754",
+        "0.922",
+        "0.838",
+        "0.990"
+      ],
+      "answer": 1,
+      "explanation": "②。並列の部分を先にまとめる：1 − (1 − 0.90)² ＝ 1 − 0.01 ＝ 0.99。全体は直列：0.98 × 0.99 × 0.95 ＝ 0.922。\n- ①は全部を直列にした（0.98 × 0.90 × 0.90 × 0.95）。\n- ③は IC を 1 個だけにした（0.98 × 0.90 × 0.95）。\n- ④は並列の部分だけ。\n- 記号：信頼度 R：時間内に故障しない確率、1 − R：不信頼度",
+      "explanation_vi": "Đề bài: Một bộ khuếch đại tín hiệu được cấu tạo nối tiếp: đầu nối vào A (độ tin cậy 0.98) → phần khuếch đại → đầu nối ra D (độ tin cậy 0.95). Phần khuếch đại là dự phòng song song gồm hai IC giống nhau B, C (mỗi cái độ tin cậy 0.90), chỉ cần một cái chạy là hoạt động. Giá trị nào gần nhất với độ tin cậy của toàn bộ bộ khuếch đại? Các phần tử hỏng độc lập. Giải thích: Phương án 2. Gộp phần song song trước: 1 − (1 − 0.90)² = 1 − 0.01 = 0.99. Toàn bộ là nối tiếp: 0.98 × 0.99 × 0.95 = 0.922.\n- Phương án 1 là coi tất cả đều nối tiếp (0.98 × 0.90 × 0.90 × 0.95).\n- Phương án 3 là coi chỉ có 1 IC (0.98 × 0.90 × 0.95).\n- Phương án 4 là chỉ phần song song.\n- Ký hiệu: độ tin cậy R: xác suất không hỏng trong thời gian đã cho, 1 − R: độ bất tin cậy",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1140"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "次の (a)〜(c) の指標の名前と値の組合せとして正しいものはどれか。\n(a) 修理しながら使う検査装置が、動作時間の合計 600 時間の間に 4 回故障した。\n(b) 修理しないリレー 5 個が故障するまでの時間は、200、250、300、350、400 時間であった。\n(c) (a) の 4 回の故障の修理時間は合計 8 時間であった。",
+      "choices": [
+        "(a) MTBF 150 時間　(b) MTTF 300 時間　(c) MTTR 2 時間",
+        "(a) MTTF 150 時間　(b) MTBF 300 時間　(c) MTTR 2 時間",
+        "(a) MTBF 150 時間　(b) MTTR 300 時間　(c) MTTF 2 時間",
+        "(a) MTBF 152 時間　(b) MTTF 300 時間　(c) MTTR 8 時間"
+      ],
+      "answer": 0,
+      "explanation": "①。\n> (a)：600 / 4 = 150\n> (b)：(200 + 250 + 300 + 350 + 400) / 5 = 300\n> (c)：8 / 4 = 2\n- ③は MTTF と MTTR を逆にした。F ＝ Failure（故障まで）、R ＝ Repair（修理）。\n- ④は動作時間に修理の 8 時間を足し、(c) を件数で割っていない。\n- 記号：MTBF：平均故障間動作時間、MTTF：故障までの平均時間、MTTR：平均修復時間",
+      "explanation_vi": "Đề bài: Tổ hợp tên chỉ số và giá trị nào đúng cho (a) – (c) sau?\n(a) Một thiết bị kiểm tra được sửa để dùng tiếp đã hỏng 4 lần trong tổng thời gian hoạt động 600 giờ.\n(b) Thời gian đến khi hỏng của 5 rơ-le không sửa chữa là 200, 250, 300, 350, 400 giờ.\n(c) Tổng thời gian sửa của 4 lần hỏng ở (a) là 8 giờ. Giải thích: Phương án 1.\n> (a): 600 / 4 = 150\n> (b): (200 + 250 + 300 + 350 + 400) / 5 = 300\n> (c): 8 / 4 = 2\n- Phương án 3 đảo MTTF và MTTR. F = Failure (đến khi hỏng), R = Repair (sửa chữa).\n- Phương án 4 cộng 8 giờ sửa vào thời gian hoạt động và ở (c) không chia cho số lần.\n- Ký hiệu: MTBF: thời gian hoạt động trung bình giữa các lần hỏng, MTTF: thời gian trung bình đến khi hỏng, MTTR: thời gian phục hồi trung bình",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1141"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "信頼度 0.95 の受信アンプと信頼度 0.90 の電源を直列にした組を 1 系統とし、同じ系統を 2 つ並列に置いた。どちらかの系統が動けば受信できる。系全体の信頼度に最も近いものはどれか。各要素の故障は独立とする。",
+      "choices": [
+        "0.855",
+        "0.979",
+        "0.731",
+        "0.988"
+      ],
+      "answer": 1,
+      "explanation": "正解は②。1系統は直列なので 0.95 × 0.90 ＝ 0.855。それを2つ並列にする。\n> R_s ＝ 1 − (1 − 0.855)² ＝ 0.979\n- ④は部品ごとに並列にしてから直列にした値（[1 − 0.05²] × [1 − 0.1²]）。組のつなぎ方がちがう。\n- ①は1系統だけの値、③は4つ全部を直列にした値。\n- 記号：R_s：系の信頼度",
+      "explanation_vi": "Đề bài: Lấy cụm gồm bộ khuếch đại thu có độ tin cậy 0.95 và nguồn điện có độ tin cậy 0.90 mắc nối tiếp làm 1 nhánh, đặt song song 2 nhánh như vậy. Chỉ cần 1 nhánh chạy là thu được. Giá trị nào gần nhất với độ tin cậy của toàn hệ? Các phần tử hỏng độc lập. Giải thích: Đáp án đúng là phương án 2. 1 nhánh là nối tiếp nên 0.95 × 0.90 = 0.855. Đặt song song 2 nhánh như vậy.\n> R_s = 1 − (1 − 0.855)² = 0.979\n- Phương án 4 là giá trị khi đặt song song cho từng linh kiện rồi nối tiếp ([1 − 0.05²] × [1 − 0.1²]). Cách ghép cụm khác nhau.\n- Phương án 1 là giá trị của chỉ 1 nhánh, phương án 3 là giá trị khi coi cả 4 cái nối tiếp.\n- Ký hiệu: R_s: độ tin cậy của hệ",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1142"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "「アイテムが、時点 t までに故障している確率」を表す言葉はどれか。",
+      "choices": [
+        "不信頼度 F(t)",
+        "信頼性",
+        "信頼度 R(t)",
+        "アベイラビリティ"
+      ],
+      "answer": 0,
+      "explanation": "正解は①。故障している確率は不信頼度で、F(t) ＝ 1 − R(t)。\n- ③は故障していない確率。\n- ②は確率ではなく「能力」を表す言葉。「〜度」が付くと確率の尺度になる。\n- ④は要求されたときに使える状態にある割合。",
+      "explanation_vi": "Đề bài: Từ nào biểu thị \"xác suất một đối tượng đã hỏng trước thời điểm t\"? Giải thích: Đáp án đúng là phương án 1. Xác suất đã hỏng là độ bất tin cậy, F(t) = 1 − R(t).\n- Phương án 3 là xác suất chưa hỏng.\n- Phương án 2 không phải xác suất mà là từ chỉ \"khả năng\". Thuật ngữ có chữ \"độ\" (độ tin cậy, độ bất tin cậy) mới là thước đo xác suất.\n- Phương án 4 là tỷ lệ ở trạng thái dùng được khi được yêu cầu.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1143"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "修理しないチップ抵抗の故障率が 0.2％/1000時間 で一定である。この部品の MTTF はいくらか。",
+      "choices": [
+        "50,000 時間",
+        "5,000 時間",
+        "500,000 時間",
+        "500 時間"
+      ],
+      "answer": 2,
+      "explanation": "正解は③。換算は2回。0.2％ ＝ 0.002、それを 1000 時間で割る。\n> λ ＝ 0.002 / 1000 ＝ 0.000002\n> MTTF ＝ 1 / λ ＝ 500000\n- ②は ％ を小数に直さずに 1000 ÷ 0.2 とした値（100倍ずれる）。\n- ④は 1 ÷ 0.002 で止め、1000 時間を忘れた値。\n- 記号：λ：故障率（1時間あたり）、MTTF：故障までの平均時間",
+      "explanation_vi": "Đề bài: Tỷ lệ hỏng của điện trở dán (chip resistor) không sửa chữa là 0.2%/1000 giờ, không đổi. MTTF của linh kiện này là bao nhiêu? Giải thích: Đáp án đúng là phương án 3. Quy đổi 2 lần: 0.2% = 0.002, rồi chia cho 1000 giờ.\n> λ = 0.002 / 1000 = 0.000002\n> MTTF = 1 / λ = 500000\n- Phương án 2 là giá trị 1000 ÷ 0.2 khi không đổi % sang số thập phân (lệch 100 lần).\n- Phương án 4 là dừng ở 1 ÷ 0.002, quên 1000 giờ.\n- Ký hiệu: λ: tỷ lệ hỏng (trên 1 giờ), MTTF: thời gian trung bình đến khi hỏng",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1144"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "リレー 10 個の寿命試験を行い、4 個目が故障した時点で試験を終了した（定数打切り）。故障時間は 100、250、350、500 時間であった。故障率一定とみなすとき、MTTF の推定値はいくらか。",
+      "choices": [
+        "1250 時間",
+        "300 時間",
+        "420 時間",
+        "1050 時間"
+      ],
+      "answer": 3,
+      "explanation": "正解は④。生き残った 6 個も 500 時間まで動いた。\n> T ＝ (100 ＋ 250 ＋ 350 ＋ 500) ＋ 6 × 500 ＝ 4200\n> MTTF ＝ 4200 / 4 ＝ 1050\n- ②は故障した4個だけの平均（1200 ÷ 4）。生き残りを無視している。\n- ③は T を個数 10 で割った。割るのは故障数。\n- ①は 10 個全部が 500 時間動いたとした値。\n- 記号：T：総試験時間、MTTF：故障までの平均時間",
+      "explanation_vi": "Đề bài: Thử tuổi thọ 10 rơ-le, kết thúc thử tại thời điểm cái thứ 4 bị hỏng (kết thúc theo số hỏng). Thời gian hỏng là 100, 250, 350, 500 giờ. Khi coi tỷ lệ hỏng là không đổi, ước lượng MTTF là bao nhiêu? Giải thích: Đáp án đúng là phương án 4. 6 cái còn sống cũng đã chạy đến 500 giờ.\n> T = (100 + 250 + 350 + 500) + 6 × 500 = 4200\n> MTTF = 4200 / 4 = 1050\n- Phương án 2 là trung bình của chỉ 4 cái đã hỏng (1200 ÷ 4). Bỏ qua những cái còn sống.\n- Phương án 3 là chia T cho số cái 10. Phải chia cho số lần hỏng.\n- Phương án 1 là giá trị khi coi cả 10 cái đều chạy 500 giờ.\n- Ký hiệu: T: tổng thời gian thử, MTTF: thời gian trung bình đến khi hỏng",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1145"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "故障率に関する記述として、誤っているものはどれか。",
+      "choices": [
+        "故障率 λ が一定のとき、時間 t まで故障しない確率は e^(−λt) である。",
+        "摩耗故障期に入る前の予防取替えは、故障を減らすのに有効である。",
+        "故障率が一定のとき、MTBF の時点まで故障しない確率は約 0.37 である。",
+        "故障率が一定の期間では、1000 時間使った部品は、新品より次の 100 時間に故障する確率が高い。"
+      ],
+      "answer": 3,
+      "explanation": "正解は④。故障率が一定なら、どれだけ使っていても、次の 100 時間に故障する確率は新品と同じ。使った時間で故障しやすくなるのは摩耗故障期。\n- ①③は正しい。t ＝ MTBF を入れると e^(−1) ＝ 0.368。\n- ②も正しい。予防取替えがきくのは、故障率が増えていく時期の前。\n- 記号：λ：故障率、t：時間、MTBF：平均故障間動作時間",
+      "explanation_vi": "Đề bài: Phát biểu nào về tỷ lệ hỏng là sai? Giải thích: Đáp án đúng là phương án 4. Nếu tỷ lệ hỏng không đổi thì dù đã dùng bao lâu, xác suất hỏng trong 100 giờ tiếp theo vẫn như hàng mới. Càng dùng lâu càng dễ hỏng là ở giai đoạn hỏng do hao mòn.\n- Phương án 1, 3 đúng. Thay t = MTBF vào thì được e^(−1) = 0.368.\n- Phương án 2 cũng đúng. Thay thế phòng ngừa có hiệu quả khi làm trước thời kỳ tỷ lệ hỏng tăng dần.\n- Ký hiệu: λ: tỷ lệ hỏng, t: thời gian, MTBF: thời gian hoạt động trung bình giữa các lần hỏng",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1146"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "次の (a)〜(c) で求める指標の組合せとして正しいものはどれか。\n(a) 生産設備が故障してから、直って再び使えるまでの時間の平均\n(b) 生産設備が、故障から次の故障まで動いた時間の平均\n(c) 交換式のヒューズが、使い始めてから切れるまでの時間の平均",
+      "choices": [
+        "(a) MTBF　(b) MTTR　(c) MTTF",
+        "(a) MTTR　(b) MTTF　(c) MTBF",
+        "(a) MTTR　(b) MTBF　(c) MTTF",
+        "(a) MTTF　(b) MTBF　(c) MTTR"
+      ],
+      "answer": 2,
+      "explanation": "正解は③。最後の文字の前を英語で読む。R ＝ Repair（修理）、B ＝ Between（故障と故障の間）、F ＝ Failure（故障まで）。ヒューズは修理しないので MTTF。\n- ②は (b) と (c) が逆。生産設備は修理してまた使うので MTBF。",
+      "explanation_vi": "Đề bài: Tổ hợp chỉ số cần tìm nào đúng cho (a) – (c) sau?\n(a) Trung bình thời gian từ khi thiết bị sản xuất hỏng đến khi sửa xong và dùng lại được\n(b) Trung bình thời gian thiết bị sản xuất hoạt động từ lần hỏng này đến lần hỏng tiếp theo\n(c) Trung bình thời gian từ khi bắt đầu dùng đến khi đứt của cầu chì loại thay thế Giải thích: Đáp án đúng là phương án 3. Đọc chữ đứng trước chữ cuối bằng tiếng Anh. R = Repair (sửa chữa), B = Between (giữa hai lần hỏng), F = Failure (đến khi hỏng). Cầu chì không sửa chữa nên là MTTF.\n- Phương án 2 đảo (b) và (c). Thiết bị sản xuất được sửa rồi dùng tiếp nên là MTBF.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1147"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "次の (a)〜(c) を表す尺度の組合せとして正しいものはどれか。\n(a) 1000 時間故障せずに動く確率が 0.95 である。\n(b) 修理を始めてから 3 時間以内に終わる確率が 0.8 である。\n(c) 使いたいときに使える状態にある割合が 0.98 である。",
+      "choices": [
+        "(a) 信頼度　(b) アベイラビリティ　(c) 保全度",
+        "(a) アベイラビリティ　(b) 保全度　(c) 信頼度",
+        "(a) 保全度　(b) 信頼度　(c) アベイラビリティ",
+        "(a) 信頼度　(b) 保全度　(c) アベイラビリティ"
+      ],
+      "answer": 3,
+      "explanation": "正解は④。故障せずに動く確率＝信頼度、規定の時間内に保全が終わる確率＝保全度、使える状態の割合＝アベイラビリティ。\n- ①は (b)(c) が逆。「修理が終わる確率」なら保全度。アベイラビリティは信頼度と保全度の両方で決まる。",
+      "explanation_vi": "Đề bài: Tổ hợp thước đo nào đúng cho (a) – (c) sau?\n(a) Xác suất hoạt động 1000 giờ không hỏng là 0.95.\n(b) Xác suất sửa xong trong vòng 3 giờ kể từ khi bắt đầu sửa là 0.8.\n(c) Tỷ lệ ở trạng thái dùng được khi muốn dùng là 0.98. Giải thích: Đáp án đúng là phương án 4. Xác suất hoạt động không hỏng = độ tin cậy, xác suất bảo trì kết thúc trong thời gian quy định = độ bảo trì, tỷ lệ ở trạng thái dùng được = độ sẵn sàng.\n- Phương án 1 đảo (b) và (c). Nếu là \"xác suất sửa xong\" thì là độ bảo trì. Độ sẵn sàng được quyết định bởi cả độ tin cậy lẫn độ bảo trì.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1148"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "信頼度 0.95 の電源の後ろに、信頼度 0.80 の同じ増幅器を 2 台並列に置いた（増幅器はどちらか 1 台が動けばよい）。系全体の信頼度に最も近いものはどれか。故障は独立とする。",
+      "choices": [
+        "0.760",
+        "0.912",
+        "0.950",
+        "0.608"
+      ],
+      "answer": 1,
+      "explanation": "②0.912。並列の部分を先にまとめる。\n> 並列部分：1 − (1 − 0.80)² ＝ 1 − 0.04 ＝ 0.96\n> 系全体：0.95 × 0.96 ＝ 0.912\n記号：0.80：増幅器 1 台の信頼度　0.95：電源の信頼度\n- ①0.760 は 0.95 × 0.80（並列を無視して 1 台とみなした）。\n- ④0.608 は 0.95 × 0.80 × 0.80（全部を直列とした）。",
+      "explanation_vi": "Đề bài: Sau nguồn điện có độ tin cậy 0.95, đặt song song 2 bộ khuếch đại giống nhau có độ tin cậy 0.80 (chỉ cần 1 bộ khuếch đại chạy). Giá trị nào gần nhất với độ tin cậy của toàn hệ? Các phần tử hỏng độc lập. Giải thích: Phương án 2: 0.912. Gộp phần song song trước.\n> Phần song song: 1 − (1 − 0.80)² = 1 − 0.04 = 0.96\n> Toàn hệ: 0.95 × 0.96 = 0.912\nKý hiệu: 0.80: độ tin cậy của 1 bộ khuếch đại   0.95: độ tin cậy của nguồn điện\n- Phương án 1 (0.760) là 0.95 × 0.80 (bỏ qua song song, coi như 1 bộ).\n- Phương án 4 (0.608) là 0.95 × 0.80 × 0.80 (coi tất cả là nối tiếp).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1149"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "ある部品の故障率は 0.4％/1000 時間で一定である。この部品の MTTF（平均故障寿命）はいくらか。",
+      "choices": [
+        "2,500 時間",
+        "250,000 時間",
+        "250 時間",
+        "25,000 時間"
+      ],
+      "answer": 1,
+      "explanation": "②。故障率 λ を「1時間あたり」に直してから逆数をとる。\n> λ ＝ 0.004 ÷ 1000 ＝ 4 × 10⁻⁶（/時間）\n> MTTF ＝ 1 / λ ＝ 1 / (4 × 10⁻⁶) ＝ 250,000（時間）\n記号：λ：故障率（一定）　MTTF：平均故障寿命（修理しないアイテム）\n- ③250 時間は ％ も 1000 時間も直さず 1/0.004 とした誤り。①2,500 時間は ％ を直さず 1000/0.4 とした誤り。\n- 電卓：1000 ÷ 0.004 = → 250000（1 ÷ λ と同じ）。",
+      "explanation_vi": "Đề bài: Tỷ lệ hỏng của một linh kiện là 0.4%/1000 giờ, không đổi. MTTF (tuổi thọ trung bình đến khi hỏng) của linh kiện này là bao nhiêu? Giải thích: Phương án 2. Đổi tỷ lệ hỏng λ về \"trên 1 giờ\" rồi mới lấy nghịch đảo.\n> λ = 0.004 ÷ 1000 = 4 × 10⁻⁶ (/giờ)\n> MTTF = 1 / λ = 1 / (4 × 10⁻⁶) = 250,000 (giờ)\nKý hiệu: λ: tỷ lệ hỏng (không đổi)   MTTF: tuổi thọ trung bình đến khi hỏng (đối tượng không sửa chữa)\n- Phương án 3 (250 giờ) là sai vì không đổi cả % lẫn 1000 giờ, lấy 1/0.004. Phương án 1 (2,500 giờ) là sai vì không đổi % mà lấy 1000/0.4.\n- Máy tính: 1000 ÷ 0.004 = → 250000 (giống 1 ÷ λ).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1150"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "リレー 12 個の寿命試験を行い、3 個目が故障した時点で試験を終了した（定数打切り）。故障時間は 200、300、400 時間であった。故障率一定とみなすとき、MTTF の推定値はいくらか（MTTF：平均故障寿命、T：総動作時間、r：故障数）。",
+      "choices": [
+        "300 時間",
+        "1200 時間",
+        "1500 時間",
+        "1600 時間"
+      ],
+      "answer": 2,
+      "explanation": "③1500 時間。総動作時間 T ＝ 200 ＋ 300 ＋ 400 ＋ (12 − 3) × 400 ＝ 900 ＋ 3600 ＝ 4500 時間。MTTF ＝ T ÷ r ＝ 4500 ÷ 3 ＝ 1500 時間。\n- ①300 は故障した3個だけの平均。故障しなかった9個の 400 時間を入れ忘れている。\n- ④1600 は 12 × 400 ÷ 3（故障した3個も 400 時間動いたとした誤り）。\n- ②1200 は故障しなかった9個の時間（9 × 400）だけを r ＝ 3 で割り、故障した3個の時間を落とした誤り。",
+      "explanation_vi": "Đề bài: Thử tuổi thọ 12 rơ-le, kết thúc thử tại thời điểm cái thứ 3 bị hỏng (kết thúc theo số hỏng). Thời gian hỏng là 200, 300, 400 giờ. Khi coi tỷ lệ hỏng là không đổi, ước lượng MTTF là bao nhiêu (MTTF: tuổi thọ trung bình đến khi hỏng, T: tổng thời gian hoạt động, r: số lần hỏng)? Giải thích: Phương án 3: 1500 giờ. Tổng thời gian hoạt động T = 200 + 300 + 400 + (12 − 3) × 400 = 900 + 3600 = 4500 giờ. MTTF = T ÷ r = 4500 ÷ 3 = 1500 giờ.\n- Phương án 1 (300) là trung bình của chỉ 3 cái đã hỏng. Quên đưa vào 400 giờ của 9 cái không hỏng.\n- Phương án 4 (1600) là 12 × 400 ÷ 3 (sai vì coi cả 3 cái đã hỏng cũng chạy 400 giờ).\n- Phương án 2 (1200) là chỉ lấy thời gian của 9 cái không hỏng (9 × 400) chia cho r = 3, bỏ sót thời gian của 3 cái đã hỏng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1151"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "同じリレー 10 個の寿命試験を 1000 時間で打ち切った（定時打切り）。試験中に3個が 300、500、800 時間で故障し、7個は 1000 時間まで故障しなかった。故障率が一定とみなせるとき、MTTF（平均故障時間）の推定値に最も近いものはどれか。",
+      "choices": [
+        "533 時間",
+        "860 時間",
+        "2867 時間",
+        "3333 時間"
+      ],
+      "answer": 2,
+      "explanation": "③。総試験時間 T ＝ (300 ＋ 500 ＋ 800) ＋ (10 − 3) × 1000 ＝ 1600 ＋ 7000 ＝ 8600 時間。MTTF ＝ T ÷ r ＝ 8600 ÷ 3 ＝ 2866.7 ≒ 2867 時間（r：故障した個数）。\n- ①故障した3個の時間だけで平均した誤り（1600 ÷ 3）。生き残りの時間を足し忘れている。\n- ②8600 を試験した個数 10 で割った誤り。割るのは故障数 r。\n- ④全部を 1000 時間動いたと考えて 10 × 1000 ÷ 3 とした誤り。故障した3個は 1000 時間より前に止まっている。",
+      "explanation_vi": "Đề bài: Thử tuổi thọ 10 rơ-le giống nhau và dừng ở 1000 giờ (kết thúc theo thời gian). Trong khi thử, 3 cái hỏng ở 300, 500, 800 giờ, 7 cái không hỏng cho đến 1000 giờ. Khi có thể coi tỷ lệ hỏng là không đổi, giá trị nào gần nhất với ước lượng MTTF (thời gian trung bình đến khi hỏng)? Giải thích: Phương án 3. Tổng thời gian thử T = (300 + 500 + 800) + (10 − 3) × 1000 = 1600 + 7000 = 8600 giờ. MTTF = T ÷ r = 8600 ÷ 3 = 2866.7 ≒ 2867 giờ (r: số cái đã hỏng).\n- Phương án 1: sai vì chỉ lấy trung bình thời gian của 3 cái đã hỏng (1600 ÷ 3). Quên cộng thời gian của những cái còn sống.\n- Phương án 2: sai vì chia 8600 cho số cái đem thử 10. Phải chia cho số lần hỏng r.\n- Phương án 4: sai vì coi tất cả đều chạy 1000 giờ, lấy 10 × 1000 ÷ 3. 3 cái đã hỏng dừng trước 1000 giờ.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1152"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "ある電子部品の故障率が、使い始めの時期に高く、時間とともに下がっていく。この時期の故障の型と、有効な対策の組合せとして正しいものはどれか。",
+      "choices": [
+        "摩耗故障期（IFR）― 予防保全で、劣化する前に部品を交換する",
+        "初期故障期（DFR）― 予防保全で、定期的に部品を交換する",
+        "偶発故障期（CFR）― 予防保全で、定期的に部品を交換する",
+        "初期故障期（DFR）― デバッギングやバーンインで、欠陥のあるものを出荷前に取り除く"
+      ],
+      "answer": 3,
+      "explanation": "④。故障率が時間とともに下がるのはバスタブ曲線の初期故障期（DFR：減少型）。製造の欠陥をもつものが早く壊れるので、出荷前にストレスをかけて欠陥品を取り除く（デバッギング、バーンイン）。\n- ①摩耗故障期は故障率が上がる（IFR）。\n- ③偶発故障期は故障率がほぼ一定（CFR）。定期交換しても故障率は下がらない。\n- ②初期故障期に定期交換しても、新しい部品の初期故障が起きるだけ。",
+      "explanation_vi": "Đề bài: Tỷ lệ hỏng của một linh kiện điện tử cao ở thời kỳ mới bắt đầu sử dụng và giảm dần theo thời gian. Tổ hợp nào đúng về kiểu hỏng của thời kỳ này và biện pháp hiệu quả? Giải thích: Phương án 4. Tỷ lệ hỏng giảm theo thời gian là giai đoạn hỏng sớm của đường cong bồn tắm (DFR: kiểu giảm). Những cái mang khuyết tật chế tạo hỏng sớm, nên đặt ứng suất trước khi xuất hàng để loại bỏ hàng khuyết tật (debugging, burn-in).\n- Phương án 1: giai đoạn hỏng do hao mòn thì tỷ lệ hỏng tăng (IFR).\n- Phương án 3: giai đoạn hỏng ngẫu nhiên thì tỷ lệ hỏng gần như không đổi (CFR). Thay định kỳ cũng không làm tỷ lệ hỏng giảm.\n- Phương án 2: thay định kỳ ở giai đoạn hỏng sớm chỉ làm xảy ra hỏng sớm của linh kiện mới.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1153"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "設計信頼性・保全に関する記述として、正しいものはどれか。",
+      "choices": [
+        "フールプルーフとは、故障が起きたときに安全側に動くようにする設計である。",
+        "フェールセーフとは、人が誤った操作をしても、できないようにする設計である。",
+        "状態監視保全は、振動や温度などの状態を監視し、劣化の兆候が出たときに行う予防保全である。",
+        "ディレーティングとは、部品を定格より高いストレスで使い、短時間で故障を見つけることである。"
+      ],
+      "answer": 2,
+      "explanation": "③が正しい。予防保全は時間計画保全と状態監視保全に分かれる。\n- ①②フールプルーフとフェールセーフの説明が入れかわっている。フェールセーフ ＝ 故障しても安全側、フールプルーフ（ポカヨケ）＝ 誤操作・誤組付けができない。\n- ④ディレーティングは定格より低いストレスで使って故障率を下げること。高いストレスで短時間に調べるのは加速試験。",
+      "explanation_vi": "Đề bài: Phát biểu nào về thiết kế độ tin cậy và bảo trì là đúng? Giải thích: Phương án 3 đúng. Bảo trì phòng ngừa chia thành bảo trì theo kế hoạch thời gian và bảo trì theo giám sát tình trạng.\n- Phương án 1, 2: giải thích của fool-proof và fail-safe bị đổi chỗ cho nhau. Fail-safe = dù hỏng cũng về phía an toàn, fool-proof (poka-yoke) = không thể thao tác sai, lắp sai.\n- Phương án 4: derating là dùng ở ứng suất thấp hơn định mức để giảm tỷ lệ hỏng. Dùng ứng suất cao để tìm trong thời gian ngắn là thử nghiệm gia tốc.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1154"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "コネクタ 10 個の寿命試験を 500 時間で打ち切った（定時打切り）。この間に 3 個が 120、250、410 時間で故障し、残り 7 個は 500 時間まで故障しなかった。故障率一定とみなすとき、MTTF の推定値に最も近いものはどれか。",
+      "choices": [
+        "260 時間",
+        "428 時間",
+        "1167 時間",
+        "1427 時間"
+      ],
+      "answer": 3,
+      "explanation": "④。総動作時間 T ＝（故障したものの時間の和）＋（故障しなかった個数 × 打ち切った時間）＝ (120 ＋ 250 ＋ 410) ＋ 7 × 500 ＝ 780 ＋ 3500 ＝ 4280 時間。MTTF ＝ T ÷ r ＝ 4280 ÷ 3 ≒ 1427 時間。\n- ①260 時間は故障した3個だけの平均（780 ÷ 3）で、故障しなかった7個の時間を足していない。\n- ②428 時間は 4280 ÷ 10（故障数でなく試験個数で割った）。\n- ③1167 時間は 3500 ÷ 3（故障した3個の時間を足していない）。\n記号：T：総動作時間、r：故障数、MTTF：平均故障寿命（非修理系）。",
+      "explanation_vi": "Đề bài: Thử tuổi thọ 10 đầu nối và dừng ở 500 giờ (kết thúc theo thời gian). Trong thời gian đó, 3 cái hỏng ở 120, 250, 410 giờ, 7 cái còn lại không hỏng cho đến 500 giờ. Khi coi tỷ lệ hỏng là không đổi, giá trị nào gần nhất với ước lượng MTTF? Giải thích: Phương án 4. Tổng thời gian hoạt động T = (tổng thời gian của các cái đã hỏng) + (số cái không hỏng × thời gian dừng thử) = (120 + 250 + 410) + 7 × 500 = 780 + 3500 = 4280 giờ. MTTF = T ÷ r = 4280 ÷ 3 ≒ 1427 giờ.\n- Phương án 1 (260 giờ) là trung bình của chỉ 3 cái đã hỏng (780 ÷ 3), không cộng thời gian của 7 cái không hỏng.\n- Phương án 2 (428 giờ) là 4280 ÷ 10 (chia cho số cái đem thử chứ không phải số lần hỏng).\n- Phương án 3 (1167 giờ) là 3500 ÷ 3 (không cộng thời gian của 3 cái đã hỏng).\nKý hiệu: T: tổng thời gian hoạt động, r: số lần hỏng, MTTF: tuổi thọ trung bình đến khi hỏng (hệ không sửa chữa được).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1155"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "修理しない部品 8 個の寿命試験を 1000 時間で打ち切った。途中で 2 個が 300 時間と 700 時間で故障し、残りの 6 個は 1000 時間まで故障しなかった。平均故障寿命（MTTF）はいくらか。",
+      "choices": [
+        "500 時間",
+        "875 時間",
+        "3500 時間",
+        "4000 時間"
+      ],
+      "answer": 2,
+      "explanation": "③3500 時間。総動作時間 ＝ 300 ＋ 700 ＋ 6 × 1000 ＝ 7000 時間。MTTF ＝ 総動作時間 ÷ 故障数 ＝ 7000 ÷ 2 ＝ 3500 時間。\n- ①は故障した2個の時間だけ（(300 ＋ 700) ÷ 2）で、故障しなかった6個の時間を足し忘れた誤り。\n- ②は 8 個で割った誤り（割るのは故障数）。④は 8 × 1000 を使い、故障した2個の時間を 1000 時間と数えた誤り。\n記号：MTTF：平均故障寿命（修理しないもの）。",
+      "explanation_vi": "Đề bài: Thử tuổi thọ 8 linh kiện không sửa chữa và dừng ở 1000 giờ. Giữa chừng có 2 cái hỏng ở 300 giờ và 700 giờ, 6 cái còn lại không hỏng cho đến 1000 giờ. Tuổi thọ trung bình đến khi hỏng (MTTF) là bao nhiêu? Giải thích: Phương án 3: 3500 giờ. Tổng thời gian hoạt động = 300 + 700 + 6 × 1000 = 7000 giờ. MTTF = tổng thời gian hoạt động ÷ số lần hỏng = 7000 ÷ 2 = 3500 giờ.\n- Phương án 1 là sai vì chỉ lấy thời gian của 2 cái đã hỏng ((300 + 700) ÷ 2), quên cộng thời gian của 6 cái không hỏng.\n- Phương án 2 là sai vì chia cho 8 cái (phải chia cho số lần hỏng). Phương án 4 là sai vì dùng 8 × 1000, tính cả thời gian của 2 cái đã hỏng thành 1000 giờ.\nKý hiệu: MTTF: tuổi thọ trung bình đến khi hỏng (đối tượng không sửa chữa).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1156"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "受信モジュールは、要素 A（信頼度 0.95）→［要素 B と要素 C（どちらも信頼度 0.80）の並列］→ 要素 D（信頼度 0.98）の順につながっている。各要素は独立に故障する。系の信頼度はいくらか（小数第3位を四捨五入）。",
+      "choices": [
+        "0.60",
+        "0.74",
+        "0.93",
+        "0.89"
+      ],
+      "answer": 3,
+      "explanation": "並列部分：1 − (1 − 0.80)(1 − 0.80) ＝ 1 − 0.04 ＝ 0.96。全体（直列）：0.95 × 0.96 × 0.98 ＝ 0.89376 → 0.89。\n- 0.60 は全部を直列とした値（0.95 × 0.80 × 0.80 × 0.98）、0.74 は並列部分を要素1個（0.80）とした値（0.95 × 0.80 × 0.98）、0.93 は並列部分を忘れた値（0.95 × 0.98）。\n- 記号：信頼度：決められた期間、故障しない確率。",
+      "explanation_vi": "Đề bài: Một mô-đun thu được ghép theo thứ tự: phần tử A (độ tin cậy 0.95) → [phần tử B và phần tử C (đều có độ tin cậy 0.80) song song] → phần tử D (độ tin cậy 0.98). Các phần tử hỏng độc lập. Độ tin cậy của hệ là bao nhiêu (làm tròn đến 2 chữ số thập phân)? Giải thích: Phương án 4. Phần song song: 1 − (1 − 0.80)(1 − 0.80) = 1 − 0.04 = 0.96. Toàn bộ (nối tiếp): 0.95 × 0.96 × 0.98 = 0.89376 → 0.89.\n- Phương án 1 (0.60) là giá trị khi coi tất cả là nối tiếp (0.95 × 0.80 × 0.80 × 0.98), phương án 2 (0.74) là giá trị khi coi phần song song là 1 phần tử (0.80) (0.95 × 0.80 × 0.98), phương án 3 (0.93) là giá trị khi quên phần song song (0.95 × 0.98).\n- Ký hiệu: độ tin cậy: xác suất không hỏng trong khoảng thời gian đã định.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1157"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "検査装置（修理して使う）は、ある期間に 4 回故障した。この期間の動作時間の合計は 2360 時間、修理にかかった時間の合計は 40 時間だった。アベイラビリティはいくらか（小数第4位を四捨五入）。",
+      "choices": [
+        "0.017",
+        "0.983",
+        "0.998",
+        "0.590"
+      ],
+      "answer": 1,
+      "explanation": "MTBF ＝ 2360 ÷ 4 ＝ 590 時間、MTTR ＝ 40 ÷ 4 ＝ 10 時間。A ＝ MTBF ÷ (MTBF ＋ MTTR) ＝ 590 ÷ 600 ＝ 0.98333… → 0.983。\n- 0.017 は使えない時間の割合（10 ÷ 600）。\n- 記号：MTBF：平均故障間動作時間、MTTR：平均修復時間、A：アベイラビリティ。",
+      "explanation_vi": "Đề bài: Một thiết bị kiểm tra (sửa để dùng tiếp) đã hỏng 4 lần trong một khoảng thời gian. Tổng thời gian hoạt động trong khoảng đó là 2360 giờ, tổng thời gian sửa là 40 giờ. Độ sẵn sàng là bao nhiêu (làm tròn đến 3 chữ số thập phân)? Giải thích: Phương án 2. MTBF = 2360 ÷ 4 = 590 giờ, MTTR = 40 ÷ 4 = 10 giờ. A = MTBF ÷ (MTBF + MTTR) = 590 ÷ 600 = 0.98333… → 0.983.\n- Phương án 1 (0.017) là tỷ lệ thời gian không dùng được (10 ÷ 600).\n- Ký hiệu: MTBF: thời gian hoạt động trung bình giữa các lần hỏng, MTTR: thời gian phục hồi trung bình, A: độ sẵn sàng.",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1158"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "FMEA と FTA に関する次の記述のうち、誤っているものはどれか。",
+      "choices": [
+        "FMEA は、部品・工程の故障モードから上位への影響を評価するボトムアップの手法である。",
+        "FTA は、望ましくないトップ事象から、AND・OR で原因へ展開するトップダウンの手法である。",
+        "FMEA の重要度は、影響の重大性・発生頻度・検知の難易度などを評価して決める。",
+        "FTA は、故障が起きたあとにしか使えず、設計段階の未然防止には使えない。"
+      ],
+      "answer": 3,
+      "explanation": "④が誤り。FMEA も FTA も主に設計段階の未然防止に使う。FTA は起きた故障の原因の洗い出しにも使える。\n- ①②③は正しい（FMEA：ボトムアップ、FTA：トップダウン、重要度の評価）。",
+      "explanation_vi": "Đề bài: Trong các phát biểu sau về FMEA và FTA, phát biểu nào là sai? Giải thích: Phương án 4 sai. Cả FMEA và FTA chủ yếu được dùng cho phòng ngừa từ trước ở giai đoạn thiết kế. FTA cũng có thể dùng để tìm nguyên nhân của hỏng hóc đã xảy ra.\n- Phương án 1, 2, 3 đúng (FMEA: bottom-up, FTA: top-down, đánh giá mức độ quan trọng).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1159"
+    },
+    {
+      "level": 2,
+      "topic": "b13",
+      "question": "規定の条件で、規定の時間内に保全作業が終了する確率を何というか。",
+      "choices": [
+        "信頼度",
+        "保全度",
+        "アベイラビリティ",
+        "故障率"
+      ],
+      "answer": 1,
+      "explanation": "保全度（保全性の尺度）。\n- 信頼度は故障しない確率、アベイラビリティは使える時間の割合（信頼性と保全性をまとめた尺度）。",
+      "explanation_vi": "Đề bài: Xác suất công việc bảo trì kết thúc trong thời gian quy định, với điều kiện quy định, được gọi là gì? Giải thích: Phương án 2: độ bảo trì (thước đo của tính bảo trì được).\n- Độ tin cậy là xác suất không hỏng, độ sẵn sàng là tỷ lệ thời gian dùng được (thước đo gộp tính tin cậy và tính bảo trì được).",
+      "keep_order": true,
+      "status": "checked",
+      "id": "2-1160"
     }
   ]
 }
