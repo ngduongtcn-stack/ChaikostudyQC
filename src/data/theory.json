@@ -3619,7 +3619,6 @@
             "ja": "管理図は、工程のデータを時間の順に点で打ち、「いつものばらつき」の範囲を示す線（管理限界線）を引いた図です。点が線の中でいつも通りに並んでいれば「安定」、線の外に出たり並び方がおかしかったりすれば「何か特別なことが起きた」と判断します。",
             "vi": "Biểu đồ kiểm soát là biểu đồ chấm dữ liệu công đoạn theo thứ tự thời gian và vẽ các đường thể hiện phạm vi “dao động bình thường” (đường giới hạn kiểm soát). Nếu các điểm nằm trong đường và sắp xếp bình thường thì là “ổn định”; nếu điểm ra ngoài đường hoặc sắp xếp bất thường thì kết luận “đã có chuyện đặc biệt xảy ra”."
           },
-          {"type": "figure", "name": "kanrizu-basic", "ja": "管理図の例（下の例題の管理限界線を使ったイメージ）。すべての点が線の中でばらばらに並んでいれば「安定」です。"},
           {
             "type": "table",
             "head": [
@@ -3930,8 +3929,7 @@
               "6 điểm liên tiếp cùng tăng hoặc cùng giảm",
               "14 điểm liên tiếp tăng giảm xen kẽ"
             ]
-          },
-          {"type": "figure", "name": "kanrizu-signals", "ja": "赤い点が異常のサインです。ほかに「14点が交互に増減する」というルールもあります。"}
+          }
         ]
       }
     ],

@@ -15,6 +15,8 @@ import sys
 from datetime import date
 from pathlib import Path
 
+import figures
+
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
 DIST = ROOT / "dist"
@@ -68,9 +70,9 @@ def validate_theory(data):
             continue
         for si, sec in enumerate(th.get("sections", [])):
             for b in sec.get("blocks", []):
-                if b.get("type") not in ("p", "list", "formula", "table", "point", "mistake", "memo", "md", "figure"):
+                if b.get("type") not in ("p", "list", "formula", "table", "point", "mistake", "memo", "md"):
                     errors.append(f"theory.json: {key} セクション{si + 1} に不明なブロック '{b.get('type')}'")
-    return errors
+    return errors + figures.check(data["theory"])
 
 
 def validate(data):
@@ -420,51 +422,10 @@ def md_html(src):
     return "".join(out)
 
 
-def control_chart(values, mark, label, cl="CL", ucl="UCL", lcl="LCL"):
-    """Inline SVG control chart. values are in sigma units (limits at +3 / -3)."""
-    w, h, left, right = 360, 150, 8, 92
-    x = lambda i: left + 12 + i * (w - left - right - 24) / (len(values) - 1)
-    y = lambda v: 75 - v * 16
-    out = [f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="{e(label)}" style="display:block;width:100%;max-width:560px;height:auto">']
-    for v, name, color, dash in ((3, ucl, "var(--ng)", "6 4"), (0, cl, "var(--ink-soft)", ""), (-3, lcl, "var(--ng)", "6 4")):
-        out.append(f'<line x1="{left}" y1="{y(v)}" x2="{w - right}" y2="{y(v)}" style="stroke:{color};stroke-width:1.5;stroke-dasharray:{dash}"/>')
-        out.append(f'<text x="{w - right + 6}" y="{y(v) + 4}" style="fill:{color};font-size:12px">{e(name)}</text>')
-    pts = " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in enumerate(values))
-    out.append(f'<polyline points="{pts}" style="fill:none;stroke:var(--ai);stroke-width:1.5"/>')
-    for i, v in enumerate(values):
-        color, r = ("var(--shu)", 5) if i in mark else ("var(--ai)", 3.5)
-        out.append(f'<circle cx="{x(i):.1f}" cy="{y(v):.1f}" r="{r}" style="fill:{color}"/>')
-    out.append("</svg>")
-    return "".join(out)
-
-
-# (caption, values, highlighted indexes)
-FIGURES = {
-    "kanrizu-basic": [("", [0.4, -0.8, 1.2, -0.3, 0.9, -1.4, 0.2, 1.6, -0.6, 0.5, -1.1, 0.7], ())],
-    "kanrizu-signals": [
-        ("① 点が管理限界線の外に出る", [0.5, -0.7, 1.0, -0.4, 0.8, -1.2, 3.8, 0.3, -0.9, 0.6, -0.5, 0.9], (6,)),
-        ("② 中心線の片側に9点が連続する", [0.6, -0.9, 0.8, 1.4, 0.5, 1.1, 0.7, 1.6, 0.4, 1.2, 0.9, -0.7], tuple(range(2, 11))),
-        ("③ 6点が連続して増加する", [0.7, -0.5, 0.4, -1.8, -1.0, -0.2, 0.5, 1.3, 2.1, -0.6, 0.8, -0.9], tuple(range(3, 9))),
-    ],
-}
-
-
-def figure_block(b):
-    parts = []
-    for caption, values, mark in FIGURES[b["name"]]:
-        names = {"cl": "CL 50.0", "ucl": "UCL 51.15", "lcl": "LCL 48.85"} if b["name"] == "kanrizu-basic" else {}
-        head = f'<p style="margin:12px 0 4px;font-weight:700">{e(caption)}</p>' if caption else ""
-        parts.append(head + control_chart(values, mark, caption or b["ja"], **names))
-    return (f'<figure style="margin:16px 0;padding:12px;background:var(--sheet);border:1px solid var(--grid);border-radius:8px">'
-            + "".join(parts) + f'<figcaption style="margin-top:8px;font-size:.9rem;color:var(--ink-soft)">{e(b["ja"])}</figcaption></figure>')
-
-
 def render_block(b, lang="ja"):
     """Render one theory block in a single language (ja pages and vi pages are separate)."""
     t = b["type"]
     txt = b.get(lang) or (b.get("ja") if lang == "vi" else "")
-    if t == "figure":
-        return figure_block(b) if lang == "ja" else ""
     if t == "p":
         return f"<p>{e(txt)}</p>" if txt else ""
     if t == "list":
@@ -526,6 +487,9 @@ def build_theory(site, data, lv, idx, lang="ja"):
             sub.append(f'<li><a href="#s{k}">{e(title)}</a></li>')
             blocks = "".join(render_block(b, lang) for b in s["blocks"])
             tag = f'<span class="basic-badge">{e(badge)}</span>' if badge else ""
+            figs = figures.for_section(f"{lv}:{t['id']}", s, lang)
+            if figs:  # long markdown sections: picture first; short sections: after the text
+                blocks = figs + blocks if s["blocks"][0]["type"] == "md" else blocks + figs
             secs.append(f"""<section class="learn-sec{' basic' if badge else ''}" id="s{k}" aria-labelledby="h{k}">
   <div class="learn-h">{tag}{heading(s['h']).replace('{id}', f'h{k}')}</div>
   {blocks}
